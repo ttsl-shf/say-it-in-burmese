@@ -15,7 +15,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "acidity",
@@ -33,7 +34,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "actinobacteria",
@@ -51,7 +53,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "activator",
@@ -69,7 +72,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "activator-solution",
@@ -87,7 +91,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "adzuki-bean",
@@ -105,7 +110,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Vigna angularis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "aerated-fermentation",
@@ -123,7 +129,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "aeroplane",
@@ -145,7 +152,8 @@
 "others": [],
 "note_my": "မြန်မာ စကားလုံးနဲ့ ပါဠိ ဝေါဟာရရင်း ပေါင်းဖွဲ့ထားပါတယ်။",
 "note_en": "Burmese words combined with a Pali root.",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "african-marigold",
@@ -165,7 +173,8 @@
 "sci": "Tagetes erecta",
 "others": [
 "ဝမ့်စို့ကျွှိ"
-]
+],
+"reviewed": false
 },
 {
 "id": "agarwood",
@@ -183,7 +192,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Aquilaria",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "alkalinity",
@@ -201,7 +211,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "aloes",
@@ -219,7 +230,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ambarella",
@@ -237,7 +249,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Spondias dulcis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "amino-acid",
@@ -260,7 +273,8 @@
 "sci": "",
 "others": [
 "အမိုင်နိုအက်စစ်"
-]
+],
+"reviewed": true
 },
 {
 "id": "ammonia",
@@ -282,7 +296,8 @@
 "sci": "",
 "others": [
 "အမ်မိုးနီးယား"
-]
+],
+"reviewed": true
 },
 {
 "id": "ammonium-nitrogen",
@@ -300,7 +315,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "amomum-corynostachym",
@@ -318,7 +334,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "anabolism",
@@ -336,7 +353,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "anaerobic-fermentation",
@@ -354,7 +372,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "angular-leaf-spot",
@@ -372,7 +391,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "aniseed",
@@ -390,7 +410,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "antagonism",
@@ -408,7 +429,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "anthrax",
@@ -426,7 +448,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "antibiotic",
@@ -451,7 +474,8 @@
 ],
 "note_my": "ပါဠိ ဝေါဟာရရင်းနဲ့ anti + bio + tic ကို တစ်ပိုင်းချင်း ကိုက်ညီအောင် ဖွဲ့ထားပါတယ်။",
 "note_en": "Pali roots matching anti + bio + tic part by part.",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "antibiotics",
@@ -471,7 +495,8 @@
 "sci": "",
 "others": [
 "အင်တီဘိုင်အောတစ်"
-]
+],
+"reviewed": false
 },
 {
 "id": "aphids",
@@ -489,7 +514,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "armyworm",
@@ -507,7 +533,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "arrowhead",
@@ -525,7 +552,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Sagittaria sagittifolia L.",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "arsenic",
@@ -543,7 +571,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "artichoke",
@@ -561,7 +590,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cynara cardunculus var. scolymus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "article",
@@ -582,7 +612,8 @@
 "others": [],
 "note_my": "ဆောင်းပါး (article) နဲ့ post ဟာ မတူတဲ့ အယူအဆ နှစ်ခု ဖြစ်လို့ post ကို သီးခြား ထည့်ထားပါတယ်။",
 "note_en": "ဆောင်းပါး (article) and post are different ideas; post has its own entry.",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "ashoka-tree",
@@ -604,7 +635,8 @@
 "sci": "Saraca asoca",
 "others": [
 "အသောက"
-]
+],
+"reviewed": true
 },
 {
 "id": "asparagus",
@@ -624,7 +656,8 @@
 "sci": "Asparagus officinalis",
 "others": [
 "ကညွတ်"
-]
+],
+"reviewed": false
 },
 {
 "id": "atlas-moth",
@@ -642,7 +675,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Attacus atlas",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "auxin",
@@ -660,7 +694,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "avocado",
@@ -678,7 +713,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Persea americana",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "azalea",
@@ -696,7 +732,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Rhododendron",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bacillus",
@@ -714,7 +751,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Bacillus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bacillus-amyloliquefaciens",
@@ -732,7 +770,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Bacillus amyloliquefaciens",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bacillus-safensis",
@@ -752,7 +791,8 @@
 "sci": "",
 "others": [
 "ဘယ်စီလပ် စဖန်ဆစ်"
-]
+],
+"reviewed": false
 },
 {
 "id": "bacillus-subtilis",
@@ -770,7 +810,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Bacillus subtilis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bacterial-leaf-blight",
@@ -788,7 +829,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Xanthomonas oryzae pv. oryzae",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bacterial-leaf-spot",
@@ -809,7 +851,8 @@
 "others": [
 "ဆီစွန်းရောဂါ",
 "ရိုးမဲဆစ်ပြုတ်ရောဂါ"
-]
+],
+"reviewed": false
 },
 {
 "id": "bacterial-wilt",
@@ -827,7 +870,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Ralstonia solanacearum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bael",
@@ -845,7 +889,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Aegle marmelos",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "baking-soda",
@@ -863,7 +908,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "balsam-of-peru",
@@ -881,7 +927,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bamboo-vinegar",
@@ -899,7 +946,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "barley",
@@ -917,7 +965,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Hordeum vulgare",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "base-fertilizer",
@@ -935,7 +984,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "basil",
@@ -955,7 +1005,8 @@
 "sci": "Ocimum basilicum",
 "others": [
 "ပင်စိမ်းရွက်"
-]
+],
+"reviewed": false
 },
 {
 "id": "basil-leaf",
@@ -973,7 +1024,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "basil-seed",
@@ -993,7 +1045,8 @@
 "sci": "",
 "others": [
 "ပင်ပွားစေ့"
-]
+],
+"reviewed": false
 },
 {
 "id": "bath-salt",
@@ -1011,7 +1064,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bay-laurel",
@@ -1029,7 +1083,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Laurus nobilis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bay-laurel-leaf",
@@ -1047,7 +1102,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bay-leaf",
@@ -1065,7 +1121,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bean-calabash",
@@ -1083,7 +1140,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bean-curd",
@@ -1101,7 +1159,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bean-sprouts",
@@ -1119,7 +1178,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "beauveria-bassiana",
@@ -1137,7 +1197,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bed-making",
@@ -1155,7 +1216,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "beet-armyworm",
@@ -1173,7 +1235,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Spodoptera exigua",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "beetle",
@@ -1191,7 +1254,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "begonia",
@@ -1209,7 +1273,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Begonia",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bell-flower",
@@ -1227,7 +1292,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bell-pepper",
@@ -1247,7 +1313,8 @@
 "sci": "Capsicum annuum",
 "others": [
 "ငရုပ်ချို"
-]
+],
+"reviewed": false
 },
 {
 "id": "bellflower",
@@ -1265,7 +1332,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Campanula",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bio-fertilizer",
@@ -1283,7 +1351,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "biofilm",
@@ -1301,7 +1370,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "biological-control",
@@ -1319,7 +1389,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bird-s-eye-chili",
@@ -1337,7 +1408,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Capsicum annuum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bitter-gourd",
@@ -1355,7 +1427,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Momordica charantia",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "black-cumin",
@@ -1375,7 +1448,8 @@
 "sci": "",
 "others": [
 "စမုန်နက်"
-]
+],
+"reviewed": false
 },
 {
 "id": "black-heart",
@@ -1393,7 +1467,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "black-leg",
@@ -1413,7 +1488,8 @@
 "sci": "",
 "others": [
 "အဆစ်ပြုတ်ရောဂါ"
-]
+],
+"reviewed": false
 },
 {
 "id": "black-pepper",
@@ -1431,7 +1507,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "black-soybean",
@@ -1449,7 +1526,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "black-spot",
@@ -1467,7 +1545,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "blackstrap-molasses",
@@ -1487,7 +1566,8 @@
 "sci": "",
 "others": [
 "တင်လဲရည်"
-]
+],
+"reviewed": false
 },
 {
 "id": "blanket-flower",
@@ -1505,7 +1585,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Gaillardia pulchella",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "blossom-end-rot",
@@ -1523,7 +1604,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "blue-iris",
@@ -1541,7 +1623,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Iris",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "blue-phaseolus",
@@ -1559,7 +1642,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bluebottle",
@@ -1577,7 +1661,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bodhi-tree",
@@ -1595,7 +1680,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Ficus religiosa",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bok-choy",
@@ -1613,7 +1699,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Brassica rapa subsp. chinensis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "borage",
@@ -1631,7 +1718,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Borago officinalis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "borax",
@@ -1649,7 +1737,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bordeaux-mixture",
@@ -1667,7 +1756,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "boston-ivy",
@@ -1685,7 +1775,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Parthenocissus tricuspidata",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "botrytis-cinerea",
@@ -1703,7 +1794,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bottle-gourd",
@@ -1721,7 +1813,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Lagenaria siceraria",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bougainvillea",
@@ -1739,7 +1832,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Bougainvillea",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "braconid-wasp",
@@ -1757,7 +1851,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "brassicaceae",
@@ -1775,7 +1870,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Brassicaceae",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "brinjal",
@@ -1793,7 +1889,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "broccoli",
@@ -1811,7 +1908,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Brassica oleracea var. italica",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "brown-planthopper",
@@ -1829,7 +1927,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "brown-spot",
@@ -1849,7 +1948,8 @@
 "sci": "",
 "others": [
 "ရွက်ညိုပြောက်"
-]
+],
+"reviewed": false
 },
 {
 "id": "brown-sugar",
@@ -1867,7 +1967,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "bt",
@@ -1885,7 +1986,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Bacillus thuringiensis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "buddha-s-hand",
@@ -1903,7 +2005,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Citrus medica var. sarcodactylis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "buddhist-pine",
@@ -1921,7 +2024,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Podocarpus macrophyllus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "budget",
@@ -1944,7 +2048,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "budina",
@@ -1962,7 +2067,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "burma-padauk",
@@ -1982,7 +2088,8 @@
 "sci": "Pterocarpus macrocarpus",
 "others": [
 "တမလန်း(သစ်နှင်းဆီ)"
-]
+],
+"reviewed": false
 },
 {
 "id": "burmese-rosewood",
@@ -2000,7 +2107,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "butter-bean",
@@ -2018,7 +2126,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cabbage",
@@ -2038,7 +2147,8 @@
 "sci": "Brassica oleracea var. capitata",
 "others": [
 "မုန်လာထုပ်"
-]
+],
+"reviewed": false
 },
 {
 "id": "cabbage-white-caterpillar",
@@ -2056,7 +2166,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Pieris rapae",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "calcium",
@@ -2081,7 +2192,8 @@
 ],
 "note_my": "မြန်မာ မူလ အမည် မရှိတဲ့ ဒြပ်စင်တွေကို နိုင်ငံတကာ အသံထွက်အတိုင်း ထားပါတယ်။",
 "note_en": "Elements without a traditional Burmese name keep their international name.",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "cambium",
@@ -2099,7 +2211,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "camellia",
@@ -2117,7 +2230,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "camellia-seed",
@@ -2135,7 +2249,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "camphor-oil",
@@ -2153,7 +2268,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "camphor-tree",
@@ -2171,7 +2287,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cinnamomum camphora",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "candyleaf",
@@ -2189,7 +2306,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Stevia rebaudiana",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "canna-lily",
@@ -2207,7 +2325,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Canna indica",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cantaloupe",
@@ -2225,7 +2344,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cucumis melo",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "car-malt-grass",
@@ -2243,7 +2363,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "caraway-seed",
@@ -2261,7 +2382,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "carbohydrate",
@@ -2285,7 +2407,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "cardamom-seed",
@@ -2303,7 +2426,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "carnation",
@@ -2321,7 +2445,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "carrot",
@@ -2339,7 +2464,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Daucus carota subsp. sativus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cassava",
@@ -2357,7 +2483,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Manihot esculenta",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "castor-bean",
@@ -2375,7 +2502,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Ricinus communis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "catabolism",
@@ -2393,7 +2521,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "caterpillar",
@@ -2413,7 +2542,8 @@
 "sci": "",
 "others": [
 "ခူယားပိုး"
-]
+],
+"reviewed": false
 },
 {
 "id": "catnip",
@@ -2431,7 +2561,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Nepeta cataria",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cauliflower",
@@ -2452,7 +2583,8 @@
 "others": [
 "ပန်းမုန်လာ",
 "မုန်လာပန်း"
-]
+],
+"reviewed": false
 },
 {
 "id": "celery",
@@ -2472,7 +2604,8 @@
 "sci": "Apium graveolens",
 "others": [
 "တရုတ်နံနံ"
-]
+],
+"reviewed": false
 },
 {
 "id": "cell-division",
@@ -2490,7 +2623,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cell-wall",
@@ -2508,7 +2642,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "celtuce",
@@ -2528,7 +2663,8 @@
 "sci": "Lactuca sativa var. augustana",
 "others": [
 "မူစွန်း / မှိုစွန်း"
-]
+],
+"reviewed": false
 },
 {
 "id": "ceylon-ironwood",
@@ -2546,7 +2682,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Mesua ferrea",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chamomile",
@@ -2564,7 +2701,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chayote",
@@ -2585,7 +2723,8 @@
 "others": [
 "ဂော်ရခါးသီး",
 "ဂေါ်ရခါးသီး"
-]
+],
+"reviewed": false
 },
 {
 "id": "chemical-fertilizer",
@@ -2603,7 +2742,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chemical-reaction",
@@ -2621,7 +2761,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cherry",
@@ -2639,7 +2780,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Prunus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cherry-blossom",
@@ -2657,7 +2799,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Prunus subgen. Cerasus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chestnut",
@@ -2675,7 +2818,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Castanea",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chick-pea",
@@ -2693,7 +2837,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chilli",
@@ -2711,7 +2856,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chilly",
@@ -2729,7 +2875,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "china-rose",
@@ -2747,7 +2894,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chinaberry",
@@ -2767,7 +2915,8 @@
 "sci": "Melia azedarach",
 "others": [
 "တရုတ်ဘယ်ရီ"
-]
+],
+"reviewed": false
 },
 {
 "id": "chinese-artichoke",
@@ -2785,7 +2934,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chinese-box-orange",
@@ -2805,7 +2955,8 @@
 "sci": "Severinia buxifolia",
 "others": [
 "ရှီလင်အံကယ်"
-]
+],
+"reviewed": false
 },
 {
 "id": "chinese-globeflower",
@@ -2823,7 +2974,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Trollius chinensis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chinese-honey-locust",
@@ -2841,7 +2993,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Gleditsia sinensis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chinese-kale",
@@ -2859,7 +3012,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chinese-mahogany",
@@ -2877,7 +3031,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Toona sinensis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chinese-olive",
@@ -2895,7 +3050,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Canarium album",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chinese-potato",
@@ -2913,7 +3069,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chinese-rice-flower",
@@ -2931,7 +3088,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Aglaia odorata",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chinese-yam",
@@ -2949,7 +3107,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Dioscorea polystachya",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chitin-solution",
@@ -2970,7 +3129,8 @@
 "others": [
 "ခိုင်တင်",
 "ကြာခယ်စု"
-]
+],
+"reviewed": false
 },
 {
 "id": "chitosan",
@@ -2993,7 +3153,8 @@
 "others": [
 "ခိုက်တိုစန်",
 "ခယ်ကျွိထန်"
-]
+],
+"reviewed": true
 },
 {
 "en": "chlorophyll",
@@ -3017,7 +3178,8 @@
 ],
 "note_my": "အင်္ဂလိပ် chloro- (စိမ်း) + -phyll (အရွက်) က ဂရိ စကားလုံး ဖြစ်ပါတယ်။ ရွက်စိမ်းဒြပ် က တစ်ပိုင်းချင်း ဘာသာပြန်ထားတာ ဖြစ်ပြီး တရုတ် 葉綠素 လည်း ဒီနည်းအတိုင်း ဖွဲ့ထားပါတယ်။",
 "note_en": "chloro- (green) + -phyll (leaf) is Greek. ရွက်စိမ်းဒြပ် translates it part by part, as Chinese 葉綠素 does.",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "chloroplast",
@@ -3035,7 +3197,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "choy-sum",
@@ -3053,7 +3216,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "chrysanthenum",
@@ -3071,7 +3235,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cicada",
@@ -3089,7 +3254,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cinnamon",
@@ -3109,7 +3275,8 @@
 "sci": "Cinnamomum",
 "others": [
 "သစ်ဂျပိုး"
-]
+],
+"reviewed": false
 },
 {
 "id": "cinnamon-basil",
@@ -3127,7 +3294,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cinnamon basil",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "citronella",
@@ -3145,7 +3313,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "citrus",
@@ -3163,7 +3332,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Citrus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "citrus-foot-rot",
@@ -3181,7 +3351,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "citrus-greening",
@@ -3199,7 +3370,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "citrus-long-horned-beetle",
@@ -3217,7 +3389,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "citrus-mealybug",
@@ -3235,7 +3408,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Planococcus citri",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "clausena",
@@ -3253,7 +3427,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Clausena",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "click-beetle",
@@ -3271,7 +3446,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "clove",
@@ -3289,7 +3465,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cluster-bean",
@@ -3307,7 +3484,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "clutch",
@@ -3327,7 +3505,8 @@
 "others": [],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "cocoa",
@@ -3345,7 +3524,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "coconut-fibre",
@@ -3363,7 +3543,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "coconut-flower",
@@ -3381,7 +3562,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "coconut-leaf-beetle",
@@ -3399,7 +3581,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cofactor",
@@ -3417,7 +3600,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "coffee-berry-borer",
@@ -3435,7 +3619,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Hypothenemus hampei",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "coffee-hard-scale",
@@ -3453,7 +3638,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "coffee-stemborer",
@@ -3471,7 +3657,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Zeuzera coffeae Nietner",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "collar-rot",
@@ -3489,7 +3676,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "colloid",
@@ -3507,7 +3695,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "comment",
@@ -3529,7 +3718,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "en": "company",
@@ -3549,7 +3739,8 @@
 "others": [],
 "note_my": "မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။",
 "note_en": "Fully absorbed into Burmese; listed to record its origin.",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "compost",
@@ -3567,7 +3758,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "compost-accelerator",
@@ -3589,7 +3781,8 @@
 "ပုပ်မြန်ပိုး",
 "ဆွေးမြန်အားစွမ်းမှို",
 "မြေဆွေးပုပ်မြန်အားစွမ်းပိုး"
-]
+],
+"reviewed": false
 },
 {
 "id": "composting",
@@ -3607,7 +3800,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "composting-site",
@@ -3625,7 +3819,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "conima-leaves",
@@ -3643,7 +3838,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "copper",
@@ -3661,7 +3857,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "copper-sulfate",
@@ -3679,7 +3876,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "coriander-leaf",
@@ -3697,7 +3895,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "coriander-plant",
@@ -3715,7 +3914,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "coriander-seed",
@@ -3733,7 +3933,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "corn-borer",
@@ -3751,7 +3952,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "corn-earworm",
@@ -3769,7 +3971,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Helicoverpa zea",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cornflower",
@@ -3787,7 +3990,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Centaurea cyanus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "cost of ownership",
@@ -3808,7 +4012,8 @@
 "others": [],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "cottony-cushion-scale",
@@ -3826,7 +4031,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Icerya purchasi",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cow-pea",
@@ -3844,7 +4050,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cowpea",
@@ -3862,7 +4069,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Vigna unguiculata",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cress",
@@ -3880,7 +4088,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "crop-rotation",
@@ -3898,7 +4107,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "croton",
@@ -3916,7 +4126,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Codiaeum variegatum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cucumber",
@@ -3934,7 +4145,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cucumis sativus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cumin",
@@ -3952,7 +4164,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cumin-seed-sweet-cumin",
@@ -3970,7 +4183,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "curry-leaf",
@@ -3988,7 +4202,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cuticle",
@@ -4006,7 +4221,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cutting-propagation",
@@ -4024,7 +4240,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cyanobacteria",
@@ -4042,7 +4259,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cyanobacteria",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cypress",
@@ -4060,7 +4278,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Chamaecyparis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "cytochrome",
@@ -4078,7 +4297,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "dahlia",
@@ -4096,7 +4316,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "daikon-radish",
@@ -4114,7 +4335,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Raphanus sativus var. longipinnatus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "daisy",
@@ -4132,7 +4354,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "dandelion",
@@ -4150,7 +4373,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "decomposition",
@@ -4168,7 +4392,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "derivative",
@@ -4186,7 +4411,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "diameter",
@@ -4204,7 +4430,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "diamondback-moth",
@@ -4222,7 +4449,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Plutella xylostella",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "diatomaceous-earth",
@@ -4242,7 +4470,8 @@
 "sci": "",
 "others": [
 "ပုရွက်ဆိတ်ဆေး"
-]
+],
+"reviewed": false
 },
 {
 "id": "dieback",
@@ -4260,7 +4489,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "distillation",
@@ -4278,7 +4508,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "djankol-bean",
@@ -4296,7 +4527,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "dodder",
@@ -4314,7 +4546,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "dolomite (soil amendment)",
@@ -4336,7 +4569,8 @@
 ],
 "note_my": "တရုတ် 苦土石灰 (ခါးသော မြေ + ထုံး) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
 "note_en": "Same formation as Chinese 苦土石灰, 'bitter earth lime'.",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "downy-mildew",
@@ -4354,7 +4588,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "drum-stick",
@@ -4374,7 +4609,8 @@
 "sci": "",
 "others": [
 "ဒန့်သလွန်သီး"
-]
+],
+"reviewed": false
 },
 {
 "id": "early-blight",
@@ -4392,7 +4628,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Alternaria solani",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ecology",
@@ -4410,7 +4647,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "eggplant",
@@ -4430,7 +4668,8 @@
 "sci": "Solanum melongena",
 "others": [
 "ခရမ်းကြွပ်သီး"
-]
+],
+"reviewed": false
 },
 {
 "id": "elder",
@@ -4448,7 +4687,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Sambucus nigra",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "electric car",
@@ -4470,7 +4710,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "elephant-grans-fruit",
@@ -4488,7 +4729,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "elongation",
@@ -4506,7 +4748,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "emulsification",
@@ -4524,7 +4767,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "environmental-protection",
@@ -4542,7 +4786,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "enzyme",
@@ -4564,7 +4809,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "eruca-sativa",
@@ -4582,7 +4828,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "essential-oil-distiller",
@@ -4600,7 +4847,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ethanol",
@@ -4622,7 +4870,8 @@
 "sci": "",
 "others": [
 "အီသနော"
-]
+],
+"reviewed": true
 },
 {
 "id": "eucalyptus",
@@ -4642,7 +4891,8 @@
 "sci": "Eucalyptus",
 "others": [
 "ယူကလစ်တပ်ပင်"
-]
+],
+"reviewed": false
 },
 {
 "id": "farmyard-manure",
@@ -4660,7 +4910,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fennel",
@@ -4680,7 +4931,8 @@
 "sci": "Foeniculum vulgare",
 "others": [
 "စမုံစပါး"
-]
+],
+"reviewed": false
 },
 {
 "id": "fennel-leaf",
@@ -4698,7 +4950,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fennel-seed",
@@ -4716,7 +4969,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fennel-tuber",
@@ -4734,7 +4988,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fenugreek",
@@ -4752,7 +5007,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fenugreek-leaf",
@@ -4770,7 +5026,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fenugreek-seed",
@@ -4788,7 +5045,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fermentation",
@@ -4806,7 +5064,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ferredoxin",
@@ -4824,7 +5083,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ferritin",
@@ -4842,7 +5102,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fertilizer",
@@ -4860,7 +5121,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fertilizer-bag",
@@ -4878,7 +5140,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fig",
@@ -4898,7 +5161,8 @@
 "sci": "Ficus carica",
 "others": [
 "ရေတဖန်း?"
-]
+],
+"reviewed": false
 },
 {
 "id": "fire-ant",
@@ -4916,7 +5180,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fixative",
@@ -4934,7 +5199,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "flame-tree",
@@ -4952,7 +5218,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Delonix regia",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "flame-vine",
@@ -4970,7 +5237,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Pyrostegia venusta",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "flamingo-flower",
@@ -4988,7 +5256,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Anthurium scherzeranum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "flax",
@@ -5006,7 +5275,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "flaxseed",
@@ -5024,7 +5294,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Linum usitatissimum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "flea",
@@ -5042,7 +5313,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "flea-beetle",
@@ -5060,7 +5332,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "flower-bud-differentiation",
@@ -5078,7 +5351,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "foliar-fertilizer",
@@ -5096,7 +5370,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "food-waste",
@@ -5114,7 +5389,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "frankincense",
@@ -5132,7 +5408,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Boswellia",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "french-marigold",
@@ -5150,7 +5427,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Tagetes patula",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "fruit-enzyme",
@@ -5168,7 +5446,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "function",
@@ -5189,7 +5468,8 @@
 "others": [
 "ဆောင်ရွက်မှု",
 "လုပ်ဆောင်မှု"
-]
+],
+"reviewed": false
 },
 {
 "id": "fungicide",
@@ -5207,7 +5487,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "galangal",
@@ -5225,7 +5506,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "galingale",
@@ -5243,7 +5525,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "gall-nut",
@@ -5261,7 +5544,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "garam-masala",
@@ -5279,7 +5563,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "gardenia",
@@ -5297,7 +5582,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "garland-chrysanthemum",
@@ -5317,7 +5603,8 @@
 "sci": "Glebionis coronaria",
 "others": [
 "တောင်အော်ရွက်"
-]
+],
+"reviewed": false
 },
 {
 "id": "garlic",
@@ -5335,7 +5622,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "garlic-chives",
@@ -5355,7 +5643,8 @@
 "sci": "Allium tuberosum",
 "others": [
 "ဂျူးဆိုင် / ဂျိုုးချိုုင်"
-]
+],
+"reviewed": false
 },
 {
 "id": "garlic-pear",
@@ -5373,7 +5662,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "gasket",
@@ -5395,7 +5685,8 @@
 ],
 "note_my": "တရုတ် 墊片 (အခံ + အပြား) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
 "note_en": "After Chinese 墊片 'pad + piece'.",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "gauze",
@@ -5413,7 +5704,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "giant-taro",
@@ -5431,7 +5723,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Alocasia macrorrhizos",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ginger",
@@ -5451,7 +5744,8 @@
 "sci": "Zingiber officinale",
 "others": [
 "ချင်း"
-]
+],
+"reviewed": false
 },
 {
 "id": "ginger-salad",
@@ -5469,7 +5763,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ginger-wort",
@@ -5490,7 +5785,8 @@
 "others": [
 "ပဒတ္စာ",
 "ပုတတ်စာ (ပဒတ်စာ)"
-]
+],
+"reviewed": false
 },
 {
 "id": "ginseng",
@@ -5508,7 +5804,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Panax ginseng",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "give way",
@@ -5528,7 +5825,8 @@
 "others": [],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "gmelina",
@@ -5548,7 +5846,8 @@
 "sci": "Gmelina arborea",
 "others": [
 "ရေမနေ"
-]
+],
+"reviewed": false
 },
 {
 "id": "goa-bean",
@@ -5566,7 +5865,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "goji-berry",
@@ -5584,7 +5884,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Lycium barbarum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "golden-shower-tree",
@@ -5602,7 +5903,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cassia fistula",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "golden-thryallis",
@@ -5620,7 +5922,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "golden-trumpet-tree",
@@ -5640,7 +5943,8 @@
 "sci": "Handroanthus chrysanthus",
 "others": [
 "သပြေဘူတ"
-]
+],
+"reviewed": false
 },
 {
 "id": "goldenberry",
@@ -5658,7 +5962,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Physalis peruviana",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "gooseberry",
@@ -5676,7 +5981,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "greasy-spot",
@@ -5694,7 +6000,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "green-gram",
@@ -5712,7 +6019,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "green-scale",
@@ -5730,7 +6038,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "green-stem-lettuce",
@@ -5748,7 +6057,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Lactuca sativa",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "green-stink-bug",
@@ -5768,7 +6078,8 @@
 "sci": "Nezara viridula",
 "others": [
 "ဂျပိုးစိမ်း"
-]
+],
+"reviewed": false
 },
 {
 "id": "grey-mould-fungus",
@@ -5786,7 +6097,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Botrytis cinerea",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "groundwater",
@@ -5804,7 +6116,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "grow-bag",
@@ -5822,7 +6135,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "guava",
@@ -5840,7 +6154,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Psidium guajava",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "gummy-stem-blight",
@@ -5860,7 +6175,8 @@
 "sci": "",
 "others": [
 "နွယ်ညိုးရောဂါ"
-]
+],
+"reviewed": false
 },
 {
 "id": "heart-leaved-moonseed",
@@ -5878,7 +6194,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Tinospora cordifolia",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "hemoglobin",
@@ -5901,7 +6218,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "herb",
@@ -5919,7 +6237,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "hibiscus",
@@ -5937,7 +6256,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "high-value-cash-crop",
@@ -5955,7 +6275,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "hollyhock",
@@ -5973,7 +6294,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "holy-basil",
@@ -5991,7 +6313,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Ocimum tenuiflorum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "honeysuckle",
@@ -6009,7 +6332,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "hortensia",
@@ -6027,7 +6351,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "host-plant",
@@ -6045,7 +6370,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "humidity",
@@ -6063,7 +6389,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "humus",
@@ -6081,7 +6408,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "hyacinth",
@@ -6099,7 +6427,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "hybrid (car)",
@@ -6121,7 +6450,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "en": "immigration",
@@ -6144,7 +6474,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "immune-system",
@@ -6162,7 +6493,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "indian-leek",
@@ -6180,7 +6512,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "indian-nightshade",
@@ -6198,7 +6531,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "indian-saffron",
@@ -6216,7 +6550,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "indian-sandalwood",
@@ -6234,7 +6569,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Santalum album",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "indian-trumpet-fruit",
@@ -6252,7 +6588,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "indian-trumpet-tree",
@@ -6270,7 +6607,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Oroxylum indicum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ingredient",
@@ -6288,7 +6626,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "initiator",
@@ -6306,7 +6645,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "inorganic-copper-fungicide",
@@ -6324,7 +6664,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "insurance",
@@ -6345,7 +6686,8 @@
 "others": [],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "intercropping",
@@ -6363,7 +6705,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "ion",
@@ -6385,7 +6728,8 @@
 ],
 "note_my": "ဂရိ ion ရဲ့ မူလ အဓိပ္ပာယ်က သွားသူ၊ ထွက်ခွာသူ ဖြစ်ပါတယ်။ တရုတ် 離子 (ထွက်ခွာသော အမှုန်) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
 "note_en": "Greek ion means 'one that goes'. Same formation as Chinese 離子, 'departing particle'.",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "iris",
@@ -6403,7 +6747,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Iris",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "iron-molybdenum-protein",
@@ -6421,7 +6766,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "jacaranda",
@@ -6439,7 +6785,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Jacaranda mimosifolia",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "japanese-honeysuckle",
@@ -6457,7 +6804,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Lonicera japonica",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "jasmine",
@@ -6478,7 +6826,8 @@
 "others": [
 "မြက်လေးပန်း",
 "မြတ်လေးပန်း"
-]
+],
+"reviewed": false
 },
 {
 "id": "jerusalem-artichoke",
@@ -6496,7 +6845,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Helianthus tuberosus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "jute",
@@ -6514,7 +6864,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Corchorus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "k2o",
@@ -6532,7 +6883,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "kabocha-squash",
@@ -6552,7 +6904,8 @@
 "sci": "Cucurbita maxima",
 "others": [
 "သစ်ချရွှေဖရုံသီး"
-]
+],
+"reviewed": false
 },
 {
 "id": "king-of-bitters",
@@ -6572,7 +6925,8 @@
 "sci": "",
 "others": [
 "ငရုတ်ခါးမျုိုး"
-]
+],
+"reviewed": false
 },
 {
 "id": "kiwi",
@@ -6590,7 +6944,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "knol-kohl",
@@ -6608,7 +6963,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "knotgrass",
@@ -6626,7 +6982,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "konjac",
@@ -6644,7 +7001,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Amorphophallus konjac",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "kudzu-root",
@@ -6662,7 +7020,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Pueraria lobata",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "k-co",
@@ -6680,7 +7039,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lablab-bean",
@@ -6698,7 +7058,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "laburnum",
@@ -6716,7 +7077,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lactic-acid-bacteria",
@@ -6734,7 +7096,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ladybird",
@@ -6752,7 +7115,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lakh",
@@ -6770,7 +7134,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "larch",
@@ -6788,7 +7153,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Larix",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "larva",
@@ -6806,7 +7172,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "late-blight",
@@ -6826,7 +7193,8 @@
 "sci": "Phytophthora infestans",
 "others": [
 "နှောင်းပင်နာကျ"
-]
+],
+"reviewed": false
 },
 {
 "id": "latency",
@@ -6844,7 +7212,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "lavender",
@@ -6866,7 +7235,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": "Lavandula angustifolia"
+"sci": "Lavandula angustifolia",
+"reviewed": false
 },
 {
 "id": "leaf-beetle",
@@ -6884,7 +7254,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "leaf-blight",
@@ -6902,7 +7273,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "leaf-miner",
@@ -6923,7 +7295,8 @@
 "others": [
 "ရွက်ထွင်းပိုး",
 "ယင်"
-]
+],
+"reviewed": false
 },
 {
 "id": "leaf-sheath",
@@ -6941,7 +7314,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "leaf-spot",
@@ -6962,7 +7336,8 @@
 "others": [
 "ငှက်မျက်စေ့ရောဂါ",
 "မှဲ့ပြောက်စွန်းရောဂါ"
-]
+],
+"reviewed": false
 },
 {
 "id": "leek",
@@ -6980,7 +7355,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lemon-balm",
@@ -6998,7 +7374,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Melissa officinalis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lemon-eucaly",
@@ -7016,7 +7393,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lemon-grass",
@@ -7034,7 +7412,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lemongrass",
@@ -7052,7 +7431,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cymbopogon",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lentil",
@@ -7070,7 +7450,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lettuce",
@@ -7088,7 +7469,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lichen",
@@ -7106,7 +7488,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "licorice",
@@ -7124,7 +7507,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lime-bean",
@@ -7142,7 +7526,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lime-sulfur",
@@ -7160,7 +7545,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "limestone-cave",
@@ -7178,7 +7564,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "limited (company)",
@@ -7201,7 +7588,8 @@
 ],
 "note_my": "limited liability (တာဝန် + ကန့်သတ်) ကို ဘာသာပြန်ထားတာ ဖြစ်ပါတယ်။ ကုမ္ပဏီအမည်မှာ ABC ကုမ္ပဏီ (တာဝန်ကန့်သတ်) လို့ ရေးနိုင်ပါတယ်။",
 "note_en": "'Limited liability', matching English and Chinese 有限公司. A company name can read ABC ကုမ္ပဏီ (တာဝန်ကန့်သတ်).",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "liquorice",
@@ -7219,7 +7607,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "litchi-downy-blight",
@@ -7237,7 +7626,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "loanword",
@@ -7257,7 +7647,8 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": []
+"refs": [],
+"reviewed": true
 },
 {
 "id": "loofah",
@@ -7275,7 +7666,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Luffa",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "loquat",
@@ -7293,7 +7685,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Eriobotrya japonica",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lotus",
@@ -7311,7 +7704,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lotus-root",
@@ -7329,7 +7723,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Nelumbo nucifera",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "lutein",
@@ -7351,7 +7746,8 @@
 "sci": "",
 "others": [
 "လူတင်း"
-]
+],
+"reviewed": true
 },
 {
 "id": "macadamia",
@@ -7369,7 +7765,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Macadamia",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "madder",
@@ -7387,7 +7784,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mahogany",
@@ -7407,7 +7805,8 @@
 "sci": "Swietenia",
 "others": [
 "သင်းဝံ"
-]
+],
+"reviewed": false
 },
 {
 "id": "maize",
@@ -7425,7 +7824,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Zea mays",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "malabar-plum",
@@ -7443,7 +7843,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Syzygium jambos",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "manager",
@@ -7465,7 +7866,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "mancozeb",
@@ -7483,7 +7885,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mango",
@@ -7501,7 +7904,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Mangifera indica",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "manuka",
@@ -7522,7 +7926,8 @@
 "others": [
 "နှင်းပုလဲချယ်ရီ",
 "နှင်းသလဲချယ်ရီ"
-]
+],
+"reviewed": false
 },
 {
 "id": "membrane",
@@ -7540,7 +7945,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mentha",
@@ -7558,7 +7964,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "menthol",
@@ -7576,7 +7983,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "薄荷醇",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "metabolism",
@@ -7594,7 +8002,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "metarhizium-anisopliae",
@@ -7612,7 +8021,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "methanol",
@@ -7634,7 +8044,8 @@
 "sci": "",
 "others": [
 "မက်သနော"
-]
+],
+"reviewed": true
 },
 {
 "id": "mexican",
@@ -7652,7 +8063,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mexican-marigold",
@@ -7670,7 +8082,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Tagetes lemmonii",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "microbe",
@@ -7688,7 +8101,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "microbial-activation-method",
@@ -7706,7 +8120,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "microbial-fertilizer",
@@ -7726,7 +8141,8 @@
 "sci": "",
 "others": [
 "ပိုးမြေဆွေး"
-]
+],
+"reviewed": false
 },
 {
 "id": "microbial-inoculant-fertilizer",
@@ -7744,7 +8160,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "microbial-solution",
@@ -7762,7 +8179,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "microorganism",
@@ -7780,7 +8198,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "milk-powder",
@@ -7798,7 +8217,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "milk-tomato",
@@ -7816,7 +8236,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "millipede",
@@ -7834,7 +8255,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mint",
@@ -7852,7 +8274,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mizuna",
@@ -7870,7 +8293,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Brassica rapa var. nipposinica",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "molecule",
@@ -7888,7 +8312,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "moluccan-albizia",
@@ -7908,7 +8333,8 @@
 "sci": "Albizia falcataria",
 "others": [
 "မယ်ဇာလီ"
-]
+],
+"reviewed": false
 },
 {
 "id": "moringa",
@@ -7926,7 +8352,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Moringa oleifera",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "moses-in-the-cradle",
@@ -7944,7 +8371,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Tradescantia spathacea",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "moss",
@@ -7962,7 +8390,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "moth",
@@ -7980,7 +8409,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mulberry",
@@ -7998,7 +8428,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Morus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mung-bean",
@@ -8018,7 +8449,8 @@
 "sci": "",
 "others": [
 "ပဲနောက်"
-]
+],
+"reviewed": false
 },
 {
 "id": "muscovado",
@@ -8036,7 +8468,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mushroom-grow-bag",
@@ -8054,7 +8487,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "musk",
@@ -8072,7 +8506,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mustard-greens",
@@ -8090,7 +8525,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Brassica juncea",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mustard-oil",
@@ -8108,7 +8544,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "mustard-seed",
@@ -8126,7 +8563,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "myrrh",
@@ -8144,7 +8582,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Commiphora myrrha",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nano-chitin-from-shrimp-shell",
@@ -8162,7 +8601,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nanohana",
@@ -8180,7 +8620,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "napa-cabbage",
@@ -8198,7 +8639,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Brassica rapa subsp. pekinensis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "narcissus",
@@ -8216,7 +8658,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "narrow-leaf-water-spinach",
@@ -8234,7 +8677,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Ipomoea aquatica",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "narrow-leaved-paperbark",
@@ -8252,7 +8696,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Melaleuca alternifolia",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "narrow-range-oil",
@@ -8272,7 +8717,8 @@
 "sci": "",
 "others": [
 "ကျိုင်ယွိယို"
-]
+],
+"reviewed": false
 },
 {
 "id": "natto",
@@ -8290,7 +8736,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "natural-enemy",
@@ -8308,7 +8755,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "neem-oil",
@@ -8326,7 +8774,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nematicide",
@@ -8344,7 +8793,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nematode",
@@ -8362,7 +8812,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nettle",
@@ -8380,7 +8831,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nitrate-reductase",
@@ -8398,7 +8850,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nitrifying-bacteria",
@@ -8416,7 +8869,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nitrogenase",
@@ -8434,7 +8888,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nodding-clerodendron",
@@ -8452,7 +8907,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nomuraea-rileyi",
@@ -8470,7 +8926,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "noni",
@@ -8488,7 +8945,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Morinda citrifolia",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "north-china-red-elder",
@@ -8506,7 +8964,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Sambucus williamsii",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nucleotide",
@@ -8524,7 +8983,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nursery-shed",
@@ -8542,7 +9002,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "nutmeg",
@@ -8562,7 +9023,8 @@
 "sci": "",
 "others": [
 "ဇာဒိပ္ဖိုလ်သီး"
-]
+],
+"reviewed": false
 },
 {
 "id": "nutrient-soil",
@@ -8580,7 +9042,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "oak",
@@ -8598,7 +9061,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Quercus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "oats",
@@ -8616,7 +9080,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Avena sativa",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "odometer",
@@ -8638,7 +9103,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "oil-seal",
@@ -8656,7 +9122,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "okra",
@@ -8674,7 +9141,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Abelmoschus esculentus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "olive-oil",
@@ -8692,7 +9160,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "onion",
@@ -8710,7 +9179,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "oocyst",
@@ -8728,7 +9198,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "orange-jasmine",
@@ -8746,7 +9217,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Murraya paniculata",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "orange-blossom",
@@ -8764,7 +9236,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "orchid",
@@ -8782,7 +9255,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "oregano",
@@ -8802,7 +9276,8 @@
 "sci": "Origanum vulgare",
 "others": [
 "အိုရီဂွန်တောရှုံးပင်"
-]
+],
+"reviewed": false
 },
 {
 "id": "organic",
@@ -8820,7 +9295,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "organic-fertilizer",
@@ -8838,7 +9314,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "organic-matter",
@@ -8856,7 +9333,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "oriental-fruit-fly",
@@ -8874,7 +9352,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Bactrocera dorsalis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "oriental-melon",
@@ -8892,7 +9371,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cucumis melo var. makuwa",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "osmanthus",
@@ -8912,7 +9392,8 @@
 "sci": "",
 "others": [
 "တရုတ်ရေမွှေး"
-]
+],
+"reviewed": false
 },
 {
 "id": "osmosis",
@@ -8930,7 +9411,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "oven",
@@ -8948,7 +9430,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "oxidase",
@@ -8966,7 +9449,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "oyster-shell-powder",
@@ -8984,7 +9468,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "p2o5",
@@ -9002,7 +9487,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "paddy",
@@ -9020,7 +9506,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "paprika",
@@ -9040,7 +9527,8 @@
 "sci": "",
 "others": [
 "ငရုတ်ပွ"
-]
+],
+"reviewed": false
 },
 {
 "id": "parthenium-weed",
@@ -9058,7 +9546,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Parthenium hysterophorus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "passion-fruit",
@@ -9076,7 +9565,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Passiflora edulis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "patchouli",
@@ -9094,7 +9584,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Pogostemon cablin",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pathogen",
@@ -9112,7 +9603,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pea",
@@ -9133,7 +9625,8 @@
 "others": [
 "စားတော်ပဲ",
 "ပဲ"
-]
+],
+"reviewed": false
 },
 {
 "id": "peace-lily",
@@ -9151,7 +9644,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Spathiphyllum wallisii",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "peach-brown-rot",
@@ -9169,7 +9663,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Monilinia",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "peach-leaf-curl",
@@ -9187,7 +9682,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Taphrina deformans",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "peanut",
@@ -9205,7 +9701,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Arachis hypogaea",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pear",
@@ -9223,7 +9720,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Pyrus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pectin",
@@ -9241,7 +9739,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "peeled-pickled-chili",
@@ -9259,7 +9758,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "penicillium",
@@ -9281,7 +9781,8 @@
 "sci": "",
 "others": [
 "ပင်နဆီလီယမ်"
-]
+],
+"reviewed": true
 },
 {
 "id": "pennyroyal",
@@ -9299,7 +9800,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Mentha pulegium",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "peony",
@@ -9317,7 +9819,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pepper",
@@ -9335,7 +9838,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "peppermint",
@@ -9353,7 +9857,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Mentha × piperita",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pest",
@@ -9371,7 +9876,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pesticide",
@@ -9389,7 +9895,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ph",
@@ -9407,7 +9914,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "phloem",
@@ -9425,7 +9933,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "phospholipid",
@@ -9443,7 +9952,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "phosphorus",
@@ -9461,7 +9971,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "phosphorylation",
@@ -9479,7 +9990,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "photosynthesis",
@@ -9497,7 +10009,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "photosynthetic-bacteria",
@@ -9515,7 +10028,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "physiological-process",
@@ -9535,7 +10049,8 @@
 "sci": "",
 "others": [
 "ဇီဝကမ္မ"
-]
+],
+"reviewed": false
 },
 {
 "id": "phytophthora-leaf-sport",
@@ -9553,7 +10068,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pigeon-pea",
@@ -9571,7 +10087,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pimpernel",
@@ -9589,7 +10106,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pine",
@@ -9607,7 +10125,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pineapple",
@@ -9625,7 +10144,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Ananas comosus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pink",
@@ -9643,7 +10163,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "plant-ash",
@@ -9661,7 +10182,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "plant-hormone",
@@ -9679,7 +10201,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "plum-bossom",
@@ -9697,7 +10220,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "poppy-seed",
@@ -9715,7 +10239,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "post",
@@ -9738,7 +10263,8 @@
 "sci": "",
 "note_zh": "post 是發布在社群媒體或部落格上的一則內容，和 ဆောင်းပါး（文章）不同。တင်စာ 接續大家已經在說的「post တင်တယ်」。",
 "note_en": "A post is a single item put up on social media or a blog, not the same as ဆောင်းပါး (article). တင်စာ builds on the everyday phrase 'post တင်တယ်'.",
-"note_my": "post ဆိုတာ လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ်မှာ တင်လိုက်တဲ့ အကြောင်းအရာ တစ်ခု ဖြစ်ပြီး ဆောင်းပါး နဲ့ မတူပါ။ post တင်တယ် ဆိုတဲ့ အသုံးကနေ တင်စာ လို့ ဖွဲ့ထားပါတယ်။"
+"note_my": "post ဆိုတာ လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ်မှာ တင်လိုက်တဲ့ အကြောင်းအရာ တစ်ခု ဖြစ်ပြီး ဆောင်းပါး နဲ့ မတူပါ။ post တင်တယ် ဆိုတဲ့ အသုံးကနေ တင်စာ လို့ ဖွဲ့ထားပါတယ်။",
+"reviewed": true
 },
 {
 "id": "pot-marigold",
@@ -9756,7 +10282,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Calendula officinalis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "potassium-manganate",
@@ -9776,7 +10303,8 @@
 "sci": "",
 "others": [
 "ကောင်းမုံစွမ်းကျာ"
-]
+],
+"reviewed": false
 },
 {
 "id": "potato",
@@ -9794,7 +10322,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Solanum tuberosum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "potting-soil",
@@ -9812,7 +10341,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "powdery mildew",
@@ -9835,7 +10365,8 @@
 ],
 "note_my": "မြန်မာလို ရှိပြီးသား ကောင်းတဲ့ အခေါ်အဝေါ်ကို ဦးစားပေး သုံးထားပါတယ်။",
 "note_en": "An existing Burmese name, used first.",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "power-tiller",
@@ -9853,7 +10384,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "probiotic",
@@ -9871,7 +10403,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "processed-product",
@@ -9889,7 +10422,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "protein",
@@ -9909,7 +10443,8 @@
 "sci": "",
 "others": [
 "ပရိုတိန်း"
-]
+],
+"reviewed": false
 },
 {
 "id": "psyllid",
@@ -9927,7 +10462,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pumpkin",
@@ -9945,7 +10481,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cucurbita",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "purple-basil",
@@ -9963,7 +10500,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "purpureocillium-lilacinum",
@@ -9981,7 +10519,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Purpureocillium lilacinum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "pythium",
@@ -9999,7 +10538,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Pythium",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "red-kuri-squash",
@@ -10017,7 +10557,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cucurbita maxima",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "red-leaf-lettuce",
@@ -10035,7 +10576,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Lactuca sativa",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "red-oak-leaf-lettuce",
@@ -10053,7 +10595,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Lactuca sativa",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "red-phaseolus",
@@ -10071,7 +10614,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "red-sandalwood",
@@ -10089,7 +10633,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Pterocarpus santalinus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "red-spider-mite",
@@ -10107,7 +10652,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Tetranychus urticae",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "red-stem-lettuce",
@@ -10125,7 +10671,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Lactuca sativa",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "refrigerator",
@@ -10146,7 +10693,8 @@
 "others": [],
 "note_my": "တရုတ် 冰箱 (ရေခဲ + သေတ္တာ) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
 "note_en": "Same formation as Chinese 冰箱, 'ice + box'.",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "relative-humidity",
@@ -10164,7 +10712,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "repellent-plant",
@@ -10182,7 +10731,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "reproductive-organ",
@@ -10200,7 +10750,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rhinoceros-beetle",
@@ -10218,7 +10769,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "rhizobium",
@@ -10243,7 +10795,8 @@
 ],
 "note_my": "လယ်သမားတွေ အသုံးများတဲ့ အခေါ်အဝေါ် ဖြစ်လို့ ဦးစားပေး သုံးထားပါတယ်။ သိပ္ပံနည်းအရ rhizobium က ဘက်တီးရီးယား ဖြစ်ပြီး မှို မဟုတ်ပါ။",
 "note_en": "The term farmers commonly use, so it comes first. Scientifically, rhizobium is a bacterium, not a fungus.",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "rhizome",
@@ -10261,7 +10814,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rice",
@@ -10279,7 +10833,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rice-bean",
@@ -10297,7 +10852,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rice-blast",
@@ -10315,7 +10871,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Magnaporthe oryzae",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rice-blast-fungus",
@@ -10333,7 +10890,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Magnaporthe oryzae",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rice-bran",
@@ -10351,7 +10909,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rice-husk",
@@ -10369,7 +10928,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rice-husk-ash",
@@ -10387,7 +10947,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rice-water-weevil",
@@ -10405,7 +10966,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Lissorhoptrus oryzophilus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ridge-gourd",
@@ -10423,7 +10985,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "ring-trenching",
@@ -10441,7 +11004,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "root-rot",
@@ -10461,7 +11025,8 @@
 "sci": "",
 "others": [
 "အမြစ်ဆွေးရောဂါ"
-]
+],
+"reviewed": false
 },
 {
 "id": "root-feeding-grub",
@@ -10479,7 +11044,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "root-knot nematode",
@@ -10503,7 +11069,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": "Meloidogyne"
+"sci": "Meloidogyne",
+"reviewed": false
 },
 {
 "id": "rose",
@@ -10521,7 +11088,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rose-apple",
@@ -10539,7 +11107,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "roselle",
@@ -10557,7 +11126,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rosemary",
@@ -10577,7 +11147,8 @@
 "sci": "Rosmarinus officinalis",
 "others": [
 "မီတယ်ရှမ်း"
-]
+],
+"reviewed": false
 },
 {
 "id": "rosewood",
@@ -10595,7 +11166,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Dalbergia",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "roundabout",
@@ -10615,7 +11187,8 @@
 "others": [],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "runner-bean",
@@ -10633,7 +11206,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rust",
@@ -10651,7 +11225,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "rye",
@@ -10669,7 +11244,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Secale cereale",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sacha-inchi",
@@ -10687,7 +11263,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Plukenetia volubilis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "safety rating",
@@ -10707,7 +11284,8 @@
 "others": [],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "safflower",
@@ -10725,7 +11303,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "saffron",
@@ -10745,7 +11324,8 @@
 "sci": "",
 "others": [
 "ကံုကမံ"
-]
+],
+"reviewed": false
 },
 {
 "id": "sage",
@@ -10763,7 +11343,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Salvia officinalis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sago-palm",
@@ -10781,7 +11362,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cycas revoluta",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sal-tree",
@@ -10799,7 +11381,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Shorea robusta",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "salad",
@@ -10817,7 +11400,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "salad-garden-lettuce",
@@ -10835,7 +11419,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sandal-wood",
@@ -10853,7 +11438,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Santalum album Linn",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sawdust",
@@ -10871,7 +11457,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "scale-insect",
@@ -10889,7 +11476,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "scam",
@@ -10912,7 +11500,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "scarab-beetle",
@@ -10930,7 +11519,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "schima-wallichii",
@@ -10948,7 +11538,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Schima wallichii",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sclerotinia-drop",
@@ -10966,7 +11557,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sclerotium-wilt",
@@ -10984,7 +11576,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sea-weed",
@@ -11002,7 +11595,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "seatbelt",
@@ -11024,7 +11618,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "seaweed-powder",
@@ -11042,7 +11637,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sedge",
@@ -11060,7 +11656,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Carex",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "seed-fertilizer",
@@ -11078,7 +11675,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "seed-scarification",
@@ -11096,7 +11694,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "seedling-pot",
@@ -11114,7 +11713,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "semi-looper",
@@ -11132,7 +11732,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sensitive-plants",
@@ -11150,7 +11751,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "septoria-leaf-spot",
@@ -11168,7 +11770,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Septoria",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "service record",
@@ -11189,7 +11792,8 @@
 "others": [],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "sesame",
@@ -11207,7 +11811,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Sesamum indicum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sesame-flower",
@@ -11225,7 +11830,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sesame-meal",
@@ -11243,7 +11849,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sesame-oil",
@@ -11261,7 +11868,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sesame-seed",
@@ -11279,7 +11887,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sesames",
@@ -11297,7 +11906,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sesbania-grandiflora",
@@ -11315,7 +11925,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "shanghai-bok-choy",
@@ -11333,7 +11944,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Brassica rapa subsp. chinensis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sheath-blight",
@@ -11353,7 +11965,8 @@
 "sci": "",
 "others": [
 "အစင်းညှိုးရောဂါ"
-]
+],
+"reviewed": false
 },
 {
 "id": "shiso",
@@ -11371,7 +11984,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Perilla frutescens var. crispa",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "shoot-leaf-roller",
@@ -11389,7 +12003,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "silky-oak",
@@ -11409,7 +12024,8 @@
 "sci": "Grevillea robust",
 "others": [
 "ခါတော်မှီ"
-]
+],
+"reviewed": false
 },
 {
 "id": "silt",
@@ -11427,7 +12043,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "silvery-wormwood",
@@ -11445,7 +12062,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Artemisia vulgaris",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sinkhole",
@@ -11463,7 +12081,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "slaked-lime",
@@ -11481,7 +12100,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "slug",
@@ -11499,7 +12119,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "slug-caterpillar-moth",
@@ -11517,7 +12138,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "snake-gourd",
@@ -11537,7 +12159,8 @@
 "sci": "",
 "others": [
 "ဗုံလုံသီး"
-]
+],
+"reviewed": false
 },
 {
 "id": "snowdrop",
@@ -11555,7 +12178,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "soap-acacia-leaves",
@@ -11573,7 +12197,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "soap-nut",
@@ -11591,7 +12216,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "soapberry",
@@ -11611,7 +12237,8 @@
 "sci": "Sapindus saponaria",
 "others": [
 "ကုလားကင်ပွန်းသီး"
-]
+],
+"reviewed": false
 },
 {
 "id": "soft-rot",
@@ -11629,7 +12256,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "solanum-molongena",
@@ -11647,7 +12275,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "solanum-nigrum",
@@ -11665,7 +12294,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sooty-moulds",
@@ -11683,7 +12313,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "south-american-palm-weevil",
@@ -11701,7 +12332,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Rhynchophorus palmarum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "southern-blight",
@@ -11719,7 +12351,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "soya-bean",
@@ -11739,7 +12372,8 @@
 "sci": "",
 "others": [
 "ပဲပိစပ်"
-]
+],
+"reviewed": false
 },
 {
 "id": "soybean",
@@ -11757,7 +12391,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "soybean-meal",
@@ -11775,7 +12410,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "spearmint",
@@ -11793,7 +12429,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Mentha spicata",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "spider-mite",
@@ -11811,7 +12448,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "spinach",
@@ -11831,7 +12469,8 @@
 "sci": "Spinacia oleracea",
 "others": [
 "ဟင်းနုနွယ်"
-]
+],
+"reviewed": false
 },
 {
 "en": "spore",
@@ -11854,7 +12493,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "spreader",
@@ -11874,7 +12514,8 @@
 "sci": "",
 "others": [
 "ကျံကျောကျိ"
-]
+],
+"reviewed": false
 },
 {
 "id": "star-anise",
@@ -11892,7 +12533,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "star-fruit",
@@ -11910,7 +12552,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Averrhoa carambola",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "starch",
@@ -11928,7 +12571,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "steinernema-abbasi",
@@ -11946,7 +12590,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "stem-borer",
@@ -11964,7 +12609,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "stem-rot",
@@ -11982,7 +12628,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "stoma",
@@ -12000,7 +12647,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "string-bean",
@@ -12018,7 +12666,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "sulfur",
@@ -12041,7 +12690,8 @@
 ],
 "note_my": "မြန်မာ မူလ ဒြပ်စင်အမည် ဖြစ်ပါတယ်။",
 "note_en": "The traditional Burmese name of the element.",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "sulfur-concentrate",
@@ -12059,7 +12709,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sunflower",
@@ -12077,7 +12728,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Helianthus annuus",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sweet-basil",
@@ -12097,7 +12749,8 @@
 "sci": "Ocimum basilicum L.",
 "others": [
 "ပင်စိမ်းချို"
-]
+],
+"reviewed": false
 },
 {
 "id": "sweet-potato",
@@ -12115,7 +12768,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sweet-potato-weevil",
@@ -12133,7 +12787,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cylas formicarius",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sweet-scented-geranium",
@@ -12151,7 +12806,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Pelargonium graveolens",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "sword-bean",
@@ -12169,7 +12825,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "symbiosis",
@@ -12187,7 +12844,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "synthesis",
@@ -12205,7 +12863,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "tamarind-leaf",
@@ -12223,7 +12882,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "tamarind-pod",
@@ -12241,7 +12901,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "taro",
@@ -12259,7 +12920,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "tea-oil-camellia",
@@ -12277,7 +12939,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Camellia oleifera",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "tea-seed-oil",
@@ -12295,7 +12958,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "teasel",
@@ -12313,7 +12977,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "television",
@@ -12336,7 +13001,8 @@
 ],
 "note_my": "ပစ္စည်းအသစ် ဝင်လာချိန်မှာ မြန်မာ စကားလုံးနဲ့ ဖွဲ့ခဲ့တဲ့ ဥပမာကောင်း ဖြစ်ပါတယ်။ အင်္ဂလိပ် tele-vision က အဝေး + မြင်၊ တရုတ် 電視 က လျှပ်စစ် + ကြည့်၊ မြန်မာက ရုပ်မြင် + သံကြား ဖြစ်ပါတယ်။",
 "note_en": "A classic Burmese coinage from when the object arrived. English tele-vision is 'far + see', Chinese 電視 'electric + look', Burmese 'see images + hear sounds'.",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "termite",
@@ -12354,7 +13020,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "termite-mushroom",
@@ -12372,7 +13039,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Termitomyces",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "test drive",
@@ -12392,7 +13060,8 @@
 "others": [],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "thermopsis-lupinoides",
@@ -12412,7 +13081,8 @@
 "sci": "Thermopsis lupinoides",
 "others": [
 "ရယ်ကျွယ်မင်"
-]
+],
+"reviewed": false
 },
 {
 "id": "three-leaved-caper",
@@ -12430,7 +13100,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "thrips",
@@ -12448,7 +13119,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "thyme",
@@ -12468,7 +13140,8 @@
 "sci": "",
 "others": [
 "သိုင်းမ်စ်"
-]
+],
+"reviewed": false
 },
 {
 "id": "tobacco",
@@ -12486,7 +13159,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Nicotiana tabacum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "tobacco-cutworm",
@@ -12504,7 +13178,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Spodoptera litura",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "tomato",
@@ -12522,7 +13197,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "top-dressing",
@@ -12540,7 +13216,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "torsion-beam",
@@ -12558,7 +13235,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "trace-element",
@@ -12576,7 +13254,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "trichoderma",
@@ -12594,7 +13273,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Trichoderma",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "tropical-almond",
@@ -12612,7 +13292,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Terminalia catappa",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "trumpet",
@@ -12630,7 +13311,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "tulip",
@@ -12648,7 +13330,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "turmeric",
@@ -12666,7 +13349,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "turmeric-powder",
@@ -12684,7 +13368,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "turning-the-compost-pile",
@@ -12702,7 +13387,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "turnip",
@@ -12720,7 +13406,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "underground-river",
@@ -12738,7 +13425,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "urea",
@@ -12761,7 +13449,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "vascular-bundle",
@@ -12779,7 +13468,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "velvet-bean",
@@ -12797,7 +13487,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "vessel",
@@ -12815,7 +13506,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "vetiver",
@@ -12838,7 +13530,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": "Chrysopogon zizanioides"
+"sci": "Chrysopogon zizanioides",
+"reviewed": false
 },
 {
 "en": "vibe coding",
@@ -12858,7 +13551,8 @@
 "others": [],
 "note_my": "၂၀၂၅ ခုနှစ်ကစပြီး ခေတ်စားလာတဲ့ စကားလုံး ဖြစ်ပါတယ်။ လိုချင်တာကို သာမန်စကားနဲ့ ပြောပြပြီး AI က ကုဒ်ရေးပေးတာ၊ ကိုယ်တိုင် ကုဒ် မရေး၊ သေချာ မစစ်ဆေးတဲ့ နည်းကို ဆိုလိုပါတယ်။",
 "note_en": "A term popular since 2025: describing what you want in plain language and letting AI write the code, without writing or closely reading it yourself.",
-"sci": ""
+"sci": "",
+"reviewed": false
 },
 {
 "id": "viscous-substance",
@@ -12876,7 +13570,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "wasp",
@@ -12894,7 +13589,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "water-chestnut",
@@ -12912,7 +13608,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Eleocharis dulcis",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "water-cress",
@@ -12930,7 +13627,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "water-green",
@@ -12948,7 +13646,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "water-spinach",
@@ -12966,7 +13665,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Ipomoea aquatica",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "wax-apple",
@@ -12984,7 +13684,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Syzygium samarangense",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "en": "webpage",
@@ -13006,7 +13707,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "en": "website",
@@ -13028,7 +13730,8 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "",
+"reviewed": true
 },
 {
 "id": "weeding",
@@ -13046,7 +13749,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "wheat",
@@ -13064,7 +13768,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Triticum aestivum",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "wheat-bran",
@@ -13082,7 +13787,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "white-bean",
@@ -13100,7 +13806,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "white-champaca",
@@ -13118,7 +13825,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Magnolia × alba",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "white-chrysanthemum",
@@ -13136,7 +13844,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "white-grub",
@@ -13154,7 +13863,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "white-leadtree",
@@ -13172,7 +13882,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Leucaena leucocephala",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "white-leaf-disease",
@@ -13190,7 +13901,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "white-orchid-tree",
@@ -13208,7 +13920,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Bauhinia acuminata",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "white-pumpkin",
@@ -13226,7 +13939,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "white-rust",
@@ -13244,7 +13958,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Albugo",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "whitefly",
@@ -13262,7 +13977,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "wild-snake-gourd",
@@ -13280,7 +13996,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "wilt",
@@ -13300,7 +14017,8 @@
 "sci": "",
 "others": [
 "ပင်ညှိုးရောဂါ"
-]
+],
+"reviewed": false
 },
 {
 "id": "wood-apple",
@@ -13318,7 +14036,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Limonia acidissima",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "wood-vinegar",
@@ -13336,7 +14055,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "wormwood",
@@ -13354,7 +14074,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Artemisia Herba-Alba",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "xanthine-dehydrogenase-xdh",
@@ -13372,7 +14093,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "xylem",
@@ -13390,7 +14112,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "yarrow",
@@ -13408,7 +14131,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Achillea millefolium",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "yeast",
@@ -13428,7 +14152,8 @@
 "sci": "",
 "others": [
 "တဆေး"
-]
+],
+"reviewed": false
 },
 {
 "id": "yellow-champaca",
@@ -13446,7 +14171,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Magnolia champaca",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "yellow-zucchini",
@@ -13464,7 +14190,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Cucurbita pepo",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "yesterday-today-and-tomorrow",
@@ -13482,7 +14209,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "Brunfelsia hopeana",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "zinc",
@@ -13500,7 +14228,8 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 },
 {
 "id": "zineb",
@@ -13518,6 +14247,7 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [],
+"reviewed": false
 }
 ]
