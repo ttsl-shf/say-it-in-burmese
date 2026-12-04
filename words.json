@@ -243,37 +243,46 @@
 "id": "amino-acid",
 "en": "Amino acid",
 "zh": "胺基酸 / 氨基酸",
-"term": "အမိုင်နိုအက်စစ်",
-"status": "open",
+"term": "အသားဓာတ်အချဉ်ဒြပ်",
+"status": "rec",
 "domains": [
 "chem"
 ],
-"form": "",
-"note_zh": "",
+"form": "အသားဓာတ် (protein) + အချဉ်ဒြပ် (acid)",
+"note_zh": "蛋白質＋酸：胺基酸是組成蛋白質的單位。",
 "refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
+"wf": [
+"compound",
+"calque"
+],
+"note_my": "အမိုင်နိုအက်စစ်တွေဟာ အသားဓာတ်ကို ဖွဲ့စည်းတဲ့ အခြေခံ အစိတ်အပိုင်း ဖြစ်လို့ အသားဓာတ် + အချဉ်ဒြပ် လို့ ဖွဲ့ထားပါတယ်။",
+"note_en": "Protein + acid: amino acids are the building blocks of protein.",
 "sci": "",
-"others": []
+"others": [
+"အမိုင်နိုအက်စစ်"
+]
 },
 {
 "id": "ammonia",
 "en": "Ammonia",
 "zh": "氨",
-"term": "အမ်မိုးနီးယား",
-"status": "open",
+"term": "ဆီးနံ့ဓာတ်ငွေ့",
+"status": "rec",
 "domains": [
 "chem"
 ],
-"form": "",
-"note_zh": "",
+"form": "ဆီးနံ့ (urine smell) + ဓာတ်ငွေ့ (gas)",
+"note_zh": "尿味＋氣體，與 urea（ဆီးဒြပ်）同一系列。",
 "refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
+"wf": [
+"compound"
+],
+"note_my": "ဆီးနံ့ + ဓာတ်ငွေ့ ဖြစ်ပြီး urea (ဆီးဒြပ်) နဲ့ တစ်မျိုးတည်း ဖွဲ့ထားပါတယ်။",
+"note_en": "Urine smell + gas; same family as urea (ဆီးဒြပ်).",
 "sci": "",
-"others": []
+"others": [
+"အမ်မိုးနီးယား"
+]
 },
 {
 "id": "ammonium-nitrogen",
@@ -2967,19 +2976,22 @@
 "id": "chitosan",
 "en": "Chitosan",
 "zh": "殼聚糖",
-"term": "ခိုက်တိုစန်",
-"status": "open",
+"term": "အမာခွံသကြားဒြပ်",
+"status": "rec",
 "domains": [
 "chem"
 ],
-"form": "",
-"note_zh": "",
+"form": "အမာခွံ (hard shell) + သကြား (sugar) + ဒြပ် (substance)",
+"note_zh": "仿中文「殼聚糖」：殼＋糖＋素，接續 chitin（အမာခွံဒြပ်）。",
 "refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
+"wf": [
+"calque"
+],
+"note_my": "တရုတ် 殼聚糖 (အခွံ + သကြား) ကို ကိုးကားပြီး chitin (အမာခွံဒြပ်) နဲ့ ဆက်စပ်အောင် ဖွဲ့ထားပါတယ်။",
+"note_en": "After Chinese 殼聚糖 'shell + sugar', following chitin (အမာခွံဒြပ်).",
 "sci": "",
 "others": [
+"ခိုက်တိုစန်",
 "ခယ်ကျွိထန်"
 ]
 },
@@ -3299,21 +3311,23 @@
 {
 "en": "clutch",
 "zh": "離合器",
-"term": "ကလပ်",
-"status": "open",
+"term": "ခွဲဆက်ကိရိယာ",
+"status": "rec",
 "domains": [
 "transport"
 ],
-"form": "",
+"form": "ခွဲ (separate) + ဆက် (join) + ကိရိယာ (device)",
 "id": "clutch",
-"note_zh": "",
+"note_zh": "仿中文「離合器」：分開＋接合＋器具。",
 "refs": [],
 "wf": [
-"borrowing"
+"calque"
 ],
-"others": [],
-"note_my": "",
-"note_en": "",
+"others": [
+"ကလပ်"
+],
+"note_my": "တရုတ် 離合器 (ခွဲ + ဆက် + ကိရိယာ) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
+"note_en": "After Chinese 離合器 'separate + join + device'.",
 "sci": ""
 },
 {
@@ -4593,19 +4607,23 @@
 "id": "ethanol",
 "en": "ethanol",
 "zh": "乙醇",
-"term": "အီသနော",
-"status": "open",
+"term": "အရက်ပျံ",
+"status": "rec",
 "domains": [
 "chem"
 ],
 "form": "",
-"note_zh": "",
+"note_zh": "緬甸文已有的詞，依原則 1 優先採用。",
 "refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
+"wf": [
+"existing"
+],
+"note_my": "မြန်မာလို ရှိပြီးသား စကားလုံး ဖြစ်လို့ ဦးစားပေး သုံးထားပါတယ်။",
+"note_en": "An existing Burmese word, used first.",
 "sci": "",
-"others": []
+"others": [
+"အီသနော"
+]
 },
 {
 "id": "eucalyptus",
@@ -5363,21 +5381,23 @@
 {
 "en": "gasket",
 "zh": "墊片",
-"term": "ဂတ်စကက်",
-"status": "open",
+"term": "အခံပြား",
+"status": "rec",
 "domains": [
 "transport"
 ],
-"form": "",
+"form": "အခံ (pad, base) + ပြား (flat piece)",
 "id": "gasket",
-"note_zh": "",
+"note_zh": "仿中文「墊片」：墊＋片。",
 "refs": [],
 "wf": [
-"borrowing"
+"calque"
 ],
-"others": [],
-"note_my": "",
-"note_en": "",
+"others": [
+"ဂတ်စကက်"
+],
+"note_my": "တရုတ် 墊片 (အခံ + အပြား) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
+"note_en": "After Chinese 墊片 'pad + piece'.",
 "sci": ""
 },
 {
@@ -7166,22 +7186,24 @@
 {
 "en": "limited (company)",
 "zh": "有限公司",
-"term": "လီမိတက်",
-"status": "open",
+"term": "တာဝန်ကန့်သတ်",
+"status": "rec",
 "domains": [
 "work",
 "law"
 ],
-"form": "",
+"form": "တာဝန် (liability) + ကန့်သတ် (limit)",
 "id": "limited",
-"note_zh": "",
+"note_zh": "「責任有限」：對應英文 limited liability 和中文「有限（責任）公司」。公司名稱可寫成 ABC ကုမ္ပဏီ (တာဝန်ကန့်သတ်)。",
 "refs": [],
 "wf": [
-"borrowing"
+"calque"
 ],
-"others": [],
-"note_my": "",
-"note_en": "",
+"others": [
+"လီမိတက်"
+],
+"note_my": "limited liability (တာဝန် + ကန့်သတ်) ကို ဘာသာပြန်ထားတာ ဖြစ်ပါတယ်။ ကုမ္ပဏီအမည်မှာ ABC ကုမ္ပဏီ (တာဝန်ကန့်သတ်) လို့ ရေးနိုင်ပါတယ်။",
+"note_en": "'Limited liability', matching English and Chinese 有限公司. A company name can read ABC ကုမ္ပဏီ (တာဝန်ကန့်သတ်).",
 "sci": ""
 },
 {
@@ -7579,19 +7601,23 @@
 "id": "methanol",
 "en": "Methanol",
 "zh": "甲醇",
-"term": "မက်သနော",
-"status": "open",
+"term": "သစ်သားအရက်ပျံ",
+"status": "rec",
 "domains": [
 "chem"
 ],
-"form": "",
-"note_zh": "",
+"form": "သစ်သား (wood) + အရက်ပျံ (spirit)",
+"note_zh": "仿英文 wood alcohol（木精）。",
 "refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
+"wf": [
+"calque"
+],
+"note_my": "အင်္ဂလိပ် wood alcohol (သစ်သား + အရက်ပျံ) ကို ဘာသာပြန်ထားတာ ဖြစ်ပါတယ်။",
+"note_en": "A calque of English 'wood alcohol'.",
 "sci": "",
-"others": []
+"others": [
+"မက်သနော"
+]
 },
 {
 "id": "mexican",
@@ -9222,19 +9248,23 @@
 "id": "penicillium",
 "en": "Penicillium",
 "zh": "",
-"term": "ပင်နဆီလီယမ်",
-"status": "open",
+"term": "စိမ်းပြာမှို",
+"status": "rec",
 "domains": [
 "agri"
 ],
-"form": "",
-"note_zh": "",
+"form": "စိမ်းပြာ (blue-green) + မှို (fungus)",
+"note_zh": "仿中文「青黴」：青色＋真菌。",
 "refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
+"wf": [
+"calque"
+],
+"note_my": "တရုတ် 青黴 (စိမ်းပြာရောင် + မှို) ကို ကိုးကားပြီး ဖွဲ့ထားပါတယ်။",
+"note_en": "After Chinese 青黴 'blue-green mould'.",
 "sci": "",
-"others": []
+"others": [
+"ပင်နဆီလီယမ်"
+]
 },
 {
 "id": "pennyroyal",
@@ -9674,21 +9704,24 @@
 "id": "post",
 "en": "post (social media, blog)",
 "zh": "貼文",
-"term": "ပို့စ်",
-"status": "open",
+"term": "တင်စာ",
+"status": "rec",
 "domains": [
 "tech"
 ],
 "wf": [
-"borrowing"
+"compound"
 ],
-"form": "",
-"others": [],
+"form": "တင် (put up) + စာ (writing)",
+"others": [
+"ပို့စ်",
+"ကပ်စာ"
+],
 "refs": [],
 "sci": "",
-"note_zh": "post 是發布在社群媒體或部落格上的一則內容，和 ဆောင်းပါး（文章）不同。",
-"note_en": "A post is a single item put up on social media or a blog; it is not the same as ဆောင်းပါး (article).",
-"note_my": "post ဆိုတာ လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ်မှာ တင်လိုက်တဲ့ အကြောင်းအရာ တစ်ခု ဖြစ်ပြီး ဆောင်းပါး နဲ့ မတူပါ။"
+"note_zh": "post 是發布在社群媒體或部落格上的一則內容，和 ဆောင်းပါး（文章）不同。တင်စာ 接續大家已經在說的「post တင်တယ်」。",
+"note_en": "A post is a single item put up on social media or a blog, not the same as ဆောင်းပါး (article). တင်စာ builds on the everyday phrase 'post တင်တယ်'.",
+"note_my": "post ဆိုတာ လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ်မှာ တင်လိုက်တဲ့ အကြောင်းအရာ တစ်ခု ဖြစ်ပြီး ဆောင်းပါး နဲ့ မတူပါ။ post တင်တယ် ဆိုတဲ့ အသုံးကနေ တင်စာ လို့ ဖွဲ့ထားပါတယ်။"
 },
 {
 "id": "pot-marigold",
