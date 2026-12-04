@@ -7,8 +7,10 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="မြန်မာလို ဘယ်လိုခေါ်မလဲ · How do we say it in Burmese? Burmese words for English loanwords, with word formation, other forms in use and Chinese equivalents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Padauk:wght@400;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Padauk;src:url(assets/fonts/Padauk-Regular.ttf);font-display:swap}
+@font-face{font-family:Padauk;font-weight:700;src:url(assets/fonts/Padauk-Bold.ttf);font-display:swap}
 /* VOICE work: a public reference, calm and exact, like a national term bank
    IDEA a printed terminology plate: headword, the borrowed sound struck through, the Burmese rendering set large
    PICTURE the selected entry drawn as a bridge of word parts (morphemes joined into one term)
@@ -170,19 +172,19 @@ const FORM={url:"https://docs.google.com/forms/d/e/1FAIpQLSeRNM-ISUi6BZZaEfFv3aH
 const T={
  my:{sub:"အင်္ဂလိပ် ငှားစကားလုံးတွေကို မြန်မာလို ဘယ်လိုခေါ်ကြလဲ စုစည်းထားတဲ့ နေရာ",words:"ဝေါဟာရများ",about:"ဒီနေရာအကြောင်း",join:"ပါဝင်ကူညီရန်",
   q:"အင်္ဂလိပ်၊ မြန်မာ သို့မဟုတ် တရုတ်လို ရှာပါ",n:"ခု",all:"အားလုံး",allst:"အားလုံး",
-  translit:"အခြား အသုံးများ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"အားလုံး",gDom:"နယ်ပယ်",gSt:"အခြေအနေ",sci:"သိပ္ပံအမည်",moreW:"ဆက်ကြည့်ရန်",share:"မျှဝေရန်",fb:"Facebook မှာ မျှဝေရန်",copy:"လိပ်စာ ကူးရန်",copied:"ကူးပြီးပါပြီ",unrev:"မစစ်ဆေးရသေး",unrevF:"မစစ်ဆေးရသေးတဲ့ ဝေါဟာရ",usedTxt:"👍 ကျေးဇူးပါ၊ မှတ်ထားပါပြီ",more:"အခြား",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
+  translit:"အခြား အသုံးများ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"အားလုံး",gDom:"နယ်ပယ်",gSt:"အခြေအနေ",sci:"သိပ္ပံအမည်",moreW:"ဆက်ကြည့်ရန်",share:"မျှဝေရန်",fb:"Facebook မှာ မျှဝေရန်",copy:"လိပ်စာ ကူးရန်",copied:"ကူးပြီးပါပြီ",newF:"🆕 မကြာသေးခင်က ထည့်ထားတာ",unrev:"မစစ်ဆေးရသေး",unrevF:"မစစ်ဆေးရသေးတဲ့ ဝေါဟာရ",usedTxt:"👍 ကျေးဇူးပါ၊ မှတ်ထားပါပြီ",more:"အခြား",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
   use:"👍 ဒီစကားလုံးကို သုံးပါမယ်",idea:"💭 အခြားအကြံ ရှိပါတယ်",suggest:"➕ စကားလုံးအသစ် အကြံပြုရန်",propose:"💭 ဘာသာပြန် အကြံပြုရန်",
   none:"ရှာမတွေ့ပါ။",noneAsk:"ဒီစကားလုံးကို အကြံပြုချင်ပါသလား?",back:"← ဝေါဟာရများ",nolink:"(ပုံစံ ချိတ်ဆက်ရန် ကျန်ပါသေးတယ်)",openTxt:"အခုလောလောဆယ် မူလ အသံထွက်အတိုင်း ပြထားပါတယ်။ မြန်မာ ဘာသာပြန် ရှာဆဲ ဖြစ်လို့ အကြံပြုပေးပါ။",
   lic:"CC BY 4.0 ဖြင့် လွတ်လပ်စွာ ကူးယူ မျှဝေနိုင်ပါတယ်။ ကိုးကားရင် ဒီစာရင်းကို ဖော်ပြပေးပါ။",foot2:"စုစည်းသူ: သွန်းသစ်သူ"},
  en:{sub:"How do we say it in Burmese? A place to look up Burmese words for English loanwords",words:"Words",about:"About",join:"Take part",
   q:"Search in English, Burmese or Chinese",n:"entries",all:"All",allst:"All",
-  translit:"Other forms in use",form:"Formation",wf:"Word formation",allwf:"All",gDom:"Field",gSt:"Status",sci:"Scientific name",moreW:"Show more",share:"Share",fb:"Share on Facebook",copy:"Copy link",copied:"Copied",unrev:"Not yet reviewed",unrevF:"Not yet reviewed",usedTxt:"👍 Thanks, noted",more:"More",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
+  translit:"Other forms in use",form:"Formation",wf:"Word formation",allwf:"All",gDom:"Field",gSt:"Status",sci:"Scientific name",moreW:"Show more",share:"Share",fb:"Share on Facebook",copy:"Copy link",copied:"Copied",newF:"🆕 Recently added",unrev:"Not yet reviewed",unrevF:"Not yet reviewed",usedTxt:"👍 Thanks, noted",more:"More",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
   use:"👍 I'll use this word",idea:"💭 I have another idea",suggest:"➕ Suggest a new word",propose:"💭 Propose a rendering",
   none:"No match.",noneAsk:"Would you like to suggest this word?",back:"← Words",nolink:"(form not linked yet)",openTxt:"Shown as borrowed for now. A Burmese rendering is wanted; suggestions welcome.",
   lic:"Free to copy and share under CC BY 4.0, with attribution.",foot2:"Compiled by Dahlia (သွန်းသစ်သူ)"},
  zh:{sub:"緬甸文怎麼說？收集英文外來語的緬甸文說法，讓大家有地方查詢",words:"詞條",about:"關於本站",join:"參與",
   q:"用英文、緬甸文或中文搜尋",n:"筆",all:"全部",allst:"全部",
-  translit:"其他說法",form:"構詞",wf:"構詞方式",allwf:"全部",gDom:"領域",gSt:"狀態",sci:"學名",moreW:"顯示更多",share:"分享",fb:"分享到 Facebook",copy:"複製連結",copied:"已複製",unrev:"尚未審核",unrevF:"尚未審核的詞",usedTxt:"👍 謝謝，已記下",more:"其他",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
+  translit:"其他說法",form:"構詞",wf:"構詞方式",allwf:"全部",gDom:"領域",gSt:"狀態",sci:"學名",moreW:"顯示更多",share:"分享",fb:"分享到 Facebook",copy:"複製連結",copied:"已複製",newF:"🆕 最近新增",unrev:"尚未審核",unrevF:"尚未審核的詞",usedTxt:"👍 謝謝，已記下",more:"其他",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
   use:"👍 我會用這個詞",idea:"💭 我有別的想法",suggest:"➕ 提議新詞",propose:"💭 提議譯法",
   none:"找不到。",noneAsk:"要提議這個詞嗎？",back:"← 詞條",nolink:"（表單尚未連結）",openTxt:"目前先顯示音譯，正在徵求緬甸文譯法，歡迎提議。",
   lic:"採用 CC BY 4.0 授權，歡迎複製、分享，請註明出處。",foot2:"編者：晨韞（သွန်းသစ်သူ）"}};
@@ -233,7 +235,7 @@ const JOIN={
  en:`<h2>Take part</h2><p>Everyone is welcome to help. The editor reviews every suggestion before it is added; accepted suggestions are credited by name, with the contributor's consent.</p><h3>Three ways to help</h3><ol><li><b>Suggest a word</b> that needs a Burmese rendering.</li><li><b>Respond to an entry</b> with "I'll use this word" or "I have another idea".</li><li><b>Write to the editor</b> using the <a href="https://imprint-of-a-life.blogspot.com/p/about.html#contact" target="_blank" rel="noopener">contact form</a> on the blog Imprint of a Life; messages go straight to the editor.</li></ol><h3>Thanks</h3><p>The first accepted contributor will be credited here.</p>`,
  my:`<h2>ပါဝင်ကူညီရန်</h2><p>ဒီစာရင်းကို အားလုံး ပါဝင်ပြီး ဖြည့်စွက်နိုင်ပါတယ်။ အကြံပြုချက် တိုင်းကို စုစည်းသူက စစ်ဆေးပြီးမှ ထည့်သွင်းပါတယ်။ လက်ခံထားတဲ့ အကြံပြုချက်တွေအတွက် ခွင့်ပြုချက်နဲ့ အမည် ဖော်ပြ ကျေးဇူးတင်ပါတယ်။</p><h3>ပါဝင်နိုင်ပုံ</h3><ol><li><b>စကားလုံးအသစ် အကြံပြုခြင်း</b></li><li><b>ဝေါဟာရ တစ်ခုချင်းအပေါ် ထင်မြင်ချက် ပေးခြင်း</b></li><li><b>စုစည်းသူထံ စာပို့ခြင်း</b>: ကျန်ရစ်ခဲ့သောခြေရာများ ရဲ့ <a href="https://imprint-of-a-life.blogspot.com/p/about.html#contact" target="_blank" rel="noopener">ဆက်သွယ်ရန် ပုံစံ</a>ကို ဖြည့်ပြီး ပို့နိုင်ပါတယ်။ စာက စုစည်းသူဆီ တိုက်ရိုက် ရောက်ပါတယ်။</li></ol><h3>ကျေးဇူးတင်လွှာ</h3><p>ပထမဆုံး လက်ခံထားတဲ့ အကြံပြုသူရဲ့ အမည်ကို ဒီမှာ ဖော်ပြပါမယ်။</p>`};
 
-let W=[],S={un:false,lim:50,lang:"my",q:"",dom:"",st:"",wf:"",sel:"hybrid",view:"words",rv:false,msg:""};
+let ZG={},W=[],S={nw:false,un:false,lim:50,lang:"my",q:"",dom:"",st:"",wf:"",sel:"hybrid",view:"words",rv:false,msg:""};
 try{S.lang=localStorage.getItem("wl-lang")||"my";S.rv=localStorage.getItem("wl-rv")==="1"}catch(e){}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
@@ -243,21 +245,23 @@ const domName=d=>DOM[d][0]+" "+DOM[d][LI[S.lang]];
 const bi=(x,en)=>S.lang==="en"?esc(en):`<span class="bi"><span class="my">${esc(x)}</span><span class="en">${esc(en)}</span></span>`;
 const tb=k=>bi(t(k),T.en[k]);
 const note=w=>w["note_"+S.lang]||w.note_my||w.note_en||"";
-const shareUrl=w=>location.href.split(/[?#]/)[0]+"?w="+encodeURIComponent(w.id)+"#w-"+w.id;
+const shareUrl=w=>location.href.split(/[?#]/)[0].replace(/index\.html$/,"")+"w/"+encodeURIComponent(w.id)+"/";
 const stName=s=>ST[s][LI[S.lang]-1];
 const cnt=o=>`<span class="n">${num(W.filter(w=>hit(w,o)).length)}</span>`;
 let DUP=new Set();
+const isNew=w=>{if(!w.added)return false;const d=new Date(w.added+"T00:00:00");return (Date.now()-d)/864e5<=60};
 
 function hit(w,o){
-  const F=Object.assign({dom:S.dom,st:S.st,wf:S.wf,un:S.un},o||{});
+  const F=Object.assign({dom:S.dom,st:S.st,wf:S.wf,un:S.un,nw:S.nw},o||{});
   const nz=v=>(v||"").toLowerCase().replace(/\u1025\u103a/g,"\u1009\u103a").replace(/\u1025(?=\u1039)/g,"\u1009");
   const q=nz(S.q.trim());
   if(F.dom&&!w.domains.includes(F.dom))return false;
   if(F.st&&w.status!==F.st)return false;
   if(F.wf&&!(w.wf||[]).includes(F.wf))return false;
   if(F.un&&w.reviewed)return false;
+  if(F.nw&&!isNew(w))return false;
   if(!q)return true;
-  return [w.en,w.zh,w.term,w.sci,...(w.others||[])].some(v=>nz(v).includes(q));
+  return [w.en,w.zh,w.term,w.sci,...(w.others||[])].some(v=>nz(v).includes(q))||(ZG[w.id]||"").includes(S.q.trim());
 }
 function formHref(w,kind){
   if(!FORM.url)return "";
@@ -279,7 +283,7 @@ function act(label,w,kind,pri){
   return h?`<a class="btn${pri?" pri":""}" href="${esc(h)}" target="_blank" rel="noopener">${label}</a>`:`<button class="btn${pri?" pri":""}" data-act="1">${label}</button>`;
 }
 function renderList(){
-  const L=W.filter(hit);
+  const L=W.filter(hit);if(S.nw)L.sort((a,b)=>(b.added||"").localeCompare(a.added||""));
   $("count").textContent=num(L.length)+" "+t("n");
   const rest=L.length-S.lim;
   $("list").innerHTML=L.length?L.slice(0,S.lim).map(w=>`<button class="row" data-id="${esc(w.id)}" aria-current="${w.id===S.sel}"><span class="en">${esc(w.en)}${DUP.has(w.en.toLowerCase())?`<span class="dtag">${esc(w.domains.map(domName).join(" · "))}</span>`:""}</span><span class="my${w.status==="open"?" tl":""}">${esc(w.term||"…")}${(w.others||[]).length?`<span class="oth">${esc(w.others.join("၊ "))}</span>`:""}</span><span class="mark ${w.status}" title="${esc(stName(w.status))}"></span></button>`).join("")+(rest>0?`<button class="btn more" id="moreBtn">${t("moreW")} (${num(Math.min(50,rest))} / ${num(rest)})</button>`:"")
@@ -320,7 +324,7 @@ function renderChrome(){
   $("gSt").innerHTML=tb("gSt")+cur(S.st&&esc(stName(S.st)));
   $("gWf").innerHTML=tb("wf")+cur(S.wf&&esc(WFT[S.wf][LI[S.lang]-1]));
   $("doms").innerHTML=`<button class="chip" data-dom="" aria-pressed="${!S.dom}">${tb("all")}${cnt({dom:""})}</button>`+Object.keys(DOM).filter(d=>W.some(w=>w.domains.includes(d))).map(d=>`<button class="chip" data-dom="${d}" aria-pressed="${S.dom===d}">${DOM[d][0]} ${bi(DOM[d][LI[S.lang]],DOM[d][2])}${cnt({dom:d})}</button>`).join("");
-  $("sts").innerHTML=`<button class="chip st" data-st="" aria-pressed="${!S.st}">${tb("allst")}${cnt({st:""})}</button>`+Object.keys(ST).map(s=>`<button class="chip st" data-st="${s}" aria-pressed="${S.st===s}"><span class="mark ${s}"></span> ${bi(stName(s),ST[s][1])}${cnt({st:s})}</button>`).join("")+`<button class="chip st" data-un="1" aria-pressed="${S.un}">${bi(t("unrevF"),T.en.unrevF)}${cnt({un:true})}</button>`;
+  $("sts").innerHTML=`<button class="chip st" data-st="" aria-pressed="${!S.st}">${tb("allst")}${cnt({st:""})}</button>`+Object.keys(ST).map(s=>`<button class="chip st" data-st="${s}" aria-pressed="${S.st===s}"><span class="mark ${s}"></span> ${bi(stName(s),ST[s][1])}${cnt({st:s})}</button>`).join("")+`<button class="chip st" data-un="1" aria-pressed="${S.un}">${bi(t("unrevF"),T.en.unrevF)}${cnt({un:true})}</button>`+`<button class="chip st" data-nw="1" aria-pressed="${S.nw}">${bi(t("newF"),T.en.newF)}${cnt({nw:true})}</button>`;
   $("wfs").innerHTML=`<button class="chip st" data-wf="" aria-pressed="${!S.wf}">${tb("allwf")}${cnt({wf:""})}</button>`+Object.keys(WFT).filter(f=>W.some(w=>(w.wf||[]).includes(f))).map(f=>`<button class="chip st" data-wf="${f}" aria-pressed="${S.wf===f}">${bi(WFT[f][LI[S.lang]-1],WFT[f][1])}${cnt({wf:f})}</button>`).join("");
   const wfl=`<details class="ab"><summary>${t("wf")}</summary><dl>${Object.keys(WFT).map(f=>`<dt>${esc(WFT[f][LI[S.lang]-1])}</dt><dd>${esc(WFD[S.lang][f])}</dd>`).join("")}</dl></details>`;
   const stl=`<dl class="legend2">${Object.keys(ST).map(s=>`<dt><span class="mark ${s}"></span> ${esc(stName(s))}</dt><dd>${esc(STD[s][LI[S.lang]-1])}</dd>`).join("")}</dl>`;
@@ -347,6 +351,7 @@ document.addEventListener("click",e=>{
   if(e.target.closest("#moreBtn")){S.lim+=50;renderList();return}
   const d=e.target.closest("[data-dom]");if(d){S.dom=d.dataset.dom;S.lim=50;render();return}
   const un=e.target.closest("[data-un]");if(un){S.un=!S.un;S.lim=50;render();return}
+  const nw=e.target.closest("[data-nw]");if(nw){S.nw=!S.nw;S.lim=50;render();return}
   const s=e.target.closest("[data-st]");if(s){S.st=s.dataset.st;S.lim=50;render();return}
   const f=e.target.closest("[data-wf]");if(f){S.wf=f.dataset.wf;S.lim=50;render();return}
   const c=e.target.closest("[data-copy]");if(c){const w=W.find(x=>x.id===c.dataset.copy);const txt=`${w.en} · ${w.term||"?"} | မြန်မာလို ဘယ်လိုခေါ်မလဲ\n${shareUrl(w)}`;try{navigator.clipboard.writeText(txt).then(()=>{c.textContent=t("copied")},()=>{c.textContent=shareUrl(w)})}catch(x){c.textContent=shareUrl(w)}return}
@@ -359,7 +364,7 @@ $("rv").addEventListener("change",e=>{S.rv=e.target.checked;try{localStorage.set
 addEventListener("hashchange",route);
 if(innerWidth<900)document.querySelector(".fgroup[open]")?.removeAttribute("open");
 try{const q=new URLSearchParams(location.search).get("w");if(q&&!location.hash)history.replaceState(null,"","#w-"+q)}catch(x){}
-fetch("words.json").then(r=>r.json()).then(d=>{W=d;const c={};W.forEach(w=>{const k=w.en.toLowerCase();c[k]=(c[k]||0)+1});DUP=new Set(Object.keys(c).filter(k=>c[k]>1));route()}).catch(()=>{$("list").innerHTML=`<div class="empty">words.json ?</div>`});
+fetch("words.json").then(r=>r.json()).then(d=>{W=d;const c={};W.forEach(w=>{const k=w.en.toLowerCase();c[k]=(c[k]||0)+1});DUP=new Set(Object.keys(c).filter(k=>c[k]>1));route();fetch("zg.json").then(r=>r.json()).then(z=>{ZG=z}).catch(()=>{})}).catch(()=>{$("list").innerHTML=`<div class="empty">words.json ?</div>`});
 }
 </script>
 

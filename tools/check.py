@@ -11,7 +11,7 @@ STATUS = {"rec", "both", "open"}
 DOMAINS = {"agri", "pest", "chem", "transport", "tech", "work", "law", "health", "daily"}
 WF = {"existing", "extension", "compound", "derivation", "calque", "pali", "borrowing", "phrase"}
 FIELDS = ["id", "en", "zh", "term", "others", "status", "domains", "wf", "sci", "form",
-          "note_my", "note_en", "note_zh", "refs", "reviewed"]
+          "note_my", "note_en", "note_zh", "refs", "reviewed", "added", "examples"]
 # Zawgyi signs: characters Unicode Burmese never uses, or an asat-style ္ not followed by a consonant
 ZAWGYI = re.compile(r"[ၚၠ-႗]|္(?![က-အ])")
 INVISIBLE = re.compile(r"[​⁠﻿]")
@@ -46,6 +46,9 @@ def main():
         if key in seen: errs.append(f"{where}: same English word and field as {seen[key]}; merge them or give different fields")
         seen[key] = w.get("id")
         if not isinstance(w.setdefault("reviewed", False), bool): errs.append(f"{where}: reviewed must be true or false")
+        if w.setdefault("added", "") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", w["added"]): errs.append(f"{where}: added must be YYYY-MM-DD or empty")
+        for ex in w.setdefault("examples", []):
+            if not isinstance(ex, dict) or not ex.get("my"): errs.append(f"{where}: each example needs a Burmese sentence in 'my'")
         for k in ("others", "wf", "refs"): w.setdefault(k, [])
         for k in ("zh", "term", "sci", "form", "note_my", "note_en", "note_zh"): w.setdefault(k, "")
     if errs:
@@ -54,7 +57,7 @@ def main():
     with open(path, "w", encoding="utf-8") as f:
         json.dump(W, f, ensure_ascii=False, indent=0)
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
-    cols = ["id", "en", "zh", "term", "others", "status", "domains", "wf", "sci", "form", "note_my", "note_en", "note_zh", "reviewed"]
+    cols = ["id", "en", "zh", "term", "others", "status", "domains", "wf", "sci", "form", "note_my", "note_en", "note_zh", "reviewed", "added"]
     with open(os.path.join(ROOT, "data", "words.csv"), "w", encoding="utf-8-sig", newline="") as f:
         wr = csv.writer(f); wr.writerow(cols)
         for w in W: wr.writerow([";".join(w[c]) if isinstance(w[c], list) else w[c] for c in cols])
