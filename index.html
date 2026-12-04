@@ -236,12 +236,13 @@ let DUP=new Set();
 
 function hit(w,o){
   const F=Object.assign({dom:S.dom,st:S.st,wf:S.wf},o||{});
-  const q=S.q.trim().toLowerCase();
+  const nz=v=>(v||"").toLowerCase().replace(/\u1025\u103a/g,"\u1009\u103a").replace(/\u1025(?=\u1039)/g,"\u1009");
+  const q=nz(S.q.trim());
   if(F.dom&&!w.domains.includes(F.dom))return false;
   if(F.st&&w.status!==F.st)return false;
   if(F.wf&&!(w.wf||[]).includes(F.wf))return false;
   if(!q)return true;
-  return [w.en,w.zh,w.term,...(w.others||[])].some(v=>(v||"").toLowerCase().includes(q));
+  return [w.en,w.zh,w.term,w.sci,...(w.others||[])].some(v=>nz(v).includes(q));
 }
 function formHref(w,kind){
   if(!FORM.url)return "";
