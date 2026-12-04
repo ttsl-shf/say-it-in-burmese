@@ -50,7 +50,7 @@ main{padding-block:22px 48px}
 .row[aria-current=true]{background:var(--soft);box-shadow:inset 3px 0 0 var(--pr)}
 .row .en{font-family:"Literata",Georgia,serif;font-size:16px}
 .row .my{font-size:19px;color:var(--pr);font-weight:700;line-height:1.5}
-.row .my s{color:var(--mute);font-weight:400;font-size:15px;margin-right:6px;text-decoration-thickness:1px}
+.row .my .oth{display:block;color:var(--mute);font-weight:400;font-size:14px;line-height:1.4}
 .mark{width:12px;height:12px;border-radius:50%;border:2px solid var(--pr);display:inline-block}
 .mark.rec{background:var(--pr)}.mark.both{background:linear-gradient(90deg,var(--pr) 50%,transparent 50%)}.mark.keep{border-color:var(--mute);background:var(--mute)}.mark.open{border-color:var(--cr);border-style:dashed}
 .empty{padding:28px 6px;color:var(--mute)}
@@ -59,7 +59,7 @@ main{padding-block:22px 48px}
 .p-st{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);margin-top:6px}
 .p-term{font-size:clamp(34px,4.6vw,52px);line-height:1.35;color:var(--pr);font-weight:700;margin:14px 0 2px;overflow-wrap:anywhere}
 .p-term.open{color:var(--cr);font-size:24px;font-weight:400}
-.from{font-size:16px;color:var(--mute)}.from s{text-decoration-thickness:1px}
+.from{font-size:16px;color:var(--mute)}.from b{font-weight:400;color:var(--ink)}
 .bridge{margin:20px 0 6px;padding:16px 0 4px;border-top:1px solid var(--rule)}
 .parts{display:flex;flex-wrap:wrap;align-items:stretch;gap:0}
 .part{display:flex;flex-direction:column;align-items:center;padding:8px 12px 10px;border-bottom:3px solid var(--pr);position:relative}
@@ -132,19 +132,19 @@ const FORM={url:"",en:"",term:"",kind:""};
 const T={
  my:{sub:"အင်္ဂလိပ်မှ ငှားသုံးနေသော စကားလုံးများအတွက် မြန်မာ ဘာသာပြန် ကိုးကားစာရင်း",words:"ဝေါဟာရများ",about:"ရည်ရွယ်ချက်နှင့် စည်းမျဉ်း",join:"ပါဝင်ကူညီရန်",
   q:"အင်္ဂလိပ်၊ မြန်မာ သို့မဟုတ် တရုတ်လို ရှာပါ",n:"ခု",all:"နယ်ပယ် အားလုံး",allst:"အခြေအနေ အားလုံး",
-  translit:"အသုံးများသော အသံထွက်ပုံ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"ဖွဲ့ပုံ အားလုံး",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
+  translit:"အခြား အသုံးများ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"ဖွဲ့ပုံ အားလုံး",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
   use:"👍 ဒီစကားလုံးကို သုံးပါမယ်",idea:"💭 အခြားအကြံ ရှိပါတယ်",suggest:"➕ စကားလုံးအသစ် အကြံပြုရန်",propose:"💭 ဘာသာပြန် အကြံပြုရန်",
   none:"ရှာမတွေ့ပါ။",noneAsk:"ဒီစကားလုံးကို အကြံပြုချင်ပါသလား?",back:"← ဝေါဟာရများ",nolink:"(ပုံစံ ချိတ်ဆက်ရန် ကျန်ပါသေးတယ်)",openTxt:"ဘာသာပြန် ရှာဆဲ ဖြစ်ပါတယ်။ အကြံပြုပေးပါ။",
   lic:"CC BY 4.0 ဖြင့် လွတ်လပ်စွာ ကူးယူ မျှဝေနိုင်ပါတယ်။ ကိုးကားရင် ဒီစာရင်းကို ဖော်ပြပေးပါ။",foot2:"စုစည်းသူ: သွန်းသစ်သူ"},
  en:{sub:"Burmese renderings for words borrowed from English",words:"Words",about:"Principles",join:"Take part",
   q:"Search in English, Burmese or Chinese",n:"entries",all:"All fields",allst:"All statuses",
-  translit:"Common transliteration",form:"Formation",wf:"Word formation",allwf:"All formations",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
+  translit:"Other forms in use",form:"Formation",wf:"Word formation",allwf:"All formations",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
   use:"👍 I'll use this word",idea:"💭 I have another idea",suggest:"➕ Suggest a new word",propose:"💭 Propose a rendering",
   none:"No match.",noneAsk:"Would you like to suggest this word?",back:"← Words",nolink:"(form not linked yet)",openTxt:"No rendering yet. Suggestions welcome.",
   lic:"Free to copy and share under CC BY 4.0, with attribution.",foot2:"Compiled by Dahlia (သွန်းသစ်သူ)"},
  zh:{sub:"英文外來語的緬甸文譯名對照",words:"詞條",about:"收錄原則",join:"參與",
   q:"用英文、緬甸文或中文搜尋",n:"筆",all:"全部領域",allst:"全部狀態",
-  translit:"常見音譯",form:"構詞",wf:"構詞方式",allwf:"全部構詞方式",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
+  translit:"其他說法",form:"構詞",wf:"構詞方式",allwf:"全部構詞方式",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
   use:"👍 我會用這個詞",idea:"💭 我有別的想法",suggest:"➕ 提議新詞",propose:"💭 提議譯法",
   none:"找不到。",noneAsk:"要提議這個詞嗎？",back:"← 詞條",nolink:"（表單尚未連結）",openTxt:"尚無譯法，歡迎提議。",
   lic:"採用 CC BY 4.0 授權，歡迎複製、分享，請註明出處。",foot2:"編者：晨韞（သွန်းသစ်သူ）"}};
@@ -194,7 +194,7 @@ function hit(w){
   if(S.st&&w.status!==S.st)return false;
   if(S.wf&&!(w.wf||[]).includes(S.wf))return false;
   if(!q)return true;
-  return [w.en,w.zh,w.term,w.translit].some(v=>(v||"").toLowerCase().includes(q));
+  return [w.en,w.zh,w.term,...(w.others||[])].some(v=>(v||"").toLowerCase().includes(q));
 }
 function formHref(w,kind){
   if(!FORM.url)return "";
@@ -211,7 +211,7 @@ function act(label,w,kind,pri){
 function renderList(){
   const L=W.filter(hit);
   $("count").textContent=num(L.length)+" "+t("n");
-  $("list").innerHTML=L.length?L.map(w=>`<button class="row" data-id="${esc(w.id)}" aria-current="${w.id===S.sel}"><span class="en">${esc(w.en)}</span><span class="my">${w.translit&&w.status!=="keep"?`<s>${esc(w.translit)}</s>`:""}${esc(w.term||"…")}</span><span class="mark ${w.status}" title="${esc(stName(w.status))}"></span></button>`).join("")
+  $("list").innerHTML=L.length?L.map(w=>`<button class="row" data-id="${esc(w.id)}" aria-current="${w.id===S.sel}"><span class="en">${esc(w.en)}</span><span class="my">${esc(w.term||"…")}${(w.others||[]).length?`<span class="oth">${esc(w.others.join("၊ "))}</span>`:""}</span><span class="mark ${w.status}" title="${esc(stName(w.status))}"></span></button>`).join("")
    :`<div class="empty">${t("none")} ${t("noneAsk")}<div class="acts">${act(t("suggest"),null,"new",true)}</div></div>`;
   if(L.length&&!L.some(w=>w.id===S.sel))S.sel=L[0].id;
 }
@@ -223,7 +223,7 @@ function renderPlate(){
    <h2 class="p-en">${esc(w.en)}</h2>
    <div class="p-st"><span class="mark ${w.status}"></span>${esc(stName(w.status))}</div>
    ${w.term?`<div class="p-term">${esc(w.term)}</div>`:`<div class="p-term open">${t("openTxt")}</div>`}
-   ${w.translit&&w.status!=="keep"?`<div class="from">${t("translit")}: <s>${esc(w.translit)}</s></div>`:""}
+   ${(w.others||[]).length?`<div class="from">${t("translit")}: <b>${esc(w.others.join("၊ "))}</b></div>`:""}
    ${parts&&parts.includes("</b><i>")&&w.form.includes("+")?`<div class="bridge"><div class="parts">${parts}</div></div>`:""}
    <dl>
     ${w.form&&!w.form.includes("+")?`<dt>${t("form")}</dt><dd>${esc(w.form)}</dd>`:""}

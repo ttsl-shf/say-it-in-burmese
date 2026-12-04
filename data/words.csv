@@ -1,18 +1,19 @@
-﻿id,en,zh,term,translit,status,domains,wf,form,note_zh
-antibiotic,antibiotic,抗生素,ပဋိဇီဝဓာတ်,အင်တီဘိုင်အောတစ်,rec,chem;health,pali;calque,"ပဋိ (Pali paṭi, against) + ဇီဝ (Pali jīva, life) + ဓာတ် (element)",用巴利語詞根逐一對應 anti + bio + tic。
+﻿id,en,zh,term,others,status,domains,wf,form,note_zh
+aeroplane,aeroplane,飛機,လေယာဉ်ပျံ,,rec,transport;daily,compound;pali,"လေ (air) + ယာဉ် (Pali yāna, vehicle) + ပျံ (fly)",緬甸文詞與巴利語詞根合成。
+antibiotic,antibiotic,抗生素,ပဋိဇီဝဓာတ်,အင်တီဘိုင်အောတစ်;ပဋိဇီဝဆေး,rec,chem;health,pali;calque,"ပဋိ (Pali paṭi, against) + ဇီဝ (Pali jīva, life) + ဓာတ် (element)",用巴利語詞根逐一對應 anti + bio + tic。
 article,"article, blog post",文章,ဆောင်းပါး,ပို့စ်,rec,tech;daily,existing,,既有詞；音譯 ပို့စ် 來自 post。
 budget,budget,預算,ငွေသုံး စီမံချက်,ဘတ်ဂျက်,rec,work;daily,compound,ငွေ (money) + သုံး (spend) + စီမံချက် (plan),
-calcium,calcium,鈣,ကယ်လစီယမ်,ကယ်လစီယမ်,keep,chem;agri;health,borrowing,,沒有傳統緬甸名稱的元素保留國際音譯。
-carbohydrate,carbohydrate,碳水化合物,ကစီ,ကာဘိုဟိုက်ဒရိတ်,rec,chem;health,existing,,
+calcium,calcium,鈣,ကယ်လစီယမ်,ကယ်လဆီယမ်;အရိုးဓာတ်,keep,chem;agri;health,borrowing,,沒有傳統緬甸名稱的元素保留國際音譯。
+carbohydrate,carbohydrate,碳水化合物,ကစီ,ကာဘိုဟိုက်ဒရိတ်;ကာဗွန်နှင့်ရေဒြပ်ပေါင်း,rec,chem;health,existing,,
 chlorophyll,chlorophyll,葉綠素,အရွက်စိမ်းဒြပ်,ကလိုရိုဖီးလ်,rec,chem;agri,calque,အရွက် (leaf) + စိမ်း (green) + ဒြပ် (substance),英文 chloro-(綠) + -phyll(葉) 是希臘語，緬甸文 အရွက်+စိမ်း 正好逐字仿譯，和中文「葉綠素」同一條路。
-clutch,clutch,離合器,ကလပ်,ကလပ်,keep,transport,borrowing,,
+clutch,clutch,離合器,ကလပ်,,keep,transport,borrowing,,
 comment,comment,留言,ထင်မြင်ချက်,ကွန်မန့်,rec,tech,derivation,"ထင်မြင် (think, view) + ချက်",
-company,company,公司,ကုမ္ပဏီ,ကုမ္ပဏီ,keep,work,borrowing,,已完全融入緬甸文，收錄是為了說明來源。
+company,company,公司,ကုမ္ပဏီ,,keep,work,borrowing,,已完全融入緬甸文，收錄是為了說明來源。
 cost-of-ownership,cost of ownership,持有成本,ပိုင်ဆိုင်ထားရတဲ့ စရိတ်,,rec,work;transport,phrase,ပိုင်ဆိုင် (own) + ထားရ + တဲ့ + စရိတ် (expense),
 dolomite,dolomite (soil amendment),苦土石灰,မြေခါးထုံး,ဒိုလိုမိုက်,rec,agri,calque,မြေ (earth) + ခါး (bitter) + ထုံး (lime),構詞與中文「苦土石灰」相同。
 electric-car,electric car,電動車,လျှပ်စစ်ကား,အီးဗွီ (EV),rec,transport,calque,လျှပ်စစ် (electricity) + ကား (car),
 enzyme,enzyme,酵素、酶,ကစော်ဒြပ်,အင်ဇိုင်း,rec,chem,compound,ကစော် + ဒြပ် (substance),
-gasket,gasket,墊片,ဂတ်စကက်,ဂတ်စကက်,keep,transport,borrowing,,
+gasket,gasket,墊片,ဂတ်စကက်,,keep,transport,borrowing,,
 give-way,give way,讓路,လမ်းဖယ်ပေး,,rec,transport,calque,လမ်း (road) + ဖယ် (move aside) + ပေး (give),
 hemoglobin,hemoglobin,血紅素,သွေးနီဒြပ်,ဟေမိုဂလိုဘင်,rec,chem;health,calque,သွေး (blood) + နီ (red) + ဒြပ် (substance),
 hybrid,hybrid (car),油電混合車,လျှပ်ဆီပေါင်းကား,ဟိုက်ဘရစ်ကား,rec,transport,compound,လျှပ် (electric) + ဆီ (fuel) + ပေါင်း (combine) + ကား (car),
@@ -23,8 +24,9 @@ lavender,lavender,薰衣草,လဗင်ဒါ,လာဘန်ဒါ,keep,agri,b
 limited,limited (company),有限公司,,လီမိတက်,open,work;law,borrowing,,
 manager,manager,經理、主管,တာဝန်ခံ,မန်နေဂျာ,both,work,extension,တာဝန် (duty) + ခံ (bear),
 odometer,odometer,里程表,မိုင်တိုင်,အိုဒိုမီတာ,rec,transport,extension,"မိုင် (mile) + တိုင် (post, gauge)",
-powdery-mildew,powdery mildew,白粉病,ဖားဥမှိုရောဂါ,,rec,pest;agri,existing,ဖားဥ (frog spawn) + မှို (fungus) + ရောဂါ (disease),緬甸文既有說法，優先採用。
-rhizobium,rhizobium,根瘤菌,,ရိုင်ဇိုဘီယမ်,open,agri;chem,borrowing,,
+powdery-mildew,powdery mildew,白粉病,ဖားဥမှိုရောဂါ,အဖြူမှုန့်ရောဂါ,rec,pest;agri,existing,ဖားဥ (frog spawn) + မှို (fungus) + ရောဂါ (disease),緬甸文既有說法，優先採用。
+refrigerator,refrigerator,冰箱,ရေခဲသေတ္တာ,,rec,daily,compound;calque,ရေခဲ (ice) + သေတ္တာ (box),構詞與中文「冰箱」相同：冰＋箱。
+rhizobium,rhizobium,根瘤菌,,ရိုင်ဇိုဘီယမ်;အမြစ်အကျိတ်ပိုး;မြစ်ဖုမှို,open,agri;chem,borrowing,,
 root-knot-nematode,root-knot nematode,根瘤線蟲,မြစ်ဖုသံကောင်,နီမတုတ်,rec,pest;agri,compound,မြစ် (root) + ဖု (lump) + သံကောင် (threadworm),
 roundabout,roundabout,圓環,အဝိုင်း,,rec,transport,extension,အဝိုင်း (circle),
 safety-rating,safety rating,安全評等,ဘေးကင်းရေး အဆင့်,,rec,transport,calque,ဘေးကင်း (safe) + ရေး + အဆင့် (grade),
@@ -33,8 +35,9 @@ seatbelt,seatbelt,安全帶,ထိုင်ခုံခါးပတ်,ဆိဘ
 service-record,service record,保養紀錄,ပြုပြင်ထိန်းသိမ်းမှု မှတ်တမ်း,,rec,transport,compound;derivation,ပြုပြင် (repair) + ထိန်းသိမ်း (maintain) + မှု + မှတ်တမ်း (record),
 spore,spore,孢子,မှိုမျိုးမှုံ,စပိုး,rec,agri;chem,compound,မှို (fungus) + မျိုး (seed) + မှုံ (powder),
 sulfur,sulfur,硫,ကန့်,ဆာလဖာ,rec,chem;agri,existing,,緬甸文原有的元素名稱。
+television,television,電視,ရုပ်မြင်သံကြား,တီဗီ,rec,daily;tech,compound,ရုပ် (image) + မြင် (see) + သံ (sound) + ကြား (hear),新物品引進時，緬甸文用自己的詞造出的經典例子。英文 tele-vision 是「遠＋看」，中文「電視」是「電＋看」，緬甸文則是「看見影像、聽見聲音」。
 test-drive,test drive,試駕,စမ်းမောင်း,,rec,transport,calque,စမ်း (try) + မောင်း (drive),
 urea,urea,尿素,ဆီးဒြပ်,ယူရီးယား,rec,chem;agri,calque,ဆီး (urine) + ဒြပ် (substance),
-vetiver,vetiver,岩蘭草、香根草,မြက်မြစ်မွှေး,ဗက်တီဗာ,rec,agri,calque,မြက် (grass) + မြစ် (root) + မွှေး (fragrant),
+vetiver,vetiver,岩蘭草、香根草,မြက်မြစ်မွှေး,ဗက်တီဗာ;ကုန်းလျောမြက်,rec,agri,calque,မြက် (grass) + မြစ် (root) + မွှေး (fragrant),
 webpage,webpage,網頁,ကွန်ရက်စာမျက်နှာ,ဝဘ်ပေ့ချ်,rec,tech,calque,ကွန်ရက် (network) + စာမျက်နှာ (page),
 website,website,網站,ကွန်ရက်နေရာ,ဝဘ်ဆိုက်,rec,tech,calque,ကွန်ရက် (network) + နေရာ (place),

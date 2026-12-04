@@ -1,9 +1,27 @@
 [
 {
+"en": "aeroplane",
+"zh": "飛機",
+"term": "လေယာဉ်ပျံ",
+"status": "rec",
+"domains": [
+"transport",
+"daily"
+],
+"form": "လေ (air) + ယာဉ် (Pali yāna, vehicle) + ပျံ (fly)",
+"note_zh": "緬甸文詞與巴利語詞根合成。",
+"id": "aeroplane",
+"refs": [],
+"wf": [
+"compound",
+"pali"
+],
+"others": []
+},
+{
 "en": "antibiotic",
 "zh": "抗生素",
 "term": "ပဋိဇီဝဓာတ်",
-"translit": "အင်တီဘိုင်အောတစ်",
 "status": "rec",
 "domains": [
 "chem",
@@ -16,13 +34,16 @@
 "wf": [
 "pali",
 "calque"
+],
+"others": [
+"အင်တီဘိုင်အောတစ်",
+"ပဋိဇီဝဆေး"
 ]
 },
 {
 "en": "article, blog post",
 "zh": "文章",
 "term": "ဆောင်းပါး",
-"translit": "ပို့စ်",
 "status": "rec",
 "domains": [
 "tech",
@@ -34,13 +55,15 @@
 "refs": [],
 "wf": [
 "existing"
+],
+"others": [
+"ပို့စ်"
 ]
 },
 {
 "en": "budget",
 "zh": "預算",
 "term": "ငွေသုံး စီမံချက်",
-"translit": "ဘတ်ဂျက်",
 "status": "rec",
 "domains": [
 "work",
@@ -52,13 +75,15 @@
 "refs": [],
 "wf": [
 "compound"
+],
+"others": [
+"ဘတ်ဂျက်"
 ]
 },
 {
 "en": "calcium",
 "zh": "鈣",
 "term": "ကယ်လစီယမ်",
-"translit": "ကယ်လစီယမ်",
 "status": "keep",
 "domains": [
 "chem",
@@ -71,13 +96,16 @@
 "refs": [],
 "wf": [
 "borrowing"
+],
+"others": [
+"ကယ်လဆီယမ်",
+"အရိုးဓာတ်"
 ]
 },
 {
 "en": "carbohydrate",
 "zh": "碳水化合物",
 "term": "ကစီ",
-"translit": "ကာဘိုဟိုက်ဒရိတ်",
 "status": "rec",
 "domains": [
 "chem",
@@ -89,13 +117,16 @@
 "refs": [],
 "wf": [
 "existing"
+],
+"others": [
+"ကာဘိုဟိုက်ဒရိတ်",
+"ကာဗွန်နှင့်ရေဒြပ်ပေါင်း"
 ]
 },
 {
 "en": "chlorophyll",
 "zh": "葉綠素",
 "term": "အရွက်စိမ်းဒြပ်",
-"translit": "ကလိုရိုဖီးလ်",
 "status": "rec",
 "domains": [
 "chem",
@@ -107,13 +138,15 @@
 "refs": [],
 "wf": [
 "calque"
+],
+"others": [
+"ကလိုရိုဖီးလ်"
 ]
 },
 {
 "en": "clutch",
 "zh": "離合器",
 "term": "ကလပ်",
-"translit": "ကလပ်",
 "status": "keep",
 "domains": [
 "transport"
@@ -124,13 +157,13 @@
 "refs": [],
 "wf": [
 "borrowing"
-]
+],
+"others": []
 },
 {
 "en": "comment",
 "zh": "留言",
 "term": "ထင်မြင်ချက်",
-"translit": "ကွန်မန့်",
 "status": "rec",
 "domains": [
 "tech"
@@ -141,13 +174,15 @@
 "refs": [],
 "wf": [
 "derivation"
+],
+"others": [
+"ကွန်မန့်"
 ]
 },
 {
 "en": "company",
 "zh": "公司",
 "term": "ကုမ္ပဏီ",
-"translit": "ကုမ္ပဏီ",
 "status": "keep",
 "domains": [
 "work"
@@ -158,13 +193,13 @@
 "refs": [],
 "wf": [
 "borrowing"
-]
+],
+"others": []
 },
 {
 "en": "cost of ownership",
 "zh": "持有成本",
 "term": "ပိုင်ဆိုင်ထားရတဲ့ စရိတ်",
-"translit": "",
 "status": "rec",
 "domains": [
 "work",
@@ -176,13 +211,13 @@
 "refs": [],
 "wf": [
 "phrase"
-]
+],
+"others": []
 },
 {
 "en": "dolomite (soil amendment)",
 "zh": "苦土石灰",
 "term": "မြေခါးထုံး",
-"translit": "ဒိုလိုမိုက်",
 "status": "rec",
 "domains": [
 "agri"
@@ -193,13 +228,15 @@
 "refs": [],
 "wf": [
 "calque"
+],
+"others": [
+"ဒိုလိုမိုက်"
 ]
 },
 {
 "en": "electric car",
 "zh": "電動車",
 "term": "လျှပ်စစ်ကား",
-"translit": "အီးဗွီ (EV)",
 "status": "rec",
 "domains": [
 "transport"
@@ -210,13 +247,15 @@
 "refs": [],
 "wf": [
 "calque"
+],
+"others": [
+"အီးဗွီ (EV)"
 ]
 },
 {
 "en": "enzyme",
 "zh": "酵素、酶",
 "term": "ကစော်ဒြပ်",
-"translit": "အင်ဇိုင်း",
 "status": "rec",
 "domains": [
 "chem"
@@ -227,13 +266,15 @@
 "refs": [],
 "wf": [
 "compound"
+],
+"others": [
+"အင်ဇိုင်း"
 ]
 },
 {
 "en": "gasket",
 "zh": "墊片",
 "term": "ဂတ်စကက်",
-"translit": "ဂတ်စကက်",
 "status": "keep",
 "domains": [
 "transport"
@@ -244,13 +285,13 @@
 "refs": [],
 "wf": [
 "borrowing"
-]
+],
+"others": []
 },
 {
 "en": "give way",
 "zh": "讓路",
 "term": "လမ်းဖယ်ပေး",
-"translit": "",
 "status": "rec",
 "domains": [
 "transport"
@@ -261,13 +302,13 @@
 "refs": [],
 "wf": [
 "calque"
-]
+],
+"others": []
 },
 {
 "en": "hemoglobin",
 "zh": "血紅素",
 "term": "သွေးနီဒြပ်",
-"translit": "ဟေမိုဂလိုဘင်",
 "status": "rec",
 "domains": [
 "chem",
@@ -279,13 +320,15 @@
 "refs": [],
 "wf": [
 "calque"
+],
+"others": [
+"ဟေမိုဂလိုဘင်"
 ]
 },
 {
 "en": "hybrid (car)",
 "zh": "油電混合車",
 "term": "လျှပ်ဆီပေါင်းကား",
-"translit": "ဟိုက်ဘရစ်ကား",
 "status": "rec",
 "domains": [
 "transport"
@@ -296,13 +339,15 @@
 "refs": [],
 "wf": [
 "compound"
+],
+"others": [
+"ဟိုက်ဘရစ်ကား"
 ]
 },
 {
 "en": "immigration",
 "zh": "移民",
 "term": "ရွှေ့ပြောင်းနေထိုင်ခြင်း",
-"translit": "အင်မီဂရေးရှင်း",
 "status": "rec",
 "domains": [
 "law"
@@ -314,13 +359,15 @@
 "wf": [
 "compound",
 "derivation"
+],
+"others": [
+"အင်မီဂရေးရှင်း"
 ]
 },
 {
 "en": "insurance",
 "zh": "保險",
 "term": "အာမခံ",
-"translit": "",
 "status": "rec",
 "domains": [
 "daily",
@@ -332,13 +379,13 @@
 "refs": [],
 "wf": [
 "existing"
-]
+],
+"others": []
 },
 {
 "en": "ion",
 "zh": "離子",
 "term": "ထွက်ခွာလျှပ်စစ်ဒြပ်လုံး",
-"translit": "အိုင်ယွန်",
 "status": "both",
 "domains": [
 "chem"
@@ -349,13 +396,15 @@
 "refs": [],
 "wf": [
 "calque"
+],
+"others": [
+"အိုင်ယွန်"
 ]
 },
 {
 "en": "lavender",
 "zh": "薰衣草",
 "term": "လဗင်ဒါ",
-"translit": "လာဘန်ဒါ",
 "status": "keep",
 "domains": [
 "agri"
@@ -366,13 +415,15 @@
 "refs": [],
 "wf": [
 "borrowing"
+],
+"others": [
+"လာဘန်ဒါ"
 ]
 },
 {
 "en": "limited (company)",
 "zh": "有限公司",
 "term": "",
-"translit": "လီမိတက်",
 "status": "open",
 "domains": [
 "work",
@@ -384,13 +435,15 @@
 "refs": [],
 "wf": [
 "borrowing"
+],
+"others": [
+"လီမိတက်"
 ]
 },
 {
 "en": "manager",
 "zh": "經理、主管",
 "term": "တာဝန်ခံ",
-"translit": "မန်နေဂျာ",
 "status": "both",
 "domains": [
 "work"
@@ -401,13 +454,15 @@
 "refs": [],
 "wf": [
 "extension"
+],
+"others": [
+"မန်နေဂျာ"
 ]
 },
 {
 "en": "odometer",
 "zh": "里程表",
 "term": "မိုင်တိုင်",
-"translit": "အိုဒိုမီတာ",
 "status": "rec",
 "domains": [
 "transport"
@@ -418,13 +473,15 @@
 "refs": [],
 "wf": [
 "extension"
+],
+"others": [
+"အိုဒိုမီတာ"
 ]
 },
 {
 "en": "powdery mildew",
 "zh": "白粉病",
 "term": "ဖားဥမှိုရောဂါ",
-"translit": "",
 "status": "rec",
 "domains": [
 "pest",
@@ -436,13 +493,33 @@
 "refs": [],
 "wf": [
 "existing"
+],
+"others": [
+"အဖြူမှုန့်ရောဂါ"
 ]
+},
+{
+"en": "refrigerator",
+"zh": "冰箱",
+"term": "ရေခဲသေတ္တာ",
+"status": "rec",
+"domains": [
+"daily"
+],
+"form": "ရေခဲ (ice) + သေတ္တာ (box)",
+"note_zh": "構詞與中文「冰箱」相同：冰＋箱。",
+"id": "refrigerator",
+"refs": [],
+"wf": [
+"compound",
+"calque"
+],
+"others": []
 },
 {
 "en": "rhizobium",
 "zh": "根瘤菌",
 "term": "",
-"translit": "ရိုင်ဇိုဘီယမ်",
 "status": "open",
 "domains": [
 "agri",
@@ -454,13 +531,17 @@
 "refs": [],
 "wf": [
 "borrowing"
+],
+"others": [
+"ရိုင်ဇိုဘီယမ်",
+"အမြစ်အကျိတ်ပိုး",
+"မြစ်ဖုမှို"
 ]
 },
 {
 "en": "root-knot nematode",
 "zh": "根瘤線蟲",
 "term": "မြစ်ဖုသံကောင်",
-"translit": "နီမတုတ်",
 "status": "rec",
 "domains": [
 "pest",
@@ -472,13 +553,15 @@
 "refs": [],
 "wf": [
 "compound"
+],
+"others": [
+"နီမတုတ်"
 ]
 },
 {
 "en": "roundabout",
 "zh": "圓環",
 "term": "အဝိုင်း",
-"translit": "",
 "status": "rec",
 "domains": [
 "transport"
@@ -489,13 +572,13 @@
 "refs": [],
 "wf": [
 "extension"
-]
+],
+"others": []
 },
 {
 "en": "safety rating",
 "zh": "安全評等",
 "term": "ဘေးကင်းရေး အဆင့်",
-"translit": "",
 "status": "rec",
 "domains": [
 "transport"
@@ -506,13 +589,13 @@
 "refs": [],
 "wf": [
 "calque"
-]
+],
+"others": []
 },
 {
 "en": "scam",
 "zh": "詐騙",
 "term": "လိမ်လည်မှု",
-"translit": "စကမ်း",
 "status": "rec",
 "domains": [
 "law",
@@ -524,13 +607,15 @@
 "refs": [],
 "wf": [
 "derivation"
+],
+"others": [
+"စကမ်း"
 ]
 },
 {
 "en": "seatbelt",
 "zh": "安全帶",
 "term": "ထိုင်ခုံခါးပတ်",
-"translit": "ဆိဘယ်",
 "status": "rec",
 "domains": [
 "transport"
@@ -541,13 +626,15 @@
 "refs": [],
 "wf": [
 "calque"
+],
+"others": [
+"ဆိဘယ်"
 ]
 },
 {
 "en": "service record",
 "zh": "保養紀錄",
 "term": "ပြုပြင်ထိန်းသိမ်းမှု မှတ်တမ်း",
-"translit": "",
 "status": "rec",
 "domains": [
 "transport"
@@ -559,13 +646,13 @@
 "wf": [
 "compound",
 "derivation"
-]
+],
+"others": []
 },
 {
 "en": "spore",
 "zh": "孢子",
 "term": "မှိုမျိုးမှုံ",
-"translit": "စပိုး",
 "status": "rec",
 "domains": [
 "agri",
@@ -577,13 +664,15 @@
 "refs": [],
 "wf": [
 "compound"
+],
+"others": [
+"စပိုး"
 ]
 },
 {
 "en": "sulfur",
 "zh": "硫",
 "term": "ကန့်",
-"translit": "ဆာလဖာ",
 "status": "rec",
 "domains": [
 "chem",
@@ -595,13 +684,35 @@
 "refs": [],
 "wf": [
 "existing"
+],
+"others": [
+"ဆာလဖာ"
+]
+},
+{
+"en": "television",
+"zh": "電視",
+"term": "ရုပ်မြင်သံကြား",
+"status": "rec",
+"domains": [
+"daily",
+"tech"
+],
+"form": "ရုပ် (image) + မြင် (see) + သံ (sound) + ကြား (hear)",
+"note_zh": "新物品引進時，緬甸文用自己的詞造出的經典例子。英文 tele-vision 是「遠＋看」，中文「電視」是「電＋看」，緬甸文則是「看見影像、聽見聲音」。",
+"id": "television",
+"refs": [],
+"wf": [
+"compound"
+],
+"others": [
+"တီဗီ"
 ]
 },
 {
 "en": "test drive",
 "zh": "試駕",
 "term": "စမ်းမောင်း",
-"translit": "",
 "status": "rec",
 "domains": [
 "transport"
@@ -612,13 +723,13 @@
 "refs": [],
 "wf": [
 "calque"
-]
+],
+"others": []
 },
 {
 "en": "urea",
 "zh": "尿素",
 "term": "ဆီးဒြပ်",
-"translit": "ယူရီးယား",
 "status": "rec",
 "domains": [
 "chem",
@@ -630,13 +741,15 @@
 "refs": [],
 "wf": [
 "calque"
+],
+"others": [
+"ယူရီးယား"
 ]
 },
 {
 "en": "vetiver",
 "zh": "岩蘭草、香根草",
 "term": "မြက်မြစ်မွှေး",
-"translit": "ဗက်တီဗာ",
 "status": "rec",
 "domains": [
 "agri"
@@ -647,13 +760,16 @@
 "refs": [],
 "wf": [
 "calque"
+],
+"others": [
+"ဗက်တီဗာ",
+"ကုန်းလျောမြက်"
 ]
 },
 {
 "en": "webpage",
 "zh": "網頁",
 "term": "ကွန်ရက်စာမျက်နှာ",
-"translit": "ဝဘ်ပေ့ချ်",
 "status": "rec",
 "domains": [
 "tech"
@@ -664,13 +780,15 @@
 "refs": [],
 "wf": [
 "calque"
+],
+"others": [
+"ဝဘ်ပေ့ချ်"
 ]
 },
 {
 "en": "website",
 "zh": "網站",
 "term": "ကွန်ရက်နေရာ",
-"translit": "ဝဘ်ဆိုက်",
 "status": "rec",
 "domains": [
 "tech"
@@ -681,6 +799,9 @@
 "refs": [],
 "wf": [
 "calque"
+],
+"others": [
+"ဝဘ်ဆိုက်"
 ]
 }
 ]
