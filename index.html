@@ -101,6 +101,20 @@ dt{color:var(--mute);font-size:14px;padding-top:2px}dd{margin:0}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .btn{font:inherit;font-size:16px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:6px;padding:8px 14px;cursor:pointer;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 .unrev{margin-left:10px;font-size:12px;border:1px dashed var(--mute);border-radius:999px;padding:0 8px;color:var(--mute)}
+.vote{margin:16px 0 4px}
+.vq{font-size:14px;color:var(--mute);margin-bottom:6px}
+.vopt{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:8px 14px;margin-top:6px;cursor:pointer;min-height:48px}
+.vf{font-size:19px;font-weight:700}.vf small{font-size:12px;font-weight:400;color:var(--mute);margin-left:10px}
+.vn{font-size:14px;color:var(--mute);white-space:nowrap}
+.vopt.on{background:var(--pr);border-color:var(--pr);color:var(--bg)}.vopt.on small,.vopt.on .vn{color:var(--bg)}
+.vopt.done:not(.on){opacity:.75;cursor:default}
+.pdfl{margin-top:10px;font-size:14px}.pdfl a{color:var(--pr)}
+.chip,.nav a,.langs button,.btn,.vopt,.row,#theme,.fgroup summary{transition:transform .15s,box-shadow .15s,border-color .15s,background .15s}
+:is(.chip,.nav a,.langs button,.btn,.vopt:not(.done)):hover{transform:translateY(-2px);box-shadow:0 4px 10px color-mix(in oklab,var(--ink) 20%,transparent);border-color:var(--pr)}
+:is(.chip,.nav a,.langs button,.btn,.vopt):active{transform:translateY(0);box-shadow:none}
+.row:hover{box-shadow:inset 3px 0 0 var(--pr)}
+.fgroup summary:hover{color:var(--pr)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}:is(.chip,.nav a,.langs button,.btn,.vopt):hover{transform:none}}
 .btn.used{background:var(--pr);border-color:var(--pr);color:var(--bg);cursor:default}
 .btn.pri{background:var(--pr);border-color:var(--pr);color:var(--bg)}
 .msg{font-size:14px;color:var(--cr);margin-top:8px}
@@ -153,6 +167,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <details class="fgroup" id="dSt"><summary class="flabel" id="gSt"></summary><div class="filters" id="sts"></div></details>
       <details class="fgroup" id="dWf"><summary class="flabel" id="gWf"></summary><div class="filters" id="wfs"></div></details>
     </div>
+    <div class="pdfl" id="pdfl"></div>
     <div class="grid">
       <div class="list" id="list"></div>
       <article class="plate" id="plate" aria-live="polite"></article>
@@ -172,19 +187,19 @@ const FORM={url:"https://docs.google.com/forms/d/e/1FAIpQLSeRNM-ISUi6BZZaEfFv3aH
 const T={
  my:{sub:"အင်္ဂလိပ် ငှားစကားလုံးတွေကို မြန်မာလို ဘယ်လိုခေါ်ကြလဲ စုစည်းထားတဲ့ နေရာ",words:"ဝေါဟာရများ",about:"ဒီနေရာအကြောင်း",join:"ပါဝင်ကူညီရန်",
   q:"အင်္ဂလိပ်၊ မြန်မာ သို့မဟုတ် တရုတ်လို ရှာပါ",n:"ခု",all:"အားလုံး",allst:"အားလုံး",
-  translit:"အခြား အသုံးများ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"အားလုံး",gDom:"နယ်ပယ်",gSt:"အခြေအနေ",sci:"သိပ္ပံအမည်",moreW:"ဆက်ကြည့်ရန်",share:"မျှဝေရန်",fb:"Facebook မှာ မျှဝေရန်",copy:"လိပ်စာ ကူးရန်",copied:"ကူးပြီးပါပြီ",newF:"🆕 မကြာသေးခင်က ထည့်ထားတာ",unrev:"မစစ်ဆေးရသေး",unrevF:"မစစ်ဆေးရသေးတဲ့ ဝေါဟာရ",usedTxt:"👍 ကျေးဇူးပါ၊ မှတ်ထားပါပြီ",more:"အခြား",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
+  translit:"အခြား အသုံးများ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"အားလုံး",gDom:"နယ်ပယ်",gSt:"အခြေအနေ",sci:"သိပ္ပံအမည်",moreW:"ဆက်ကြည့်ရန်",share:"မျှဝေရန်",fb:"Facebook မှာ မျှဝေရန်",copy:"လိပ်စာ ကူးရန်",copied:"ကူးပြီးပါပြီ",voteQ:"ဘယ်အခေါ်အဝေါ်ကို သုံးလဲ? နှိပ်ပြီး ရွေးပေးပါ။",votedQ:"ကျေးဇူးပါ၊ ရွေးချယ်မှုကို မှတ်ထားပါပြီ။",pdf:"📄 ပုံနှိပ်နိုင်တဲ့ စာရင်း (PDF)",newF:"🆕 မကြာသေးခင်က ထည့်ထားတာ",unrev:"မစစ်ဆေးရသေး",unrevF:"မစစ်ဆေးရသေးတဲ့ ဝေါဟာရ",usedTxt:"👍 ကျေးဇူးပါ၊ မှတ်ထားပါပြီ",more:"အခြား",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
   use:"👍 ဒီစကားလုံးကို သုံးပါမယ်",idea:"💭 အခြားအကြံ ရှိပါတယ်",suggest:"➕ စကားလုံးအသစ် အကြံပြုရန်",propose:"💭 ဘာသာပြန် အကြံပြုရန်",
   none:"ရှာမတွေ့ပါ။",noneAsk:"ဒီစကားလုံးကို အကြံပြုချင်ပါသလား?",back:"← ဝေါဟာရများ",nolink:"(ပုံစံ ချိတ်ဆက်ရန် ကျန်ပါသေးတယ်)",openTxt:"အခုလောလောဆယ် မူလ အသံထွက်အတိုင်း ပြထားပါတယ်။ မြန်မာ ဘာသာပြန် ရှာဆဲ ဖြစ်လို့ အကြံပြုပေးပါ။",
   lic:"CC BY 4.0 ဖြင့် လွတ်လပ်စွာ ကူးယူ မျှဝေနိုင်ပါတယ်။ ကိုးကားရင် ဒီစာရင်းကို ဖော်ပြပေးပါ။",foot2:"စုစည်းသူ: သွန်းသစ်သူ"},
  en:{sub:"How do we say it in Burmese? A place to look up Burmese words for English loanwords",words:"Words",about:"About",join:"Take part",
   q:"Search in English, Burmese or Chinese",n:"entries",all:"All",allst:"All",
-  translit:"Other forms in use",form:"Formation",wf:"Word formation",allwf:"All",gDom:"Field",gSt:"Status",sci:"Scientific name",moreW:"Show more",share:"Share",fb:"Share on Facebook",copy:"Copy link",copied:"Copied",newF:"🆕 Recently added",unrev:"Not yet reviewed",unrevF:"Not yet reviewed",usedTxt:"👍 Thanks, noted",more:"More",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
+  translit:"Other forms in use",form:"Formation",wf:"Word formation",allwf:"All",gDom:"Field",gSt:"Status",sci:"Scientific name",moreW:"Show more",share:"Share",fb:"Share on Facebook",copy:"Copy link",copied:"Copied",voteQ:"Which one do you use? Tap to choose.",votedQ:"Thanks, your choice is noted.",pdf:"📄 Printable list (PDF)",newF:"🆕 Recently added",unrev:"Not yet reviewed",unrevF:"Not yet reviewed",usedTxt:"👍 Thanks, noted",more:"More",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
   use:"👍 I'll use this word",idea:"💭 I have another idea",suggest:"➕ Suggest a new word",propose:"💭 Propose a rendering",
   none:"No match.",noneAsk:"Would you like to suggest this word?",back:"← Words",nolink:"(form not linked yet)",openTxt:"Shown as borrowed for now. A Burmese rendering is wanted; suggestions welcome.",
   lic:"Free to copy and share under CC BY 4.0, with attribution.",foot2:"Compiled by Dahlia (သွန်းသစ်သူ)"},
  zh:{sub:"緬甸文怎麼說？收集英文外來語的緬甸文說法，讓大家有地方查詢",words:"詞條",about:"關於本站",join:"參與",
   q:"用英文、緬甸文或中文搜尋",n:"筆",all:"全部",allst:"全部",
-  translit:"其他說法",form:"構詞",wf:"構詞方式",allwf:"全部",gDom:"領域",gSt:"狀態",sci:"學名",moreW:"顯示更多",share:"分享",fb:"分享到 Facebook",copy:"複製連結",copied:"已複製",newF:"🆕 最近新增",unrev:"尚未審核",unrevF:"尚未審核的詞",usedTxt:"👍 謝謝，已記下",more:"其他",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
+  translit:"其他說法",form:"構詞",wf:"構詞方式",allwf:"全部",gDom:"領域",gSt:"狀態",sci:"學名",moreW:"顯示更多",share:"分享",fb:"分享到 Facebook",copy:"複製連結",copied:"已複製",voteQ:"你平常用哪一個？點選投票。",votedQ:"謝謝，已記下你的選擇。",pdf:"📄 可列印的詞彙表（PDF）",newF:"🆕 最近新增",unrev:"尚未審核",unrevF:"尚未審核的詞",usedTxt:"👍 謝謝，已記下",more:"其他",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
   use:"👍 我會用這個詞",idea:"💭 我有別的想法",suggest:"➕ 提議新詞",propose:"💭 提議譯法",
   none:"找不到。",noneAsk:"要提議這個詞嗎？",back:"← 詞條",nolink:"（表單尚未連結）",openTxt:"目前先顯示音譯，正在徵求緬甸文譯法，歡迎提議。",
   lic:"採用 CC BY 4.0 授權，歡迎複製、分享，請註明出處。",foot2:"編者：晨韞（သွန်းသစ်သူ）"}};
@@ -271,11 +286,16 @@ function formHref(w,kind){
   if(FORM.kind)p.set(FORM.kind,FORM.kinds[kind]||kind);
   return FORM.url+"?"+p.toString();
 }
-function voted(id){try{return (JSON.parse(localStorage.getItem("wl-used")||"[]")).includes(id)}catch(x){return false}}
-function useBtn(w){const v=voted(w.id);return `<button class="btn${v?" used":""}" data-use="${esc(w.id)}" aria-pressed="${v}">${v?t("usedTxt"):t("use")}</button>`}
-function sendUse(w){
+let VOTES={};
+function votes(){let v={};try{v=JSON.parse(localStorage.getItem("wl-vote")||"{}");const old=JSON.parse(localStorage.getItem("wl-used")||"[]");old.forEach(id=>{if(!v[id]){const w=W.find(x=>x.id===id);if(w)v[id]=w.term}})}catch(x){}return v}
+const formsOf=w=>[...new Set([w.term,...(w.others||[])].filter(Boolean))];
+function voteBox(w){
+  const mv=votes()[w.id],F=formsOf(w);if(!F.length)return "";
+  return `<div class="vote"><div class="vq">${t(mv?"votedQ":"voteQ")}</div>${F.map((f,i)=>{const n=(VOTES[w.id]||{})[f]||0;return `<button class="vopt${mv===f?" on":""}${mv?" done":""}" data-vote="${esc(w.id)}" data-i="${i}" aria-pressed="${mv===f}"><span class="vf">${esc(f)}${i===0?`<small>${esc(stName(w.status))}</small>`:""}</span><span class="vn">👍${n?" "+num(n):""}</span></button>`}).join("")}</div>`;
+}
+function sendUse(w,form){
   // Records one "I'll use this word" in the Google Form responses, without opening the form.
-  const fd=new FormData();fd.append(FORM.en,w.en);fd.append(FORM.term,w.term||"");fd.append(FORM.kind,FORM.kinds.use);
+  const fd=new FormData();fd.append(FORM.en,w.en);fd.append(FORM.term,form||w.term||"");fd.append(FORM.kind,FORM.kinds.use);
   try{fetch(FORM.url.replace("/viewform","/formResponse"),{method:"POST",mode:"no-cors",body:fd}).catch(()=>{})}catch(x){}
 }
 function act(label,w,kind,pri){
@@ -298,7 +318,7 @@ function renderPlate(){
    <h2 class="p-en">${esc(w.en)}</h2>
    <div class="p-st"><span class="mark ${w.status}"></span>${esc(stName(w.status))}${w.reviewed?"":`<span class="unrev">${t("unrev")}</span>`}</div>
    ${w.term?`<div class="p-term${w.status==="open"?" tl":""}">${esc(w.term)}</div>`:""}${w.status==="open"?`<div class="from">${t("openTxt")}</div>`:""}
-   ${(w.others||[]).length?`<div class="from">${t("translit")}: <b>${esc(w.others.join("၊ "))}</b></div>`:""}
+   ${voteBox(w)}
    ${parts&&parts.includes("</b><i>")&&w.form.includes("+")?`<div class="bridge"><div class="parts">${parts}</div></div>`:""}
    <dl>
     ${w.form&&!w.form.includes("+")?`<dt>${t("form")}</dt><dd>${esc(w.form)}</dd>`:""}
@@ -309,7 +329,7 @@ function renderPlate(){
     ${note(w)?`<dt>${t("note")}</dt><dd>${esc(note(w))}</dd>`:""}
     ${refs?`<dt>${t("ref")}</dt><dd><ul>${refs}</ul></dd>`:""}
    </dl>
-   <div class="acts">${w.status!=="open"?useBtn(w)+act(t("idea"),w,"idea"):act(t("propose"),w,"idea",true)}</div>
+   <div class="acts">${w.status!=="open"?act(t("idea"),w,"idea"):act(t("propose"),w,"idea",true)}</div>
    <div class="share"><span>${t("share")}</span><a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl(w))}" target="_blank" rel="noopener">${t("fb")}</a><button class="btn sm" data-copy="${esc(w.id)}">${t("copy")}</button>${navigator.share?`<button class="btn sm" data-nshare="${esc(w.id)}">${t("more")}</button>`:""}</div>
    ${S.msg?`<div class="msg">${t("nolink")}</div>`:""}
    ${S.rv&&w.review?`<div class="review"><b>審稿意見</b>　${esc(w.review)}</div>`:""}`;
@@ -319,6 +339,7 @@ function renderChrome(){
   $("t2").textContent=t("sub");$("q").placeholder=t("q");$("lic").textContent=t("lic");$("foot2").textContent=t("foot2");
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===S.lang));
   document.querySelectorAll(".nav a").forEach(a=>{a.innerHTML=tb(a.dataset.v);a.toggleAttribute("aria-current",a.dataset.v===S.view);if(a.dataset.v===S.view)a.setAttribute("aria-current","page")});
+  $("pdfl").innerHTML=`<a href="pdf/${S.dom||"all"}.pdf" target="_blank" rel="noopener">${t("pdf")}: ${S.dom?esc(domName(S.dom)):esc(t("all"))}</a>`;
   const cur=v=>v?` <span class="cur">· ${v}</span>`:"";
   $("gDom").innerHTML=tb("gDom");
   $("gSt").innerHTML=tb("gSt")+cur(S.st&&esc(stName(S.st)));
@@ -356,7 +377,7 @@ document.addEventListener("click",e=>{
   const f=e.target.closest("[data-wf]");if(f){S.wf=f.dataset.wf;S.lim=50;render();return}
   const c=e.target.closest("[data-copy]");if(c){const w=W.find(x=>x.id===c.dataset.copy);const txt=`${w.en} · ${w.term||"?"} | မြန်မာလို ဘယ်လိုခေါ်မလဲ\n${shareUrl(w)}`;try{navigator.clipboard.writeText(txt).then(()=>{c.textContent=t("copied")},()=>{c.textContent=shareUrl(w)})}catch(x){c.textContent=shareUrl(w)}return}
   const ns=e.target.closest("[data-nshare]");if(ns){const w=W.find(x=>x.id===ns.dataset.nshare);try{navigator.share({title:"မြန်မာလို ဘယ်လိုခေါ်မလဲ",text:`${w.en} · ${w.term||"?"}`,url:shareUrl(w)}).catch(()=>{})}catch(x){}return}
-  const u=e.target.closest("[data-use]");if(u){if(u.classList.contains("used"))return;const w=W.find(x=>x.id===u.dataset.use);if(!w)return;sendUse(w);try{const a=JSON.parse(localStorage.getItem("wl-used")||"[]");a.push(w.id);localStorage.setItem("wl-used",JSON.stringify(a))}catch(x){}u.classList.add("used");u.setAttribute("aria-pressed","true");u.textContent=t("usedTxt");return}
+  const vb=e.target.closest("[data-vote]");if(vb){const w=W.find(x=>x.id===vb.dataset.vote);if(!w)return;const v=votes();if(v[w.id])return;const f=formsOf(w)[+vb.dataset.i];sendUse(w,f);v[w.id]=f;try{localStorage.setItem("wl-vote",JSON.stringify(v))}catch(x){}VOTES[w.id]=VOTES[w.id]||{};VOTES[w.id][f]=(VOTES[w.id][f]||0)+1;renderPlate();return}
   const b=e.target.closest("[data-act]");if(b){const a=b.closest(".acts");if(a&&!(a.nextElementSibling&&a.nextElementSibling.classList.contains("msg")))a.insertAdjacentHTML("afterend",`<div class="msg">${t("nolink")}</div>`);return}
 });
 $("q").addEventListener("input",e=>{S.q=e.target.value;S.lim=50;render()});
