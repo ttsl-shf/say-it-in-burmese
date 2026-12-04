@@ -73,6 +73,8 @@ main{padding-block:22px 48px}
 .mark{width:12px;height:12px;border-radius:50%;border:2px solid var(--pr);display:inline-block}
 .mark.rec{background:var(--pr)}.mark.both{background:linear-gradient(90deg,var(--pr) 50%,transparent 50%)}.mark.keep{border-color:var(--mute);background:var(--mute)}.mark.open{border-color:var(--cr);border-style:dashed}
 .empty{padding:28px 6px;color:var(--mute)}
+.row .my.tl,.p-term.tl{color:var(--mute)}
+.btn.more{width:100%;justify-content:center;margin-top:12px}
 .plate{border:1px solid var(--ink);border-radius:6px;padding:clamp(18px,3vw,30px);background:var(--bg)}
 .p-en{font-family:"Literata",Georgia,serif;font-size:clamp(26px,3vw,34px);line-height:1.15;margin:0}
 .p-st{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);margin-top:6px}
@@ -154,24 +156,24 @@ const FORM={url:"https://docs.google.com/forms/d/e/1FAIpQLSeRNM-ISUi6BZZaEfFv3aH
 const T={
  my:{sub:"အင်္ဂလိပ်မှ ငှားသုံးနေသော စကားလုံးများအတွက် မြန်မာ ဘာသာပြန် ကိုးကားစာရင်း",words:"ဝေါဟာရများ",about:"ရည်ရွယ်ချက်နှင့် စည်းမျဉ်း",join:"ပါဝင်ကူညီရန်",
   q:"အင်္ဂလိပ်၊ မြန်မာ သို့မဟုတ် တရုတ်လို ရှာပါ",n:"ခု",all:"အားလုံး",allst:"အားလုံး",
-  translit:"အခြား အသုံးများ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"အားလုံး",gDom:"နယ်ပယ်",gSt:"အခြေအနေ",share:"မျှဝေရန်",fb:"Facebook မှာ မျှဝေရန်",copy:"လိပ်စာ ကူးရန်",copied:"ကူးပြီးပါပြီ",more:"အခြား",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
+  translit:"အခြား အသုံးများ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"အားလုံး",gDom:"နယ်ပယ်",gSt:"အခြေအနေ",sci:"သိပ္ပံအမည်",moreW:"ဆက်ကြည့်ရန်",share:"မျှဝေရန်",fb:"Facebook မှာ မျှဝေရန်",copy:"လိပ်စာ ကူးရန်",copied:"ကူးပြီးပါပြီ",more:"အခြား",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
   use:"👍 ဒီစကားလုံးကို သုံးပါမယ်",idea:"💭 အခြားအကြံ ရှိပါတယ်",suggest:"➕ စကားလုံးအသစ် အကြံပြုရန်",propose:"💭 ဘာသာပြန် အကြံပြုရန်",
-  none:"ရှာမတွေ့ပါ။",noneAsk:"ဒီစကားလုံးကို အကြံပြုချင်ပါသလား?",back:"← ဝေါဟာရများ",nolink:"(ပုံစံ ချိတ်ဆက်ရန် ကျန်ပါသေးတယ်)",openTxt:"ဘာသာပြန် ရှာဆဲ ဖြစ်ပါတယ်။ အကြံပြုပေးပါ။",
+  none:"ရှာမတွေ့ပါ။",noneAsk:"ဒီစကားလုံးကို အကြံပြုချင်ပါသလား?",back:"← ဝေါဟာရများ",nolink:"(ပုံစံ ချိတ်ဆက်ရန် ကျန်ပါသေးတယ်)",openTxt:"အခုလောလောဆယ် မူလ အသံထွက်အတိုင်း ပြထားပါတယ်။ မြန်မာ ဘာသာပြန် ရှာဆဲ ဖြစ်လို့ အကြံပြုပေးပါ။",
   lic:"CC BY 4.0 ဖြင့် လွတ်လပ်စွာ ကူးယူ မျှဝေနိုင်ပါတယ်။ ကိုးကားရင် ဒီစာရင်းကို ဖော်ပြပေးပါ။",foot2:"စုစည်းသူ: သွန်းသစ်သူ"},
  en:{sub:"How do we say it in Burmese? Burmese words for English loanwords",words:"Words",about:"Principles",join:"Take part",
   q:"Search in English, Burmese or Chinese",n:"entries",all:"All",allst:"All",
-  translit:"Other forms in use",form:"Formation",wf:"Word formation",allwf:"All",gDom:"Field",gSt:"Status",share:"Share",fb:"Share on Facebook",copy:"Copy link",copied:"Copied",more:"More",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
+  translit:"Other forms in use",form:"Formation",wf:"Word formation",allwf:"All",gDom:"Field",gSt:"Status",sci:"Scientific name",moreW:"Show more",share:"Share",fb:"Share on Facebook",copy:"Copy link",copied:"Copied",more:"More",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
   use:"👍 I'll use this word",idea:"💭 I have another idea",suggest:"➕ Suggest a new word",propose:"💭 Propose a rendering",
-  none:"No match.",noneAsk:"Would you like to suggest this word?",back:"← Words",nolink:"(form not linked yet)",openTxt:"No rendering yet. Suggestions welcome.",
+  none:"No match.",noneAsk:"Would you like to suggest this word?",back:"← Words",nolink:"(form not linked yet)",openTxt:"Shown as borrowed for now. A Burmese rendering is wanted; suggestions welcome.",
   lic:"Free to copy and share under CC BY 4.0, with attribution.",foot2:"Compiled by Dahlia (သွန်းသစ်သူ)"},
  zh:{sub:"緬甸文怎麼說？英文外來語的緬甸文譯名對照",words:"詞條",about:"收錄原則",join:"參與",
   q:"用英文、緬甸文或中文搜尋",n:"筆",all:"全部",allst:"全部",
-  translit:"其他說法",form:"構詞",wf:"構詞方式",allwf:"全部",gDom:"領域",gSt:"狀態",share:"分享",fb:"分享到 Facebook",copy:"複製連結",copied:"已複製",more:"其他",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
+  translit:"其他說法",form:"構詞",wf:"構詞方式",allwf:"全部",gDom:"領域",gSt:"狀態",sci:"學名",moreW:"顯示更多",share:"分享",fb:"分享到 Facebook",copy:"複製連結",copied:"已複製",more:"其他",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
   use:"👍 我會用這個詞",idea:"💭 我有別的想法",suggest:"➕ 提議新詞",propose:"💭 提議譯法",
-  none:"找不到。",noneAsk:"要提議這個詞嗎？",back:"← 詞條",nolink:"（表單尚未連結）",openTxt:"尚無譯法，歡迎提議。",
+  none:"找不到。",noneAsk:"要提議這個詞嗎？",back:"← 詞條",nolink:"（表單尚未連結）",openTxt:"目前先顯示音譯，正在徵求緬甸文譯法，歡迎提議。",
   lic:"採用 CC BY 4.0 授權，歡迎複製、分享，請註明出處。",foot2:"編者：晨韞（သွန်းသစ်သူ）"}};
 const DOM={agri:["🌱","စိုက်ပျိုးရေးနှင့် အပင်","Agriculture & plants","農業與植物"],pest:["🐛","ဖျက်ပိုးနှင့် အပင်ရောဂါ","Pests & plant diseases","昆蟲與病害"],chem:["⚗️","ဓာတုနှင့် ဇီဝ","Chemistry & biology","化學與生物"],transport:["🚗","ယာဉ်နှင့် လမ်းစည်းကမ်း","Vehicles & roads","交通與汽車"],tech:["💻","နည်းပညာနှင့် ကွန်ရက်","Technology & the web","科技與網路"],work:["💼","အလုပ်နှင့် စီးပွားရေး","Work & business","職場與商業"],law:["🏛️","ဥပဒေနှင့် ရွှေ့ပြောင်းနေထိုင်ခြင်း","Law & immigration","法律與移民"],health:["🩺","ကျန်းမာရေး","Health","健康與醫療"],daily:["🏠","နေ့စဉ်ဘဝ","Daily life","日常生活"]};
-const ST={rec:["အကြံပြု ဘာသာပြန်","Recommended rendering","推薦譯法"],both:["နှစ်မျိုးလုံး သုံးနိုင်","Both in use","並存"],keep:["မူလ အသံထွက်အတိုင်း ထားရှိ","Kept as borrowed","保留音譯"],open:["ဘာသာပြန် ရှာဆဲ","Rendering wanted","徵求譯法"]};
+const ST={rec:["အကြံပြု ဘာသာပြန်","Recommended rendering","推薦譯法"],both:["နှစ်မျိုးလုံး သုံးနိုင်","Both in use","並存"],open:["ဘာသာပြန် ရှာဆဲ","Rendering wanted","徵求譯法"]};
 const WFT={existing:["ရှိပြီးသား စကားလုံး","Existing word","既有詞"],extension:["အဓိပ္ပာယ် ချဲ့ထွင်ခြင်း","Semantic extension","詞義擴大"],compound:["ပေါင်းစပ်ဖွဲ့ခြင်း","Compounding","複合"],derivation:["ပစ္စည်းဆက်ဖွဲ့ခြင်း","Derivation (affixation)","派生（加詞綴）"],calque:["တိုက်ရိုက် ဘာသာပြန်ဖွဲ့ခြင်း","Calque (loan translation)","仿譯"],pali:["ပါဠိ ဝေါဟာရရင်းဖြင့် ဖွဲ့ခြင်း","Pali-root coinage","巴利語詞根造詞"],borrowing:["အသံဖလှယ် ငှားသုံးခြင်း","Borrowing (transliteration)","音譯借用"],phrase:["ရှင်းလင်းချက် ပုံစံ","Descriptive phrase","說明式片語"]};
 const WFD={zh:{existing:"緬甸文原有的詞，直接採用。",extension:"原有的詞增加新意思，例如 အဝိုင်း（圓）用來指 roundabout。",compound:"把兩個以上的緬甸詞組合成新詞。",derivation:"在詞根加上 -မှု、-ချက်、-ခြင်း 等詞綴。",calque:"照原文的構詞逐一翻譯，例如 seat + belt = ထိုင်ခုံ + ခါးပတ်。",pali:"用已融入緬甸文的巴利語詞根造詞。",borrowing:"保留原文讀音。",phrase:"用短句說明，尚未成為一個詞。"},
  en:{existing:"A word Burmese already has.",extension:"An existing word takes on a new sense, e.g. အဝိုင်း (circle) for roundabout.",compound:"Two or more Burmese words joined into one.",derivation:"A root plus an affix such as -မှု, -ချက်, -ခြင်း.",calque:"The source word translated part by part, e.g. seat + belt = ထိုင်ခုံ + ခါးပတ်.",pali:"Built from Pali roots long part of Burmese.",borrowing:"The original sound is kept.",phrase:"A short descriptive phrase, not yet a single word."},
@@ -180,13 +182,13 @@ const LI={my:1,en:2,zh:3};
 
 const ABOUT={
  zh:`<h2>收錄原則</h2><p>這份對照表收集緬甸文裡從英文借來的詞，並提供好懂的緬甸文譯法。目標像台灣國家教育研究院的學術名詞審譯：每個詞都有清楚、一致、可以查證的依據。</p>
- <h3>譯法的優先順序</h3><ol><li><b>緬甸文已經有、而且好懂的詞，優先採用。</b>中文、英文的說法只是參考。</li><li>沒有的話，<b>用緬甸文或巴利語詞根新造</b>，參考中文、英文的構詞方式（例如中文從「德謨克拉西」改為「民主」）。已融入緬甸文的巴利語詞根視為緬甸文本身的詞。</li><li><b>化學元素、生物學名、品牌與零件名稱</b>這類國際通用名稱，保留音譯。</li></ol><p>翻譯追求信、達、雅：意思準確、一看就懂、讀來自然。</p>
+ <h3>譯法的優先順序</h3><ol><li><b>緬甸文已經有、而且好懂的詞，優先採用。</b>中文、英文的說法只是參考。</li><li>沒有的話，<b>用緬甸文或巴利語詞根新造</b>，參考中文、英文的構詞方式（例如中文從「德謨克拉西」改為「民主」）。已融入緬甸文的巴利語詞根視為緬甸文本身的詞。</li><li><b>化學元素、生物學名、品牌與零件名稱</b>這類國際通用名稱，暫時保留音譯，列為「徵求譯法」，日後可再考慮。</li></ol><p>翻譯追求信、達、雅：意思準確、一看就懂、讀來自然。</p>
  <h3>用詞規則</h3><ul><li>細菌用 ဘက်တီးရီးယား，真菌用 မှို。</li><li>不是每個借詞都需要替換。已完全融入的詞（例如 ကုမ္ပဏီ）照樣收錄，說明來源。</li></ul>`,
  en:`<h2>Principles</h2><p>This reference collects Burmese words borrowed from English and offers clear Burmese renderings, each with a consistent and checkable basis.</p>
- <h3>Order of preference</h3><ol><li><b>An existing Burmese word that people understand comes first.</b> Chinese and English usage is only a guide.</li><li>Otherwise, <b>a new term built from Burmese or Pali roots</b>, learning from how Chinese and English form words (as Chinese moved from 德謨克拉西 to 民主 for "democracy"). Pali roots long part of Burmese count as Burmese.</li><li><b>Chemical elements, scientific names, brands and part names</b> keep their international transliteration.</li></ol><p>The aim is faithful, clear and elegant translation.</p>
+ <h3>Order of preference</h3><ol><li><b>An existing Burmese word that people understand comes first.</b> Chinese and English usage is only a guide.</li><li>Otherwise, <b>a new term built from Burmese or Pali roots</b>, learning from how Chinese and English form words (as Chinese moved from 德謨克拉西 to 民主 for "democracy"). Pali roots long part of Burmese count as Burmese.</li><li><b>Chemical elements, scientific names, brands and part names</b> keep their international transliteration for now, listed as "rendering wanted" so they can be reconsidered later.</li></ol><p>The aim is faithful, clear and elegant translation.</p>
  <h3>Rules</h3><ul><li>Bacteria: ဘက်တီးရီးယား; fungi: မှို.</li><li>Not every loanword needs replacing. Fully absorbed words such as ကုမ္ပဏီ are listed to record their origin.</li></ul>`,
  my:`<h2>ရည်ရွယ်ချက်နှင့် စည်းမျဉ်း</h2><p>ဒီစာရင်းမှာ အင်္ဂလိပ်မှ ငှားသုံးနေသော မြန်မာစကားလုံးတွေကို စုစည်းပြီး နားလည်လွယ်တဲ့ မြန်မာ ဘာသာပြန်တွေကို ကိုးကားနိုင်တဲ့ အထောက်အထားနဲ့ ဖော်ပြထားပါတယ်။</p>
- <h3>ဘာသာပြန် ရွေးချယ်ပုံ</h3><ol><li><b>မြန်မာလို ရှိပြီးသား၊ နားလည်လွယ်တဲ့ စကားလုံးကို ဦးစားပေး သုံးပါတယ်။</b> တရုတ်၊ အင်္ဂလိပ် အသုံးကို ကိုးကားရုံသာ ဖြစ်ပါတယ်။</li><li>မရှိရင် <b>မြန်မာ သို့မဟုတ် ပါဠိ ဝေါဟာရရင်းကို သုံးပြီး အသစ်ဖွဲ့ပါတယ်။</b> တရုတ်၊ အင်္ဂလိပ် စကားလုံးဖွဲ့ပုံကို ကိုးကားပါတယ်။</li><li><b>ဓာတုဒြပ်စင်၊ သိပ္ပံအမည်၊ ကုန်အမှတ်တံဆိပ်</b> စတဲ့ နိုင်ငံတကာ အမည်တွေကို မူလ အသံထွက်အတိုင်း ထားပါတယ်။</li></ol>
+ <h3>ဘာသာပြန် ရွေးချယ်ပုံ</h3><ol><li><b>မြန်မာလို ရှိပြီးသား၊ နားလည်လွယ်တဲ့ စကားလုံးကို ဦးစားပေး သုံးပါတယ်။</b> တရုတ်၊ အင်္ဂလိပ် အသုံးကို ကိုးကားရုံသာ ဖြစ်ပါတယ်။</li><li>မရှိရင် <b>မြန်မာ သို့မဟုတ် ပါဠိ ဝေါဟာရရင်းကို သုံးပြီး အသစ်ဖွဲ့ပါတယ်။</b> တရုတ်၊ အင်္ဂလိပ် စကားလုံးဖွဲ့ပုံကို ကိုးကားပါတယ်။</li><li><b>ဓာတုဒြပ်စင်၊ သိပ္ပံအမည်၊ ကုန်အမှတ်တံဆိပ်</b> စတဲ့ နိုင်ငံတကာ အမည်တွေကို အခုလောလောဆယ် မူလ အသံထွက်အတိုင်း ထားပြီး ဘာသာပြန် ရှာဆဲ အဖြစ် ထည့်ထားပါတယ်။</li></ol>
  <h3>စည်းမျဉ်း</h3><ul><li>bacteria ကို ဘက်တီးရီးယား၊ fungi ကို မှို လို့ သုံးပါတယ်။</li><li>ငှားစကားလုံး အားလုံးကို အစားထိုးဖို့ မလိုပါ။ ကုမ္ပဏီ လို ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံးတွေကိုလည်း မူလ ဇာစ်မြစ် ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။</li></ul>`};
 const STORY={
  zh:`<h3>前人走過的路</h3><ul><li><b>中文</b>：清末民初，中文大量吸收新概念。democracy 一度音譯為「德謨克拉西」，後來由意譯的「民主」取代。</li><li><b>希伯來語</b>：Eliezer Ben-Yehuda（1858-1922）在以色列建國前數十年，就持續為希伯來語創造新詞，例如 millon（詞典）、haydak（細菌）、rishmi（官方的）。他擔任主席的語言委員會（Va'ad HaLashon），在以色列建國後成為希伯來語言研究院的基礎。</li><li><b>毛利語</b>：紐西蘭的毛利語委員會（Te Taura Whiri i te Reo Māori）每年創造約 300 個新詞。它優先從毛利語原有的詞發展新詞，音譯詞只要好懂也接受；新詞先經譯者審閱、在社群媒體上看大家的反應，受歡迎才收進詞典。委員會不自稱有權規定用詞，而是靠使用者社群採用。</li></ul>
@@ -201,7 +203,7 @@ const JOIN={
  en:`<h2>Take part</h2><p>Everyone is welcome to help. The editor reviews every suggestion before it is added; accepted suggestions are credited by name, with the contributor's consent.</p><h3>Three ways to help</h3><ol><li><b>Suggest a word</b> that needs a Burmese rendering.</li><li><b>Respond to an entry</b> with "I'll use this word" or "I have another idea".</li><li><b>Write to the editor</b> through ဆက်သွယ်ရန် on the blog Imprint of a Life.</li></ol><h3>Thanks</h3><p>The first accepted contributor will be credited here.</p>`,
  my:`<h2>ပါဝင်ကူညီရန်</h2><p>ဒီစာရင်းကို အားလုံး ပါဝင်ပြီး ဖြည့်စွက်နိုင်ပါတယ်။ အကြံပြုချက် တိုင်းကို စုစည်းသူက စစ်ဆေးပြီးမှ ထည့်သွင်းပါတယ်။ လက်ခံထားတဲ့ အကြံပြုချက်တွေအတွက် ခွင့်ပြုချက်နဲ့ အမည် ဖော်ပြ ကျေးဇူးတင်ပါတယ်။</p><h3>ပါဝင်နိုင်ပုံ</h3><ol><li><b>စကားလုံးအသစ် အကြံပြုခြင်း</b></li><li><b>ဝေါဟာရ တစ်ခုချင်းအပေါ် ထင်မြင်ချက် ပေးခြင်း</b></li><li><b>Imprint of a Life ရဲ့ ဆက်သွယ်ရန် မှတစ်ဆင့် စာရေးခြင်း</b></li></ol><h3>ကျေးဇူးတင်လွှာ</h3><p>ပထမဆုံး လက်ခံထားတဲ့ အကြံပြုသူရဲ့ အမည်ကို ဒီမှာ ဖော်ပြပါမယ်။</p>`};
 
-let W=[],S={lang:"my",q:"",dom:"",st:"",wf:"",sel:"hybrid",view:"words",rv:false,msg:""};
+let W=[],S={lim:50,lang:"my",q:"",dom:"",st:"",wf:"",sel:"hybrid",view:"words",rv:false,msg:""};
 try{S.lang=localStorage.getItem("wl-lang")||"my";S.rv=localStorage.getItem("wl-rv")==="1"}catch(e){}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
@@ -237,7 +239,8 @@ function act(label,w,kind,pri){
 function renderList(){
   const L=W.filter(hit);
   $("count").textContent=num(L.length)+" "+t("n");
-  $("list").innerHTML=L.length?L.map(w=>`<button class="row" data-id="${esc(w.id)}" aria-current="${w.id===S.sel}"><span class="en">${esc(w.en)}</span><span class="my">${esc(w.term||"…")}${(w.others||[]).length?`<span class="oth">${esc(w.others.join("၊ "))}</span>`:""}</span><span class="mark ${w.status}" title="${esc(stName(w.status))}"></span></button>`).join("")
+  const rest=L.length-S.lim;
+  $("list").innerHTML=L.length?L.slice(0,S.lim).map(w=>`<button class="row" data-id="${esc(w.id)}" aria-current="${w.id===S.sel}"><span class="en">${esc(w.en)}</span><span class="my${w.status==="open"?" tl":""}">${esc(w.term||"…")}${(w.others||[]).length?`<span class="oth">${esc(w.others.join("၊ "))}</span>`:""}</span><span class="mark ${w.status}" title="${esc(stName(w.status))}"></span></button>`).join("")+(rest>0?`<button class="btn more" id="moreBtn">${t("moreW")} (${num(Math.min(50,rest))} / ${num(rest)})</button>`:"")
    :`<div class="empty">${t("none")} ${t("noneAsk")}<div class="acts">${act(t("suggest"),null,"new",true)}</div></div>`;
   if(L.length&&!L.some(w=>w.id===S.sel))S.sel=L[0].id;
 }
@@ -248,18 +251,19 @@ function renderPlate(){
   $("plate").innerHTML=`<a class="btn back" href="#words">${t("back")}</a>
    <h2 class="p-en">${esc(w.en)}</h2>
    <div class="p-st"><span class="mark ${w.status}"></span>${esc(stName(w.status))}</div>
-   ${w.term?`<div class="p-term">${esc(w.term)}</div>`:`<div class="p-term open">${t("openTxt")}</div>`}
+   ${w.term?`<div class="p-term${w.status==="open"?" tl":""}">${esc(w.term)}</div>`:""}${w.status==="open"?`<div class="from">${t("openTxt")}</div>`:""}
    ${(w.others||[]).length?`<div class="from">${t("translit")}: <b>${esc(w.others.join("၊ "))}</b></div>`:""}
    ${parts&&parts.includes("</b><i>")&&w.form.includes("+")?`<div class="bridge"><div class="parts">${parts}</div></div>`:""}
    <dl>
     ${w.form&&!w.form.includes("+")?`<dt>${t("form")}</dt><dd>${esc(w.form)}</dd>`:""}
     ${(w.wf||[]).length?`<dt>${t("wf")}</dt><dd class="tags">${w.wf.map(f=>`<span title="${esc(WFD[S.lang][f])}">${esc(WFT[f][LI[S.lang]-1])}</span>`).join("")}</dd>`:""}
     <dt>${t("zh")}</dt><dd>${esc(w.zh)}</dd>
+    ${w.sci?`<dt>${t("sci")}</dt><dd><i>${esc(w.sci)}</i></dd>`:""}
     <dt>${t("dom")}</dt><dd class="tags">${w.domains.map(d=>`<span>${esc(domName(d))}</span>`).join("")}</dd>
     ${note(w)?`<dt>${t("note")}</dt><dd>${esc(note(w))}</dd>`:""}
     ${refs?`<dt>${t("ref")}</dt><dd><ul>${refs}</ul></dd>`:""}
    </dl>
-   <div class="acts">${w.term?act(t("use"),w,"use",true)+act(t("idea"),w,"idea"):act(t("propose"),w,"idea",true)}</div>
+   <div class="acts">${w.status!=="open"?act(t("use"),w,"use",true)+act(t("idea"),w,"idea"):act(t("propose"),w,"idea",true)}</div>
    <div class="share"><span>${t("share")}</span><a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl(w))}" target="_blank" rel="noopener">${t("fb")}</a><button class="btn sm" data-copy="${esc(w.id)}">${t("copy")}</button>${navigator.share?`<button class="btn sm" data-nshare="${esc(w.id)}">${t("more")}</button>`:""}</div>
    ${S.msg?`<div class="msg">${t("nolink")}</div>`:""}
    ${S.rv&&w.review?`<div class="review"><b>審稿意見</b>　${esc(w.review)}</div>`:""}`;
@@ -293,14 +297,15 @@ function route(){
 document.addEventListener("click",e=>{
   const r=e.target.closest(".row");if(r){location.hash="w-"+r.dataset.id;return}
   const l=e.target.closest(".langs button");if(l){S.lang=l.dataset.l;try{localStorage.setItem("wl-lang",S.lang)}catch(x){}render();return}
-  const d=e.target.closest("[data-dom]");if(d){S.dom=d.dataset.dom;render();return}
-  const s=e.target.closest("[data-st]");if(s){S.st=s.dataset.st;render();return}
-  const f=e.target.closest("[data-wf]");if(f){S.wf=f.dataset.wf;render();return}
+  if(e.target.closest("#moreBtn")){S.lim+=50;renderList();return}
+  const d=e.target.closest("[data-dom]");if(d){S.dom=d.dataset.dom;S.lim=50;render();return}
+  const s=e.target.closest("[data-st]");if(s){S.st=s.dataset.st;S.lim=50;render();return}
+  const f=e.target.closest("[data-wf]");if(f){S.wf=f.dataset.wf;S.lim=50;render();return}
   const c=e.target.closest("[data-copy]");if(c){const w=W.find(x=>x.id===c.dataset.copy);const txt=`${w.en} · ${w.term||"?"} | မြန်မာလို ဘယ်လိုခေါ်မလဲ\n${shareUrl(w)}`;try{navigator.clipboard.writeText(txt).then(()=>{c.textContent=t("copied")},()=>{c.textContent=shareUrl(w)})}catch(x){c.textContent=shareUrl(w)}return}
   const ns=e.target.closest("[data-nshare]");if(ns){const w=W.find(x=>x.id===ns.dataset.nshare);try{navigator.share({title:"မြန်မာလို ဘယ်လိုခေါ်မလဲ",text:`${w.en} · ${w.term||"?"}`,url:shareUrl(w)}).catch(()=>{})}catch(x){}return}
   const b=e.target.closest("[data-act]");if(b){const a=b.closest(".acts");if(a&&!(a.nextElementSibling&&a.nextElementSibling.classList.contains("msg")))a.insertAdjacentHTML("afterend",`<div class="msg">${t("nolink")}</div>`);return}
 });
-$("q").addEventListener("input",e=>{S.q=e.target.value;renderList();renderPlate()});
+$("q").addEventListener("input",e=>{S.q=e.target.value;S.lim=50;renderList();renderPlate()});
 $("rv").addEventListener("change",e=>{S.rv=e.target.checked;try{localStorage.setItem("wl-rv",S.rv?"1":"0")}catch(x){}renderPlate()});
 addEventListener("hashchange",route);
 if(innerWidth<900)document.querySelector(".fgroup[open]")?.removeAttribute("open");
