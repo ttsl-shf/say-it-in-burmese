@@ -555,7 +555,7 @@
 "others": []
 },
 {
-"en": "article, blog post",
+"en": "article",
 "zh": "文章",
 "term": "ဆောင်းပါး",
 "status": "rec",
@@ -564,37 +564,37 @@
 "daily"
 ],
 "form": "",
-"note_zh": "既有詞；音譯 ပို့စ် 來自 post。",
+"note_zh": "ဆောင်းပါး（文章）和 post（貼文）是不同的概念，post 另列一條。",
 "id": "article",
 "refs": [],
 "wf": [
 "existing"
 ],
-"others": [
-"ပို့စ်"
-],
-"note_my": "ရှိပြီးသား စကားလုံး ဖြစ်ပါတယ်။ ပို့စ် က အင်္ဂလိပ် post ကနေ လာပါတယ်။",
-"note_en": "An existing word; ပို့စ် comes from English 'post'.",
+"others": [],
+"note_my": "ဆောင်းပါး (article) နဲ့ post ဟာ မတူတဲ့ အယူအဆ နှစ်ခု ဖြစ်လို့ post ကို သီးခြား ထည့်ထားပါတယ်။",
+"note_en": "ဆောင်းပါး (article) and post are different ideas; post has its own entry.",
 "sci": ""
 },
 {
 "id": "ashoka-tree",
 "en": "Ashoka tree",
 "zh": "阿育王",
-"term": "အသောက",
+"term": "လုမ္ဗိနီအင်ကြင်း",
 "status": "rec",
 "domains": [
 "agri"
 ],
 "form": "",
-"note_zh": "",
+"note_zh": "လုမ္ဗိနီအင်ကြင်း 是較多人知道的說法，優先採用。",
 "refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
+"wf": [
+"existing"
+],
+"note_my": "လူအများ ပိုသိတဲ့ အမည် ဖြစ်လို့ ဦးစားပေး သုံးထားပါတယ်။",
+"note_en": "လုမ္ဗိနီအင်ကြင်း is the better-known name, so it comes first.",
 "sci": "Saraca asoca",
 "others": [
-"လုမ္ဗိနီအင်ကြင်း"
+"အသောက"
 ]
 },
 {
@@ -7296,19 +7296,23 @@
 "id": "lutein",
 "en": "Lutein",
 "zh": "葉黃素",
-"term": "လူတင်း",
-"status": "open",
+"term": "ရွက်ဝါဒြပ်",
+"status": "rec",
 "domains": [
 "chem"
 ],
-"form": "",
-"note_zh": "",
+"form": "ရွက် (leaf) + ဝါ (yellow) + ဒြပ် (substance)",
+"note_zh": "構詞與中文「葉黃素」相同：葉＋黃＋素。",
 "refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
+"wf": [
+"calque"
+],
+"note_my": "တရုတ် 葉黃素 (အရွက် + ဝါ + ဒြပ်) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
+"note_en": "Same formation as Chinese 葉黃素, 'leaf + yellow + substance'.",
 "sci": "",
-"others": []
+"others": [
+"လူတင်း"
+]
 },
 {
 "id": "macadamia",
@@ -9667,6 +9671,26 @@
 "others": []
 },
 {
+"id": "post",
+"en": "post (social media, blog)",
+"zh": "貼文",
+"term": "ပို့စ်",
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"form": "",
+"others": [],
+"refs": [],
+"sci": "",
+"note_zh": "post 是發布在社群媒體或部落格上的一則內容，和 ဆောင်းပါး（文章）不同。",
+"note_en": "A post is a single item put up on social media or a blog; it is not the same as ဆောင်းပါး (article).",
+"note_my": "post ဆိုတာ လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ်မှာ တင်လိုက်တဲ့ အကြောင်းအရာ တစ်ခု ဖြစ်ပြီး ဆောင်းပါး နဲ့ မတူပါ။"
+},
+{
 "id": "pot-marigold",
 "en": "pot marigold, calendula",
 "zh": "金盞花",
@@ -9686,7 +9710,7 @@
 },
 {
 "id": "potassium-manganate",
-"en": "Potassium manganate",
+"en": "potassium permanganate",
 "zh": "高錳酸鉀",
 "term": "ပိုတက်ဆီယမ် ပါမန်ဂနိတ်",
 "status": "open",

@@ -29,8 +29,8 @@ armyworm,armyworm,夜盜蟲,ငမြှောင်တောင်,,rec,pest,,,
 arrowhead,arrowhead,慈菇/茨菰,မြှားခေါင်းရွက်မှို,,rec,agri,,,
 arsenic,arsenic,砷,အာဆင်းနစ်,,rec,chem,,,
 artichoke,artichoke,"朝鮮薊, 菜薊",ပဲပိုးသီး,,rec,agri,,,
-article,"article, blog post",文章,ဆောင်းပါး,ပို့စ်,rec,tech;daily,existing,,既有詞；音譯 ပို့စ် 來自 post。
-ashoka-tree,Ashoka tree,阿育王,အသောက,လုမ္ဗိနီအင်ကြင်း,rec,agri,,,
+article,article,文章,ဆောင်းပါး,,rec,tech;daily,existing,,ဆောင်းပါး（文章）和 post（貼文）是不同的概念，post 另列一條。
+ashoka-tree,Ashoka tree,阿育王,လုမ္ဗိနီအင်ကြင်း,အသောက,rec,agri,existing,,လုမ္ဗိနီအင်ကြင်း 是較多人知道的說法，優先採用。
 asparagus,asparagus,蘆筍,ကညွတ်ပင်,ကညွတ်,rec,agri,,,
 atlas-moth,Atlas moth,皇蛾,မြွေခေါင်း ပိုးဖလံ,,rec,pest,,,
 auxin,auxin,生長素,ကြီးထွားဒြပ်,,rec,agri,,,
@@ -393,7 +393,7 @@ loofah,"loofah, sponge gourd",絲瓜,သပွတ်သီး,,rec,agri,,,
 loquat,loquat,枇杷,တရုတ်နှင်းသီး,,rec,agri,,,
 lotus,Lotus,荷花,ကြာပန်း,,rec,agri,,,
 lotus-root,lotus root,蓮藕,ကြာစွယ်,,rec,agri,,,
-lutein,Lutein,葉黃素,လူတင်း,,open,chem,,,
+lutein,Lutein,葉黃素,ရွက်ဝါဒြပ်,လူတင်း,rec,chem,calque,ရွက် (leaf) + ဝါ (yellow) + ဒြပ် (substance),構詞與中文「葉黃素」相同：葉＋黃＋素。
 macadamia,macadamia,夏威夷豆,မက္ကာဒေးမီးယား,,rec,agri,,,
 madder,Madder,洋西,ဆေးဆိုးပန်းရိုက်မှာသုံးသောပန်းတစ်မျိုး,,rec,agri,,,
 mahogany,mahogany,桃花心木,ရေသင်ဝံ,သင်းဝံ,rec,agri,,,
@@ -523,8 +523,9 @@ plant-ash,plant ash,草木灰,သစ်မြက်ပြာ,,rec,agri,,,
 plant-hormone,plant hormone,植物激素,အပင်ဟော်မုန်း,,rec,agri,,,
 plum-bossom,Plum bossom,梅花,ဇီးပန်း,,rec,agri,,,
 poppy-seed,poppy seed,,ဘိန်းစေ့,,rec,agri,,,
+post,"post (social media, blog)",貼文,ပို့စ်,,open,tech,borrowing,,post 是發布在社群媒體或部落格上的一則內容，和 ဆောင်းပါး（文章）不同。
 pot-marigold,"pot marigold, calendula",金盞花,ထပ်တစ်ရာပန်း,,rec,agri,,,
-potassium-manganate,Potassium manganate,高錳酸鉀,ပိုတက်ဆီယမ် ပါမန်ဂနိတ်,ကောင်းမုံစွမ်းကျာ,open,agri,,,
+potassium-manganate,potassium permanganate,高錳酸鉀,ပိုတက်ဆီယမ် ပါမန်ဂနိတ်,ကောင်းမုံစွမ်းကျာ,open,agri,,,
 potato,potato,馬鈴薯,အာလူး,,rec,agri,,,
 potting-soil,potting soil,培養土,မွေးမြေ,,rec,agri,,,
 powdery-mildew,powdery mildew,白粉病,ဖားဥမှိုရောဂါ,အဖြူမှုန့်ရောဂါ,rec,pest;agri,existing,ဖားဥ (frog spawn) + မှို (fungus) + ရောဂါ (disease),緬甸文既有說法，優先採用。
