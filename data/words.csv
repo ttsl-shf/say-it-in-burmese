@@ -30,6 +30,7 @@ arrowhead,arrowhead,慈菇/茨菰,မြှားခေါင်းရွက်�
 arsenic,arsenic,砷,အာဆင်းနစ်,,rec,chem,,,,,,,False,
 artichoke,artichoke,"朝鮮薊, 菜薊",ပဲပိုးသီး,,rec,agri,,Cynara cardunculus var. scolymus,,,,,False,
 article,article,文章,ဆောင်းပါး,,rec,tech;daily,existing,,,ဆောင်းပါး (article) နဲ့ post ဟာ မတူတဲ့ အယူအဆ နှစ်ခု ဖြစ်လို့ post ကို သီးခြား ထည့်ထားပါတယ်။,ဆောင်းပါး (article) and post are different ideas; post has its own entry.,ဆောင်းပါး（文章）和 post（貼文）是不同的概念，post 另列一條。,True,
+artificial-intelligence,artificial intelligence (AI),人工智慧,ဉာဏ်ရည်တု,အေအိုင် (AI),rec,tech,compound,,ဉာဏ်ရည် (intelligence) + တု (imitation),,,,False,
 ashoka-tree,Ashoka tree,阿育王,လုမ္ဗိနီအင်ကြင်း,အသောက,rec,agri,existing,Saraca asoca,,လူအများ ပိုသိတဲ့ အမည် ဖြစ်လို့ ဦးစားပေး သုံးထားပါတယ်။,"လုမ္ဗိနီအင်ကြင်း is the better-known name, so it comes first.",လုမ္ဗိနီအင်ကြင်း 是較多人知道的說法，優先採用。,True,
 asparagus,asparagus,蘆筍,ကညွတ်ပင်,ကညွတ်,rec,agri,,Asparagus officinalis,,,,,False,
 atlas-moth,Atlas moth,皇蛾,မြွေခေါင်း ပိုးဖလံ,,rec,pest,,Attacus atlas,,,,,False,

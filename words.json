@@ -678,6 +678,31 @@
 "examples": []
 },
 {
+"id": "artificial-intelligence",
+"en": "artificial intelligence (AI)",
+"zh": "人工智慧",
+"term": "ဉာဏ်ရည်တု",
+"others": [
+"အေအိုင် (AI)"
+],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ဉာဏ်ရည် (intelligence) + တု (imitation)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": []
+},
+{
 "id": "ashoka-tree",
 "en": "Ashoka tree",
 "zh": "阿育王",
