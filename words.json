@@ -7240,6 +7240,26 @@
 "others": []
 },
 {
+"id": "loanword",
+"en": "loanword",
+"zh": "外來語、借詞",
+"term": "ချေးငှားစကားလုံး",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ချေးငှား (borrow) + စကားလုံး (word)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": []
+},
+{
 "id": "loofah",
 "en": "loofah, sponge gourd",
 "zh": "絲瓜",
@@ -8691,6 +8711,28 @@
 "note_en": "",
 "sci": "",
 "others": []
+},
+{
+"id": "online-course-platform",
+"en": "online course platform",
+"zh": "線上課程平台",
+"term": "အွန်လိုင်း သင်တန်းနေရာ",
+"others": [
+"ပလက်ဖောင်း"
+],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "အွန်လိုင်း (online) + သင်တန်း (course) + နေရာ (place)",
+"note_my": "platform ကို အသုံးပြုပုံအလိုက် ခွဲပြီး ဘာသာပြန်ပါတယ်။ ကားခေါ်တဲ့ app ကို သီးခြား ထည့်ထားပါတယ်။",
+"note_en": "platform is translated by what it is used for; the ride-hailing app has its own entry.",
+"note_zh": "platform 依用途分開翻譯，叫車 App 另列一條。",
+"refs": []
 },
 {
 "id": "oocyst",
@@ -10386,6 +10428,27 @@
 "note_en": "",
 "sci": "Lissorhoptrus oryzophilus",
 "others": []
+},
+{
+"id": "ride-hailing-app",
+"en": "ride-hailing app",
+"zh": "叫車 App",
+"term": "ကားခေါ်တဲ့ app",
+"others": [],
+"status": "rec",
+"domains": [
+"tech",
+"transport"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "ကား (car) + ခေါ် (call) + တဲ့ + app",
+"note_my": "platform ကို အသုံးပြုပုံအလိုက် ခွဲပြီး ဘာသာပြန်ပါတယ်။ အွန်လိုင်း သင်တန်းနေရာ ကို သီးခြား ထည့်ထားပါတယ်။",
+"note_en": "platform is translated by what it is used for; the online course platform has its own entry.",
+"note_zh": "platform 依用途分開翻譯，線上課程平台另列一條。",
+"refs": []
 },
 {
 "id": "ridge-gourd",
