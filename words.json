@@ -1,0 +1,686 @@
+[
+{
+"en": "antibiotic",
+"zh": "抗生素",
+"term": "ပဋိဇီဝဓာတ်",
+"translit": "အင်တီဘိုင်အောတစ်",
+"status": "rec",
+"domains": [
+"chem",
+"health"
+],
+"form": "ပဋိ (Pali paṭi, against) + ဇီဝ (Pali jīva, life) + ဓာတ် (element)",
+"note_zh": "用巴利語詞根逐一對應 anti + bio + tic。",
+"id": "antibiotic",
+"refs": [],
+"wf": [
+"pali",
+"calque"
+]
+},
+{
+"en": "article, blog post",
+"zh": "文章",
+"term": "ဆောင်းပါး",
+"translit": "ပို့စ်",
+"status": "rec",
+"domains": [
+"tech",
+"daily"
+],
+"form": "",
+"note_zh": "既有詞；音譯 ပို့စ် 來自 post。",
+"id": "article",
+"refs": [],
+"wf": [
+"existing"
+]
+},
+{
+"en": "budget",
+"zh": "預算",
+"term": "ငွေသုံး စီမံချက်",
+"translit": "ဘတ်ဂျက်",
+"status": "rec",
+"domains": [
+"work",
+"daily"
+],
+"form": "ငွေ (money) + သုံး (spend) + စီမံချက် (plan)",
+"id": "budget",
+"note_zh": "",
+"refs": [],
+"wf": [
+"compound"
+]
+},
+{
+"en": "calcium",
+"zh": "鈣",
+"term": "ကယ်လစီယမ်",
+"translit": "ကယ်လစီယမ်",
+"status": "keep",
+"domains": [
+"chem",
+"agri",
+"health"
+],
+"form": "",
+"note_zh": "沒有傳統緬甸名稱的元素保留國際音譯。",
+"id": "calcium",
+"refs": [],
+"wf": [
+"borrowing"
+]
+},
+{
+"en": "carbohydrate",
+"zh": "碳水化合物",
+"term": "ကစီ",
+"translit": "ကာဘိုဟိုက်ဒရိတ်",
+"status": "rec",
+"domains": [
+"chem",
+"health"
+],
+"form": "",
+"id": "carbohydrate",
+"note_zh": "",
+"refs": [],
+"wf": [
+"existing"
+]
+},
+{
+"en": "chlorophyll",
+"zh": "葉綠素",
+"term": "အရွက်စိမ်းဒြပ်",
+"translit": "ကလိုရိုဖီးလ်",
+"status": "rec",
+"domains": [
+"chem",
+"agri"
+],
+"form": "အရွက် (leaf) + စိမ်း (green) + ဒြပ် (substance)",
+"id": "chlorophyll",
+"note_zh": "英文 chloro-(綠) + -phyll(葉) 是希臘語，緬甸文 အရွက်+စိမ်း 正好逐字仿譯，和中文「葉綠素」同一條路。",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "clutch",
+"zh": "離合器",
+"term": "ကလပ်",
+"translit": "ကလပ်",
+"status": "keep",
+"domains": [
+"transport"
+],
+"form": "",
+"id": "clutch",
+"note_zh": "",
+"refs": [],
+"wf": [
+"borrowing"
+]
+},
+{
+"en": "comment",
+"zh": "留言",
+"term": "ထင်မြင်ချက်",
+"translit": "ကွန်မန့်",
+"status": "rec",
+"domains": [
+"tech"
+],
+"form": "ထင်မြင် (think, view) + ချက်",
+"id": "comment",
+"note_zh": "",
+"refs": [],
+"wf": [
+"derivation"
+]
+},
+{
+"en": "company",
+"zh": "公司",
+"term": "ကုမ္ပဏီ",
+"translit": "ကုမ္ပဏီ",
+"status": "keep",
+"domains": [
+"work"
+],
+"form": "",
+"note_zh": "已完全融入緬甸文，收錄是為了說明來源。",
+"id": "company",
+"refs": [],
+"wf": [
+"borrowing"
+]
+},
+{
+"en": "cost of ownership",
+"zh": "持有成本",
+"term": "ပိုင်ဆိုင်ထားရတဲ့ စရိတ်",
+"translit": "",
+"status": "rec",
+"domains": [
+"work",
+"transport"
+],
+"form": "ပိုင်ဆိုင် (own) + ထားရ + တဲ့ + စရိတ် (expense)",
+"id": "cost-of-ownership",
+"note_zh": "",
+"refs": [],
+"wf": [
+"phrase"
+]
+},
+{
+"en": "dolomite (soil amendment)",
+"zh": "苦土石灰",
+"term": "မြေခါးထုံး",
+"translit": "ဒိုလိုမိုက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "မြေ (earth) + ခါး (bitter) + ထုံး (lime)",
+"note_zh": "構詞與中文「苦土石灰」相同。",
+"id": "dolomite",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "electric car",
+"zh": "電動車",
+"term": "လျှပ်စစ်ကား",
+"translit": "အီးဗွီ (EV)",
+"status": "rec",
+"domains": [
+"transport"
+],
+"form": "လျှပ်စစ် (electricity) + ကား (car)",
+"id": "electric-car",
+"note_zh": "",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "enzyme",
+"zh": "酵素、酶",
+"term": "ကစော်ဒြပ်",
+"translit": "အင်ဇိုင်း",
+"status": "rec",
+"domains": [
+"chem"
+],
+"form": "ကစော် + ဒြပ် (substance)",
+"id": "enzyme",
+"note_zh": "",
+"refs": [],
+"wf": [
+"compound"
+]
+},
+{
+"en": "gasket",
+"zh": "墊片",
+"term": "ဂတ်စကက်",
+"translit": "ဂတ်စကက်",
+"status": "keep",
+"domains": [
+"transport"
+],
+"form": "",
+"id": "gasket",
+"note_zh": "",
+"refs": [],
+"wf": [
+"borrowing"
+]
+},
+{
+"en": "give way",
+"zh": "讓路",
+"term": "လမ်းဖယ်ပေး",
+"translit": "",
+"status": "rec",
+"domains": [
+"transport"
+],
+"form": "လမ်း (road) + ဖယ် (move aside) + ပေး (give)",
+"id": "give-way",
+"note_zh": "",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "hemoglobin",
+"zh": "血紅素",
+"term": "သွေးနီဒြပ်",
+"translit": "ဟေမိုဂလိုဘင်",
+"status": "rec",
+"domains": [
+"chem",
+"health"
+],
+"form": "သွေး (blood) + နီ (red) + ဒြပ် (substance)",
+"id": "hemoglobin",
+"note_zh": "",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "hybrid (car)",
+"zh": "油電混合車",
+"term": "လျှပ်ဆီပေါင်းကား",
+"translit": "ဟိုက်ဘရစ်ကား",
+"status": "rec",
+"domains": [
+"transport"
+],
+"form": "လျှပ် (electric) + ဆီ (fuel) + ပေါင်း (combine) + ကား (car)",
+"id": "hybrid",
+"note_zh": "",
+"refs": [],
+"wf": [
+"compound"
+]
+},
+{
+"en": "immigration",
+"zh": "移民",
+"term": "ရွှေ့ပြောင်းနေထိုင်ခြင်း",
+"translit": "အင်မီဂရေးရှင်း",
+"status": "rec",
+"domains": [
+"law"
+],
+"form": "ရွှေ့ပြောင်း (move) + နေထိုင် (reside) + ခြင်း",
+"id": "immigration",
+"note_zh": "",
+"refs": [],
+"wf": [
+"compound",
+"derivation"
+]
+},
+{
+"en": "insurance",
+"zh": "保險",
+"term": "အာမခံ",
+"translit": "",
+"status": "rec",
+"domains": [
+"daily",
+"work"
+],
+"form": "",
+"id": "insurance",
+"note_zh": "",
+"refs": [],
+"wf": [
+"existing"
+]
+},
+{
+"en": "ion",
+"zh": "離子",
+"term": "ထွက်ခွာလျှပ်စစ်ဒြပ်လုံး",
+"translit": "အိုင်ယွန်",
+"status": "both",
+"domains": [
+"chem"
+],
+"form": "ထွက်ခွာ (depart) + လျှပ်စစ် (electric) + ဒြပ်လုံး (particle)",
+"note_zh": "構詞與中文「離子」相同：希臘語 ion 原意是「行走、離開者」。",
+"id": "ion",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "lavender",
+"zh": "薰衣草",
+"term": "လဗင်ဒါ",
+"translit": "လာဘန်ဒါ",
+"status": "keep",
+"domains": [
+"agri"
+],
+"form": "",
+"id": "lavender",
+"note_zh": "",
+"refs": [],
+"wf": [
+"borrowing"
+]
+},
+{
+"en": "limited (company)",
+"zh": "有限公司",
+"term": "",
+"translit": "လီမိတက်",
+"status": "open",
+"domains": [
+"work",
+"law"
+],
+"form": "",
+"id": "limited",
+"note_zh": "",
+"refs": [],
+"wf": [
+"borrowing"
+]
+},
+{
+"en": "manager",
+"zh": "經理、主管",
+"term": "တာဝန်ခံ",
+"translit": "မန်နေဂျာ",
+"status": "both",
+"domains": [
+"work"
+],
+"form": "တာဝန် (duty) + ခံ (bear)",
+"id": "manager",
+"note_zh": "",
+"refs": [],
+"wf": [
+"extension"
+]
+},
+{
+"en": "odometer",
+"zh": "里程表",
+"term": "မိုင်တိုင်",
+"translit": "အိုဒိုမီတာ",
+"status": "rec",
+"domains": [
+"transport"
+],
+"form": "မိုင် (mile) + တိုင် (post, gauge)",
+"id": "odometer",
+"note_zh": "",
+"refs": [],
+"wf": [
+"extension"
+]
+},
+{
+"en": "powdery mildew",
+"zh": "白粉病",
+"term": "ဖားဥမှိုရောဂါ",
+"translit": "",
+"status": "rec",
+"domains": [
+"pest",
+"agri"
+],
+"form": "ဖားဥ (frog spawn) + မှို (fungus) + ရောဂါ (disease)",
+"note_zh": "緬甸文既有說法，優先採用。",
+"id": "powdery-mildew",
+"refs": [],
+"wf": [
+"existing"
+]
+},
+{
+"en": "rhizobium",
+"zh": "根瘤菌",
+"term": "",
+"translit": "ရိုင်ဇိုဘီယမ်",
+"status": "open",
+"domains": [
+"agri",
+"chem"
+],
+"form": "",
+"id": "rhizobium",
+"note_zh": "",
+"refs": [],
+"wf": [
+"borrowing"
+]
+},
+{
+"en": "root-knot nematode",
+"zh": "根瘤線蟲",
+"term": "မြစ်ဖုသံကောင်",
+"translit": "နီမတုတ်",
+"status": "rec",
+"domains": [
+"pest",
+"agri"
+],
+"form": "မြစ် (root) + ဖု (lump) + သံကောင် (threadworm)",
+"id": "root-knot-nematode",
+"note_zh": "",
+"refs": [],
+"wf": [
+"compound"
+]
+},
+{
+"en": "roundabout",
+"zh": "圓環",
+"term": "အဝိုင်း",
+"translit": "",
+"status": "rec",
+"domains": [
+"transport"
+],
+"form": "အဝိုင်း (circle)",
+"id": "roundabout",
+"note_zh": "",
+"refs": [],
+"wf": [
+"extension"
+]
+},
+{
+"en": "safety rating",
+"zh": "安全評等",
+"term": "ဘေးကင်းရေး အဆင့်",
+"translit": "",
+"status": "rec",
+"domains": [
+"transport"
+],
+"form": "ဘေးကင်း (safe) + ရေး + အဆင့် (grade)",
+"id": "safety-rating",
+"note_zh": "",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "scam",
+"zh": "詐騙",
+"term": "လိမ်လည်မှု",
+"translit": "စကမ်း",
+"status": "rec",
+"domains": [
+"law",
+"daily"
+],
+"form": "လိမ်လည် (deceive) + မှု",
+"id": "scam",
+"note_zh": "",
+"refs": [],
+"wf": [
+"derivation"
+]
+},
+{
+"en": "seatbelt",
+"zh": "安全帶",
+"term": "ထိုင်ခုံခါးပတ်",
+"translit": "ဆိဘယ်",
+"status": "rec",
+"domains": [
+"transport"
+],
+"form": "ထိုင်ခုံ (seat) + ခါးပတ် (belt)",
+"id": "seatbelt",
+"note_zh": "",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "service record",
+"zh": "保養紀錄",
+"term": "ပြုပြင်ထိန်းသိမ်းမှု မှတ်တမ်း",
+"translit": "",
+"status": "rec",
+"domains": [
+"transport"
+],
+"form": "ပြုပြင် (repair) + ထိန်းသိမ်း (maintain) + မှု + မှတ်တမ်း (record)",
+"id": "service-record",
+"note_zh": "",
+"refs": [],
+"wf": [
+"compound",
+"derivation"
+]
+},
+{
+"en": "spore",
+"zh": "孢子",
+"term": "မှိုမျိုးမှုံ",
+"translit": "စပိုး",
+"status": "rec",
+"domains": [
+"agri",
+"chem"
+],
+"form": "မှို (fungus) + မျိုး (seed) + မှုံ (powder)",
+"id": "spore",
+"note_zh": "",
+"refs": [],
+"wf": [
+"compound"
+]
+},
+{
+"en": "sulfur",
+"zh": "硫",
+"term": "ကန့်",
+"translit": "ဆာလဖာ",
+"status": "rec",
+"domains": [
+"chem",
+"agri"
+],
+"form": "",
+"note_zh": "緬甸文原有的元素名稱。",
+"id": "sulfur",
+"refs": [],
+"wf": [
+"existing"
+]
+},
+{
+"en": "test drive",
+"zh": "試駕",
+"term": "စမ်းမောင်း",
+"translit": "",
+"status": "rec",
+"domains": [
+"transport"
+],
+"form": "စမ်း (try) + မောင်း (drive)",
+"id": "test-drive",
+"note_zh": "",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "urea",
+"zh": "尿素",
+"term": "ဆီးဒြပ်",
+"translit": "ယူရီးယား",
+"status": "rec",
+"domains": [
+"chem",
+"agri"
+],
+"form": "ဆီး (urine) + ဒြပ် (substance)",
+"id": "urea",
+"note_zh": "",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "vetiver",
+"zh": "岩蘭草、香根草",
+"term": "မြက်မြစ်မွှေး",
+"translit": "ဗက်တီဗာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "မြက် (grass) + မြစ် (root) + မွှေး (fragrant)",
+"id": "vetiver",
+"note_zh": "",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "webpage",
+"zh": "網頁",
+"term": "ကွန်ရက်စာမျက်နှာ",
+"translit": "ဝဘ်ပေ့ချ်",
+"status": "rec",
+"domains": [
+"tech"
+],
+"form": "ကွန်ရက် (network) + စာမျက်နှာ (page)",
+"id": "webpage",
+"note_zh": "",
+"refs": [],
+"wf": [
+"calque"
+]
+},
+{
+"en": "website",
+"zh": "網站",
+"term": "ကွန်ရက်နေရာ",
+"translit": "ဝဘ်ဆိုက်",
+"status": "rec",
+"domains": [
+"tech"
+],
+"form": "ကွန်ရက် (network) + နေရာ (place)",
+"id": "website",
+"note_zh": "",
+"refs": [],
+"wf": [
+"calque"
+]
+}
+]
