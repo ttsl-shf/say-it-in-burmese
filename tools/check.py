@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Check words.json and rebuild data/words.csv.
+
+Run from the repository root:  python3 tools/check.py
+Exits with an error listing every problem; fix them and run again.
+"""
+import csv, json, re, sys, os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STATUS = {"rec", "both", "open"}
+DOMAINS = {"agri", "pest", "chem", "transport", "tech", "work", "law", "health", "daily"}
+WF = {"existing", "extension", "compound", "derivation", "calque", "pali", "borrowing", "phrase"}
+FIELDS = ["id", "en", "zh", "term", "others", "status", "domains", "wf", "sci", "form",
+          "note_my", "note_en", "note_zh", "refs"]
+# Zawgyi signs: characters Unicode Burmese never uses, or an asat-style ္ not followed by a consonant
+ZAWGYI = re.compile(r"[ၚၠ-႗]|္(?![က-အ])")
+INVISIBLE = re.compile(r"[​⁠﻿]")
+
+def main():
+    path = os.path.join(ROOT, "words.json")
+    W = json.load(open(path, encoding="utf-8"))
+    errs, ids, seen = [], set(), {}
+    for n, w in enumerate(W):
+        where = f"#{n} {w.get('id','?')}"
+        for k in ("id", "en", "status", "domains"):
+            if not w.get(k): errs.append(f"{where}: missing {k}")
+        if not re.fullmatch(r"[a-z0-9-]+", w.get("id", "")): errs.append(f"{where}: id must be lowercase letters, digits, hyphens")
+        if w.get("id") in ids: errs.append(f"{where}: duplicate id")
+        ids.add(w.get("id"))
+        if w.get("status") not in STATUS: errs.append(f"{where}: status must be one of {sorted(STATUS)}")
+        if w.get("status") in ("rec", "both") and not w.get("term"): errs.append(f"{where}: status {w['status']} needs a term")
+        for d in w.get("domains", []):
+            if d not in DOMAINS: errs.append(f"{where}: unknown domain {d}")
+        for f in w.get("wf", []):
+            if f not in WF: errs.append(f"{where}: unknown word formation {f}")
+        if w.get("term") and w.get("term") in w.get("others", []): errs.append(f"{where}: term repeated in others")
+        for r in w.get("refs", []):
+            if not isinstance(r, dict) or not r.get("text"): errs.append(f"{where}: each ref needs a text")
+        for k in ("term", "form", "note_my"):
+            v = w.get(k, "") or ""
+            if ZAWGYI.search(v): errs.append(f"{where}: {k} looks like Zawgyi, convert to Unicode")
+            if INVISIBLE.search(v): errs.append(f"{where}: {k} has an invisible character")
+        for v in [w.get("term", "")] + w.get("others", []):
+            if v and "ဥ်" in v: errs.append(f"{where}: '{v}' uses ဥ် where ဉ် is usual (check spelling)")
+        key = (w.get("en", "").lower(), tuple(sorted(w.get("domains", []))))
+        if key in seen: errs.append(f"{where}: same English word and field as {seen[key]}; merge them or give different fields")
+        seen[key] = w.get("id")
+        for k in ("others", "wf", "refs"): w.setdefault(k, [])
+        for k in ("zh", "term", "sci", "form", "note_my", "note_en", "note_zh"): w.setdefault(k, "")
+    if errs:
+        print("\n".join(errs)); print(f"\n{len(errs)} problem(s)."); sys.exit(1)
+    W.sort(key=lambda w: w["en"].lower())
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(W, f, ensure_ascii=False, indent=0)
+    os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
+    cols = ["id", "en", "zh", "term", "others", "status", "domains", "wf", "sci", "form", "note_my", "note_en", "note_zh"]
+    with open(os.path.join(ROOT, "data", "words.csv"), "w", encoding="utf-8-sig", newline="") as f:
+        wr = csv.writer(f); wr.writerow(cols)
+        for w in W: wr.writerow([";".join(w[c]) if isinstance(w[c], list) else w[c] for c in cols])
+    print(f"OK: {len(W)} entries. words.json sorted, data/words.csv rebuilt.")
+
+if __name__ == "__main__":
+    main()

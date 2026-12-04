@@ -3,7 +3,7 @@
 "id": "acetic-acid",
 "en": "acetic acid",
 "zh": "醋酸",
-"term": "ရှလကာအချဥ်ဒြပ်",
+"term": "ရှလကာအချဉ်ဒြပ်",
 "status": "rec",
 "domains": [
 "chem"
@@ -21,7 +21,7 @@
 "id": "acidity",
 "en": "acidity",
 "zh": "酸性",
-"term": "အချဥ်ဓာတ်",
+"term": "အချဉ်ဓာတ်",
 "status": "rec",
 "domains": [
 "chem"
@@ -887,7 +887,7 @@
 "id": "bamboo-vinegar",
 "en": "bamboo vinegar",
 "zh": "竹醋液",
-"term": "ဝါးချဥ်ရည်",
+"term": "ဝါးချဉ်ရည်",
 "status": "rec",
 "domains": [
 "agri"
@@ -3205,7 +3205,7 @@
 "id": "citrus-long-horned-beetle",
 "en": "citrus long-horned beetle",
 "zh": "柑桔窄胸天牛",
-"term": "အချဥ်သီးရင်သေးဂျိုရှည်ပိုးတောင်မာ",
+"term": "အချဉ်သီးရင်သေးဂျိုရှည်ပိုးတောင်မာ",
 "status": "rec",
 "domains": [
 "pest"
@@ -3223,7 +3223,7 @@
 "id": "citrus-mealybug",
 "en": "citrus mealybug",
 "zh": "柑桔粉介殼蟲",
-"term": "ပန်းရောင်အချဥ်သီးပိုးစေးနှဲ",
+"term": "ပန်းရောင်အချဉ်သီးပိုးစေးနှဲ",
 "status": "rec",
 "domains": [
 "pest"
@@ -3241,7 +3241,7 @@
 "id": "clausena",
 "en": "Clausena",
 "zh": "過山香",
-"term": "ပျဥ်းတော်သိမ်",
+"term": "ပျဉ်းတော်သိမ်",
 "status": "rec",
 "domains": [
 "agri"
@@ -4904,7 +4904,7 @@
 "id": "fire-ant",
 "en": "Fire ant",
 "zh": "紅火蟻",
-"term": "ခါချဥ်",
+"term": "ခါချဉ်",
 "status": "rec",
 "domains": [
 "pest"
@@ -5249,7 +5249,7 @@
 "id": "gall-nut",
 "en": "gall nut",
 "zh": "",
-"term": "ပဥ္စကာနီသီး",
+"term": "ပဉ္စကာနီသီး",
 "status": "rec",
 "domains": [
 "agri"
@@ -5261,9 +5261,7 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [
-"ပဉ္စကာနီသီး"
-]
+"others": []
 },
 {
 "id": "garam-masala",
@@ -6724,7 +6722,7 @@
 "id": "lactic-acid-bacteria",
 "en": "Lactic acid bacteria",
 "zh": "乳酸菌",
-"term": "နို့ချဥ်မှို",
+"term": "နို့ချဉ်မှို",
 "status": "rec",
 "domains": [
 "agri"
@@ -9377,7 +9375,7 @@
 "id": "ph",
 "en": "pH",
 "zh": "酸鹼值",
-"term": "ချဥ်ငံဓာတ်",
+"term": "ချဉ်ငံဓာတ်",
 "status": "rec",
 "domains": [
 "agri"
@@ -12492,7 +12490,7 @@
 "id": "tomato",
 "en": "tomato",
 "zh": "番茄",
-"term": "ခရမ်းချဥ်သီး",
+"term": "ခရမ်းချဉ်သီး",
 "status": "rec",
 "domains": [
 "agri"
@@ -13306,7 +13304,7 @@
 "id": "wood-vinegar",
 "en": "wood vinegar",
 "zh": "木醋液",
-"term": "သစ်ချဥ်ရည်",
+"term": "သစ်ချဉ်ရည်",
 "status": "rec",
 "domains": [
 "agri"

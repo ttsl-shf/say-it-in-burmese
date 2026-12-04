@@ -11,3 +11,8 @@ Burmese words for English loanwords, with word formation, other forms in use and
 
 ## Licence
 Content and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may copy, share and adapt them with attribution.
+
+## Editing
+- `words.json` is the source of truth: one object per entry (fields are listed in `tools/check.py`).
+- After any change run `python3 tools/check.py`; it checks the data, sorts it and rebuilds `data/words.csv`.
+- `index.html` is the whole site (no build step). GitHub Pages publishes `main` within a minute or two.
