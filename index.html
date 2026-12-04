@@ -126,6 +126,7 @@ dt{color:var(--mute);font-size:14px;padding-top:2px}dd{margin:0}
 .prose h2{font-size:26px;margin:0 0 8px;line-height:1.4}
 .prose h3{font-size:19px;margin:26px 0 6px}
 .prose ol li,.prose ul li{margin-bottom:8px}
+.prose ul.thx{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.prose ul.thx li{margin:0;padding:4px 12px;border:1px solid var(--rule);border-radius:999px}
 .prose details.ab{margin:18px 0 0;border-top:1px solid var(--rule);padding-top:10px}
 .prose details.ab summary{font-size:19px;font-weight:700;cursor:pointer;list-style:none}
 .prose details.ab summary::-webkit-details-marker{display:none}
@@ -286,7 +287,21 @@ function formHref(w,kind){
   if(FORM.kind)p.set(FORM.kind,FORM.kinds[kind]||kind);
   return FORM.url+"?"+p.toString();
 }
-let VOTES={};
+let VOTES={},THANKS=[];
+// Published summary tabs of the responses sheet (only these two tabs are public, never the raw responses).
+const SHEET={counts:"https://docs.google.com/spreadsheets/d/e/2PACX-1vR9_MiClKNV1ImNGc0Ctf3833ttR6pv5KVkGmsi61nODiwzhfhOJgBbUajLEZz2-B4erJPWoAicMlWJ/pub?single=true&output=csv&gid=1754848881",thanks:"https://docs.google.com/spreadsheets/d/e/2PACX-1vR9_MiClKNV1ImNGc0Ctf3833ttR6pv5KVkGmsi61nODiwzhfhOJgBbUajLEZz2-B4erJPWoAicMlWJ/pub?single=true&output=csv&gid=933565596"};
+function csv(txt){const R=[];let row=[],f="",q=false;for(let i=0;i<txt.length;i++){const c=txt[i];if(q){if(c==='"'){if(txt[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===",")(row.push(f),f="");else if(c==="\n"){row.push(f);R.push(row);row=[];f=""}else if(c!=="\r")f+=c}if(f||row.length){row.push(f);R.push(row)}return R}
+function loadCounts(){
+  fetch(SHEET.counts).then(r=>r.ok?r.text():"").then(txt=>{
+    const by={};W.forEach(w=>{(by[w.en.trim().toLowerCase()]=by[w.en.trim().toLowerCase()]||[]).push(w)});
+    const V={};csv(txt).slice(1).forEach(([en,form,n])=>{n=parseInt(n,10);if(!en||!form||!(n>0))return;
+      const ws=by[en.trim().toLowerCase()]||[];const w=ws.length>1?(ws.find(x=>formsOf(x).includes(form.trim()))||ws[0]):ws[0];if(!w)return;
+      const f=form.trim();V[w.id]=V[w.id]||{};V[w.id][f]=(V[w.id][f]||0)+n});
+    const mine=votes();Object.keys(mine).forEach(id=>{V[id]=V[id]||{};V[id][mine[id]]=Math.max(V[id][mine[id]]||0,1)});
+    VOTES=V;if(S.view==="words")renderPlate();
+  }).catch(()=>{});
+  fetch(SHEET.thanks).then(r=>r.ok?r.text():"").then(txt=>{THANKS=[...new Set(csv(txt).slice(1).map(r=>(r[0]||"").trim()).filter(Boolean))];if(S.view==="join")render()}).catch(()=>{});
+}
 function votes(){let v={};try{v=JSON.parse(localStorage.getItem("wl-vote")||"{}");const old=JSON.parse(localStorage.getItem("wl-used")||"[]");old.forEach(id=>{if(!v[id]){const w=W.find(x=>x.id===id);if(w)v[id]=w.term}})}catch(x){}return v}
 const formsOf=w=>[...new Set([w.term,...(w.others||[])].filter(Boolean))];
 function voteBox(w){
@@ -350,7 +365,7 @@ function renderChrome(){
   const wfl=`<details class="ab"><summary>${t("wf")}</summary><dl>${Object.keys(WFT).map(f=>`<dt>${esc(WFT[f][LI[S.lang]-1])}</dt><dd>${esc(WFD[S.lang][f])}</dd>`).join("")}</dl></details>`;
   const stl=`<dl class="legend2">${Object.keys(ST).map(s=>`<dt><span class="mark ${s}"></span> ${esc(stName(s))}</dt><dd>${esc(STD[s][LI[S.lang]-1])}</dd>`).join("")}</dl>`;
   $("v-about").innerHTML=ABOUT[S.lang].replace("__H0__",HEADS[S.lang][0]).replace("__H1__",HEADS[S.lang][1]).replace("__ST__",stl)+wfl+STORY[S.lang]+BIB.replace("__REF__",t("ref"));
-  $("v-join").innerHTML=JOIN[S.lang]+`<div class="acts">${act(t("suggest"),null,"new",true)}</div>`;
+  $("v-join").innerHTML=(THANKS.length?JOIN[S.lang].replace(/<p>[^<]*<\/p>$/,`<ul class="thx">${THANKS.map(n=>`<li>${esc(n)}</li>`).join("")}</ul>`):JOIN[S.lang])+`<div class="acts">${act(t("suggest"),null,"new",true)}</div>`;
   ["words","about","join"].forEach(v=>$("v-"+v).hidden=v!==S.view);
   $("rv").checked=S.rv;
 }
@@ -385,7 +400,7 @@ $("rv").addEventListener("change",e=>{S.rv=e.target.checked;try{localStorage.set
 addEventListener("hashchange",route);
 if(innerWidth<900)document.querySelector(".fgroup[open]")?.removeAttribute("open");
 try{const q=new URLSearchParams(location.search).get("w");if(q&&!location.hash)history.replaceState(null,"","#w-"+q)}catch(x){}
-fetch("words.json").then(r=>r.json()).then(d=>{W=d;const c={};W.forEach(w=>{const k=w.en.toLowerCase();c[k]=(c[k]||0)+1});DUP=new Set(Object.keys(c).filter(k=>c[k]>1));route();fetch("zg.json").then(r=>r.json()).then(z=>{ZG=z}).catch(()=>{})}).catch(()=>{$("list").innerHTML=`<div class="empty">words.json ?</div>`});
+fetch("words.json").then(r=>r.json()).then(d=>{W=d;const c={};W.forEach(w=>{const k=w.en.toLowerCase();c[k]=(c[k]||0)+1});DUP=new Set(Object.keys(c).filter(k=>c[k]>1));route();loadCounts();fetch("zg.json").then(r=>r.json()).then(z=>{ZG=z}).catch(()=>{})}).catch(()=>{$("list").innerHTML=`<div class="empty">words.json ?</div>`});
 }
 </script>
 
