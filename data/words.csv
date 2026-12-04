@@ -160,7 +160,7 @@ chinese-rice-flower,Chinese rice flower,樹蘭,သနပ်ခါးပန်း
 chinese-yam,Chinese yam,山藥,မျောက်ဥ,,rec,agri,,,
 chitin-solution,chitin solution,甲殼素（液體）,အမာခွံဒြပ်ရည်,ခိုင်တင်;ကြာခယ်စု,rec,agri,,,
 chitosan,Chitosan,殼聚糖,အမာခွံသကြားဒြပ်,ခိုက်တိုစန်;ခယ်ကျွိထန်,rec,chem,calque,အမာခွံ (hard shell) + သကြား (sugar) + ဒြပ် (substance),仿中文「殼聚糖」：殼＋糖＋素，接續 chitin（အမာခွံဒြပ်）。
-chlorophyll,chlorophyll,葉綠素,အရွက်စိမ်းဒြပ်,ကလိုရိုဖီးလ်,rec,chem;agri,calque,အရွက် (leaf) + စိမ်း (green) + ဒြပ် (substance),英文 chloro-(綠) + -phyll(葉) 是希臘語，緬甸文 အရွက်+စိမ်း 正好逐字仿譯，和中文「葉綠素」同一條路。
+chlorophyll,chlorophyll,葉綠素,ရွက်စိမ်းဒြပ်,ကလိုရိုဖီးလ်;အရွက်စိမ်းဒြပ်,rec,chem;agri,calque,ရွက် (leaf) + စိမ်း (green) + ဒြပ် (substance),英文 chloro-(綠) + -phyll(葉) 是希臘語，緬甸文 ရွက်+စိမ်း 正好逐字仿譯，和中文「葉綠素」同一條路。
 chloroplast,Chloroplast,葉綠體,အရွက်စိမ်းတုံး,,rec,agri,,,
 choy-sum,Choy Sum,菜心,တာချီလန်,,rec,agri,,,
 chrysanthenum,Chrysanthenum,菊花,ဂန္ဓမာပန်း,,rec,agri,,,
@@ -177,7 +177,7 @@ clausena,Clausena,過山香,ပျဥ်းတော်သိမ်,,rec,agri,,,
 click-beetle,click beetle,叩頭蟲,ထိုင်ဝမ်အဆိပ်ပိုးဖလံဝါ,,rec,pest,,,
 clove,clove,,လေးညှင်းပွင့်,,rec,agri,,,
 cluster-bean,cluster bean,,ပဲပုဇွန်,,rec,agri,,,
-clutch,clutch,離合器,ခွဲဆက်ကိရိယာ,ကလပ်,rec,transport,calque,ခွဲ (separate) + ဆက် (join) + ကိရိယာ (device),仿中文「離合器」：分開＋接合＋器具。
+clutch,clutch,離合器,ကလပ်,,open,transport,borrowing,,
 cocoa,cocoa,,ကိုကိုး,,rec,agri,,,
 coconut-fibre,"coconut fibre, coir",椰絲,အုန်းဆံ,,rec,agri,,,
 coconut-flower,coconut flower,椰子花,အုန်းပန်း,,rec,agri,,,

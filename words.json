@@ -2998,24 +2998,25 @@
 {
 "en": "chlorophyll",
 "zh": "葉綠素",
-"term": "အရွက်စိမ်းဒြပ်",
+"term": "ရွက်စိမ်းဒြပ်",
 "status": "rec",
 "domains": [
 "chem",
 "agri"
 ],
-"form": "အရွက် (leaf) + စိမ်း (green) + ဒြပ် (substance)",
+"form": "ရွက် (leaf) + စိမ်း (green) + ဒြပ် (substance)",
 "id": "chlorophyll",
-"note_zh": "英文 chloro-(綠) + -phyll(葉) 是希臘語，緬甸文 အရွက်+စိမ်း 正好逐字仿譯，和中文「葉綠素」同一條路。",
+"note_zh": "英文 chloro-(綠) + -phyll(葉) 是希臘語，緬甸文 ရွက်+စိမ်း 正好逐字仿譯，和中文「葉綠素」同一條路。",
 "refs": [],
 "wf": [
 "calque"
 ],
 "others": [
-"ကလိုရိုဖီးလ်"
+"ကလိုရိုဖီးလ်",
+"အရွက်စိမ်းဒြပ်"
 ],
-"note_my": "အင်္ဂလိပ် chloro- (စိမ်း) + -phyll (အရွက်) က ဂရိ စကားလုံး ဖြစ်ပါတယ်။ အရွက်စိမ်းဒြပ် က တစ်ပိုင်းချင်း ဘာသာပြန်ထားတာ ဖြစ်ပြီး တရုတ် 葉綠素 လည်း ဒီနည်းအတိုင်း ဖွဲ့ထားပါတယ်။",
-"note_en": "chloro- (green) + -phyll (leaf) is Greek. အရွက်စိမ်းဒြပ် translates it part by part, as Chinese 葉綠素 does.",
+"note_my": "အင်္ဂလိပ် chloro- (စိမ်း) + -phyll (အရွက်) က ဂရိ စကားလုံး ဖြစ်ပါတယ်။ ရွက်စိမ်းဒြပ် က တစ်ပိုင်းချင်း ဘာသာပြန်ထားတာ ဖြစ်ပြီး တရုတ် 葉綠素 လည်း ဒီနည်းအတိုင်း ဖွဲ့ထားပါတယ်။",
+"note_en": "chloro- (green) + -phyll (leaf) is Greek. ရွက်စိမ်းဒြပ် translates it part by part, as Chinese 葉綠素 does.",
 "sci": ""
 },
 {
@@ -3311,23 +3312,21 @@
 {
 "en": "clutch",
 "zh": "離合器",
-"term": "ခွဲဆက်ကိရိယာ",
-"status": "rec",
+"term": "ကလပ်",
+"status": "open",
 "domains": [
 "transport"
 ],
-"form": "ခွဲ (separate) + ဆက် (join) + ကိရိယာ (device)",
+"form": "",
 "id": "clutch",
-"note_zh": "仿中文「離合器」：分開＋接合＋器具。",
+"note_zh": "",
 "refs": [],
 "wf": [
-"calque"
+"borrowing"
 ],
-"others": [
-"ကလပ်"
-],
-"note_my": "တရုတ် 離合器 (ခွဲ + ဆက် + ကိရိယာ) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
-"note_en": "After Chinese 離合器 'separate + join + device'.",
+"others": [],
+"note_my": "",
+"note_en": "",
 "sci": ""
 },
 {
