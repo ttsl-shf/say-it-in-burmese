@@ -26,7 +26,7 @@ manager,manager,經理、主管,တာဝန်ခံ,မန်နေဂျာ,b
 odometer,odometer,里程表,မိုင်တိုင်,အိုဒိုမီတာ,rec,transport,extension,"မိုင် (mile) + တိုင် (post, gauge)",
 powdery-mildew,powdery mildew,白粉病,ဖားဥမှိုရောဂါ,အဖြူမှုန့်ရောဂါ,rec,pest;agri,existing,ဖားဥ (frog spawn) + မှို (fungus) + ရောဂါ (disease),緬甸文既有說法，優先採用。
 refrigerator,refrigerator,冰箱,ရေခဲသေတ္တာ,,rec,daily,compound;calque,ရေခဲ (ice) + သေတ္တာ (box),構詞與中文「冰箱」相同：冰＋箱。
-rhizobium,rhizobium,根瘤菌,,ရိုင်ဇိုဘီယမ်;အမြစ်အကျိတ်ပိုး;မြစ်ဖုမှို,open,agri;chem,borrowing,,
+rhizobium,rhizobium,根瘤菌,မြစ်ဖုမှို,ရိုင်ဇိုဘီယမ်;အမြစ်အကျိတ်ပိုး,rec,agri;chem,existing;compound,မြစ် (root) + ဖု (nodule) + မှို,農民常用的說法，依原則 1 優先採用。學術上根瘤菌屬於細菌（ဘက်တီးရီးယား），不是真菌。
 root-knot-nematode,root-knot nematode,根瘤線蟲,မြစ်ဖုသံကောင်,နီမတုတ်,rec,pest;agri,compound,မြစ် (root) + ဖု (lump) + သံကောင် (threadworm),
 roundabout,roundabout,圓環,အဝိုင်း,,rec,transport,extension,အဝိုင်း (circle),
 safety-rating,safety rating,安全評等,ဘေးကင်းရေး အဆင့်,,rec,transport,calque,ဘေးကင်း (safe) + ရေး + အဆင့် (grade),

@@ -1,9 +1,10 @@
-# မြန်မာ ဝေါဟာရသစ်တံတား · Myanmar Word Bridge
+# မြန်မာလို ဘယ်လိုခေါ်မလဲ · How do we say it in Burmese?
 
-Burmese renderings for words borrowed from English, with word formation, Chinese equivalents and references.
+Burmese words for English loanwords, with word formation, other forms in use and Chinese equivalents.
 
-- Site: https://ttsl-shf.github.io/myanmar-word-bridge/
+- Site: https://ttsl-shf.github.io/say-it-in-burmese/
 - Data: `words.json`, `data/words.csv`
+- Suggest a word: buttons on each entry open a Google Form
 - Editor: Dahlia (သွန်းသစ်သူ / 晨韞)
 
 **Status: draft.** Entries are under review.

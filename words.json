@@ -519,23 +519,23 @@
 {
 "en": "rhizobium",
 "zh": "根瘤菌",
-"term": "",
-"status": "open",
+"term": "မြစ်ဖုမှို",
+"status": "rec",
 "domains": [
 "agri",
 "chem"
 ],
-"form": "",
+"form": "မြစ် (root) + ဖု (nodule) + မှို",
+"note_zh": "農民常用的說法，依原則 1 優先採用。學術上根瘤菌屬於細菌（ဘက်တီးရီးယား），不是真菌。",
 "id": "rhizobium",
-"note_zh": "",
 "refs": [],
 "wf": [
-"borrowing"
+"existing",
+"compound"
 ],
 "others": [
 "ရိုင်ဇိုဘီယမ်",
-"အမြစ်အကျိတ်ပိုး",
-"မြစ်ဖုမှို"
+"အမြစ်အကျိတ်ပိုး"
 ]
 },
 {
