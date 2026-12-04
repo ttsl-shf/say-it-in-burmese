@@ -38,7 +38,27 @@ main{padding-block:22px 48px}
 .search input{flex:1;border:0;outline:0;background:none;color:var(--ink);font:inherit;font-size:18px;padding:10px 0}
 .search svg{flex:none}
 .count{font-size:14px;color:var(--mute);white-space:nowrap}
-.filters{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.fpanel{margin-top:14px;border:1px solid var(--rule);border-radius:6px}
+.fgroup{padding:10px 14px}
+.fgroup summary{cursor:pointer;list-style:none;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;min-height:32px}
+.fgroup summary::-webkit-details-marker{display:none}
+.fgroup summary::before{content:"▸";color:var(--mute);font-size:13px}
+.fgroup[open] summary::before{content:"▾"}
+.fgroup[open] summary{margin-bottom:8px}
+.flabel .cur{font-weight:400;font-size:14px;color:var(--pr)}
+.fgroup+.fgroup{border-top:1px solid var(--rule)}
+.flabel{font-weight:700;font-size:15px;line-height:1.35}
+.flabel small{display:inline;margin-left:4px}
+.chip small,.nav small{display:block;font-weight:400;font-size:12px;color:var(--mute);font-family:"Literata",Georgia,serif;line-height:1.2}
+.chip small{display:inline;margin-left:6px}
+.chip[aria-pressed=true] small{color:inherit;opacity:.8}
+.nav a{flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.3}
+.nav a[aria-current=page] small{color:var(--pr)}
+.share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--rule)}
+.share span{font-size:14px;color:var(--mute)}
+.btn.sm{font-size:14px;min-height:38px;padding:6px 12px}
+
 .chip{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer;min-height:36px}
 .chip[aria-pressed=true]{background:var(--pr);border-color:var(--pr);color:var(--bg)}
 .chip.st[aria-pressed=true]{background:var(--ink);border-color:var(--ink)}
@@ -111,9 +131,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <input id="q" type="search" autocomplete="off">
       <span class="count" id="count"></span>
     </div>
-    <div class="filters" id="doms"></div>
-    <div class="filters" id="sts"></div>
-    <div class="filters" id="wfs"></div>
+    <div class="fpanel">
+      <details class="fgroup" open><summary class="flabel" id="gDom"></summary><div class="filters" id="doms"></div></details>
+      <details class="fgroup" id="dSt"><summary class="flabel" id="gSt"></summary><div class="filters" id="sts"></div></details>
+      <details class="fgroup" id="dWf"><summary class="flabel" id="gWf"></summary><div class="filters" id="wfs"></div></details>
+    </div>
     <div class="grid">
       <div class="list" id="list"></div>
       <article class="plate" id="plate" aria-live="polite"></article>
@@ -132,20 +154,20 @@ const FORM={url:"https://docs.google.com/forms/d/e/1FAIpQLSeRNM-ISUi6BZZaEfFv3aH
 
 const T={
  my:{sub:"အင်္ဂလိပ်မှ ငှားသုံးနေသော စကားလုံးများအတွက် မြန်မာ ဘာသာပြန် ကိုးကားစာရင်း",words:"ဝေါဟာရများ",about:"ရည်ရွယ်ချက်နှင့် စည်းမျဉ်း",join:"ပါဝင်ကူညီရန်",
-  q:"အင်္ဂလိပ်၊ မြန်မာ သို့မဟုတ် တရုတ်လို ရှာပါ",n:"ခု",all:"နယ်ပယ် အားလုံး",allst:"အခြေအနေ အားလုံး",
-  translit:"အခြား အသုံးများ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"ဖွဲ့ပုံ အားလုံး",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
+  q:"အင်္ဂလိပ်၊ မြန်မာ သို့မဟုတ် တရုတ်လို ရှာပါ",n:"ခု",all:"အားလုံး",allst:"အားလုံး",
+  translit:"အခြား အသုံးများ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"အားလုံး",gDom:"နယ်ပယ်",gSt:"အခြေအနေ",share:"မျှဝေရန်",fb:"Facebook မှာ မျှဝေရန်",copy:"လင့်ခ် ကူးရန်",copied:"ကူးပြီးပါပြီ",more:"အခြား",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
   use:"👍 ဒီစကားလုံးကို သုံးပါမယ်",idea:"💭 အခြားအကြံ ရှိပါတယ်",suggest:"➕ စကားလုံးအသစ် အကြံပြုရန်",propose:"💭 ဘာသာပြန် အကြံပြုရန်",
   none:"ရှာမတွေ့ပါ။",noneAsk:"ဒီစကားလုံးကို အကြံပြုချင်ပါသလား?",back:"← ဝေါဟာရများ",nolink:"(ပုံစံ ချိတ်ဆက်ရန် ကျန်ပါသေးတယ်)",openTxt:"ဘာသာပြန် ရှာဆဲ ဖြစ်ပါတယ်။ အကြံပြုပေးပါ။",
   lic:"CC BY 4.0 ဖြင့် လွတ်လပ်စွာ ကူးယူ မျှဝေနိုင်ပါတယ်။ ကိုးကားရင် ဒီစာရင်းကို ဖော်ပြပေးပါ။",foot2:"စုစည်းသူ: သွန်းသစ်သူ"},
  en:{sub:"How do we say it in Burmese? Burmese words for English loanwords",words:"Words",about:"Principles",join:"Take part",
-  q:"Search in English, Burmese or Chinese",n:"entries",all:"All fields",allst:"All statuses",
-  translit:"Other forms in use",form:"Formation",wf:"Word formation",allwf:"All formations",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
+  q:"Search in English, Burmese or Chinese",n:"entries",all:"All",allst:"All",
+  translit:"Other forms in use",form:"Formation",wf:"Word formation",allwf:"All",gDom:"Field",gSt:"Status",share:"Share",fb:"Share on Facebook",copy:"Copy link",copied:"Copied",more:"More",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
   use:"👍 I'll use this word",idea:"💭 I have another idea",suggest:"➕ Suggest a new word",propose:"💭 Propose a rendering",
   none:"No match.",noneAsk:"Would you like to suggest this word?",back:"← Words",nolink:"(form not linked yet)",openTxt:"No rendering yet. Suggestions welcome.",
   lic:"Free to copy and share under CC BY 4.0, with attribution.",foot2:"Compiled by Dahlia (သွန်းသစ်သူ)"},
  zh:{sub:"緬甸文怎麼說？英文外來語的緬甸文譯名對照",words:"詞條",about:"收錄原則",join:"參與",
-  q:"用英文、緬甸文或中文搜尋",n:"筆",all:"全部領域",allst:"全部狀態",
-  translit:"其他說法",form:"構詞",wf:"構詞方式",allwf:"全部構詞方式",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
+  q:"用英文、緬甸文或中文搜尋",n:"筆",all:"全部",allst:"全部",
+  translit:"其他說法",form:"構詞",wf:"構詞方式",allwf:"全部",gDom:"領域",gSt:"狀態",share:"分享",fb:"分享到 Facebook",copy:"複製連結",copied:"已複製",more:"其他",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
   use:"👍 我會用這個詞",idea:"💭 我有別的想法",suggest:"➕ 提議新詞",propose:"💭 提議譯法",
   none:"找不到。",noneAsk:"要提議這個詞嗎？",back:"← 詞條",nolink:"（表單尚未連結）",openTxt:"尚無譯法，歡迎提議。",
   lic:"採用 CC BY 4.0 授權，歡迎複製、分享，請註明出處。",foot2:"編者：晨韞（သွန်းသစ်သူ）"}};
@@ -187,6 +209,10 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const num=n=>S.lang==="my"?String(n).replace(/\d/g,d=>"၀၁၂၃၄၅၆၇၈၉"[d]):String(n);
 const t=k=>T[S.lang][k];
 const domName=d=>DOM[d][0]+" "+DOM[d][LI[S.lang]];
+const bi=(x,en)=>S.lang==="en"?esc(en):`${esc(x)}<small>${esc(en)}</small>`;
+const tb=k=>bi(t(k),T.en[k]);
+const note=w=>w["note_"+S.lang]||w.note_my||w.note_en||"";
+const shareUrl=w=>location.href.split(/[?#]/)[0]+"?w="+encodeURIComponent(w.id)+"#w-"+w.id;
 const stName=s=>ST[s][LI[S.lang]-1];
 
 function hit(w){
@@ -231,10 +257,11 @@ function renderPlate(){
     ${(w.wf||[]).length?`<dt>${t("wf")}</dt><dd class="tags">${w.wf.map(f=>`<span title="${esc(WFD[S.lang][f])}">${esc(WFT[f][LI[S.lang]-1])}</span>`).join("")}</dd>`:""}
     <dt>${t("zh")}</dt><dd>${esc(w.zh)}</dd>
     <dt>${t("dom")}</dt><dd class="tags">${w.domains.map(d=>`<span>${esc(domName(d))}</span>`).join("")}</dd>
-    ${w.note_zh?`<dt>${t("note")}</dt><dd>${esc(w.note_zh)}</dd>`:""}
+    ${note(w)?`<dt>${t("note")}</dt><dd>${esc(note(w))}</dd>`:""}
     ${refs?`<dt>${t("ref")}</dt><dd><ul>${refs}</ul></dd>`:""}
    </dl>
    <div class="acts">${w.term?act(t("use"),w,"use",true)+act(t("idea"),w,"idea"):act(t("propose"),w,"idea",true)}</div>
+   <div class="share"><span>${t("share")}</span><a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl(w))}" target="_blank" rel="noopener">${t("fb")}</a><button class="btn sm" data-copy="${esc(w.id)}">${t("copy")}</button>${navigator.share?`<button class="btn sm" data-nshare="${esc(w.id)}">${t("more")}</button>`:""}</div>
    ${S.msg?`<div class="msg">${t("nolink")}</div>`:""}
    ${S.rv&&w.review?`<div class="review"><b>審稿意見</b>　${esc(w.review)}</div>`:""}`;
 }
@@ -242,10 +269,14 @@ function renderChrome(){
   document.documentElement.lang=S.lang==="zh"?"zh-Hant":S.lang;
   $("t2").textContent=t("sub");$("q").placeholder=t("q");$("lic").textContent=t("lic");$("foot2").textContent=t("foot2");
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===S.lang));
-  document.querySelectorAll(".nav a").forEach(a=>{a.textContent=t(a.dataset.v);a.toggleAttribute("aria-current",a.dataset.v===S.view);if(a.dataset.v===S.view)a.setAttribute("aria-current","page")});
-  $("doms").innerHTML=`<button class="chip" data-dom="" aria-pressed="${!S.dom}">${t("all")}</button>`+Object.keys(DOM).filter(d=>W.some(w=>w.domains.includes(d))).map(d=>`<button class="chip" data-dom="${d}" aria-pressed="${S.dom===d}">${esc(domName(d))}</button>`).join("");
-  $("sts").innerHTML=`<button class="chip st" data-st="" aria-pressed="${!S.st}">${t("allst")}</button>`+Object.keys(ST).map(s=>`<button class="chip st" data-st="${s}" aria-pressed="${S.st===s}"><span class="mark ${s}"></span> ${esc(stName(s))}</button>`).join("");
-  $("wfs").innerHTML=`<button class="chip st" data-wf="" aria-pressed="${!S.wf}">${t("allwf")}</button>`+Object.keys(WFT).filter(f=>W.some(w=>(w.wf||[]).includes(f))).map(f=>`<button class="chip st" data-wf="${f}" aria-pressed="${S.wf===f}">${esc(WFT[f][LI[S.lang]-1])}</button>`).join("");
+  document.querySelectorAll(".nav a").forEach(a=>{a.innerHTML=tb(a.dataset.v);a.toggleAttribute("aria-current",a.dataset.v===S.view);if(a.dataset.v===S.view)a.setAttribute("aria-current","page")});
+  const cur=v=>v?` <span class="cur">· ${v}</span>`:"";
+  $("gDom").innerHTML=tb("gDom");
+  $("gSt").innerHTML=tb("gSt")+cur(S.st&&esc(stName(S.st)));
+  $("gWf").innerHTML=tb("wf")+cur(S.wf&&esc(WFT[S.wf][LI[S.lang]-1]));
+  $("doms").innerHTML=`<button class="chip" data-dom="" aria-pressed="${!S.dom}">${tb("all")}</button>`+Object.keys(DOM).filter(d=>W.some(w=>w.domains.includes(d))).map(d=>`<button class="chip" data-dom="${d}" aria-pressed="${S.dom===d}">${DOM[d][0]} ${bi(DOM[d][LI[S.lang]],DOM[d][2])}</button>`).join("");
+  $("sts").innerHTML=`<button class="chip st" data-st="" aria-pressed="${!S.st}">${tb("allst")}</button>`+Object.keys(ST).map(s=>`<button class="chip st" data-st="${s}" aria-pressed="${S.st===s}"><span class="mark ${s}"></span> ${bi(stName(s),ST[s][1])}</button>`).join("");
+  $("wfs").innerHTML=`<button class="chip st" data-wf="" aria-pressed="${!S.wf}">${tb("allwf")}</button>`+Object.keys(WFT).filter(f=>W.some(w=>(w.wf||[]).includes(f))).map(f=>`<button class="chip st" data-wf="${f}" aria-pressed="${S.wf===f}">${bi(WFT[f][LI[S.lang]-1],WFT[f][1])}</button>`).join("");
   const wfl=`<h3>${t("wf")}</h3><dl>${Object.keys(WFT).map(f=>`<dt>${esc(WFT[f][LI[S.lang]-1])}</dt><dd>${esc(WFD[S.lang][f])}</dd>`).join("")}</dl>`;
   $("v-about").innerHTML=ABOUT[S.lang]+wfl+STORY[S.lang]+BIB.replace("__REF__",t("ref"));
   $("v-join").innerHTML=JOIN[S.lang]+`<div class="acts">${act(t("suggest"),null,"new",true)}</div>`;
@@ -266,11 +297,15 @@ document.addEventListener("click",e=>{
   const d=e.target.closest("[data-dom]");if(d){S.dom=d.dataset.dom;render();return}
   const s=e.target.closest("[data-st]");if(s){S.st=s.dataset.st;render();return}
   const f=e.target.closest("[data-wf]");if(f){S.wf=f.dataset.wf;render();return}
+  const c=e.target.closest("[data-copy]");if(c){const w=W.find(x=>x.id===c.dataset.copy);const txt=`${w.en} · ${w.term||"?"} | မြန်မာလို ဘယ်လိုခေါ်မလဲ\n${shareUrl(w)}`;try{navigator.clipboard.writeText(txt).then(()=>{c.textContent=t("copied")},()=>{c.textContent=shareUrl(w)})}catch(x){c.textContent=shareUrl(w)}return}
+  const ns=e.target.closest("[data-nshare]");if(ns){const w=W.find(x=>x.id===ns.dataset.nshare);try{navigator.share({title:"မြန်မာလို ဘယ်လိုခေါ်မလဲ",text:`${w.en} · ${w.term||"?"}`,url:shareUrl(w)}).catch(()=>{})}catch(x){}return}
   const b=e.target.closest("[data-act]");if(b){const a=b.closest(".acts");if(a&&!(a.nextElementSibling&&a.nextElementSibling.classList.contains("msg")))a.insertAdjacentHTML("afterend",`<div class="msg">${t("nolink")}</div>`);return}
 });
 $("q").addEventListener("input",e=>{S.q=e.target.value;renderList();renderPlate()});
 $("rv").addEventListener("change",e=>{S.rv=e.target.checked;try{localStorage.setItem("wl-rv",S.rv?"1":"0")}catch(x){}renderPlate()});
 addEventListener("hashchange",route);
+if(innerWidth<900)document.querySelector(".fgroup[open]")?.removeAttribute("open");
+try{const q=new URLSearchParams(location.search).get("w");if(q&&!location.hash)history.replaceState(null,"","#w-"+q)}catch(x){}
 fetch("words.json").then(r=>r.json()).then(d=>{W=d;route()}).catch(()=>{$("list").innerHTML=`<div class="empty">words.json ?</div>`});
 }
 </script>

@@ -16,7 +16,9 @@
 "compound",
 "pali"
 ],
-"others": []
+"others": [],
+"note_my": "မြန်မာ စကားလုံးနဲ့ ပါဠိ ဝေါဟာရရင်း ပေါင်းဖွဲ့ထားပါတယ်။",
+"note_en": "Burmese words combined with a Pali root."
 },
 {
 "en": "antibiotic",
@@ -38,7 +40,9 @@
 "others": [
 "အင်တီဘိုင်အောတစ်",
 "ပဋိဇီဝဆေး"
-]
+],
+"note_my": "ပါဠိ ဝေါဟာရရင်းနဲ့ anti + bio + tic ကို တစ်ပိုင်းချင်း ကိုက်ညီအောင် ဖွဲ့ထားပါတယ်။",
+"note_en": "Pali roots matching anti + bio + tic part by part."
 },
 {
 "en": "article, blog post",
@@ -58,7 +62,9 @@
 ],
 "others": [
 "ပို့စ်"
-]
+],
+"note_my": "ရှိပြီးသား စကားလုံး ဖြစ်ပါတယ်။ ပို့စ် က အင်္ဂလိပ် post ကနေ လာပါတယ်။",
+"note_en": "An existing word; ပို့စ် comes from English 'post'."
 },
 {
 "en": "budget",
@@ -78,7 +84,9 @@
 ],
 "others": [
 "ဘတ်ဂျက်"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "calcium",
@@ -100,7 +108,9 @@
 "others": [
 "ကယ်လဆီယမ်",
 "အရိုးဓာတ်"
-]
+],
+"note_my": "မြန်မာ မူလ အမည် မရှိတဲ့ ဒြပ်စင်တွေကို နိုင်ငံတကာ အသံထွက်အတိုင်း ထားပါတယ်။",
+"note_en": "Elements without a traditional Burmese name keep their international name."
 },
 {
 "en": "carbohydrate",
@@ -121,7 +131,9 @@
 "others": [
 "ကာဘိုဟိုက်ဒရိတ်",
 "ကာဗွန်နှင့်ရေဒြပ်ပေါင်း"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "chlorophyll",
@@ -141,7 +153,9 @@
 ],
 "others": [
 "ကလိုရိုဖီးလ်"
-]
+],
+"note_my": "အင်္ဂလိပ် chloro- (စိမ်း) + -phyll (အရွက်) က ဂရိ စကားလုံး ဖြစ်ပါတယ်။ အရွက်စိမ်းဒြပ် က တစ်ပိုင်းချင်း ဘာသာပြန်ထားတာ ဖြစ်ပြီး တရုတ် 葉綠素 လည်း ဒီနည်းအတိုင်း ဖွဲ့ထားပါတယ်။",
+"note_en": "chloro- (green) + -phyll (leaf) is Greek. အရွက်စိမ်းဒြပ် translates it part by part, as Chinese 葉綠素 does."
 },
 {
 "en": "clutch",
@@ -158,7 +172,9 @@
 "wf": [
 "borrowing"
 ],
-"others": []
+"others": [],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "comment",
@@ -177,7 +193,9 @@
 ],
 "others": [
 "ကွန်မန့်"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "company",
@@ -194,7 +212,9 @@
 "wf": [
 "borrowing"
 ],
-"others": []
+"others": [],
+"note_my": "မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။",
+"note_en": "Fully absorbed into Burmese; listed to record its origin."
 },
 {
 "en": "cost of ownership",
@@ -212,7 +232,9 @@
 "wf": [
 "phrase"
 ],
-"others": []
+"others": [],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "dolomite (soil amendment)",
@@ -231,7 +253,9 @@
 ],
 "others": [
 "ဒိုလိုမိုက်"
-]
+],
+"note_my": "တရုတ် 苦土石灰 (ခါးသော မြေ + ထုံး) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
+"note_en": "Same formation as Chinese 苦土石灰, 'bitter earth lime'."
 },
 {
 "en": "electric car",
@@ -250,7 +274,9 @@
 ],
 "others": [
 "အီးဗွီ (EV)"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "enzyme",
@@ -269,7 +295,9 @@
 ],
 "others": [
 "အင်ဇိုင်း"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "gasket",
@@ -286,7 +314,9 @@
 "wf": [
 "borrowing"
 ],
-"others": []
+"others": [],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "give way",
@@ -303,7 +333,9 @@
 "wf": [
 "calque"
 ],
-"others": []
+"others": [],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "hemoglobin",
@@ -323,7 +355,9 @@
 ],
 "others": [
 "ဟေမိုဂလိုဘင်"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "hybrid (car)",
@@ -342,7 +376,9 @@
 ],
 "others": [
 "ဟိုက်ဘရစ်ကား"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "immigration",
@@ -362,7 +398,9 @@
 ],
 "others": [
 "အင်မီဂရေးရှင်း"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "insurance",
@@ -380,7 +418,9 @@
 "wf": [
 "existing"
 ],
-"others": []
+"others": [],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "ion",
@@ -399,7 +439,9 @@
 ],
 "others": [
 "အိုင်ယွန်"
-]
+],
+"note_my": "ဂရိ ion ရဲ့ မူလ အဓိပ္ပာယ်က သွားသူ၊ ထွက်ခွာသူ ဖြစ်ပါတယ်။ တရုတ် 離子 (ထွက်ခွာသော အမှုန်) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
+"note_en": "Greek ion means 'one that goes'. Same formation as Chinese 離子, 'departing particle'."
 },
 {
 "en": "lavender",
@@ -418,7 +460,9 @@
 ],
 "others": [
 "လာဘန်ဒါ"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "limited (company)",
@@ -438,7 +482,9 @@
 ],
 "others": [
 "လီမိတက်"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "manager",
@@ -457,7 +503,9 @@
 ],
 "others": [
 "မန်နေဂျာ"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "odometer",
@@ -476,7 +524,9 @@
 ],
 "others": [
 "အိုဒိုမီတာ"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "powdery mildew",
@@ -496,7 +546,9 @@
 ],
 "others": [
 "အဖြူမှုန့်ရောဂါ"
-]
+],
+"note_my": "မြန်မာလို ရှိပြီးသား ကောင်းတဲ့ အခေါ်အဝေါ်ကို ဦးစားပေး သုံးထားပါတယ်။",
+"note_en": "An existing Burmese name, used first."
 },
 {
 "en": "refrigerator",
@@ -514,7 +566,9 @@
 "compound",
 "calque"
 ],
-"others": []
+"others": [],
+"note_my": "တရုတ် 冰箱 (ရေခဲ + သေတ္တာ) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
+"note_en": "Same formation as Chinese 冰箱, 'ice + box'."
 },
 {
 "en": "rhizobium",
@@ -536,7 +590,9 @@
 "others": [
 "ရိုင်ဇိုဘီယမ်",
 "အမြစ်အကျိတ်ပိုး"
-]
+],
+"note_my": "လယ်သမားတွေ အသုံးများတဲ့ အခေါ်အဝေါ် ဖြစ်လို့ ဦးစားပေး သုံးထားပါတယ်။ သိပ္ပံနည်းအရ rhizobium က ဘက်တီးရီးယား ဖြစ်ပြီး မှို မဟုတ်ပါ။",
+"note_en": "The term farmers commonly use, so it comes first. Scientifically, rhizobium is a bacterium, not a fungus."
 },
 {
 "en": "root-knot nematode",
@@ -556,7 +612,9 @@
 ],
 "others": [
 "နီမတုတ်"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "roundabout",
@@ -573,7 +631,9 @@
 "wf": [
 "extension"
 ],
-"others": []
+"others": [],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "safety rating",
@@ -590,7 +650,9 @@
 "wf": [
 "calque"
 ],
-"others": []
+"others": [],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "scam",
@@ -610,7 +672,9 @@
 ],
 "others": [
 "စကမ်း"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "seatbelt",
@@ -629,7 +693,9 @@
 ],
 "others": [
 "ဆိဘယ်"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "service record",
@@ -647,7 +713,9 @@
 "compound",
 "derivation"
 ],
-"others": []
+"others": [],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "spore",
@@ -667,7 +735,9 @@
 ],
 "others": [
 "စပိုး"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "sulfur",
@@ -687,7 +757,9 @@
 ],
 "others": [
 "ဆာလဖာ"
-]
+],
+"note_my": "မြန်မာ မူလ ဒြပ်စင်အမည် ဖြစ်ပါတယ်။",
+"note_en": "The traditional Burmese name of the element."
 },
 {
 "en": "television",
@@ -707,7 +779,9 @@
 ],
 "others": [
 "တီဗီ"
-]
+],
+"note_my": "ပစ္စည်းအသစ် ဝင်လာချိန်မှာ မြန်မာ စကားလုံးနဲ့ ဖွဲ့ခဲ့တဲ့ ဥပမာကောင်း ဖြစ်ပါတယ်။ အင်္ဂလိပ် tele-vision က အဝေး + မြင်၊ တရုတ် 電視 က လျှပ်စစ် + ကြည့်၊ မြန်မာက ရုပ်မြင် + သံကြား ဖြစ်ပါတယ်။",
+"note_en": "A classic Burmese coinage from when the object arrived. English tele-vision is 'far + see', Chinese 電視 'electric + look', Burmese 'see images + hear sounds'."
 },
 {
 "en": "test drive",
@@ -724,7 +798,9 @@
 "wf": [
 "calque"
 ],
-"others": []
+"others": [],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "urea",
@@ -744,7 +820,9 @@
 ],
 "others": [
 "ယူရီးယား"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "vetiver",
@@ -764,7 +842,9 @@
 "others": [
 "ဗက်တီဗာ",
 "ကုန်းလျောမြက်"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "vibe coding",
@@ -781,7 +861,9 @@
 "wf": [
 "borrowing"
 ],
-"others": []
+"others": [],
+"note_my": "၂၀၂၅ ခုနှစ်ကစပြီး ခေတ်စားလာတဲ့ စကားလုံး ဖြစ်ပါတယ်။ လိုချင်တာကို သာမန်စကားနဲ့ ပြောပြပြီး AI က ကုဒ်ရေးပေးတာ၊ ကိုယ်တိုင် ကုဒ် မရေး၊ သေချာ မစစ်ဆေးတဲ့ နည်းကို ဆိုလိုပါတယ်။",
+"note_en": "A term popular since 2025: describing what you want in plain language and letting AI write the code, without writing or closely reading it yourself."
 },
 {
 "en": "webpage",
@@ -800,7 +882,9 @@
 ],
 "others": [
 "ဝဘ်ပေ့ချ်"
-]
+],
+"note_my": "",
+"note_en": ""
 },
 {
 "en": "website",
@@ -819,6 +903,8 @@
 ],
 "others": [
 "ဝဘ်ဆိုက်"
-]
+],
+"note_my": "",
+"note_en": ""
 }
 ]
