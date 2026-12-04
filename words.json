@@ -767,6 +767,23 @@
 ]
 },
 {
+"en": "vibe coding",
+"zh": "氛圍程式設計（vibe coding）",
+"term": "",
+"status": "open",
+"domains": [
+"tech"
+],
+"form": "",
+"note_zh": "2025 年起流行的說法：用自然語言描述想要的結果，由 AI 寫程式，使用者自己不寫、也不細看程式碼。",
+"id": "vibe-coding",
+"refs": [],
+"wf": [
+"borrowing"
+],
+"others": []
+},
+{
 "en": "webpage",
 "zh": "網頁",
 "term": "ကွန်ရက်စာမျက်နှာ",
