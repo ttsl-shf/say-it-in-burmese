@@ -18,6 +18,24 @@
 "others": []
 },
 {
+"id": "acidity",
+"en": "acidity",
+"zh": "酸性",
+"term": "အချဥ်ဓာတ်",
+"status": "rec",
+"domains": [
+"chem"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "actinobacteria",
 "en": "Actinobacteria",
 "zh": "放線菌",
@@ -54,6 +72,60 @@
 "others": []
 },
 {
+"id": "activator-solution",
+"en": "activator solution",
+"zh": "活化液",
+"term": "တက်ကြွရည်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "adzuki-bean",
+"en": "adzuki bean",
+"zh": "紅豆",
+"term": "ပဲနီစေ့",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Vigna angularis",
+"others": []
+},
+{
+"id": "aerated-fermentation",
+"en": "aerated fermentation",
+"zh": "曝氣發酵",
+"term": "ဓာတ်ငွေ့ကစော်ဖောက်နည်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "en": "aeroplane",
 "zh": "飛機",
 "term": "လေယာဉ်ပျံ",
@@ -76,6 +148,62 @@
 "sci": ""
 },
 {
+"id": "african-marigold",
+"en": "African marigold",
+"zh": "萬壽菊",
+"term": "ကုလားပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Tagetes erecta",
+"others": [
+"ဝမ့်စို့ကျွှိ"
+]
+},
+{
+"id": "agarwood",
+"en": "agarwood",
+"zh": "沉香",
+"term": "သစ်မွှေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Aquilaria",
+"others": []
+},
+{
+"id": "alkalinity",
+"en": "alkalinity",
+"zh": "鹼性",
+"term": "အငံဓာတ်",
+"status": "rec",
+"domains": [
+"chem"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "aloes",
 "en": "Aloes,socotrine",
 "zh": "蘆薈",
@@ -91,6 +219,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "ambarella",
+"en": "ambarella",
+"zh": "菴摩羅果",
+"term": "ဇီးဖြူ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Spondias dulcis",
 "others": []
 },
 {
@@ -152,6 +298,42 @@
 "en": "amomum corynostachym",
 "zh": "",
 "term": "ဂုံမင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "anabolism",
+"en": "anabolism",
+"zh": "合成代謝 同化作用",
+"term": "ပူးပေါင်းအားပြောင်းခြင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "anaerobic-fermentation",
+"en": "anaerobic fermentation",
+"zh": "厭氧醱酵",
+"term": "အောက်ဆီဂျင်မဲ့ကစော်ဖောက်နည်း",
 "status": "rec",
 "domains": [
 "agri"
@@ -301,6 +483,24 @@
 "others": []
 },
 {
+"id": "armyworm",
+"en": "armyworm",
+"zh": "夜盜蟲",
+"term": "ငမြှောင်တောင်",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "arrowhead",
 "en": "arrowhead",
 "zh": "慈菇/茨菰",
@@ -337,6 +537,24 @@
 "others": []
 },
 {
+"id": "artichoke",
+"en": "artichoke",
+"zh": "朝鮮薊, 菜薊",
+"term": "ပဲပိုးသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cynara cardunculus var. scolymus",
+"others": []
+},
+{
 "en": "article, blog post",
 "zh": "文章",
 "term": "ဆောင်းပါး",
@@ -360,10 +578,10 @@
 "sci": ""
 },
 {
-"id": "asparagus",
-"en": "asparagus",
-"zh": "",
-"term": "ကညွတ်",
+"id": "ashoka-tree",
+"en": "Ashoka tree",
+"zh": "阿育王",
+"term": "အသောက",
 "status": "rec",
 "domains": [
 "agri"
@@ -374,7 +592,47 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "",
+"sci": "Saraca asoca",
+"others": [
+"လုမ္ဗိနီအင်ကြင်း"
+]
+},
+{
+"id": "asparagus",
+"en": "asparagus",
+"zh": "蘆筍",
+"term": "ကညွတ်ပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Asparagus officinalis",
+"others": [
+"ကညွတ်"
+]
+},
+{
+"id": "atlas-moth",
+"en": "Atlas moth",
+"zh": "皇蛾",
+"term": "မြွေခေါင်း ပိုးဖလံ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Attacus atlas",
 "others": []
 },
 {
@@ -393,6 +651,78 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "avocado",
+"en": "avocado",
+"zh": "酪梨",
+"term": "ထောပတ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Persea americana",
+"others": []
+},
+{
+"id": "azalea",
+"en": "azalea, rhododendron",
+"zh": "杜鵑",
+"term": "တောင်ဇလပ်ပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Rhododendron",
+"others": []
+},
+{
+"id": "bacillus",
+"en": "Bacillus (genus)",
+"zh": "芽孢桿菌屬",
+"term": "မျိုးမှုံနုမှိုချောင်းမျိုးနွယ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Bacillus",
+"others": []
+},
+{
+"id": "bacillus-amyloliquefaciens",
+"en": "Bacillus amyloliquefaciens",
+"zh": "澱粉芽孢桿菌",
+"term": "ကစီဓာတ်မှိုမှုံချောင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Bacillus amyloliquefaciens",
 "others": []
 },
 {
@@ -416,6 +746,42 @@
 ]
 },
 {
+"id": "bacillus-subtilis",
+"en": "Bacillus subtilis",
+"zh": "枯草芽孢桿菌",
+"term": "မြက်ခြောက်မျိုးမှုံနုမှိုချောင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Bacillus subtilis",
+"others": []
+},
+{
+"id": "bacterial-leaf-blight",
+"en": "bacterial leaf blight",
+"zh": "白葉枯病",
+"term": "အရွက်ဖြူခြောက်ရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Xanthomonas oryzae pv. oryzae",
+"others": []
+},
+{
 "id": "bacterial-leaf-spot",
 "en": "BACTERIAL LEAF SPOT",
 "zh": "",
@@ -435,6 +801,42 @@
 "ဆီစွန်းရောဂါ",
 "ရိုးမဲဆစ်ပြုတ်ရောဂါ"
 ]
+},
+{
+"id": "bacterial-wilt",
+"en": "bacterial wilt",
+"zh": "青枯病",
+"term": "စိမ်းညိုးရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Ralstonia solanacearum",
+"others": []
+},
+{
+"id": "bael",
+"en": "bael",
+"zh": "木橘",
+"term": "ဥသျှစ်သီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Aegle marmelos",
+"others": []
 },
 {
 "id": "baking-soda",
@@ -473,6 +875,60 @@
 "others": []
 },
 {
+"id": "bamboo-vinegar",
+"en": "bamboo vinegar",
+"zh": "竹醋液",
+"term": "ဝါးချဥ်ရည်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "barley",
+"en": "barley",
+"zh": "大麥",
+"term": "မုယော",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Hordeum vulgare",
+"others": []
+},
+{
+"id": "base-fertilizer",
+"en": "base fertilizer",
+"zh": "底肥/基肥",
+"term": "အောက်ခြေမြေသြဇာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "basil",
 "en": "Basil",
 "zh": "羅勒",
@@ -488,13 +944,89 @@
 "note_my": "",
 "note_en": "",
 "sci": "Ocimum basilicum",
+"others": [
+"ပင်စိမ်းရွက်"
+]
+},
+{
+"id": "basil-leaf",
+"en": "basil leaf",
+"zh": "",
+"term": "ပင်စိမ်းရွက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
 "others": []
+},
+{
+"id": "basil-seed",
+"en": "basil seed",
+"zh": "",
+"term": "ပင်စိမ်းစေ့",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ပင်ပွားစေ့"
+]
 },
 {
 "id": "bath-salt",
 "en": "bath salt",
 "zh": "浴鹽",
 "term": "ဆားခါး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "bay-laurel",
+"en": "bay laurel",
+"zh": "月桂",
+"term": "ကရဝေးပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Laurus nobilis",
+"others": []
+},
+{
+"id": "bay-laurel-leaf",
+"en": "bay laurel leaf",
+"zh": "",
+"term": "ကရဝေးရွက်",
 "status": "rec",
 "domains": [
 "agri"
@@ -599,6 +1131,78 @@
 "others": []
 },
 {
+"id": "bed-making",
+"en": "bed making (raised beds)",
+"zh": "做畦",
+"term": "ဘောင်လုပ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "beet-armyworm",
+"en": "beet armyworm",
+"zh": "甜菜夜蛾(管仔蟲)",
+"term": "ဥနီရွက်စားပိုး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Spodoptera exigua",
+"others": []
+},
+{
+"id": "beetle",
+"en": "beetle",
+"zh": "甲蟲",
+"term": "ပိုးတောင်မာ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "begonia",
+"en": "begonia",
+"zh": "秋海棠",
+"term": "ကြွေပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Begonia",
+"others": []
+},
+{
 "id": "bell-flower",
 "en": "Bell flower",
 "zh": "风铃草",
@@ -614,6 +1218,44 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "bell-pepper",
+"en": "bell pepper",
+"zh": "甜椒",
+"term": "ငရုပ်ပွ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Capsicum annuum",
+"others": [
+"ငရုပ်ချို"
+]
+},
+{
+"id": "bellflower",
+"en": "bellflower",
+"zh": "風鈴草",
+"term": "ခေါင်းလောင်းပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Campanula",
 "others": []
 },
 {
@@ -635,10 +1277,10 @@
 "others": []
 },
 {
-"id": "bitter-gourd",
-"en": "bitter gourd",
-"zh": "",
-"term": "ကြက်ဟင်းခါးသီး",
+"id": "biofilm",
+"en": "biofilm",
+"zh": "生物膜",
+"term": "ဇီဝအမြှေးပါး",
 "status": "rec",
 "domains": [
 "agri"
@@ -653,10 +1295,10 @@
 "others": []
 },
 {
-"id": "black-cumin",
-"en": "black cumin",
-"zh": "",
-"term": "စမုန်နက်",
+"id": "biological-control",
+"en": "biological control",
+"zh": "生物防治",
+"term": "ဇီဝနည်းဖြင့်နိုမ်နင်းခြင်း",
 "status": "rec",
 "domains": [
 "agri"
@@ -669,6 +1311,62 @@
 "note_en": "",
 "sci": "",
 "others": []
+},
+{
+"id": "bird-s-eye-chili",
+"en": "bird's eye chili",
+"zh": "朝天椒",
+"term": "မိုးထိုးငရုပ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Capsicum annuum",
+"others": []
+},
+{
+"id": "bitter-gourd",
+"en": "bitter gourd",
+"zh": "苦瓜",
+"term": "ကြက်ဟင်းခါးသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Momordica charantia",
+"others": []
+},
+{
+"id": "black-cumin",
+"en": "black Cumin",
+"zh": "",
+"term": "ဇီယာစေ့ အနက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"စမုန်နက်"
+]
 },
 {
 "id": "black-heart",
@@ -692,7 +1390,7 @@
 "id": "black-leg",
 "en": "Black Leg",
 "zh": "",
-"term": "ရိုးမဲ၊ အဆစ်ပြုတ်ရောဂါ",
+"term": "ရိုးမဲ",
 "status": "rec",
 "domains": [
 "pest"
@@ -704,13 +1402,33 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [
+"အဆစ်ပြုတ်ရောဂါ"
+]
 },
 {
 "id": "black-pepper",
 "en": "Black Pepper",
 "zh": "",
 "term": "ငရုတ်ကောင်းစေ့ (အနက်)",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "black-soybean",
+"en": "black soybean",
+"zh": "黑豆",
+"term": "မတ်ပဲ",
 "status": "rec",
 "domains": [
 "agri"
@@ -740,6 +1458,80 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "blackstrap-molasses",
+"en": "blackstrap molasses",
+"zh": "黑糖蜜",
+"term": "သကာရည်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"တင်လဲရည်"
+]
+},
+{
+"id": "blanket-flower",
+"en": "blanket flower",
+"zh": "天人菊",
+"term": "နေဂန္ဓာမာပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Gaillardia pulchella",
+"others": []
+},
+{
+"id": "blossom-end-rot",
+"en": "blossom-end rot",
+"zh": "臍腐病",
+"term": "ထိပ်ပုတ်ရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "blue-iris",
+"en": "blue iris",
+"zh": "蓝色鸢尾",
+"term": "စွန်မြီးပြာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Iris",
 "others": []
 },
 {
@@ -779,6 +1571,60 @@
 "others": []
 },
 {
+"id": "bodhi-tree",
+"en": "bodhi tree",
+"zh": "菩提樹",
+"term": "ဗောဓိညောင်ပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Ficus religiosa",
+"others": []
+},
+{
+"id": "bok-choy",
+"en": "bok choy",
+"zh": "小白菜",
+"term": "မုန်ညှင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Brassica rapa subsp. chinensis",
+"others": []
+},
+{
+"id": "borage",
+"en": "borage",
+"zh": "琉璃苣",
+"term": "ခရေပန်းနှင့်ဆင်သောပန်းတစ်မျိုး Borage",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Borago officinalis",
+"others": []
+},
+{
 "id": "borax",
 "en": "Borax",
 "zh": "硼砂",
@@ -815,6 +1661,24 @@
 "others": []
 },
 {
+"id": "boston-ivy",
+"en": "Boston ivy",
+"zh": "地錦/爬山虎",
+"term": "တိုက်ကပ်နွယ်ပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Parthenocissus tricuspidata",
+"others": []
+},
+{
 "id": "botrytis-cinerea",
 "en": "botrytis cinerea",
 "zh": "灰黴病",
@@ -833,6 +1697,78 @@
 "others": []
 },
 {
+"id": "bottle-gourd",
+"en": "bottle gourd",
+"zh": "瓠瓜",
+"term": "ဘူးသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Lagenaria siceraria",
+"others": []
+},
+{
+"id": "bougainvillea",
+"en": "bougainvillea",
+"zh": "九重葛",
+"term": "စက္ကူပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Bougainvillea",
+"others": []
+},
+{
+"id": "braconid-wasp",
+"en": "braconid wasp",
+"zh": "小繭蜂",
+"term": "နကျယ်ကောင်တစ်မျိုး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "brassicaceae",
+"en": "Brassicaceae (cabbage family)",
+"zh": "十字花科",
+"term": "မုန်ညှင်းမျိုးနွယ်ပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Brassicaceae",
+"others": []
+},
+{
 "id": "brinjal",
 "en": "brinjal (egg plant), aubergine",
 "zh": "",
@@ -848,6 +1784,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "broccoli",
+"en": "broccoli",
+"zh": "綠花椰菜",
+"term": "ပန်းဂေါ်ဖီစိမ်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Brassica oleracea var. italica",
 "others": []
 },
 {
@@ -884,6 +1838,80 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": [
+"ရွက်ညိုပြောက်"
+]
+},
+{
+"id": "brown-sugar",
+"en": "brown sugar",
+"zh": "紅糖",
+"term": "ကြံသကာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "bt",
+"en": "Bt (Bacillus thuringiensis)",
+"zh": "蘇力菌",
+"term": "စူးလိမှို",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Bacillus thuringiensis",
+"others": []
+},
+{
+"id": "buddha-s-hand",
+"en": "Buddha's hand",
+"zh": "佛手柑",
+"term": "ရှောက်သခွား",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Citrus medica var. sarcodactylis",
+"others": []
+},
+{
+"id": "buddhist-pine",
+"en": "Buddhist pine",
+"zh": "羅漢松",
+"term": "မြန်မာရေမွှေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Podocarpus macrophyllus",
 "others": []
 },
 {
@@ -928,6 +1956,44 @@
 "others": []
 },
 {
+"id": "burma-padauk",
+"en": "Burma padauk",
+"zh": "花梨木/大果紫檀",
+"term": "သစ်ပိတောက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Pterocarpus macrocarpus",
+"others": [
+"တမလန်း(သစ်နှင်းဆီ)"
+]
+},
+{
+"id": "burmese-rosewood",
+"en": "Burmese rosewood (padauk)",
+"zh": "锡拉树",
+"term": "သစ်လှ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "butter-bean",
 "en": "butter bean",
 "zh": "",
@@ -948,8 +2014,8 @@
 {
 "id": "cabbage",
 "en": "cabbage",
-"zh": "",
-"term": "ဂေါ်ဖီထုပ်၊ မုန်လာထုပ်",
+"zh": "高麗菜/甘藍",
+"term": "ဂေါ်ဖီထုပ်",
 "status": "rec",
 "domains": [
 "agri"
@@ -960,7 +2026,27 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "",
+"sci": "Brassica oleracea var. capitata",
+"others": [
+"မုန်လာထုပ်"
+]
+},
+{
+"id": "cabbage-white-caterpillar",
+"en": "cabbage white caterpillar",
+"zh": "菜青蟲",
+"term": "လိပ်ပြာဖြူပိုးလောင်းပေါက်ဖတ်",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Pieris rapae",
 "others": []
 },
 {
@@ -987,6 +2073,24 @@
 "note_my": "မြန်မာ မူလ အမည် မရှိတဲ့ ဒြပ်စင်တွေကို နိုင်ငံတကာ အသံထွက်အတိုင်း ထားပါတယ်။",
 "note_en": "Elements without a traditional Burmese name keep their international name.",
 "sci": ""
+},
+{
+"id": "cambium",
+"en": "cambium",
+"zh": "形成層",
+"term": "အစာကြော",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
 },
 {
 "id": "camellia",
@@ -1043,6 +2147,24 @@
 "others": []
 },
 {
+"id": "camphor-tree",
+"en": "camphor tree",
+"zh": "(香)樟樹",
+"term": "နလင်ကျော်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cinnamomum camphora",
+"others": []
+},
+{
 "id": "candyleaf",
 "en": "Candyleaf",
 "zh": "甜菊",
@@ -1061,10 +2183,64 @@
 "others": []
 },
 {
+"id": "canna-lily",
+"en": "canna lily",
+"zh": "美人蕉",
+"term": "စံနွင်းနက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Canna indica",
+"others": []
+},
+{
+"id": "cantaloupe",
+"en": "cantaloupe, honeydew melon",
+"zh": "哈密瓜",
+"term": "သခွားမွှေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cucumis melo",
+"others": []
+},
+{
 "id": "car-malt-grass",
 "en": "Car Malt Grass",
 "zh": "貓穗草",
 "term": "ကြောင်ဆေးပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "caraway-seed",
+"en": "caraway seed",
+"zh": "",
+"term": "ကရဝေးစေ့",
 "status": "rec",
 "domains": [
 "agri"
@@ -1103,6 +2279,24 @@
 "sci": ""
 },
 {
+"id": "cardamom-seed",
+"en": "cardamom seed",
+"zh": "",
+"term": "ဖာလာစေ့",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "carnation",
 "en": "Carnation",
 "zh": "康乃馨",
@@ -1119,6 +2313,98 @@
 "note_en": "",
 "sci": "",
 "others": []
+},
+{
+"id": "carrot",
+"en": "carrot",
+"zh": "紅蘿蔔",
+"term": "မုန်လာဥနီ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Daucus carota subsp. sativus",
+"others": []
+},
+{
+"id": "cassava",
+"en": "cassava",
+"zh": "木薯",
+"term": "ပီလောပီနံ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Manihot esculenta",
+"others": []
+},
+{
+"id": "castor-bean",
+"en": "castor bean",
+"zh": "蓖麻",
+"term": "ကြက်ဆူ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Ricinus communis",
+"others": []
+},
+{
+"id": "catabolism",
+"en": "catabolism",
+"zh": "分解代謝",
+"term": "ခွဲထုတ်အားပြောင်းခြင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "caterpillar",
+"en": "caterpillar",
+"zh": "毛毛蟲",
+"term": "ပေါက်ဖတ်",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ခူယားပိုး"
+]
 },
 {
 "id": "catnip",
@@ -1141,8 +2427,8 @@
 {
 "id": "cauliflower",
 "en": "cauliflower",
-"zh": "",
-"term": "ပန်းဂေါ်ဖီ၊ ပန်းမုန်လာ၊ မုန်လာပန်း",
+"zh": "花椰菜",
+"term": "ပန်းဂေါ်ဖီ",
 "status": "rec",
 "domains": [
 "agri"
@@ -1153,8 +2439,31 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "",
-"others": []
+"sci": "Brassica oleracea var. botrytis",
+"others": [
+"ပန်းမုန်လာ",
+"မုန်လာပန်း"
+]
+},
+{
+"id": "celery",
+"en": "celery",
+"zh": "芹菜",
+"term": "တရုတ်နံနံပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Apium graveolens",
+"others": [
+"တရုတ်နံနံ"
+]
 },
 {
 "id": "cell-division",
@@ -1172,6 +2481,62 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "cell-wall",
+"en": "cell wall",
+"zh": "細胞壁",
+"term": "ဆဲလ်နံရံ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "celtuce",
+"en": "celtuce, stem lettuce",
+"zh": "萵筍",
+"term": "ဆလတ်ရိုး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Lactuca sativa var. augustana",
+"others": [
+"မူစွန်း / မှိုစွန်း"
+]
+},
+{
+"id": "ceylon-ironwood",
+"en": "Ceylon ironwood",
+"zh": "鐵力木",
+"term": "ကန့်‌ကော်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Mesua ferrea",
 "others": []
 },
 {
@@ -1194,9 +2559,9 @@
 },
 {
 "id": "chayote",
-"en": "chayote, marrow",
-"zh": "",
-"term": "ဂေါ်ရခါးသီး",
+"en": "chayote",
+"zh": "佛手瓜",
+"term": "ဂေါ်ရခါး",
 "status": "rec",
 "domains": [
 "agri"
@@ -1207,8 +2572,11 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "",
-"others": []
+"sci": "Sechium edule",
+"others": [
+"ဂော်ရခါးသီး",
+"ဂေါ်ရခါးသီး"
+]
 },
 {
 "id": "chemical-fertilizer",
@@ -1249,7 +2617,7 @@
 {
 "id": "cherry",
 "en": "cherry",
-"zh": "",
+"zh": "櫻桃",
 "term": "ချယ်ရီသီး",
 "status": "rec",
 "domains": [
@@ -1261,7 +2629,7 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "",
+"sci": "Prunus",
 "others": []
 },
 {
@@ -1283,10 +2651,46 @@
 "others": []
 },
 {
+"id": "chestnut",
+"en": "chestnut",
+"zh": "栗子",
+"term": "သစ်ချသီး သစ်အယ်သီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Castanea",
+"others": []
+},
+{
 "id": "chick-pea",
 "en": "chick pea",
 "zh": "",
 "term": "ကုလားပဲ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "chilli",
+"en": "chilli",
+"zh": "",
+"term": "ငရုတ်သီး",
 "status": "rec",
 "domains": [
 "agri"
@@ -1337,6 +2741,26 @@
 "others": []
 },
 {
+"id": "chinaberry",
+"en": "chinaberry",
+"zh": "苦練",
+"term": "တမာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Melia azedarach",
+"others": [
+"တရုတ်ဘယ်ရီ"
+]
+},
+{
 "id": "chinese-artichoke",
 "en": "Chinese artichoke",
 "zh": "朝鮮薊/菜薊",
@@ -1352,6 +2776,62 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "chinese-box-orange",
+"en": "Chinese box orange",
+"zh": "石苓舅",
+"term": "ကော်သီးပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Severinia buxifolia",
+"others": [
+"ရှီလင်အံကယ်"
+]
+},
+{
+"id": "chinese-globeflower",
+"en": "Chinese globeflower",
+"zh": "金蓮花",
+"term": "ရွှေဘုရင်မပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Trollius chinensis",
+"others": []
+},
+{
+"id": "chinese-honey-locust",
+"en": "Chinese honey locust",
+"zh": "皂角",
+"term": "မျောက်ငိုသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Gleditsia sinensis",
 "others": []
 },
 {
@@ -1373,6 +2853,42 @@
 "others": []
 },
 {
+"id": "chinese-mahogany",
+"en": "Chinese mahogany",
+"zh": "香椿",
+"term": "တရုတ်အာရဇ်ပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Toona sinensis",
+"others": []
+},
+{
+"id": "chinese-olive",
+"en": "Chinese olive",
+"zh": "香欖",
+"term": "ခရေပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Canarium album",
+"others": []
+},
+{
 "id": "chinese-potato",
 "en": "Chinese potato",
 "zh": "",
@@ -1389,6 +2905,63 @@
 "note_en": "",
 "sci": "",
 "others": []
+},
+{
+"id": "chinese-rice-flower",
+"en": "Chinese rice flower",
+"zh": "樹蘭",
+"term": "သနပ်ခါးပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Aglaia odorata",
+"others": []
+},
+{
+"id": "chinese-yam",
+"en": "Chinese yam",
+"zh": "山藥",
+"term": "မျောက်ဥ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Dioscorea polystachya",
+"others": []
+},
+{
+"id": "chitin-solution",
+"en": "chitin solution",
+"zh": "甲殼素（液體）",
+"term": "အမာခွံဒြပ်ရည်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ခိုင်တင်",
+"ကြာခယ်စု"
+]
 },
 {
 "id": "chitosan",
@@ -1488,6 +3061,62 @@
 "others": []
 },
 {
+"id": "cicada",
+"en": "cicada",
+"zh": "蟬",
+"term": "ပုစဉ်းရင်ကွဲ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "cinnamon",
+"en": "cinnamon",
+"zh": "肉桂",
+"term": "သစ်ကြားပိုးခေါက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cinnamomum",
+"others": [
+"သစ်ဂျပိုး"
+]
+},
+{
+"id": "cinnamon-basil",
+"en": "cinnamon basil",
+"zh": "肉桂羅勒",
+"term": "သစ်ကြားပိုးခေါက်ပင်စိမ်းမွှေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cinnamon basil",
+"others": []
+},
+{
 "id": "citronella",
 "en": "citronella",
 "zh": "",
@@ -1506,6 +3135,42 @@
 "others": []
 },
 {
+"id": "citrus",
+"en": "citrus (genus)",
+"zh": "柑橘屬",
+"term": "အချဉ်သီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Citrus",
+"others": []
+},
+{
+"id": "citrus-foot-rot",
+"en": "citrus foot rot",
+"zh": "柑橘距腐病",
+"term": "လိမ္မော်မျိုးနွယ်ပင်စည်ကျိုးရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "citrus-greening",
 "en": "Citrus greening",
 "zh": "立枯病",
@@ -1513,6 +3178,96 @@
 "status": "rec",
 "domains": [
 "pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "citrus-long-horned-beetle",
+"en": "citrus long-horned beetle",
+"zh": "柑桔窄胸天牛",
+"term": "အချဥ်သီးရင်သေးဂျိုရှည်ပိုးတောင်မာ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "citrus-mealybug",
+"en": "citrus mealybug",
+"zh": "柑桔粉介殼蟲",
+"term": "ပန်းရောင်အချဥ်သီးပိုးစေးနှဲ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Planococcus citri",
+"others": []
+},
+{
+"id": "clausena",
+"en": "Clausena",
+"zh": "過山香",
+"term": "ပျဥ်းတော်သိမ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Clausena",
+"others": []
+},
+{
+"id": "click-beetle",
+"en": "click beetle",
+"zh": "叩頭蟲",
+"term": "ထိုင်ဝမ်အဆိပ်ပိုးဖလံဝါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "clove",
+"en": "clove",
+"zh": "",
+"term": "လေးညှင်းပွင့်",
+"status": "rec",
+"domains": [
+"agri"
 ],
 "form": "",
 "note_zh": "",
@@ -1580,6 +3335,42 @@
 "others": []
 },
 {
+"id": "coconut-fibre",
+"en": "coconut fibre, coir",
+"zh": "椰絲",
+"term": "အုန်းဆံ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "coconut-flower",
+"en": "coconut flower",
+"zh": "椰子花",
+"term": "အုန်းပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "coconut-leaf-beetle",
 "en": "Coconut leaf beetle",
 "zh": "紅胸葉蟲",
@@ -1631,6 +3422,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "Hypothenemus hampei",
+"others": []
+},
+{
+"id": "coffee-hard-scale",
+"en": "coffee hard scale",
+"zh": "咖啡硬介殼蟲",
+"term": "ကော်ဖီအမာခွံပိုးစေးနှဲ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
 "others": []
 },
 {
@@ -1730,6 +3539,82 @@
 "sci": ""
 },
 {
+"id": "compost",
+"en": "compost",
+"zh": "堆肥",
+"term": "မြေဆွေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "compost-accelerator",
+"en": "compost accelerator",
+"zh": "腐熟劑",
+"term": "ဆွေးမြန်မှို",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ပုပ်မြန်ပိုး",
+"ဆွေးမြန်အားစွမ်းမှို",
+"မြေဆွေးပုပ်မြန်အားစွမ်းပိုး"
+]
+},
+{
+"id": "composting",
+"en": "composting (maturation)",
+"zh": "腐熟",
+"term": "ပုပ်ဆွေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "composting-site",
+"en": "composting site",
+"zh": "堆肥場",
+"term": "မြေဆွေးရုံ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "conima-leaves",
 "en": "conima leaves, concinna leaves",
 "zh": "",
@@ -1755,6 +3640,42 @@
 "status": "rec",
 "domains": [
 "chem"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "copper-sulfate",
+"en": "copper sulfate",
+"zh": "硫酸銅",
+"term": "ဒုတ္ထာ",
+"status": "rec",
+"domains": [
+"chem"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "coriander-leaf",
+"en": "coriander Leaf, fresh coriander green",
+"zh": "",
+"term": "နံနံပင်",
+"status": "rec",
+"domains": [
+"agri"
 ],
 "form": "",
 "note_zh": "",
@@ -1820,6 +3741,24 @@
 "others": []
 },
 {
+"id": "corn-earworm",
+"en": "corn earworm",
+"zh": "玉米穗蟲(青蟲)",
+"term": "ပြောင်းရွက်စားပိုး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Helicoverpa zea",
+"others": []
+},
+{
 "id": "cornflower",
 "en": "cornflower",
 "zh": "矢車菊",
@@ -1859,6 +3798,24 @@
 "sci": ""
 },
 {
+"id": "cottony-cushion-scale",
+"en": "cottony cushion scale",
+"zh": "吹綿介殼蟲",
+"term": "မှိုထွက်ပိုးစေးနှဲ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Icerya purchasi",
+"others": []
+},
+{
 "id": "cow-pea",
 "en": "cow pea",
 "zh": "米豆",
@@ -1877,6 +3834,24 @@
 "others": []
 },
 {
+"id": "cowpea",
+"en": "cowpea, yardlong bean",
+"zh": "豇豆",
+"term": "ပဲသီးတောင့်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Vigna unguiculata",
+"others": []
+},
+{
 "id": "cress",
 "en": "cress",
 "zh": "",
@@ -1892,6 +3867,60 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "crop-rotation",
+"en": "crop rotation",
+"zh": "輪作",
+"term": "လှည့်စိုက်ခြင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "croton",
+"en": "croton",
+"zh": "變葉木",
+"term": "ရွက်လှ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Codiaeum variegatum",
+"others": []
+},
+{
+"id": "cucumber",
+"en": "cucumber",
+"zh": "黃瓜",
+"term": "သခွားသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cucumis sativus",
 "others": []
 },
 {
@@ -1931,6 +3960,96 @@
 "others": []
 },
 {
+"id": "curry-leaf",
+"en": "curry leaf",
+"zh": "",
+"term": "ပျဉ်းတော်သိမ်ရွက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "cuticle",
+"en": "cuticle",
+"zh": "角質",
+"term": "အမြှေးပါး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "cutting-propagation",
+"en": "cutting propagation",
+"zh": "阡插法",
+"term": "ကိုင်းဖြတ်စိုက်နည်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "cyanobacteria",
+"en": "cyanobacteria",
+"zh": "藍菌門",
+"term": "စိမ်းပြာရေညှိ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cyanobacteria",
+"others": []
+},
+{
+"id": "cypress",
+"en": "cypress (Chamaecyparis)",
+"zh": "扁柏",
+"term": "ကျောက်ခက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Chamaecyparis",
+"others": []
+},
+{
 "id": "cytochrome",
 "en": "cytochrome",
 "zh": "細胞色素",
@@ -1964,6 +4083,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "daikon-radish",
+"en": "daikon radish",
+"zh": "白蘿蔔",
+"term": "မုန်လာဥ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Raphanus sativus var. longipinnatus",
 "others": []
 },
 {
@@ -2003,10 +4140,120 @@
 "others": []
 },
 {
+"id": "decomposition",
+"en": "decomposition",
+"zh": "分解",
+"term": "ဖြိုခွဲခြင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "derivative",
 "en": "Derivative",
 "zh": "衍生物",
 "term": "ဆင်းသက်ပစ္စည်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "diameter",
+"en": "diameter",
+"zh": "直徑",
+"term": "အချင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "diamondback-moth",
+"en": "diamondback moth",
+"zh": "小菜蛾(吊絲蟲)",
+"term": "စိန်ကွက်ဖလံ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Plutella xylostella",
+"others": []
+},
+{
+"id": "diatomaceous-earth",
+"en": "diatomaceous earth",
+"zh": "矽藻土",
+"term": "ဒိုင်ယာတွန်ရေညှိမြေ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ပုရွက်ဆိတ်ဆေး"
+]
+},
+{
+"id": "dieback",
+"en": "dieback",
+"zh": "乾枯病",
+"term": "ခြောက်ညိုးရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "distillation",
+"en": "distillation",
+"zh": "蒸餾",
+"term": "ပေါင်းခံ",
 "status": "rec",
 "domains": [
 "agri"
@@ -2100,7 +4347,45 @@
 "id": "drum-stick",
 "en": "drum stick",
 "zh": "",
-"term": "ဒန့်သလွန်သီး",
+"term": "ဒန့်သလွန်သီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ဒန့်သလွန်သီး"
+]
+},
+{
+"id": "early-blight",
+"en": "early blight",
+"zh": "早疫病",
+"term": "စောပင်နာကျ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Alternaria solani",
+"others": []
+},
+{
+"id": "ecology",
+"en": "ecology",
+"zh": "生態",
+"term": "ဂေဟစနစ်",
 "status": "rec",
 "domains": [
 "agri"
@@ -2113,6 +4398,26 @@
 "note_en": "",
 "sci": "",
 "others": []
+},
+{
+"id": "eggplant",
+"en": "eggplant, aubergine",
+"zh": "茄子",
+"term": "ခရမ်းသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Solanum melongena",
+"others": [
+"ခရမ်းကြွပ်သီး"
+]
 },
 {
 "id": "elder",
@@ -2191,6 +4496,42 @@
 "others": []
 },
 {
+"id": "emulsification",
+"en": "emulsification",
+"zh": "乳化",
+"term": "ဖြူပျစ်ခြင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "environmental-protection",
+"en": "environmental protection",
+"zh": "環保",
+"term": "သဘာ၀ပတ်၀န်းကျင်ကာကွယ်ရေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "en": "enzyme",
 "zh": "酵素、酶",
 "term": "ကစော်ဒြပ်",
@@ -2231,6 +4572,24 @@
 "others": []
 },
 {
+"id": "essential-oil-distiller",
+"en": "essential oil distiller",
+"zh": "精油提煉機",
+"term": "စပါးလင်‌ပေါင်းအိုး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "ethanol",
 "en": "ethanol",
 "zh": "乙醇",
@@ -2249,10 +4608,176 @@
 "others": []
 },
 {
+"id": "eucalyptus",
+"en": "eucalyptus",
+"zh": "桉樹、尤加利樹",
+"term": "ငှက်ခြောက်ပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Eucalyptus",
+"others": [
+"ယူကလစ်တပ်ပင်"
+]
+},
+{
+"id": "farmyard-manure",
+"en": "farmyard manure",
+"zh": "農家肥",
+"term": "လယ်အိမ်သုံးမြေသြဇာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "fennel",
+"en": "fennel",
+"zh": "茴香",
+"term": "စမုန်စပါး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Foeniculum vulgare",
+"others": [
+"စမုံစပါး"
+]
+},
+{
+"id": "fennel-leaf",
+"en": "fennel leaf",
+"zh": "",
+"term": "စမုန်စပါးရွက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "fennel-seed",
+"en": "fennel seed",
+"zh": "",
+"term": "စမုန်စပါးစေ့",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "fennel-tuber",
+"en": "fennel tuber",
+"zh": "",
+"term": "စမုန်စပါးဥ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "fenugreek",
 "en": "fenugreek",
 "zh": "",
 "term": "ပဲနံ့သာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "fenugreek-leaf",
+"en": "fenugreek leaf",
+"zh": "",
+"term": "ပဲနံ့သာရွက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "fenugreek-seed",
+"en": "fenugreek Seed",
+"zh": "",
+"term": "ပဲနံ့သာစေ့",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "fermentation",
+"en": "fermentation",
+"zh": "發酵",
+"term": "ကစော်ဖောက်",
 "status": "rec",
 "domains": [
 "agri"
@@ -2303,6 +4828,62 @@
 "others": []
 },
 {
+"id": "fertilizer",
+"en": "fertilizer",
+"zh": "肥料",
+"term": "မြေသြဇာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "fertilizer-bag",
+"en": "fertilizer bag",
+"zh": "肥料袋",
+"term": "မြေဆီအိတ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "fig",
+"en": "fig",
+"zh": "無花果",
+"term": "သဖန်းပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Ficus carica",
+"others": [
+"ရေတဖန်း?"
+]
+},
+{
 "id": "fire-ant",
 "en": "Fire ant",
 "zh": "紅火蟻",
@@ -2321,10 +4902,244 @@
 "others": []
 },
 {
+"id": "fixative",
+"en": "fixative (perfumery)",
+"zh": "定香劑",
+"term": "အနံ့ခိုင်ဆေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "flame-tree",
+"en": "flame tree",
+"zh": "鳳凰木",
+"term": "စိန်ပန်း(နီ)",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Delonix regia",
+"others": []
+},
+{
+"id": "flame-vine",
+"en": "flame vine",
+"zh": "炮仗花",
+"term": "သော်ကနွယ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Pyrostegia venusta",
+"others": []
+},
+{
+"id": "flamingo-flower",
+"en": "flamingo flower",
+"zh": "紅鶴芋",
+"term": "ဇာပန်းရွက်ပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Anthurium scherzeranum",
+"others": []
+},
+{
 "id": "flax",
 "en": "Flax",
 "zh": "亚林yàlín",
 "term": "ဗီသွာပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "flaxseed",
+"en": "flaxseed, linseed",
+"zh": "亞麻籽",
+"term": "နှမ်းကြတ်ပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Linum usitatissimum",
+"others": []
+},
+{
+"id": "flea",
+"en": "flea",
+"zh": "跳蚤",
+"term": "အလှေး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "flea-beetle",
+"en": "flea beetle",
+"zh": "跳甲蟲",
+"term": "အဝါစင်းအရွက်သန်း",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "flower-bud-differentiation",
+"en": "flower bud differentiation",
+"zh": "花芽分化",
+"term": "ပန်းအဖူးများပြောင်းလဲခြင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "foliar-fertilizer",
+"en": "foliar fertilizer",
+"zh": "葉面肥",
+"term": "အရွက်မျက်နှာပြင်မြေသြဇာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "food-waste",
+"en": "food waste",
+"zh": "廚餘",
+"term": "စားကျွင်းစားကျန်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "frankincense",
+"en": "frankincense",
+"zh": "乳香",
+"term": "လောဗန်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Boswellia",
+"others": []
+},
+{
+"id": "french-marigold",
+"en": "French marigold",
+"zh": "孔雀草",
+"term": "ဒေါင်းဂန္ဓာမာပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Tagetes patula",
+"others": []
+},
+{
+"id": "fruit-enzyme",
+"en": "fruit enzyme (fermented fruit liquid)",
+"zh": "水果酵素",
+"term": "သစ်သီးချဉ်ဖောက်ရည်",
 "status": "rec",
 "domains": [
 "agri"
@@ -2378,6 +5193,24 @@
 "others": []
 },
 {
+"id": "galangal",
+"en": "galangal",
+"zh": "",
+"term": "ပဒဲကော",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "galingale",
 "en": "galingale",
 "zh": "",
@@ -2399,7 +5232,27 @@
 "id": "gall-nut",
 "en": "gall nut",
 "zh": "",
-"term": "ပဉ္စကာနီသီး",
+"term": "ပဥ္စကာနီသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ပဉ္စကာနီသီး"
+]
+},
+{
+"id": "garam-masala",
+"en": "garam masala, spice mixture, curry powder",
+"zh": "",
+"term": "ဟင်းချက်မှုန့်",
 "status": "rec",
 "domains": [
 "agri"
@@ -2432,6 +5285,26 @@
 "others": []
 },
 {
+"id": "garland-chrysanthemum",
+"en": "garland chrysanthemum (wild)",
+"zh": "山茼蒿山茼蒿",
+"term": "တောင်အော်ရွက်ရိုင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Glebionis coronaria",
+"others": [
+"တောင်အော်ရွက်"
+]
+},
+{
 "id": "garlic",
 "en": "garlic",
 "zh": "大蒜",
@@ -2448,6 +5321,26 @@
 "note_en": "",
 "sci": "",
 "others": []
+},
+{
+"id": "garlic-chives",
+"en": "garlic chives",
+"zh": "韭菜",
+"term": "ဂျူးပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Allium tuberosum",
+"others": [
+"ဂျူးဆိုင် / ဂျိုုးချိုုင်"
+]
 },
 {
 "id": "garlic-pear",
@@ -2488,6 +5381,62 @@
 "sci": ""
 },
 {
+"id": "gauze",
+"en": "gauze",
+"zh": "紗布",
+"term": "ပိတ်ကျဲစ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "giant-taro",
+"en": "giant taro",
+"zh": "海芋",
+"term": "ကုက္ကိုပွင့် Arum",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Alocasia macrorrhizos",
+"others": []
+},
+{
+"id": "ginger",
+"en": "ginger",
+"zh": "薑",
+"term": "ဂျင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Zingiber officinale",
+"others": [
+"ချင်း"
+]
+},
+{
 "id": "ginger-salad",
 "en": "ginger salad",
 "zh": "",
@@ -2509,7 +5458,7 @@
 "id": "ginger-wort",
 "en": "ginger wort",
 "zh": "",
-"term": "ပုတတ်စာ (ပဒတ်စာ)",
+"term": "ပုတတ္စာ",
 "status": "rec",
 "domains": [
 "agri"
@@ -2521,6 +5470,27 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": [
+"ပဒတ္စာ",
+"ပုတတ်စာ (ပဒတ်စာ)"
+]
+},
+{
+"id": "ginseng",
+"en": "ginseng",
+"zh": "人蔘",
+"term": "ဂျင်ဆင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Panax ginseng",
 "others": []
 },
 {
@@ -2544,6 +5514,26 @@
 "sci": ""
 },
 {
+"id": "gmelina",
+"en": "gmelina",
+"zh": "雲南石梓",
+"term": "ယမနေ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Gmelina arborea",
+"others": [
+"ရေမနေ"
+]
+},
+{
 "id": "goa-bean",
 "en": "goa bean, winged bean",
 "zh": "",
@@ -2559,6 +5549,42 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "goji-berry",
+"en": "goji berry",
+"zh": "枸杞",
+"term": "တရုတ်ဝံပုလွေသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Lycium barbarum",
+"others": []
+},
+{
+"id": "golden-shower-tree",
+"en": "golden shower tree",
+"zh": "阿勃勒",
+"term": "ငုရွှေ၀ါ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cassia fistula",
 "others": []
 },
 {
@@ -2580,6 +5606,44 @@
 "others": []
 },
 {
+"id": "golden-trumpet-tree",
+"en": "golden trumpet tree",
+"zh": "黃花風鈴木",
+"term": "မဟော်ကနီ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Handroanthus chrysanthus",
+"others": [
+"သပြေဘူတ"
+]
+},
+{
+"id": "goldenberry",
+"en": "goldenberry",
+"zh": "黃金莓",
+"term": "ဗောက်သီးပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Physalis peruviana",
+"others": []
+},
+{
 "id": "gooseberry",
 "en": "gooseberry",
 "zh": "",
@@ -2587,6 +5651,24 @@
 "status": "rec",
 "domains": [
 "agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "greasy-spot",
+"en": "greasy spot",
+"zh": "油脂病",
+"term": "အဆီရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
 ],
 "form": "",
 "note_zh": "",
@@ -2616,6 +5698,172 @@
 "others": []
 },
 {
+"id": "green-scale",
+"en": "green scale",
+"zh": "黃綠介殼蟲",
+"term": "ဝါစိမ်းပိုးစေနှဲ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "green-stem-lettuce",
+"en": "green stem lettuce",
+"zh": "綠葉嫩莖萵苣",
+"term": "ရွက်စိမ်းရိုးနုဆလတ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Lactuca sativa",
+"others": []
+},
+{
+"id": "green-stink-bug",
+"en": "green stink bug",
+"zh": "綠蝽",
+"term": "ကြမ်းပိုးစိမ်း",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Nezara viridula",
+"others": [
+"ဂျပိုးစိမ်း"
+]
+},
+{
+"id": "grey-mould-fungus",
+"en": "grey mould fungus",
+"zh": "灰葡萄孢菌",
+"term": "မီးခိုးစပျစ်မှိုမျိုးမှုံ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Botrytis cinerea",
+"others": []
+},
+{
+"id": "groundwater",
+"en": "groundwater",
+"zh": "地下水",
+"term": "မြေအောက်ရေ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "grow-bag",
+"en": "grow bag",
+"zh": "美植袋",
+"term": "မြေအိတ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "guava",
+"en": "guava",
+"zh": "芭樂",
+"term": "မာလကာသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Psidium guajava",
+"others": []
+},
+{
+"id": "gummy-stem-blight",
+"en": "gummy stem blight",
+"zh": "蔓枯病",
+"term": "ပင်စည်အစေးထွက်ရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"နွယ်ညိုးရောဂါ"
+]
+},
+{
+"id": "heart-leaved-moonseed",
+"en": "heart-leaved moonseed",
+"zh": "寬筋藤",
+"term": "ဆင်တုန်းမနွယ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Tinospora cordifolia",
+"others": []
+},
+{
 "en": "hemoglobin",
 "zh": "血紅素",
 "term": "သွေးနီဒြပ်",
@@ -2639,10 +5887,46 @@
 "sci": ""
 },
 {
+"id": "herb",
+"en": "herb, herbaceous plant",
+"zh": "草本",
+"term": "ပင်ပျော့",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "hibiscus",
 "en": "Hibiscus",
 "zh": "木槿",
 "term": "ခေါင်ရန်းပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "high-value-cash-crop",
+"en": "high-value cash crop",
+"zh": "高經濟作物",
+"term": "စီးပွားဖြစ်သီးနှံ",
 "status": "rec",
 "domains": [
 "agri"
@@ -2672,6 +5956,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "holy-basil",
+"en": "holy basil",
+"zh": "聖羅勒",
+"term": "ကုလားပင်စိမ်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Ocimum tenuiflorum",
 "others": []
 },
 {
@@ -2715,6 +6017,24 @@
 "en": "host plant",
 "zh": "寄主植物",
 "term": "လက်ခံပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "humidity",
+"en": "humidity",
+"zh": "濕度",
+"term": "စိုထိုင်းမူ",
 "status": "rec",
 "domains": [
 "agri"
@@ -2900,6 +6220,60 @@
 "others": []
 },
 {
+"id": "indian-trumpet-fruit",
+"en": "Indian trumpet fruit",
+"zh": "",
+"term": "ကြောင်လျာသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "indian-trumpet-tree",
+"en": "Indian trumpet tree",
+"zh": "木蝴蝶",
+"term": "ကြောင်လျှာပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Oroxylum indicum",
+"others": []
+},
+{
+"id": "ingredient",
+"en": "ingredient, component",
+"zh": "成分",
+"term": "ပါဝင်ပစ္စည်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "initiator",
 "en": "initiator",
 "zh": "起爆劑",
@@ -2907,6 +6281,24 @@
 "status": "rec",
 "domains": [
 "agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "inorganic-copper-fungicide",
+"en": "inorganic copper fungicide",
+"zh": "無機銅劑",
+"term": "သက်မဲ့ကြေးနီဆေး",
+"status": "rec",
+"domains": [
+"chem"
 ],
 "form": "",
 "note_zh": "",
@@ -2939,6 +6331,24 @@
 "sci": ""
 },
 {
+"id": "intercropping",
+"en": "intercropping",
+"zh": "套種",
+"term": "ရောစိုက်ခြင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "en": "ion",
 "zh": "離子",
 "term": "ထွက်ခွာလျှပ်စစ်ဒြပ်လုံး",
@@ -2959,6 +6369,60 @@
 "note_my": "ဂရိ ion ရဲ့ မူလ အဓိပ္ပာယ်က သွားသူ၊ ထွက်ခွာသူ ဖြစ်ပါတယ်။ တရုတ် 離子 (ထွက်ခွာသော အမှုန်) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
 "note_en": "Greek ion means 'one that goes'. Same formation as Chinese 離子, 'departing particle'.",
 "sci": ""
+},
+{
+"id": "iris",
+"en": "iris",
+"zh": "鸢尾",
+"term": "စွန်မြီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Iris",
+"others": []
+},
+{
+"id": "iron-molybdenum-protein",
+"en": "iron-molybdenum protein",
+"zh": "鐵鉬蛋白",
+"term": "သံမိုလစ်ဒီနမ်အသားဓာတ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "jacaranda",
+"en": "jacaranda",
+"zh": "蘭花楹",
+"term": "စိန်ပန်းပြာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Jacaranda mimosifolia",
+"others": []
 },
 {
 "id": "japanese-honeysuckle",
@@ -2993,9 +6457,10 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "",
+"sci": "Jasminum",
 "others": [
-"မြက်လေးပန်း"
+"မြက်လေးပန်း",
+"မြတ်လေးပန်း"
 ]
 },
 {
@@ -3017,6 +6482,24 @@
 "others": []
 },
 {
+"id": "jute",
+"en": "jute",
+"zh": "黃麻",
+"term": "ဂုန်လျှော်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Corchorus",
+"others": []
+},
+{
 "id": "k2o",
 "en": "K2O",
 "zh": "氧化鉀",
@@ -3035,10 +6518,30 @@
 "others": []
 },
 {
+"id": "kabocha-squash",
+"en": "kabocha squash",
+"zh": "栗子南瓜",
+"term": "ဂျပန်ရွှေဖရုံသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cucurbita maxima",
+"others": [
+"သစ်ချရွှေဖရုံသီး"
+]
+},
+{
 "id": "king-of-bitters",
 "en": "king of bitters",
 "zh": "",
-"term": "ငရုတ်ခါးမျုိုး",
+"term": "ငရုတ်ခါးမျိုး",
 "status": "rec",
 "domains": [
 "agri"
@@ -3050,7 +6553,9 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [
+"ငရုတ်ခါးမျုိုး"
+]
 },
 {
 "id": "kiwi",
@@ -3104,6 +6609,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "konjac",
+"en": "konjac",
+"zh": "蒟蒻",
+"term": "ဝဥ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Amorphophallus konjac",
 "others": []
 },
 {
@@ -3197,10 +6720,102 @@
 "others": []
 },
 {
+"id": "ladybird",
+"en": "ladybird",
+"zh": "瓢蟲",
+"term": "လိပ်ခုံးကျိုင်း",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "lakh",
 "en": "Lakh",
 "zh": "十萬",
 "term": "သိန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "larch",
+"en": "larch",
+"zh": "落叶松",
+"term": "ထင်းရှုးပင်တစ်မျိုး Larch",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Larix",
+"others": []
+},
+{
+"id": "larva",
+"en": "larva",
+"zh": "幼蟲",
+"term": "အကောင်လောင်း",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "late-blight",
+"en": "late blight",
+"zh": "晚疫病",
+"term": "လောင်မဲမှို",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Phytophthora infestans",
+"others": [
+"နှောင်းပင်နာကျ"
+]
+},
+{
+"id": "latency",
+"en": "latency",
+"zh": "潛伏",
+"term": "ငုပ်လျှိုး",
 "status": "rec",
 "domains": [
 "agri"
@@ -3234,33 +6849,13 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "Lavandula angustifolia"
 },
 {
-"id": "leaf-miner",
-"en": "Leaf Miner",
-"zh": "潛葉蛾/蠅 畫圖蟲",
-"term": "ရွက်ထွင်းပိုး",
-"status": "rec",
-"domains": [
-"pest"
-],
-"form": "",
-"note_zh": "",
-"refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
-"sci": "",
-"others": [
-"ယင်"
-]
-},
-{
-"id": "leaf-spot",
-"en": "LEAF SPOT",
-"zh": "",
-"term": "ငှက်မျက်စေ့ရောဂါ၊ မှဲ့ပြောက်စွန်းရောဂါ",
+"id": "leaf-beetle",
+"en": "leaf beetle",
+"zh": "猿葉蟲",
+"term": "ကန်စွန်းဥရွက်စားပိုး",
 "status": "rec",
 "domains": [
 "pest"
@@ -3273,6 +6868,84 @@
 "note_en": "",
 "sci": "",
 "others": []
+},
+{
+"id": "leaf-blight",
+"en": "leaf blight",
+"zh": "葉枯病",
+"term": "အရွက်ညိုးရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "leaf-miner",
+"en": "leaf miner",
+"zh": "斑潛蠅/鬼畫符",
+"term": "တောင်အမေရိကရွက်ထွင်းယင်",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ရွက်ထွင်းပိုး",
+"ယင်"
+]
+},
+{
+"id": "leaf-sheath",
+"en": "leaf sheath",
+"zh": "葉鞘",
+"term": "အရွက်ရိုးတံစွပ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "leaf-spot",
+"en": "leaf spot",
+"zh": "葉斑病",
+"term": "ရွက်စက်ပြောက်ရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ငှက်မျက်စေ့ရောဂါ",
+"မှဲ့ပြောက်စွန်းရောဂါ"
+]
 },
 {
 "id": "leek",
@@ -3347,6 +7020,24 @@
 "others": []
 },
 {
+"id": "lemongrass",
+"en": "lemongrass",
+"zh": "香茅",
+"term": "စပါးလင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cymbopogon",
+"others": []
+},
+{
 "id": "lentil",
 "en": "lentil",
 "zh": "",
@@ -3401,10 +7092,64 @@
 "others": []
 },
 {
+"id": "licorice",
+"en": "licorice",
+"zh": "",
+"term": "နွယ်ချို",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "lime-bean",
 "en": "lime bean",
 "zh": "",
 "term": "ပဲကြား",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "lime-sulfur",
+"en": "lime sulfur",
+"zh": "石灰硫磺合劑",
+"term": "ထုံးဆာလဖာရောဆေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "limestone-cave",
+"en": "limestone cave",
+"zh": "溶洞",
+"term": "ဥမင်",
 "status": "rec",
 "domains": [
 "agri"
@@ -3441,7 +7186,7 @@
 },
 {
 "id": "liquorice",
-"en": "liquorice, licorice",
+"en": "liquorice",
 "zh": "",
 "term": "နွယ်ချို",
 "status": "rec",
@@ -3455,6 +7200,60 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "litchi-downy-blight",
+"en": "litchi downy blight",
+"zh": "荔枝露疫病",
+"term": "လိုင်ချီးဆီးနှင်းကူးစက်ရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "loofah",
+"en": "loofah, sponge gourd",
+"zh": "絲瓜",
+"term": "သပွတ်သီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Luffa",
+"others": []
+},
+{
+"id": "loquat",
+"en": "loquat",
+"zh": "枇杷",
+"term": "တရုတ်နှင်းသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Eriobotrya japonica",
 "others": []
 },
 {
@@ -3476,6 +7275,24 @@
 "others": []
 },
 {
+"id": "lotus-root",
+"en": "lotus root",
+"zh": "蓮藕",
+"term": "ကြာစွယ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Nelumbo nucifera",
+"others": []
+},
+{
 "id": "lutein",
 "en": "Lutein",
 "zh": "葉黃素",
@@ -3494,6 +7311,24 @@
 "others": []
 },
 {
+"id": "macadamia",
+"en": "macadamia",
+"zh": "夏威夷豆",
+"term": "မက္ကာဒေးမီးယား",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Macadamia",
+"others": []
+},
+{
 "id": "madder",
 "en": "Madder",
 "zh": "洋西",
@@ -3509,6 +7344,62 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "mahogany",
+"en": "mahogany",
+"zh": "桃花心木",
+"term": "ရေသင်ဝံ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Swietenia",
+"others": [
+"သင်းဝံ"
+]
+},
+{
+"id": "maize",
+"en": "maize, corn",
+"zh": "玉米",
+"term": "ပြောင်းဖူး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Zea mays",
+"others": []
+},
+{
+"id": "malabar-plum",
+"en": "Malabar plum",
+"zh": "大蒲桃",
+"term": "သပြေကြီးပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Syzygium jambos",
 "others": []
 },
 {
@@ -3552,6 +7443,45 @@
 "others": []
 },
 {
+"id": "mango",
+"en": "mango",
+"zh": "芒果",
+"term": "သရက်သီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Mangifera indica",
+"others": []
+},
+{
+"id": "manuka",
+"en": "manuka",
+"zh": "松紅梅",
+"term": "မနူကာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Leptospermum scoparium",
+"others": [
+"နှင်းပုလဲချယ်ရီ",
+"နှင်းသလဲချယ်ရီ"
+]
+},
+{
 "id": "membrane",
 "en": "membrane",
 "zh": "膜",
@@ -3585,6 +7515,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "menthol",
+"en": "menthol",
+"zh": "薄荷腦",
+"term": "ပရုတ်အေး",
+"status": "rec",
+"domains": [
+"chem"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "薄荷醇",
 "others": []
 },
 {
@@ -3660,6 +7608,224 @@
 "others": []
 },
 {
+"id": "mexican-marigold",
+"en": "Mexican marigold",
+"zh": "芳香萬壽菊",
+"term": "ကုလားမွှေးပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Tagetes lemmonii",
+"others": []
+},
+{
+"id": "microbe",
+"en": "microbe (bacteria or fungi)",
+"zh": "菌",
+"term": "မှို",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "microbial-activation-method",
+"en": "microbial activation method",
+"zh": "微生物活化法",
+"term": "အဏုဇီဝတက်ကြွနည်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "microbial-fertilizer",
+"en": "microbial fertilizer",
+"zh": "菌肥",
+"term": "မှိုမြေဆွေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ပိုးမြေဆွေး"
+]
+},
+{
+"id": "microbial-inoculant-fertilizer",
+"en": "microbial inoculant fertilizer",
+"zh": "微生物菌肥",
+"term": "စပါးခွံမြေဆွေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "microbial-solution",
+"en": "microbial solution",
+"zh": "微生物菌水",
+"term": "အဏုဇီဝမှိုရည်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "microorganism",
+"en": "microorganism",
+"zh": "微生物",
+"term": "အဏုဇီဝ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "milk-powder",
+"en": "milk powder",
+"zh": "牛奶粉",
+"term": "နှို့မှုန့်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "milk-tomato",
+"en": "milk tomato (pale cherry tomato)",
+"zh": "牛奶蕃茄",
+"term": "နွားနို့ခရမ်းချဉ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "millipede",
+"en": "millipede",
+"zh": "千足蟲",
+"term": "ကင်းနားသန်",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "mint",
+"en": "mint",
+"zh": "",
+"term": "ပူစီနံ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "mizuna",
+"en": "mizuna",
+"zh": "京水菜",
+"term": "ဂျပန်ဆလပ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Brassica rapa var. nipposinica",
+"others": []
+},
+{
 "id": "molecule",
 "en": "molecule",
 "zh": "分子",
@@ -3678,10 +7844,266 @@
 "others": []
 },
 {
+"id": "moluccan-albizia",
+"en": "Moluccan albizia",
+"zh": "鐵刀木",
+"term": "မယ်ဆလီ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Albizia falcataria",
+"others": [
+"မယ်ဇာလီ"
+]
+},
+{
+"id": "moringa",
+"en": "moringa, drumstick tree",
+"zh": "辣木",
+"term": "ဒန့်တလွန်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Moringa oleifera",
+"others": []
+},
+{
+"id": "moses-in-the-cradle",
+"en": "Moses-in-the-cradle",
+"zh": "紫背萬年青",
+"term": "ဂမုန်းပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Tradescantia spathacea",
+"others": []
+},
+{
+"id": "moss",
+"en": "moss",
+"zh": "青苔",
+"term": "မြေပြစ်ပင် (ရေညှိ)",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "moth",
+"en": "moth",
+"zh": "蛾",
+"term": "ပိုးဖလံ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "mulberry",
+"en": "mulberry",
+"zh": "桑葚",
+"term": "ပိုးစာပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Morus",
+"others": []
+},
+{
 "id": "mung-bean",
 "en": "mung bean",
 "zh": "",
 "term": "ပဲတီ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ပဲနောက်"
+]
+},
+{
+"id": "muscovado",
+"en": "muscovado (dark brown sugar)",
+"zh": "黑糖",
+"term": "သကြားညို",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "mushroom-grow-bag",
+"en": "mushroom grow bag",
+"zh": "菌菇包",
+"term": "မှိုထုပ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "musk",
+"en": "musk",
+"zh": "麝香",
+"term": "ကတိုးပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "mustard-greens",
+"en": "mustard greens",
+"zh": "芥菜",
+"term": "မုန်ညှင်းစိမ်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Brassica juncea",
+"others": []
+},
+{
+"id": "mustard-oil",
+"en": "mustard oil",
+"zh": "",
+"term": "မုန်ညင်းဆီ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "mustard-seed",
+"en": "mustard seed",
+"zh": "",
+"term": "မုန်ညင်းစေ့",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "myrrh",
+"en": "myrrh",
+"zh": "沒藥",
+"term": "မုရန်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Commiphora myrrha",
+"others": []
+},
+{
+"id": "nano-chitin-from-shrimp-shell",
+"en": "nano chitin from shrimp shell",
+"zh": "蝦殼粉奈米(幾丁質)",
+"term": "ပုစွန်ခွံမှုန့် နန်နို (ခိုင်တင်)",
 "status": "rec",
 "domains": [
 "agri"
@@ -3714,6 +8136,24 @@
 "others": []
 },
 {
+"id": "napa-cabbage",
+"en": "napa cabbage",
+"zh": "大白菜",
+"term": "မုန်ညှင်းဖြူ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Brassica rapa subsp. pekinensis",
+"others": []
+},
+{
 "id": "narcissus",
 "en": "Narcissus",
 "zh": "水仙",
@@ -3729,6 +8169,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "narrow-leaf-water-spinach",
+"en": "narrow-leaf water spinach",
+"zh": "竹葉空心菜",
+"term": "ဝါးကန်းစွန်းရွက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Ipomoea aquatica",
 "others": []
 },
 {
@@ -3750,10 +8208,102 @@
 "others": []
 },
 {
+"id": "narrow-range-oil",
+"en": "narrow-range oil (horticultural oil)",
+"zh": "窄域油",
+"term": "ကျုံ့ဆီ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ကျိုင်ယွိယို"
+]
+},
+{
+"id": "natto",
+"en": "natto",
+"zh": "納豆",
+"term": "ဂျပန်ပဲပုပ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "natural-enemy",
+"en": "natural enemy",
+"zh": "天敵",
+"term": "သဘာဝရန်သူ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "neem-oil",
+"en": "neem oil",
+"zh": "苦楝油",
+"term": "တမာဆီ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "nematicide",
 "en": "Nematicide",
 "zh": "殺線蟲病",
 "term": "နီမတုတ်သတ်ဆေး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "nematode",
+"en": "nematode",
+"zh": "線蟲",
+"term": "သံကောင်လုံး",
 "status": "rec",
 "domains": [
 "pest"
@@ -3876,6 +8426,24 @@
 "others": []
 },
 {
+"id": "noni",
+"en": "noni",
+"zh": "檄樹、黃木巴戟",
+"term": "ရဲယိုသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Morinda citrifolia",
+"others": []
+},
+{
 "id": "north-china-red-elder",
 "en": "North China red elder",
 "zh": "接骨木",
@@ -3912,10 +8480,10 @@
 "others": []
 },
 {
-"id": "nutmeg",
-"en": "nutmeg",
-"zh": "",
-"term": "ဇာဒိပ္ဖိုလ်သီး",
+"id": "nursery-shed",
+"en": "nursery shed",
+"zh": "苗棚",
+"term": "ပျိုးခြံ",
 "status": "rec",
 "domains": [
 "agri"
@@ -3927,6 +8495,80 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "nutmeg",
+"en": "nutmeg",
+"zh": "",
+"term": "ဇာတိပ္ဖိုလ်သီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ဇာဒိပ္ဖိုလ်သီး"
+]
+},
+{
+"id": "nutrient-soil",
+"en": "nutrient soil",
+"zh": "營養土",
+"term": "မြေမဲ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "oak",
+"en": "oak",
+"zh": "橡樹",
+"term": "သစ်ချ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Quercus",
+"others": []
+},
+{
+"id": "oats",
+"en": "oats",
+"zh": "燕麥",
+"term": "အုတ်ဂျုံ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Avena sativa",
 "others": []
 },
 {
@@ -3950,6 +8592,60 @@
 "note_my": "",
 "note_en": "",
 "sci": ""
+},
+{
+"id": "oil-seal",
+"en": "oil seal",
+"zh": "油封",
+"term": "ဝိုက်စီး",
+"status": "rec",
+"domains": [
+"transport"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "okra",
+"en": "okra",
+"zh": "秋葵",
+"term": "ရုံးပတီသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Abelmoschus esculentus",
+"others": []
+},
+{
+"id": "olive-oil",
+"en": "olive oil",
+"zh": "橄欖油",
+"term": "သံလွင်ဆီ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
 },
 {
 "id": "onion",
@@ -3985,6 +8681,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "orange-jasmine",
+"en": "orange jasmine",
+"zh": "七里香",
+"term": "ယုဇနပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Murraya paniculata",
 "others": []
 },
 {
@@ -4024,10 +8738,66 @@
 "others": []
 },
 {
+"id": "oregano",
+"en": "oregano",
+"zh": "牛至",
+"term": "တောရှုံးပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Origanum vulgare",
+"others": [
+"အိုရီဂွန်တောရှုံးပင်"
+]
+},
+{
+"id": "organic",
+"en": "organic",
+"zh": "有機",
+"term": "ဇီဝ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "organic-fertilizer",
 "en": "Organic Fertilizer",
 "zh": "有機肥料",
 "term": "သဘာဝမြေသြဇာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "organic-matter",
+"en": "organic matter",
+"zh": "有機物/ 有機質",
+"term": "ဇီဝပစ္စည်း",
 "status": "rec",
 "domains": [
 "agri"
@@ -4057,6 +8827,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "Bactrocera dorsalis",
+"others": []
+},
+{
+"id": "oriental-melon",
+"en": "oriental melon",
+"zh": "香瓜",
+"term": "သခွားမွှေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cucumis melo var. makuwa",
 "others": []
 },
 {
@@ -4098,6 +8886,24 @@
 "others": []
 },
 {
+"id": "oven",
+"en": "oven",
+"zh": "烤箱",
+"term": "ကင်စက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "oxidase",
 "en": "oxidase",
 "zh": "氧化酶",
@@ -4105,6 +8911,24 @@
 "status": "rec",
 "domains": [
 "chem"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "oyster-shell-powder",
+"en": "oyster shell powder",
+"zh": "蚵殼粉",
+"term": "ကမာခွံမှုန့်",
+"status": "rec",
+"domains": [
+"agri"
 ],
 "form": "",
 "note_zh": "",
@@ -4155,10 +8979,84 @@
 "id": "paprika",
 "en": "paprika",
 "zh": "",
-"term": "ငရုတ်ပွ",
+"term": "ငရုတ်သီးအရောင်မှုန့်",
 "status": "rec",
 "domains": [
 "agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ငရုတ်ပွ"
+]
+},
+{
+"id": "parthenium-weed",
+"en": "parthenium weed",
+"zh": "銀膠菊",
+"term": "ငွေကော်ဂန္ဓမာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Parthenium hysterophorus",
+"others": []
+},
+{
+"id": "passion-fruit",
+"en": "passion fruit",
+"zh": "百香果",
+"term": "ပင်မှည့်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Passiflora edulis",
+"others": []
+},
+{
+"id": "patchouli",
+"en": "patchouli",
+"zh": "廣藿香",
+"term": "သနပ်ပစ္စည်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Pogostemon cablin",
+"others": []
+},
+{
+"id": "pathogen",
+"en": "pathogen",
+"zh": "病原菌",
+"term": "ရောဂါ၏ဘက်တီးရီးယားမှို",
+"status": "rec",
+"domains": [
+"pest"
 ],
 "form": "",
 "note_zh": "",
@@ -4171,9 +9069,9 @@
 },
 {
 "id": "pea",
-"en": "pea, marrow fat, garden pea",
-"zh": "",
-"term": "စားတော်ပဲ",
+"en": "pea",
+"zh": "豌豆",
+"term": "ရွှေပဲသီး",
 "status": "rec",
 "domains": [
 "agri"
@@ -4184,8 +9082,11 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "",
-"others": []
+"sci": "Pisum sativum",
+"others": [
+"စားတော်ပဲ",
+"ပဲ"
+]
 },
 {
 "id": "peace-lily",
@@ -4206,10 +9107,100 @@
 "others": []
 },
 {
+"id": "peach-brown-rot",
+"en": "peach brown rot",
+"zh": "桃褐病",
+"term": "မက်မွန်ညိုရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Monilinia",
+"others": []
+},
+{
+"id": "peach-leaf-curl",
+"en": "peach leaf curl",
+"zh": "桃縮葉病",
+"term": "မက်မွန်ရွက်ကျုံ့ရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Taphrina deformans",
+"others": []
+},
+{
+"id": "peanut",
+"en": "peanut",
+"zh": "土豆/花生",
+"term": "မြေပဲ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Arachis hypogaea",
+"others": []
+},
+{
+"id": "pear",
+"en": "pear",
+"zh": "梨子",
+"term": "သစ်တော်သီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Pyrus",
+"others": []
+},
+{
 "id": "pectin",
 "en": "pectin",
 "zh": "果膠",
 "term": "အသီးကော်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "peeled-pickled-chili",
+"en": "peeled pickled chili",
+"zh": "剝皮辣椒",
+"term": "အခွံငရုပ်?",
 "status": "rec",
 "domains": [
 "agri"
@@ -4296,6 +9287,42 @@
 "others": []
 },
 {
+"id": "peppermint",
+"en": "peppermint",
+"zh": "胡椒薄荷",
+"term": "ငရုတ်ပူစီနံ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Mentha × piperita",
+"others": []
+},
+{
+"id": "pest",
+"en": "pest (insect)",
+"zh": "害蟲",
+"term": "ဖျက်ပိုး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "pesticide",
 "en": "Pesticide",
 "zh": "殺蟲劑",
@@ -4318,6 +9345,24 @@
 "en": "pH",
 "zh": "酸鹼值",
 "term": "ချဥ်ငံဓာတ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "phloem",
+"en": "phloem",
+"zh": "韌皮部",
+"term": "သစ်မာတစ်ရှူး",
 "status": "rec",
 "domains": [
 "agri"
@@ -4404,6 +9449,44 @@
 "others": []
 },
 {
+"id": "photosynthetic-bacteria",
+"en": "photosynthetic bacteria",
+"zh": "光合菌",
+"term": "အလင်းဖွဲ့စည်းမှို",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "physiological-process",
+"en": "physiological process",
+"zh": "生理作用",
+"term": "ဇီဝအတွင်းဖြစ်စဉ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ဇီဝကမ္မ"
+]
+},
+{
 "id": "phytophthora-leaf-sport",
 "en": "Phytophthora leaf sport",
 "zh": "",
@@ -4476,10 +9559,64 @@
 "others": []
 },
 {
+"id": "pineapple",
+"en": "pineapple",
+"zh": "鳳梨",
+"term": "နာနတ်သီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Ananas comosus",
+"others": []
+},
+{
 "id": "pink",
 "en": "Pink",
 "zh": "右竹花",
 "term": "ဇော်မွားပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "plant-ash",
+"en": "plant ash",
+"zh": "草木灰",
+"term": "သစ်မြက်ပြာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "plant-hormone",
+"en": "plant hormone",
+"zh": "植物激素",
+"term": "အပင်ဟော်မုန်း",
 "status": "rec",
 "domains": [
 "agri"
@@ -4512,6 +9649,42 @@
 "others": []
 },
 {
+"id": "poppy-seed",
+"en": "poppy seed",
+"zh": "",
+"term": "ဘိန်းစေ့",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "pot-marigold",
+"en": "pot marigold, calendula",
+"zh": "金盞花",
+"term": "ထပ်တစ်ရာပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Calendula officinalis",
+"others": []
+},
+{
 "id": "potassium-manganate",
 "en": "Potassium manganate",
 "zh": "高錳酸鉀",
@@ -4530,6 +9703,42 @@
 "others": [
 "ကောင်းမုံစွမ်းကျာ"
 ]
+},
+{
+"id": "potato",
+"en": "potato",
+"zh": "馬鈴薯",
+"term": "အာလူး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Solanum tuberosum",
+"others": []
+},
+{
+"id": "potting-soil",
+"en": "potting soil",
+"zh": "培養土",
+"term": "မွေးမြေ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
 },
 {
 "en": "powdery mildew",
@@ -4555,6 +9764,60 @@
 "sci": ""
 },
 {
+"id": "power-tiller",
+"en": "power tiller",
+"zh": "耕耘機",
+"term": "ထွန်စက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "probiotic",
+"en": "probiotic",
+"zh": "益生菌",
+"term": "အကျိုးရှိမှို",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "processed-product",
+"en": "processed product",
+"zh": "加工品",
+"term": "တန်ဖိုးမြှင့်ထုတ်ကုန်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "protein",
 "en": "protein",
 "zh": "蛋白質",
@@ -4575,6 +9838,42 @@
 ]
 },
 {
+"id": "psyllid",
+"en": "psyllid",
+"zh": "木蝨",
+"term": "ကြမ်းပိုး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "pumpkin",
+"en": "pumpkin",
+"zh": "南瓜",
+"term": "ရွှေဖရုံသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cucurbita",
+"others": []
+},
+{
 "id": "purple-basil",
 "en": "Purple basil",
 "zh": "紫羅勒",
@@ -4593,6 +9892,96 @@
 "others": []
 },
 {
+"id": "purpureocillium-lilacinum",
+"en": "Purpureocillium lilacinum",
+"zh": "淡紫擬青黴",
+"term": "ခရမ်းနုပီစလိုမှို",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Purpureocillium lilacinum",
+"others": []
+},
+{
+"id": "pythium",
+"en": "Pythium",
+"zh": "腐霉菌",
+"term": "ပုပ်မှို",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Pythium",
+"others": []
+},
+{
+"id": "red-kuri-squash",
+"en": "red kuri squash",
+"zh": "紅海栗子南瓜",
+"term": "ပင်လယ်နီသစ်ချရွှေဖရုံသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cucurbita maxima",
+"others": []
+},
+{
+"id": "red-leaf-lettuce",
+"en": "red leaf lettuce (loose leaf)",
+"zh": "紅葉拔葉甜萵苣",
+"term": "ရွက်နီခွာဆလတ်ချို",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Lactuca sativa",
+"others": []
+},
+{
+"id": "red-oak-leaf-lettuce",
+"en": "red oak leaf lettuce (frilly)",
+"zh": "紅葉皺葉萵苣",
+"term": "ရွက်နီတွန့်ဆလတ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Lactuca sativa",
+"others": []
+},
+{
 "id": "red-phaseolus",
 "en": "red phaseolus",
 "zh": "",
@@ -4608,6 +9997,60 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "red-sandalwood",
+"en": "red sandalwood",
+"zh": "紫檀",
+"term": "နံ့သာနီ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Pterocarpus santalinus",
+"others": []
+},
+{
+"id": "red-spider-mite",
+"en": "red spider mite",
+"zh": "紅蜘蛛",
+"term": "ပင့်ကူနီ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Tetranychus urticae",
+"others": []
+},
+{
+"id": "red-stem-lettuce",
+"en": "red stem lettuce",
+"zh": "紅葉嫩莖萵苣",
+"term": "ရွက်နီရိုးနုဆလတ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Lactuca sativa",
 "others": []
 },
 {
@@ -4630,6 +10073,78 @@
 "note_my": "တရုတ် 冰箱 (ရေခဲ + သေတ္တာ) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
 "note_en": "Same formation as Chinese 冰箱, 'ice + box'.",
 "sci": ""
+},
+{
+"id": "relative-humidity",
+"en": "relative humidity",
+"zh": "相對濕度",
+"term": "ဆွေမျိုးစိုထိုင်းဆ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "repellent-plant",
+"en": "repellent plant",
+"zh": "忌避植物",
+"term": "ပိုးပြေးပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "reproductive-organ",
+"en": "reproductive organ",
+"zh": "生殖器官",
+"term": "မျိုးပွားအင်္ဂါ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "rhinoceros-beetle",
+"en": "rhinoceros beetle",
+"zh": "獨角仙",
+"term": "ချေးပိုးထိုး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
 },
 {
 "en": "rhizobium",
@@ -4711,6 +10226,114 @@
 "others": []
 },
 {
+"id": "rice-blast",
+"en": "rice blast",
+"zh": "稻瘟病",
+"term": "စပါးဂုတ်ကျိုးရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Magnaporthe oryzae",
+"others": []
+},
+{
+"id": "rice-blast-fungus",
+"en": "rice blast fungus",
+"zh": "稻瘟病/ 稻熱病菌",
+"term": "စပါးဂုတ်ကျိုးရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Magnaporthe oryzae",
+"others": []
+},
+{
+"id": "rice-bran",
+"en": "rice bran",
+"zh": "米糠",
+"term": "ဖွဲနု",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "rice-husk",
+"en": "rice husk",
+"zh": "稻殼",
+"term": "စပါးဖွဲကြမ်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "rice-husk-ash",
+"en": "rice husk ash",
+"zh": "稻穀灰",
+"term": "ဖွဲပြာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "rice-water-weevil",
+"en": "rice water weevil",
+"zh": "水稻象鼻蟲",
+"term": "ဆန်ပိုး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Lissorhoptrus oryzophilus",
+"others": []
+},
+{
 "id": "ridge-gourd",
 "en": "ridge gourd",
 "zh": "",
@@ -4729,10 +10352,48 @@
 "others": []
 },
 {
+"id": "ring-trenching",
+"en": "ring trenching",
+"zh": "挖環狀溝",
+"term": "ကျင်းဝိုက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "root-rot",
-"en": "Root Rot",
-"zh": "",
-"term": "အမြစ်ဆွေးရောဂါ",
+"en": "root rot",
+"zh": "根腐病",
+"term": "အမြစ်ပုပ်ရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"အမြစ်ဆွေးရောဂါ"
+]
+},
+{
+"id": "root-feeding-grub",
+"en": "root-feeding grub",
+"zh": "吃根蟲",
+"term": "အမြစ်စားပိုး",
 "status": "rec",
 "domains": [
 "pest"
@@ -4763,11 +10424,12 @@
 "compound"
 ],
 "others": [
-"နီမတုတ်"
+"နီမတုတ်",
+"အမြစ်ထုံးသံကောင်"
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "Meloidogyne"
 },
 {
 "id": "rose",
@@ -4844,6 +10506,24 @@
 ]
 },
 {
+"id": "rosewood",
+"en": "rosewood (Dalbergia)",
+"zh": "酸枝木",
+"term": "တမလန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Dalbergia",
+"others": []
+},
+{
 "en": "roundabout",
 "zh": "圓環",
 "term": "အဝိုင်း",
@@ -4862,6 +10542,78 @@
 "note_my": "",
 "note_en": "",
 "sci": ""
+},
+{
+"id": "runner-bean",
+"en": "runner bean (oil bean)",
+"zh": "油豆",
+"term": "ပဲစာဥ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "rust",
+"en": "rust",
+"zh": "銹病",
+"term": "သံချေးမှိုရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "rye",
+"en": "rye",
+"zh": "裸麥",
+"term": "ကောက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Secale cereale",
+"others": []
+},
+{
+"id": "sacha-inchi",
+"en": "sacha inchi",
+"zh": "印加果",
+"term": "ကြယ်ပဲ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Plukenetia volubilis",
+"others": []
 },
 {
 "en": "safety rating",
@@ -4917,7 +10669,9 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": []
+"others": [
+"ကံုကမံ"
+]
 },
 {
 "id": "sage",
@@ -4935,6 +10689,60 @@
 "note_my": "",
 "note_en": "",
 "sci": "Salvia officinalis",
+"others": []
+},
+{
+"id": "sago-palm",
+"en": "sago palm (cycad)",
+"zh": "蘇鐵",
+"term": "မုံတိုင်ပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cycas revoluta",
+"others": []
+},
+{
+"id": "sal-tree",
+"en": "sal tree",
+"zh": "娑羅樹",
+"term": "အင်ကြင်းပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Shorea robusta",
+"others": []
+},
+{
+"id": "salad",
+"en": "salad",
+"zh": "沙拉脫",
+"term": "ထိုင်ဝမ်ဆပ်ပြာရည်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
 "others": []
 },
 {
@@ -4974,6 +10782,42 @@
 "others": []
 },
 {
+"id": "sawdust",
+"en": "sawdust, wood shavings",
+"zh": "木屑 木削",
+"term": "လွှစာမှုန့်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "scale-insect",
+"en": "scale insect",
+"zh": "介殼蟲",
+"term": "ပိုးစေးနှဲ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "en": "scam",
 "zh": "詐騙",
 "term": "လိမ်လည်မှု",
@@ -4995,6 +10839,42 @@
 "note_my": "",
 "note_en": "",
 "sci": ""
+},
+{
+"id": "scarab-beetle",
+"en": "scarab beetle",
+"zh": "金龜子",
+"term": "ချေးထိုးပိုး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "schima-wallichii",
+"en": "Schima wallichii",
+"zh": "西南木荷",
+"term": "သစ်ယား",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Schima wallichii",
+"others": []
 },
 {
 "id": "sclerotinia-drop",
@@ -5073,6 +10953,114 @@
 "sci": ""
 },
 {
+"id": "seaweed-powder",
+"en": "seaweed powder",
+"zh": "海藻粉",
+"term": "ပင်လယ်ရေမှော်မှုန့်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "sedge",
+"en": "sedge",
+"zh": "薹草",
+"term": "သက်ကယ်ရွက်ကြားပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Carex",
+"others": []
+},
+{
+"id": "seed-fertilizer",
+"en": "seed fertilizer",
+"zh": "種肥",
+"term": "မျိုးချမြေသြဇာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "seed-scarification",
+"en": "seed scarification (cracking the shell)",
+"zh": "破殼育苗法",
+"term": "အခွံဖေါက်ပျိုးနည်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "seedling-pot",
+"en": "seedling pot",
+"zh": "苗盆",
+"term": "ပျိုးခွက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "semi-looper",
+"en": "semi-looper",
+"zh": "擬尺蠖",
+"term": "ထွာကောင်စိမ်း",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "sensitive-plants",
 "en": "Sensitive plants,mimosa",
 "zh": "含羞草",
@@ -5088,6 +11076,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "septoria-leaf-spot",
+"en": "Septoria leaf spot",
+"zh": "斑枯病",
+"term": "ညိုးပြောက်ရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Septoria",
 "others": []
 },
 {
@@ -5110,6 +11116,96 @@
 "note_my": "",
 "note_en": "",
 "sci": ""
+},
+{
+"id": "sesame",
+"en": "sesame",
+"zh": "",
+"term": "နှမ်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Sesamum indicum",
+"others": []
+},
+{
+"id": "sesame-flower",
+"en": "sesame flower",
+"zh": "芝麻花",
+"term": "ပန်းနှမ်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "sesame-meal",
+"en": "sesame meal",
+"zh": "芝麻粕",
+"term": "နှမ်းကြိတ်ဖတ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "sesame-oil",
+"en": "sesame oil",
+"zh": "",
+"term": "နှမ်းဆီ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "sesame-seed",
+"en": "sesame seed",
+"zh": "",
+"term": "နှမ်းစေ့",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
 },
 {
 "id": "sesames",
@@ -5145,6 +11241,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "shanghai-bok-choy",
+"en": "Shanghai bok choy",
+"zh": "青江菜",
+"term": "ထိုင်ဝမ်မုန်ညှင်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Brassica rapa subsp. chinensis",
 "others": []
 },
 {
@@ -5186,6 +11300,24 @@
 "others": []
 },
 {
+"id": "shoot-leaf-roller",
+"en": "shoot leaf roller",
+"zh": "梢卷葉蛾",
+"term": "ရွက်လိတ်ပိုးဖလံ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "silky-oak",
 "en": "silky oak",
 "zh": "銀樺樹",
@@ -5206,6 +11338,24 @@
 ]
 },
 {
+"id": "silt",
+"en": "silt",
+"zh": "泥沙",
+"term": "သဲနှုံး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "silvery-wormwood",
 "en": "silvery wormwood",
 "zh": "艾草",
@@ -5224,10 +11374,10 @@
 "others": []
 },
 {
-"id": "snake-gourd",
-"en": "snake gourd",
-"zh": "",
-"term": "ပဲလင်းမြွေသီး၊ ဗုံလုံသီး",
+"id": "sinkhole",
+"en": "sinkhole",
+"zh": "天坑",
+"term": "သဘာဝတွင်း",
 "status": "rec",
 "domains": [
 "agri"
@@ -5240,6 +11390,80 @@
 "note_en": "",
 "sci": "",
 "others": []
+},
+{
+"id": "slaked-lime",
+"en": "slaked lime",
+"zh": "白石灰",
+"term": "ထုံး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "slug",
+"en": "slug",
+"zh": "鼻涕蟲",
+"term": "ပက်ကျိ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "slug-caterpillar-moth",
+"en": "slug caterpillar moth",
+"zh": "刺蛾",
+"term": "ပက်ကျိကျိုင်းကောင်",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "snake-gourd",
+"en": "snake gourd",
+"zh": "",
+"term": "ပဲလင်းမြွေသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ဗုံလုံသီး"
+]
 },
 {
 "id": "snowdrop",
@@ -5294,6 +11518,26 @@
 "note_en": "",
 "sci": "",
 "others": []
+},
+{
+"id": "soapberry",
+"en": "soapberry",
+"zh": "無患子",
+"term": "ဆပ်ပြာပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Sapindus saponaria",
+"others": [
+"ကုလားကင်ပွန်းသီး"
+]
 },
 {
 "id": "soft-rot",
@@ -5368,6 +11612,24 @@
 "others": []
 },
 {
+"id": "south-american-palm-weevil",
+"en": "South American palm weevil",
+"zh": "棕櫚橡鼻蟲",
+"term": "အုန်းပိုး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Rhynchophorus palmarum",
+"others": []
+},
+{
 "id": "southern-blight",
 "en": "Southern Blight",
 "zh": "",
@@ -5424,6 +11686,80 @@
 "others": []
 },
 {
+"id": "soybean-meal",
+"en": "soybean meal",
+"zh": "大豆粕",
+"term": "ပဲပုပ်ကြိတ်ဖတ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "spearmint",
+"en": "spearmint",
+"zh": "綠薄荷 / 留蘭香",
+"term": "ပူဒီနာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Mentha spicata",
+"others": []
+},
+{
+"id": "spider-mite",
+"en": "spider mite",
+"zh": "葉螨",
+"term": "ကမျဉ်းနီကောင်",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "spinach",
+"en": "spinach",
+"zh": "菠菜",
+"term": "ဒေါက်ခွပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Spinacia oleracea",
+"others": [
+"ဟင်းနုနွယ်"
+]
+},
+{
 "en": "spore",
 "zh": "孢子",
 "term": "မှိုမျိုးမှုံ",
@@ -5447,6 +11783,80 @@
 "sci": ""
 },
 {
+"id": "spreader",
+"en": "spreader (adjuvant)",
+"zh": "展著劑",
+"term": "ပြန့်ကပ်ဆေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ကျံကျောကျိ"
+]
+},
+{
+"id": "star-anise",
+"en": "star Anise",
+"zh": "",
+"term": "နာနတ်ပွင့်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "star-fruit",
+"en": "star fruit",
+"zh": "楊桃",
+"term": "စောင်းလျားသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Averrhoa carambola",
+"others": []
+},
+{
+"id": "starch",
+"en": "starch",
+"zh": "澱粉",
+"term": "ကစီဓာတ်",
+"status": "rec",
+"domains": [
+"chem"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "steinernema-abbasi",
 "en": "Steinernema abbasi",
 "zh": "蟲生線蟲",
@@ -5454,6 +11864,42 @@
 "status": "rec",
 "domains": [
 "pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "stem-borer",
+"en": "stem borer",
+"zh": "鑽心蟲",
+"term": "ပင်စည်ထိုးပိုး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "stem-rot",
+"en": "stem rot",
+"zh": "樹莖腐爛",
+"term": "ပင်စည်ပုပ်",
+"status": "rec",
+"domains": [
+"agri"
 ],
 "form": "",
 "note_zh": "",
@@ -5524,6 +11970,42 @@
 "sci": ""
 },
 {
+"id": "sulfur-concentrate",
+"en": "sulfur concentrate",
+"zh": "硫磺精",
+"term": "ဆာလဖာအနှစ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "sunflower",
+"en": "sunflower",
+"zh": "向日葵",
+"term": "နေကြာ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Helianthus annuus",
+"others": []
+},
+{
 "id": "sweet-basil",
 "en": "sweet basil",
 "zh": "九層塔",
@@ -5539,7 +12021,9 @@
 "note_my": "",
 "note_en": "",
 "sci": "Ocimum basilicum L.",
-"others": []
+"others": [
+"ပင်စိမ်းချို"
+]
 },
 {
 "id": "sweet-potato",
@@ -5557,6 +12041,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "sweet-potato-weevil",
+"en": "sweet potato weevil",
+"zh": "甘藷蟻象",
+"term": "ကန်စွန်းဥပိုး",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cylas formicarius",
 "others": []
 },
 {
@@ -5596,6 +12098,78 @@
 "others": []
 },
 {
+"id": "symbiosis",
+"en": "symbiosis",
+"zh": "共生",
+"term": "အတူကာကွယ်ရှင်သန်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "synthesis",
+"en": "synthesis",
+"zh": "合成",
+"term": "ပေါင်းစပ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "tamarind-leaf",
+"en": "tamarind Leaf",
+"zh": "",
+"term": "မန်ကျည်းရွက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "tamarind-pod",
+"en": "tamarind pod",
+"zh": "",
+"term": "မန်ကျည်းသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "taro",
 "en": "taro",
 "zh": "",
@@ -5611,6 +12185,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "tea-oil-camellia",
+"en": "tea oil camellia",
+"zh": "苦茶",
+"term": "လက်ဖက်စိမ်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Camellia oleifera",
 "others": []
 },
 {
@@ -5673,6 +12265,42 @@
 "sci": ""
 },
 {
+"id": "termite",
+"en": "termite",
+"zh": "白蟻",
+"term": "ခြ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "termite-mushroom",
+"en": "termite mushroom",
+"zh": "雞縱菌子",
+"term": "မှို",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Termitomyces",
+"others": []
+},
+{
 "en": "test drive",
 "zh": "試駕",
 "term": "စမ်းမောင်း",
@@ -5693,6 +12321,26 @@
 "sci": ""
 },
 {
+"id": "thermopsis-lupinoides",
+"en": "Thermopsis lupinoides",
+"zh": "野決明",
+"term": "မြွေပျောက်မြက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Thermopsis lupinoides",
+"others": [
+"ရယ်ကျွယ်မင်"
+]
+},
+{
 "id": "three-leaved-caper",
 "en": "three leaved caper",
 "zh": "",
@@ -5700,6 +12348,24 @@
 "status": "rec",
 "domains": [
 "agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "thrips",
+"en": "thrips",
+"zh": "薊馬",
+"term": "လှေးပိုး",
+"status": "rec",
+"domains": [
+"pest"
 ],
 "form": "",
 "note_zh": "",
@@ -5731,10 +12397,64 @@
 ]
 },
 {
+"id": "tobacco",
+"en": "tobacco",
+"zh": "煙草",
+"term": "ဆေးရွက်ကြီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Nicotiana tabacum",
+"others": []
+},
+{
+"id": "tobacco-cutworm",
+"en": "tobacco cutworm",
+"zh": "斜紋夜蛾(黑肚蟲)",
+"term": "ငမြှောင်တောင်",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Spodoptera litura",
+"others": []
+},
+{
 "id": "tomato",
 "en": "tomato",
 "zh": "番茄",
 "term": "ခရမ်းချဥ်သီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "top-dressing",
+"en": "top dressing (fertilizer)",
+"zh": "追肥",
+"term": "မြေဆွေးလိုက်ခြင်း",
 "status": "rec",
 "domains": [
 "agri"
@@ -5764,6 +12484,60 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "trace-element",
+"en": "trace element",
+"zh": "微量元素",
+"term": "အနည်းလိုဒြပ်စင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "trichoderma",
+"en": "Trichoderma",
+"zh": "黴菌 / 木霉菌",
+"term": "ထရိုက်ကိုဒါးမားမှိုသတ်ဆေး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Trichoderma",
+"others": []
+},
+{
+"id": "tropical-almond",
+"en": "tropical almond",
+"zh": "大葉欖仁樹",
+"term": "ဗန်ဒါ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Terminalia catappa",
 "others": []
 },
 {
@@ -5821,10 +12595,64 @@
 "others": []
 },
 {
+"id": "turmeric-powder",
+"en": "turmeric powder",
+"zh": "",
+"term": "နနွင်းမှုန့်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "turning-the-compost-pile",
+"en": "turning the compost pile",
+"zh": "翻堆",
+"term": "မွှေ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "turnip",
 "en": "turnip",
 "zh": "大頭菜",
 "term": "ခါဗုဥ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "underground-river",
+"en": "underground river",
+"zh": "暗河",
+"term": "မြေအောက်‌မြစ်",
 "status": "rec",
 "domains": [
 "agri"
@@ -5898,6 +12726,24 @@
 "others": []
 },
 {
+"id": "vessel",
+"en": "vessel (xylem)",
+"zh": "導管",
+"term": "ပြွန်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "en": "vetiver",
 "zh": "岩蘭草、香根草",
 "term": "မြက်မြစ်မွှေး",
@@ -5918,7 +12764,7 @@
 ],
 "note_my": "",
 "note_en": "",
-"sci": ""
+"sci": "Chrysopogon zizanioides"
 },
 {
 "en": "vibe coding",
@@ -5941,6 +12787,24 @@
 "sci": ""
 },
 {
+"id": "viscous-substance",
+"en": "viscous substance",
+"zh": "黏稠物質",
+"term": "စေးကပ်ပစ္စည်းများ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "wasp",
 "en": "Wasp",
 "zh": "黃蜂",
@@ -5956,6 +12820,24 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "water-chestnut",
+"en": "water chestnut",
+"zh": "荸薺",
+"term": "ဝက်မျှင်ဥ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Eleocharis dulcis",
 "others": []
 },
 {
@@ -5992,6 +12874,42 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
+"others": []
+},
+{
+"id": "water-spinach",
+"en": "water spinach",
+"zh": "空心菜",
+"term": "ကန်စွန်းရွက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Ipomoea aquatica",
+"others": []
+},
+{
+"id": "wax-apple",
+"en": "wax apple",
+"zh": "蓮霧",
+"term": "နှင်းသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Syzygium samarangense",
 "others": []
 },
 {
@@ -6039,10 +12957,46 @@
 "sci": ""
 },
 {
+"id": "weeding",
+"en": "weeding",
+"zh": "除草",
+"term": "ပေါင်းနှက်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "wheat",
 "en": "wheat",
 "zh": "",
 "term": "ဂျုံ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Triticum aestivum",
+"others": []
+},
+{
+"id": "wheat-bran",
+"en": "wheat bran",
+"zh": "麩皮",
+"term": "ဂျုံဖွဲနု",
 "status": "rec",
 "domains": [
 "agri"
@@ -6075,6 +13029,114 @@
 "others": []
 },
 {
+"id": "white-champaca",
+"en": "white champaca",
+"zh": "白玉蘭",
+"term": "စံကားဖြူ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Magnolia × alba",
+"others": []
+},
+{
+"id": "white-chrysanthemum",
+"en": "white chrysanthemum",
+"zh": "白菊",
+"term": "ကြက်လည်ဆံ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "white-grub",
+"en": "white grub",
+"zh": "雞母蟲",
+"term": "ဖိုးလမင်း",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "white-leadtree",
+"en": "white leadtree",
+"zh": "銀合歡",
+"term": "ဘောစကိုင်းပင်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Leucaena leucocephala",
+"others": []
+},
+{
+"id": "white-leaf-disease",
+"en": "white leaf disease",
+"zh": "白葉病",
+"term": "အရွက်ဖြူရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "white-orchid-tree",
+"en": "white orchid tree",
+"zh": "白花羊蹄甲",
+"term": "စွယ်တော်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Bauhinia acuminata",
+"others": []
+},
+{
 "id": "white-pumpkin",
 "en": "white pumpkin, marrow",
 "zh": "冬瓜",
@@ -6082,6 +13144,42 @@
 "status": "rec",
 "domains": [
 "agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
+"id": "white-rust",
+"en": "white rust",
+"zh": "白銹病",
+"term": "သံချေးဖြူမှိုရောဂါ",
+"status": "rec",
+"domains": [
+"pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Albugo",
+"others": []
+},
+{
+"id": "whitefly",
+"en": "whitefly",
+"zh": "粉蝨",
+"term": "ယင်ဖြူ",
+"status": "rec",
+"domains": [
+"pest"
 ],
 "form": "",
 "note_zh": "",
@@ -6112,12 +13210,50 @@
 },
 {
 "id": "wilt",
-"en": "Wilt",
-"zh": "",
-"term": "ပင်ညှိုးရောဂါ",
+"en": "wilt (Fusarium wilt)",
+"zh": "枯萎病",
+"term": "ညှိုးကျရောဂါ",
 "status": "rec",
 "domains": [
 "pest"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ပင်ညှိုးရောဂါ"
+]
+},
+{
+"id": "wood-apple",
+"en": "wood apple",
+"zh": "象橘",
+"term": "သီးသီး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Limonia acidissima",
+"others": []
+},
+{
+"id": "wood-vinegar",
+"en": "wood vinegar",
+"zh": "木醋液",
+"term": "သစ်ချဥ်ရည်",
+"status": "rec",
+"domains": [
+"agri"
 ],
 "form": "",
 "note_zh": "",
@@ -6165,6 +13301,24 @@
 "others": []
 },
 {
+"id": "xylem",
+"en": "xylem",
+"zh": "木質部",
+"term": "ရေကြော",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": []
+},
+{
 "id": "yarrow",
 "en": "yarrow",
 "zh": "西洋蓍草",
@@ -6190,6 +13344,80 @@
 "status": "rec",
 "domains": [
 "agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"တဆေး"
+]
+},
+{
+"id": "yellow-champaca",
+"en": "yellow champaca",
+"zh": "黃玉蘭",
+"term": "စံကားဝါ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Magnolia champaca",
+"others": []
+},
+{
+"id": "yellow-zucchini",
+"en": "yellow zucchini",
+"zh": "黃櫛瓜",
+"term": "အဝါရောင်သခွား",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Cucurbita pepo",
+"others": []
+},
+{
+"id": "yesterday-today-and-tomorrow",
+"en": "yesterday-today-and-tomorrow",
+"zh": "番茉莉",
+"term": "ဖြူပြာမူရာပန်း",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "Brunfelsia hopeana",
+"others": []
+},
+{
+"id": "zinc",
+"en": "zinc",
+"zh": "鋅",
+"term": "သွပ်",
+"status": "rec",
+"domains": [
+"chem"
 ],
 "form": "",
 "note_zh": "",
