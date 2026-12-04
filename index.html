@@ -127,7 +127,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <script>
 {
 // Google Form, filled in once the form exists. Leave url empty to show the "not yet linked" note.
-const FORM={url:"",en:"",term:"",kind:""};
+const FORM={url:"https://docs.google.com/forms/d/e/1FAIpQLSeRNM-ISUi6BZZaEfFv3aHRlIVh42jS0ej-fPv1tGyBtwlgaw/viewform",en:"entry.1054061643",term:"entry.1320616708",kind:"entry.2105632167",
+ kinds:{use:"👍 I'll use this word · ဒီစကားလုံးကို သုံးပါမယ်",idea:"💭 I have another idea · အခြားအကြံ ရှိပါတယ်",new:"➕ New word · စကားလုံးအသစ် အကြံပြု"}};
 
 const T={
  my:{sub:"အင်္ဂလိပ်မှ ငှားသုံးနေသော စကားလုံးများအတွက် မြန်မာ ဘာသာပြန် ကိုးကားစာရင်း",words:"ဝေါဟာရများ",about:"ရည်ရွယ်ချက်နှင့် စည်းမျဉ်း",join:"ပါဝင်ကူညီရန်",
@@ -199,9 +200,9 @@ function hit(w){
 function formHref(w,kind){
   if(!FORM.url)return "";
   const p=new URLSearchParams();p.set("usp","pp_url");
-  if(FORM.en)p.set(FORM.en,w?w.en:S.q);
+  if(FORM.en&&(w||S.q))p.set(FORM.en,w?w.en:S.q);
   if(FORM.term&&w)p.set(FORM.term,w.term);
-  if(FORM.kind)p.set(FORM.kind,kind);
+  if(FORM.kind)p.set(FORM.kind,FORM.kinds[kind]||kind);
   return FORM.url+"?"+p.toString();
 }
 function act(label,w,kind,pri){
