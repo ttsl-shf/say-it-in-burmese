@@ -6,6 +6,8 @@ Run from the repository root:  python3 tools/build.py
   2. tools/static_pages.py  plain HTML for search engines and AI: w/<id>/ (one page per
                       entry), f/<field>/ (one per field), about/ (needs Playwright),
                       llms.txt, head tags and footer links in index.html, sitemap.xml
+  4. zhs.json         simplified-character Chinese, so simplified typing finds entries
+                      (needs: pip install --break-system-packages opencc-python-reimplemented)
   3. zg.json          Zawgyi spellings of the Burmese, so Zawgyi typing finds entries
                       (needs: pip install --break-system-packages python-myanmar)
 PDF word lists are separate: python3 tools/build_pdf.py
@@ -40,6 +42,24 @@ def main():
         print(f"zg.json: {len(zg)} entries")
     except ImportError:
         print("python-myanmar not installed: zg.json left as it was")
+    zhs(W)
+
+def zhs(W):
+    """Simplified-character spellings of the Chinese, so typing in simplified Chinese finds entries."""
+    try:
+        from opencc import OpenCC
+    except ImportError:
+        print("opencc not installed (pip install --break-system-packages opencc-python-reimplemented): zhs.json left as it was")
+        return
+    t2s = OpenCC("t2s")
+    out = {}
+    for w in W:
+        z = w.get("zh", "")
+        s = t2s.convert(z) if z else ""
+        if s and s != z: out[w["id"]] = s
+    json.dump(out, open(os.path.join(ROOT, "zhs.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print(f"zhs.json: {len(out)} entries")
+
 
 if __name__ == "__main__":
     main()

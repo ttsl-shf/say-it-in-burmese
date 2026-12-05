@@ -18,7 +18,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "acidity",
@@ -39,7 +40,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "actinobacteria",
@@ -60,7 +62,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "activator",
@@ -81,7 +84,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "activator-solution",
@@ -102,7 +106,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "adzuki-bean",
@@ -123,7 +128,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "aerated-fermentation",
@@ -144,7 +150,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "aeroplane",
@@ -169,7 +176,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "african-marigold",
@@ -192,7 +200,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "agarwood",
@@ -213,7 +222,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "alkalinity",
@@ -234,7 +244,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ambarella",
@@ -255,7 +266,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "amino-acid",
@@ -281,7 +293,8 @@
 ],
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ammonia",
@@ -306,7 +319,8 @@
 ],
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ammonium-nitrogen",
@@ -327,7 +341,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "amomum-corynostachym",
@@ -348,7 +363,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "anabolism",
@@ -369,7 +385,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "anaerobic-fermentation",
@@ -390,7 +407,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "angular-leaf-spot",
@@ -411,7 +429,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "aniseed",
@@ -432,7 +451,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "antagonism",
@@ -453,7 +473,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "anthrax",
@@ -474,7 +495,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "antibiotic",
@@ -503,7 +525,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "aphids",
@@ -524,7 +547,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "armyworm",
@@ -545,7 +569,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "arrowhead",
@@ -566,7 +591,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "arsenic",
@@ -587,7 +613,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "artichoke",
@@ -608,7 +635,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "article",
@@ -632,7 +660,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "artificial-intelligence",
@@ -657,7 +686,8 @@
 "refs": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "人工智能"
 },
 {
 "id": "ashoka-tree",
@@ -682,7 +712,8 @@
 ],
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "asparagus",
@@ -705,7 +736,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "atlas-moth",
@@ -726,7 +758,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "auxin",
@@ -747,7 +780,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "avocado",
@@ -768,7 +802,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "牛油果"
 },
 {
 "id": "azalea",
@@ -789,7 +824,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bacillus",
@@ -810,7 +846,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bacillus-amyloliquefaciens",
@@ -831,7 +868,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bacillus-safensis",
@@ -854,7 +892,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bacillus-subtilis",
@@ -875,7 +914,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bacterial-leaf-blight",
@@ -896,7 +936,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bacterial-leaf-spot",
@@ -920,7 +961,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bacterial-wilt",
@@ -941,7 +983,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bael",
@@ -962,7 +1005,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "baking-soda",
@@ -983,12 +1027,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "balsam-of-peru",
 "en": "balsam of Peru",
-"zh": "秘鲁香",
+"zh": "秘魯香脂",
 "term": "ဒန်းပန်း",
 "status": "rec",
 "domains": [
@@ -1004,7 +1049,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bamboo-vinegar",
@@ -1025,7 +1071,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "barley",
@@ -1046,7 +1093,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "base-fertilizer",
@@ -1067,7 +1115,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "basil",
@@ -1090,7 +1139,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "basil-leaf",
@@ -1111,7 +1161,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "basil-seed",
@@ -1134,7 +1185,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bath-salt",
@@ -1155,7 +1207,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bay-laurel",
@@ -1176,7 +1229,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bay-laurel-leaf",
@@ -1197,7 +1251,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bay-leaf",
@@ -1218,7 +1273,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bean-calabash",
@@ -1239,7 +1295,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bean-curd",
@@ -1260,7 +1317,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bean-sprouts",
@@ -1281,7 +1339,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "beauveria-bassiana",
@@ -1302,7 +1361,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bed-making",
@@ -1323,7 +1383,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "beet-armyworm",
@@ -1344,7 +1405,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "beetle",
@@ -1365,7 +1427,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "begonia",
@@ -1386,12 +1449,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bell-flower",
 "en": "bell flower",
-"zh": "风铃草",
+"zh": "風鈴草",
 "term": "ခေါင်းလောင်းပန်း",
 "status": "rec",
 "domains": [
@@ -1407,7 +1471,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bell-pepper",
@@ -1430,7 +1495,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "甜椒、彩椒"
 },
 {
 "id": "bellflower",
@@ -1451,7 +1517,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bio-fertilizer",
@@ -1472,7 +1539,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "biofilm",
@@ -1493,7 +1561,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "biological-control",
@@ -1514,7 +1583,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bird-s-eye-chili",
@@ -1535,7 +1605,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bitter-gourd",
@@ -1556,7 +1627,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "black-cumin",
@@ -1579,7 +1651,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "black-heart",
@@ -1600,7 +1673,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "black-leg",
@@ -1623,7 +1697,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "black-pepper",
@@ -1644,7 +1719,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "black-soybean",
@@ -1665,7 +1741,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "black-spot",
@@ -1686,7 +1763,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "blackstrap-molasses",
@@ -1709,7 +1787,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "blanket-flower",
@@ -1730,7 +1809,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "blossom-end-rot",
@@ -1751,12 +1831,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "blue-iris",
 "en": "blue iris",
-"zh": "蓝色鸢尾",
+"zh": "藍色鳶尾",
 "term": "စွန်မြီးပြာ",
 "status": "rec",
 "domains": [
@@ -1772,7 +1853,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "blue-phaseolus",
@@ -1793,12 +1875,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bluebottle",
 "en": "bluebottle",
-"zh": "天车花",
+"zh": "矢車菊",
 "term": "ယင်မမဲရိုင်း",
 "status": "rec",
 "domains": [
@@ -1814,7 +1897,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bodhi-tree",
@@ -1835,7 +1919,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bok-choy",
@@ -1856,7 +1941,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "borage",
@@ -1877,7 +1963,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "borax",
@@ -1898,7 +1985,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bordeaux-mixture",
@@ -1919,7 +2007,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "boston-ivy",
@@ -1940,7 +2029,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "botrytis-cinerea",
@@ -1961,7 +2051,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bottle-gourd",
@@ -1982,7 +2073,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bougainvillea",
@@ -2003,7 +2095,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "braconid-wasp",
@@ -2024,7 +2117,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "brassicaceae",
@@ -2045,7 +2139,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "brinjal",
@@ -2066,7 +2161,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "broccoli",
@@ -2087,7 +2183,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "西兰花"
 },
 {
 "id": "brown-planthopper",
@@ -2108,7 +2205,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "brown-spot",
@@ -2131,7 +2229,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "brown-sugar",
@@ -2152,7 +2251,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "bt",
@@ -2173,7 +2273,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "苏云金杆菌"
 },
 {
 "id": "buddha-s-hand",
@@ -2194,7 +2295,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "buddhist-pine",
@@ -2215,7 +2317,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "budget",
@@ -2241,7 +2344,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "budina",
@@ -2262,7 +2366,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "burma-padauk",
@@ -2285,12 +2390,13 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "burmese-rosewood",
 "en": "Burmese rosewood (padauk)",
-"zh": "锡拉树",
+"zh": "緬甸花梨（大果紫檀）",
 "term": "သစ်လှ",
 "status": "rec",
 "domains": [
@@ -2306,7 +2412,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "butter-bean",
@@ -2327,7 +2434,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cabbage",
@@ -2350,7 +2458,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "卷心菜、甘蓝"
 },
 {
 "id": "cabbage-white-caterpillar",
@@ -2371,7 +2480,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "calcium",
@@ -2399,7 +2509,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cambium",
@@ -2420,7 +2531,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "camellia",
@@ -2441,7 +2553,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "camellia-seed",
@@ -2462,7 +2575,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "camphor-oil",
@@ -2483,7 +2597,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "camphor-tree",
@@ -2504,7 +2619,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "candyleaf",
@@ -2525,7 +2641,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "canna-lily",
@@ -2546,7 +2663,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cantaloupe",
@@ -2567,7 +2685,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "car-malt-grass",
@@ -2588,7 +2707,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "caraway-seed",
@@ -2609,7 +2729,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "carbohydrate",
@@ -2636,7 +2757,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cardamom-seed",
@@ -2657,7 +2779,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "carnation",
@@ -2678,7 +2801,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "carrot",
@@ -2699,7 +2823,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cassava",
@@ -2720,7 +2845,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "castor-bean",
@@ -2741,7 +2867,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "catabolism",
@@ -2762,7 +2889,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "caterpillar",
@@ -2785,7 +2913,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "catnip",
@@ -2806,7 +2935,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cauliflower",
@@ -2830,7 +2960,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "菜花"
 },
 {
 "id": "celery",
@@ -2853,7 +2984,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cell-division",
@@ -2874,7 +3006,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cell-wall",
@@ -2895,7 +3028,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "celtuce",
@@ -2918,7 +3052,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ceylon-ironwood",
@@ -2939,7 +3074,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chamomile",
@@ -2960,7 +3096,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chayote",
@@ -2984,7 +3121,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chemical-fertilizer",
@@ -3005,7 +3143,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chemical-reaction",
@@ -3026,7 +3165,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cherry",
@@ -3047,7 +3187,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cherry-blossom",
@@ -3068,7 +3209,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chestnut",
@@ -3089,7 +3231,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chick-pea",
@@ -3110,7 +3253,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chilli",
@@ -3131,7 +3275,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chilly",
@@ -3152,7 +3297,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "china-rose",
@@ -3173,7 +3319,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chinaberry",
@@ -3196,7 +3343,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chinese-artichoke",
@@ -3217,7 +3365,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chinese-box-orange",
@@ -3240,7 +3389,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chinese-globeflower",
@@ -3261,7 +3411,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chinese-honey-locust",
@@ -3282,7 +3433,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chinese-kale",
@@ -3303,7 +3455,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chinese-mahogany",
@@ -3324,7 +3477,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chinese-olive",
@@ -3345,7 +3499,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chinese-potato",
@@ -3366,7 +3521,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chinese-rice-flower",
@@ -3387,7 +3543,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chinese-yam",
@@ -3408,7 +3565,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chitin-solution",
@@ -3432,7 +3590,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chitosan",
@@ -3458,7 +3617,8 @@
 ],
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "chlorophyll",
@@ -3485,7 +3645,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chloroplast",
@@ -3506,7 +3667,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "choy-sum",
@@ -3527,7 +3689,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "chrysanthenum",
@@ -3548,7 +3711,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cicada",
@@ -3569,7 +3733,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cinnamon",
@@ -3592,7 +3757,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cinnamon-basil",
@@ -3613,7 +3779,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "citronella",
@@ -3634,7 +3801,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "citrus",
@@ -3655,7 +3823,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "citrus-foot-rot",
@@ -3676,12 +3845,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "citrus-greening",
 "en": "citrus greening",
-"zh": "立枯病",
+"zh": "黃龍病",
 "term": "ထောင်ညိုးရောဂါ",
 "status": "rec",
 "domains": [
@@ -3697,7 +3867,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "citrus-long-horned-beetle",
@@ -3718,7 +3889,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "citrus-mealybug",
@@ -3739,7 +3911,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "clausena",
@@ -3760,7 +3933,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "click-beetle",
@@ -3781,7 +3955,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "clove",
@@ -3802,7 +3977,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cluster-bean",
@@ -3823,7 +3999,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "clutch",
@@ -3846,7 +4023,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cocoa",
@@ -3867,7 +4045,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "coconut-fibre",
@@ -3888,7 +4067,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "coconut-flower",
@@ -3909,7 +4089,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "coconut-leaf-beetle",
@@ -3930,7 +4111,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cofactor",
@@ -3951,7 +4133,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "coffee-berry-borer",
@@ -3972,7 +4155,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "coffee-hard-scale",
@@ -3993,7 +4177,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "coffee-stemborer",
@@ -4014,7 +4199,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "collar-rot",
@@ -4035,7 +4221,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "colloid",
@@ -4056,7 +4243,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "comment",
@@ -4081,7 +4269,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "评论"
 },
 {
 "en": "company",
@@ -4104,7 +4293,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "compost",
@@ -4125,7 +4315,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "compost-accelerator",
@@ -4150,7 +4341,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "composting",
@@ -4171,7 +4363,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "composting-site",
@@ -4192,7 +4385,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "conima-leaves",
@@ -4213,7 +4407,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "copper",
@@ -4234,7 +4429,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "copper-sulfate",
@@ -4255,7 +4451,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "coriander-leaf",
@@ -4276,7 +4473,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "coriander-plant",
@@ -4297,7 +4495,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "coriander-seed",
@@ -4318,7 +4517,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "corn-borer",
@@ -4339,7 +4539,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "corn-earworm",
@@ -4360,7 +4561,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cornflower",
@@ -4381,7 +4583,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "cost of ownership",
@@ -4405,7 +4608,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cottony-cushion-scale",
@@ -4426,7 +4630,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cow-pea",
@@ -4447,7 +4652,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cowpea",
@@ -4468,7 +4674,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cress",
@@ -4489,7 +4696,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "crop-rotation",
@@ -4510,7 +4718,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "croton",
@@ -4531,7 +4740,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cucumber",
@@ -4552,7 +4762,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cumin",
@@ -4573,7 +4784,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cumin-seed-sweet-cumin",
@@ -4594,7 +4806,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "curry-leaf",
@@ -4615,7 +4828,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cuticle",
@@ -4636,7 +4850,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cutting-propagation",
@@ -4657,7 +4872,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cyanobacteria",
@@ -4678,7 +4894,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cypress",
@@ -4699,7 +4916,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "cytochrome",
@@ -4720,7 +4938,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "dahlia",
@@ -4741,7 +4960,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "daikon-radish",
@@ -4762,12 +4982,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "daisy",
 "en": "daisy",
-"zh": "成对雏 菊",
+"zh": "雛菊",
 "term": "ဒေစီပန်း",
 "status": "rec",
 "domains": [
@@ -4783,7 +5004,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "dandelion",
@@ -4804,7 +5026,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "decomposition",
@@ -4825,7 +5048,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "derivative",
@@ -4846,7 +5070,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "diameter",
@@ -4867,7 +5092,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "diamondback-moth",
@@ -4888,7 +5114,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "diatomaceous-earth",
@@ -4911,7 +5138,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "硅藻土"
 },
 {
 "id": "dieback",
@@ -4932,7 +5160,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "distillation",
@@ -4953,7 +5182,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "djankol-bean",
@@ -4974,12 +5204,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "dodder",
 "en": "dodder",
-"zh": "莬丝子",
+"zh": "菟絲子",
 "term": "ရွှေနွယ်ပန်း",
 "status": "rec",
 "domains": [
@@ -4995,7 +5226,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "dolomite (soil amendment)",
@@ -5020,7 +5252,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "downy-mildew",
@@ -5041,7 +5274,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "drum-stick",
@@ -5064,7 +5298,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "early-blight",
@@ -5085,7 +5320,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ecology",
@@ -5106,7 +5342,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "eggplant",
@@ -5129,7 +5366,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "elder",
@@ -5150,7 +5388,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "electric car",
@@ -5175,7 +5414,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "电动汽车"
 },
 {
 "id": "elephant-grans-fruit",
@@ -5196,7 +5436,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "elongation",
@@ -5217,7 +5458,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "emulsification",
@@ -5238,7 +5480,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "environmental-protection",
@@ -5259,7 +5502,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "enzyme",
@@ -5284,7 +5528,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "eruca-sativa",
@@ -5305,7 +5550,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "essential-oil-distiller",
@@ -5326,7 +5572,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ethanol",
@@ -5351,7 +5598,8 @@
 ],
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "eucalyptus",
@@ -5374,7 +5622,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "farmyard-manure",
@@ -5395,7 +5644,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fennel",
@@ -5418,7 +5668,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fennel-leaf",
@@ -5439,7 +5690,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fennel-seed",
@@ -5460,7 +5712,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fennel-tuber",
@@ -5481,7 +5734,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fenugreek",
@@ -5502,7 +5756,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fenugreek-leaf",
@@ -5523,7 +5778,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fenugreek-seed",
@@ -5544,7 +5800,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fermentation",
@@ -5565,7 +5822,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ferredoxin",
@@ -5586,7 +5844,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ferritin",
@@ -5607,7 +5866,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fertilizer",
@@ -5628,7 +5888,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fertilizer-bag",
@@ -5649,7 +5910,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fig",
@@ -5672,7 +5934,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fire-ant",
@@ -5693,7 +5956,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fixative",
@@ -5714,7 +5978,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "flame-tree",
@@ -5735,7 +6000,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "flame-vine",
@@ -5756,7 +6022,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "flamingo-flower",
@@ -5777,12 +6044,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "flax",
 "en": "flax",
-"zh": "亚林yàlín",
+"zh": "亞麻",
 "term": "ဗီသွာပင်",
 "status": "rec",
 "domains": [
@@ -5798,7 +6066,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "flaxseed",
@@ -5819,7 +6088,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "flea",
@@ -5840,7 +6110,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "flea-beetle",
@@ -5861,7 +6132,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "flower-bud-differentiation",
@@ -5882,7 +6154,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "foliar-fertilizer",
@@ -5903,7 +6176,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "food-waste",
@@ -5924,7 +6198,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "frankincense",
@@ -5945,7 +6220,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "french-marigold",
@@ -5966,7 +6242,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fruit-enzyme",
@@ -5987,7 +6264,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "function",
@@ -6011,7 +6289,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "fungicide",
@@ -6032,7 +6311,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "galangal",
@@ -6053,7 +6333,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "galingale",
@@ -6074,7 +6355,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "gall-nut",
@@ -6095,7 +6377,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "garam-masala",
@@ -6116,7 +6399,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "gardenia",
@@ -6137,7 +6421,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "garland-chrysanthemum",
@@ -6160,7 +6445,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "garlic",
@@ -6181,7 +6467,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "garlic-chives",
@@ -6204,7 +6491,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "garlic-pear",
@@ -6225,7 +6513,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "gasket",
@@ -6250,7 +6539,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "gauze",
@@ -6271,7 +6561,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "giant-taro",
@@ -6292,7 +6583,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ginger",
@@ -6315,7 +6607,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ginger-salad",
@@ -6336,7 +6629,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ginger-wort",
@@ -6360,7 +6654,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ginseng",
@@ -6381,7 +6676,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "give way",
@@ -6404,7 +6700,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "让行"
 },
 {
 "id": "gmelina",
@@ -6427,7 +6724,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "goa-bean",
@@ -6448,7 +6746,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "goji-berry",
@@ -6469,7 +6768,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "golden-shower-tree",
@@ -6490,7 +6790,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "golden-thryallis",
@@ -6511,7 +6812,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "golden-trumpet-tree",
@@ -6534,7 +6836,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "goldenberry",
@@ -6555,7 +6858,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "gooseberry",
@@ -6576,7 +6880,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "greasy-spot",
@@ -6597,7 +6902,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "green-gram",
@@ -6618,7 +6924,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "green-scale",
@@ -6639,7 +6946,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "green-stem-lettuce",
@@ -6660,7 +6968,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "green-stink-bug",
@@ -6683,7 +6992,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "grey-mould-fungus",
@@ -6704,7 +7014,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "groundwater",
@@ -6725,7 +7036,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "grow-bag",
@@ -6746,7 +7058,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "guava",
@@ -6767,7 +7080,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "番石榴"
 },
 {
 "id": "gummy-stem-blight",
@@ -6790,7 +7104,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "heart-leaved-moonseed",
@@ -6811,7 +7126,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "hemoglobin",
@@ -6837,7 +7153,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "herb",
@@ -6858,7 +7175,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "hibiscus",
@@ -6879,7 +7197,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "high-value-cash-crop",
@@ -6900,12 +7219,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "hollyhock",
 "en": "hollyhock",
-"zh": "数葵",
+"zh": "蜀葵",
 "term": "ပန်းချဉ်ပေါင်",
 "status": "rec",
 "domains": [
@@ -6921,7 +7241,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "holy-basil",
@@ -6942,12 +7263,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "honeysuckle",
 "en": "honeysuckle",
-"zh": "金锒花",
+"zh": "金銀花（忍冬）",
 "term": "ပျားရည်စုပ်ပန်း",
 "status": "rec",
 "domains": [
@@ -6963,12 +7285,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "hortensia",
 "en": "hortensia",
-"zh": "绣球花",
+"zh": "繡球花",
 "term": "ခြောက်လပန်း",
 "status": "rec",
 "domains": [
@@ -6984,7 +7307,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "host-plant",
@@ -7005,7 +7329,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "humidity",
@@ -7026,7 +7351,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "humus",
@@ -7047,12 +7373,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "hyacinth",
 "en": "hyacinth",
-"zh": "风信子",
+"zh": "風信子",
 "term": "ဗေဒါပန်း",
 "status": "rec",
 "domains": [
@@ -7068,7 +7395,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "hybrid (car)",
@@ -7093,7 +7421,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "混合动力汽车"
 },
 {
 "en": "immigration",
@@ -7119,7 +7448,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "immune-system",
@@ -7140,7 +7470,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "indian-leek",
@@ -7161,7 +7492,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "indian-nightshade",
@@ -7182,7 +7514,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "indian-saffron",
@@ -7203,7 +7536,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "indian-sandalwood",
@@ -7224,7 +7558,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "indian-trumpet-fruit",
@@ -7245,7 +7580,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "indian-trumpet-tree",
@@ -7266,7 +7602,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ingredient",
@@ -7287,7 +7624,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "initiator",
@@ -7308,7 +7646,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "inorganic-copper-fungicide",
@@ -7329,7 +7668,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "insurance",
@@ -7353,7 +7693,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "intercropping",
@@ -7374,7 +7715,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "ion",
@@ -7399,12 +7741,13 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "iris",
 "en": "iris",
-"zh": "鸢尾",
+"zh": "鳶尾",
 "term": "စွန်မြီး",
 "status": "rec",
 "domains": [
@@ -7420,7 +7763,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "iron-molybdenum-protein",
@@ -7441,7 +7785,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "jacaranda",
@@ -7462,7 +7807,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "japanese-honeysuckle",
@@ -7483,7 +7829,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "jasmine",
@@ -7507,7 +7854,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "jerusalem-artichoke",
@@ -7528,7 +7876,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "jute",
@@ -7549,7 +7898,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "k2o",
@@ -7570,7 +7920,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "kabocha-squash",
@@ -7593,7 +7944,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "king-of-bitters",
@@ -7616,7 +7968,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "kiwi",
@@ -7637,7 +7990,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "猕猴桃"
 },
 {
 "id": "knol-kohl",
@@ -7658,7 +8012,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "knotgrass",
@@ -7679,7 +8034,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "konjac",
@@ -7700,7 +8056,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "kudzu-root",
@@ -7721,7 +8078,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "k-co",
@@ -7742,7 +8100,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lablab-bean",
@@ -7763,12 +8122,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "laburnum",
 "en": "laburnum",
-"zh": "金链花",
+"zh": "金鏈花",
 "term": "ငုဝါပန်းတစ်မျိုး",
 "status": "rec",
 "domains": [
@@ -7784,7 +8144,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lactic-acid-bacteria",
@@ -7805,7 +8166,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ladybird",
@@ -7826,7 +8188,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lakh",
@@ -7847,12 +8210,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "larch",
 "en": "larch",
-"zh": "落叶松",
+"zh": "落葉松",
 "term": "ထင်းရှုးပင်တစ်မျိုး Larch",
 "status": "rec",
 "domains": [
@@ -7868,7 +8232,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "larva",
@@ -7889,7 +8254,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "late-blight",
@@ -7912,7 +8278,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "latency",
@@ -7933,7 +8300,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "lavender",
@@ -7958,7 +8326,8 @@
 "sci": "Lavandula angustifolia",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "leaf-beetle",
@@ -7979,7 +8348,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "leaf-blight",
@@ -8000,7 +8370,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "leaf-miner",
@@ -8024,7 +8395,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "leaf-sheath",
@@ -8045,7 +8417,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "leaf-spot",
@@ -8069,7 +8442,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "leek",
@@ -8090,7 +8464,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lemon-balm",
@@ -8111,7 +8486,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lemon-eucaly",
@@ -8132,7 +8508,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lemon-grass",
@@ -8153,7 +8530,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lemongrass",
@@ -8174,7 +8552,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lentil",
@@ -8195,7 +8574,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lettuce",
@@ -8216,7 +8596,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "生菜、莴苣"
 },
 {
 "id": "lichen",
@@ -8237,7 +8618,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "licorice",
@@ -8258,7 +8640,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lime-bean",
@@ -8279,7 +8662,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lime-sulfur",
@@ -8300,7 +8684,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "limestone-cave",
@@ -8321,7 +8706,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "limited (company)",
@@ -8347,7 +8733,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "liquorice",
@@ -8368,7 +8755,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "litchi-downy-blight",
@@ -8389,7 +8777,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "loanword",
@@ -8412,7 +8801,8 @@
 "refs": [],
 "reviewed": true,
 "added": "2026-12-05",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "loofah",
@@ -8433,7 +8823,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "loquat",
@@ -8454,7 +8845,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lotus",
@@ -8475,7 +8867,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lotus-root",
@@ -8496,7 +8889,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lutein",
@@ -8521,7 +8915,8 @@
 ],
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "macadamia",
@@ -8542,7 +8937,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "madder",
@@ -8563,7 +8959,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mahogany",
@@ -8586,7 +8983,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "maize",
@@ -8607,7 +9005,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "malabar-plum",
@@ -8628,7 +9027,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "manager",
@@ -8653,7 +9053,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mancozeb",
@@ -8674,7 +9075,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mango",
@@ -8695,7 +9097,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "manuka",
@@ -8719,7 +9122,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "membrane",
@@ -8740,7 +9144,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mentha",
@@ -8761,7 +9166,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "menthol",
@@ -8782,7 +9188,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "metabolism",
@@ -8803,7 +9210,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "metarhizium-anisopliae",
@@ -8824,7 +9232,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "methanol",
@@ -8849,7 +9258,8 @@
 ],
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mexican",
@@ -8870,7 +9280,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mexican-marigold",
@@ -8891,7 +9302,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "microbe",
@@ -8912,7 +9324,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "microbial-activation-method",
@@ -8933,7 +9346,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "microbial-fertilizer",
@@ -8956,7 +9370,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "microbial-inoculant-fertilizer",
@@ -8977,7 +9392,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "microbial-solution",
@@ -8998,7 +9414,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "microorganism",
@@ -9019,7 +9436,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "milk-powder",
@@ -9040,7 +9458,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "milk-tomato",
@@ -9061,7 +9480,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "millipede",
@@ -9082,7 +9502,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mint",
@@ -9103,7 +9524,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mizuna",
@@ -9124,7 +9546,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "molecule",
@@ -9145,7 +9568,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "moluccan-albizia",
@@ -9168,7 +9592,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "moringa",
@@ -9189,7 +9614,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "moses-in-the-cradle",
@@ -9210,7 +9636,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "moss",
@@ -9231,7 +9658,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "moth",
@@ -9252,7 +9680,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mulberry",
@@ -9273,7 +9702,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mung-bean",
@@ -9296,7 +9726,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "muscovado",
@@ -9317,7 +9748,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mushroom-grow-bag",
@@ -9338,7 +9770,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "musk",
@@ -9359,7 +9792,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mustard-greens",
@@ -9380,7 +9814,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mustard-oil",
@@ -9401,7 +9836,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "mustard-seed",
@@ -9422,7 +9858,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "myrrh",
@@ -9443,7 +9880,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nano-chitin-from-shrimp-shell",
@@ -9464,7 +9902,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nanohana",
@@ -9485,7 +9924,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "napa-cabbage",
@@ -9506,7 +9946,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "narcissus",
@@ -9527,7 +9968,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "narrow-leaf-water-spinach",
@@ -9548,7 +9990,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "narrow-leaved-paperbark",
@@ -9569,7 +10012,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "narrow-range-oil",
@@ -9592,7 +10036,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "natto",
@@ -9613,7 +10058,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "natural-enemy",
@@ -9634,7 +10080,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "neem-oil",
@@ -9655,12 +10102,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nematicide",
 "en": "nematicide",
-"zh": "殺線蟲病",
+"zh": "殺線蟲劑",
 "term": "နီမတုတ်သတ်ဆေး",
 "status": "rec",
 "domains": [
@@ -9676,7 +10124,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nematode",
@@ -9697,7 +10146,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nettle",
@@ -9718,7 +10168,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nitrate-reductase",
@@ -9739,7 +10190,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nitrifying-bacteria",
@@ -9760,7 +10212,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nitrogenase",
@@ -9781,7 +10234,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nodding-clerodendron",
@@ -9802,7 +10256,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nomuraea-rileyi",
@@ -9823,7 +10278,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "noni",
@@ -9844,7 +10300,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "north-china-red-elder",
@@ -9865,7 +10322,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nucleotide",
@@ -9886,7 +10344,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nursery-shed",
@@ -9907,7 +10366,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nutmeg",
@@ -9930,7 +10390,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "nutrient-soil",
@@ -9951,7 +10412,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "oak",
@@ -9972,7 +10434,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "oats",
@@ -9993,7 +10456,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "odometer",
@@ -10018,7 +10482,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "oil-seal",
@@ -10039,7 +10504,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "okra",
@@ -10060,7 +10526,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "olive-oil",
@@ -10081,7 +10548,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "onion",
@@ -10102,7 +10570,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "oocyst",
@@ -10123,7 +10592,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "orange-jasmine",
@@ -10144,7 +10614,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "orange-blossom",
@@ -10165,12 +10636,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "orchid",
 "en": "orchid",
-"zh": "兰花",
+"zh": "蘭花",
 "term": "သစ်ခွပန်း",
 "status": "rec",
 "domains": [
@@ -10186,7 +10658,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "oregano",
@@ -10209,7 +10682,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "organic",
@@ -10230,7 +10704,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "organic-fertilizer",
@@ -10251,7 +10726,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "organic-matter",
@@ -10272,7 +10748,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "oriental-fruit-fly",
@@ -10293,7 +10770,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "oriental-melon",
@@ -10314,7 +10792,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "osmanthus",
@@ -10337,7 +10816,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "osmosis",
@@ -10358,7 +10838,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "oven",
@@ -10379,7 +10860,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "oxidase",
@@ -10400,7 +10882,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "oyster-shell-powder",
@@ -10421,7 +10904,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "p2o5",
@@ -10442,7 +10926,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "paddy",
@@ -10463,7 +10948,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "paprika",
@@ -10486,7 +10972,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "parthenium-weed",
@@ -10507,7 +10994,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "passion-fruit",
@@ -10528,7 +11016,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "patchouli",
@@ -10549,7 +11038,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pathogen",
@@ -10570,7 +11060,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pea",
@@ -10594,7 +11085,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "peace-lily",
@@ -10615,7 +11107,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "peach-brown-rot",
@@ -10636,7 +11129,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "peach-leaf-curl",
@@ -10657,12 +11151,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "peanut",
 "en": "peanut",
-"zh": "土豆/花生",
+"zh": "花生",
 "term": "မြေပဲ",
 "status": "rec",
 "domains": [
@@ -10678,7 +11173,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "花生"
 },
 {
 "id": "pear",
@@ -10699,7 +11195,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pectin",
@@ -10720,7 +11217,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "peeled-pickled-chili",
@@ -10741,7 +11239,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "penicillium",
@@ -10766,7 +11265,8 @@
 ],
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pennyroyal",
@@ -10787,12 +11287,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "peony",
 "en": "peony",
-"zh": "芍药",
+"zh": "芍藥",
 "term": "ပိုနီပန်း",
 "status": "rec",
 "domains": [
@@ -10808,7 +11309,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pepper",
@@ -10829,7 +11331,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "peppermint",
@@ -10850,7 +11353,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pest",
@@ -10871,7 +11375,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pesticide",
@@ -10892,7 +11397,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ph",
@@ -10913,7 +11419,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "phloem",
@@ -10934,7 +11441,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "phospholipid",
@@ -10955,7 +11463,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "phosphorus",
@@ -10976,7 +11485,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "phosphorylation",
@@ -10997,7 +11507,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "photosynthesis",
@@ -11018,7 +11529,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "photosynthetic-bacteria",
@@ -11039,7 +11551,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "physiological-process",
@@ -11062,7 +11575,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "phytophthora-leaf-sport",
@@ -11083,7 +11597,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pigeon-pea",
@@ -11104,12 +11619,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pimpernel",
 "en": "pimpernel",
-"zh": "红海绿",
+"zh": "琉璃繁縷",
 "term": "မြတ်လေး",
 "status": "rec",
 "domains": [
@@ -11125,7 +11641,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pine",
@@ -11146,7 +11663,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pineapple",
@@ -11167,7 +11685,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "菠萝"
 },
 {
 "id": "pink",
@@ -11188,7 +11707,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "plant-ash",
@@ -11209,7 +11729,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "plant-hormone",
@@ -11230,7 +11751,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "plum-bossom",
@@ -11251,7 +11773,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "poppy-seed",
@@ -11272,7 +11795,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "post",
@@ -11298,7 +11822,8 @@
 "note_my": "post ဆိုတာ လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ်မှာ တင်လိုက်တဲ့ အကြောင်းအရာ တစ်ခု ဖြစ်ပြီး ဆောင်းပါး နဲ့ မတူပါ။ post တင်တယ် ဆိုတဲ့ အသုံးကနေ တင်စာ လို့ ဖွဲ့ထားပါတယ်။",
 "reviewed": true,
 "added": "2026-12-05",
-"examples": []
+"examples": [],
+"zh_cn": "帖子、动态"
 },
 {
 "id": "pot-marigold",
@@ -11319,7 +11844,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "potassium-manganate",
@@ -11342,7 +11868,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "potato",
@@ -11363,7 +11890,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "马铃薯、土豆"
 },
 {
 "id": "potting-soil",
@@ -11384,7 +11912,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "powdery mildew",
@@ -11410,7 +11939,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "power-tiller",
@@ -11431,7 +11961,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "probiotic",
@@ -11452,7 +11983,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "processed-product",
@@ -11473,7 +12005,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "protein",
@@ -11496,7 +12029,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "psyllid",
@@ -11517,7 +12051,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pumpkin",
@@ -11538,7 +12073,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "purple-basil",
@@ -11559,7 +12095,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "purpureocillium-lilacinum",
@@ -11580,12 +12117,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "pythium",
 "en": "Pythium",
-"zh": "腐霉菌",
+"zh": "腐黴菌",
 "term": "ပုပ်မှို",
 "status": "rec",
 "domains": [
@@ -11601,7 +12139,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "red-kuri-squash",
@@ -11622,7 +12161,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "red-leaf-lettuce",
@@ -11643,7 +12183,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "red-oak-leaf-lettuce",
@@ -11664,7 +12205,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "red-phaseolus",
@@ -11685,7 +12227,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "red-sandalwood",
@@ -11706,7 +12249,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "red-spider-mite",
@@ -11727,7 +12271,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "red-stem-lettuce",
@@ -11748,7 +12293,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "refrigerator",
@@ -11772,7 +12318,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "relative-humidity",
@@ -11793,7 +12340,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "repellent-plant",
@@ -11814,7 +12362,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "reproductive-organ",
@@ -11835,7 +12384,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rhinoceros-beetle",
@@ -11856,7 +12406,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "rhizobium",
@@ -11884,7 +12435,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rhizome",
@@ -11905,7 +12457,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rice",
@@ -11926,7 +12479,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rice-bean",
@@ -11947,7 +12501,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rice-blast",
@@ -11968,7 +12523,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rice-blast-fungus",
@@ -11989,7 +12545,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rice-bran",
@@ -12010,7 +12567,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rice-husk",
@@ -12031,7 +12589,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rice-husk-ash",
@@ -12052,7 +12611,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rice-water-weevil",
@@ -12073,7 +12633,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ridge-gourd",
@@ -12094,7 +12655,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "ring-trenching",
@@ -12115,7 +12677,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "root-rot",
@@ -12138,7 +12701,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "root-feeding-grub",
@@ -12159,7 +12723,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "root-knot nematode",
@@ -12186,7 +12751,8 @@
 "sci": "Meloidogyne",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rose",
@@ -12207,7 +12773,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rose-apple",
@@ -12228,7 +12795,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "roselle",
@@ -12249,7 +12817,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rosemary",
@@ -12272,7 +12841,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rosewood",
@@ -12293,7 +12863,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "roundabout",
@@ -12316,7 +12887,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "环岛"
 },
 {
 "id": "runner-bean",
@@ -12337,12 +12909,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rust",
 "en": "rust",
-"zh": "銹病",
+"zh": "鏽病",
 "term": "သံချေးမှိုရောဂါ",
 "status": "rec",
 "domains": [
@@ -12358,7 +12931,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "rye",
@@ -12379,7 +12953,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sacha-inchi",
@@ -12400,7 +12975,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "safety rating",
@@ -12423,7 +12999,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "安全评级"
 },
 {
 "id": "safflower",
@@ -12444,12 +13021,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "saffron",
 "en": "saffron",
-"zh": "藏红花",
+"zh": "番紅花",
 "term": "ကုံကုမာ",
 "status": "rec",
 "domains": [
@@ -12467,7 +13045,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "藏红花"
 },
 {
 "id": "sage",
@@ -12488,7 +13067,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sago-palm",
@@ -12509,7 +13089,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sal-tree",
@@ -12530,7 +13111,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "salad",
@@ -12551,7 +13133,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "salad-garden-lettuce",
@@ -12572,7 +13155,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sandal-wood",
@@ -12593,7 +13177,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sawdust",
@@ -12614,7 +13199,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "scale-insect",
@@ -12635,7 +13221,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "scam",
@@ -12661,7 +13248,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "scarab-beetle",
@@ -12682,7 +13270,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "schima-wallichii",
@@ -12703,7 +13292,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sclerotinia-drop",
@@ -12724,7 +13314,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sclerotium-wilt",
@@ -12745,7 +13336,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sea-weed",
@@ -12766,7 +13358,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "seatbelt",
@@ -12791,7 +13384,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "seaweed-powder",
@@ -12812,7 +13406,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sedge",
@@ -12833,7 +13428,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "seed-fertilizer",
@@ -12854,7 +13450,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "seed-scarification",
@@ -12875,7 +13472,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "seedling-pot",
@@ -12896,7 +13494,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "semi-looper",
@@ -12917,7 +13516,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sensitive-plants",
@@ -12938,7 +13538,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "septoria-leaf-spot",
@@ -12959,7 +13560,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "service record",
@@ -12983,7 +13585,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sesame",
@@ -13004,7 +13607,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sesame-flower",
@@ -13025,7 +13629,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sesame-meal",
@@ -13046,7 +13651,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sesame-oil",
@@ -13067,7 +13673,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sesame-seed",
@@ -13088,7 +13695,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sesames",
@@ -13109,7 +13717,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sesbania-grandiflora",
@@ -13130,7 +13739,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "shanghai-bok-choy",
@@ -13151,7 +13761,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sheath-blight",
@@ -13174,7 +13785,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "shiso",
@@ -13195,7 +13807,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "shoot-leaf-roller",
@@ -13216,7 +13829,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "silky-oak",
@@ -13239,7 +13853,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "silt",
@@ -13260,7 +13875,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "silvery-wormwood",
@@ -13281,7 +13897,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sinkhole",
@@ -13302,7 +13919,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "slaked-lime",
@@ -13323,7 +13941,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "slug",
@@ -13344,7 +13963,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "slug-caterpillar-moth",
@@ -13365,7 +13985,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "snake-gourd",
@@ -13388,12 +14009,13 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "snowdrop",
 "en": "snowdrop",
-"zh": "雪莲",
+"zh": "雪花蓮",
 "term": "နှင်းခေါင်းလောင်းပန်း",
 "status": "rec",
 "domains": [
@@ -13409,7 +14031,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "soap-acacia-leaves",
@@ -13430,7 +14053,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "soap-nut",
@@ -13451,7 +14075,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "soapberry",
@@ -13474,7 +14099,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "aloes",
@@ -13495,7 +14121,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "soft-rot",
@@ -13516,7 +14143,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "solanum-molongena",
@@ -13537,7 +14165,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "solanum-nigrum",
@@ -13558,7 +14187,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sooty-moulds",
@@ -13579,7 +14209,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "south-american-palm-weevil",
@@ -13600,7 +14231,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "southern-blight",
@@ -13621,7 +14253,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "soya-bean",
@@ -13644,7 +14277,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "soybean",
@@ -13665,7 +14299,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "soybean-meal",
@@ -13686,7 +14321,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "spearmint",
@@ -13707,12 +14343,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "spider-mite",
 "en": "spider mite",
-"zh": "葉螨",
+"zh": "葉蟎",
 "term": "ကမျဉ်းနီကောင်",
 "status": "rec",
 "domains": [
@@ -13728,7 +14365,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "spinach",
@@ -13751,7 +14389,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "spore",
@@ -13777,7 +14416,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "spreader",
@@ -13800,7 +14440,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "star-anise",
@@ -13821,7 +14462,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "star-fruit",
@@ -13842,7 +14484,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "starch",
@@ -13863,7 +14506,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "steinernema-abbasi",
@@ -13884,7 +14528,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "stem-borer",
@@ -13905,7 +14550,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "stem-rot",
@@ -13926,7 +14572,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "stoma",
@@ -13947,7 +14594,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "string-bean",
@@ -13968,7 +14616,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "sulfur",
@@ -13994,7 +14643,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sulfur-concentrate",
@@ -14015,7 +14665,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sunflower",
@@ -14036,7 +14687,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sweet-basil",
@@ -14059,7 +14711,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "罗勒"
 },
 {
 "id": "sweet-potato",
@@ -14080,7 +14733,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "红薯"
 },
 {
 "id": "sweet-potato-weevil",
@@ -14101,7 +14755,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sweet-scented-geranium",
@@ -14122,7 +14777,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "sword-bean",
@@ -14143,7 +14799,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "symbiosis",
@@ -14164,7 +14821,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "synthesis",
@@ -14185,7 +14843,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "tamarind-leaf",
@@ -14206,7 +14865,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "tamarind-pod",
@@ -14227,7 +14887,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "taro",
@@ -14248,7 +14909,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "tea-oil-camellia",
@@ -14269,7 +14931,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "tea-seed-oil",
@@ -14290,7 +14953,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "teasel",
@@ -14311,7 +14975,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "television",
@@ -14337,7 +15002,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "termite",
@@ -14358,12 +15024,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "termite-mushroom",
 "en": "termite mushroom",
-"zh": "雞縱菌子",
+"zh": "雞肉絲菇（雞樅菌）",
 "term": "မှို",
 "status": "rec",
 "domains": [
@@ -14379,7 +15046,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "鸡枞菌"
 },
 {
 "en": "test drive",
@@ -14402,7 +15070,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "thermopsis-lupinoides",
@@ -14425,7 +15094,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "three-leaved-caper",
@@ -14446,7 +15116,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "thrips",
@@ -14467,7 +15138,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "thyme",
@@ -14490,7 +15162,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "tobacco",
@@ -14511,7 +15184,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "tobacco-cutworm",
@@ -14532,7 +15206,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "tomato",
@@ -14553,7 +15228,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "番茄、西红柿"
 },
 {
 "id": "top-dressing",
@@ -14574,7 +15250,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "torsion-beam",
@@ -14595,7 +15272,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "trace-element",
@@ -14616,12 +15294,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "trichoderma",
 "en": "Trichoderma",
-"zh": "黴菌 / 木霉菌",
+"zh": "木黴菌",
 "term": "ထရိုက်ကိုဒါးမားမှိုသတ်ဆေး",
 "status": "rec",
 "domains": [
@@ -14637,7 +15316,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "tropical-almond",
@@ -14658,7 +15338,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "trumpet",
@@ -14679,12 +15360,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "tulip",
 "en": "tulip",
-"zh": "郁金香",
+"zh": "鬱金香",
 "term": "ကျူးလစ်ပန်း",
 "status": "rec",
 "domains": [
@@ -14700,7 +15382,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "turmeric",
@@ -14721,7 +15404,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "turmeric-powder",
@@ -14742,7 +15426,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "turning-the-compost-pile",
@@ -14763,7 +15448,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "turnip",
@@ -14784,7 +15470,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "underground-river",
@@ -14805,7 +15492,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "urea",
@@ -14831,7 +15519,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "vascular-bundle",
@@ -14852,7 +15541,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "velvet-bean",
@@ -14873,7 +15563,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "vessel",
@@ -14894,7 +15585,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "vetiver",
@@ -14920,7 +15612,8 @@
 "sci": "Chrysopogon zizanioides",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "vibe coding",
@@ -14943,7 +15636,8 @@
 "sci": "",
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": "氛围编程"
 },
 {
 "id": "viscous-substance",
@@ -14964,7 +15658,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "wasp",
@@ -14985,7 +15680,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "water-chestnut",
@@ -15006,7 +15702,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "water-cress",
@@ -15027,7 +15724,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "water-green",
@@ -15048,7 +15746,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "water-spinach",
@@ -15069,7 +15768,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "wax-apple",
@@ -15090,7 +15790,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "webpage",
@@ -15115,7 +15816,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "en": "website",
@@ -15140,7 +15842,8 @@
 "sci": "",
 "reviewed": true,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "weeding",
@@ -15161,7 +15864,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "wheat",
@@ -15182,7 +15886,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "wheat-bran",
@@ -15203,7 +15908,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "white-bean",
@@ -15224,7 +15930,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "white-champaca",
@@ -15245,7 +15952,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "white-chrysanthemum",
@@ -15266,7 +15974,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "white-grub",
@@ -15287,7 +15996,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "white-leadtree",
@@ -15308,7 +16018,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "white-leaf-disease",
@@ -15329,7 +16040,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "white-orchid-tree",
@@ -15350,7 +16062,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "white-pumpkin",
@@ -15371,12 +16084,13 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "white-rust",
 "en": "white rust",
-"zh": "白銹病",
+"zh": "白鏽病",
 "term": "သံချေးဖြူမှိုရောဂါ",
 "status": "rec",
 "domains": [
@@ -15392,7 +16106,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "whitefly",
@@ -15413,7 +16128,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "wild-snake-gourd",
@@ -15434,7 +16150,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "wilt",
@@ -15457,7 +16174,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "wood-apple",
@@ -15478,7 +16196,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "wood-vinegar",
@@ -15499,7 +16218,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "wormwood",
@@ -15520,7 +16240,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "xanthine-dehydrogenase-xdh",
@@ -15541,7 +16262,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "xylem",
@@ -15562,7 +16284,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "yarrow",
@@ -15583,7 +16306,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "yeast",
@@ -15606,7 +16330,8 @@
 ],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "yellow-champaca",
@@ -15627,7 +16352,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "yellow-zucchini",
@@ -15648,7 +16374,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "yesterday-today-and-tomorrow",
@@ -15669,7 +16396,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "zinc",
@@ -15690,7 +16418,8 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "zineb",
@@ -15711,6 +16440,7 @@
 "others": [],
 "reviewed": false,
 "added": "",
-"examples": []
+"examples": [],
+"zh_cn": ""
 }
 ]

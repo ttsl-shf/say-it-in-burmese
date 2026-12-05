@@ -139,6 +139,7 @@ dt{color:var(--mute);font-size:14px;padding-top:2px}dd{margin:0}
 .prose h2{font-size:26px;margin:0 0 8px;line-height:1.4}
 .prose h3{font-size:19px;margin:26px 0 6px}
 .prose ol li,.prose ul li{margin-bottom:8px}
+.zhcn{color:var(--mute)}
 .unrevn{margin:2px 0 12px;padding:8px 12px;border-left:3px solid var(--cr);background:var(--soft);font-size:14px;line-height:1.6;border-radius:0 4px 4px 0}
 .prose ul.thx{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.prose ul.thx li{margin:0;padding:4px 12px;border:1px solid var(--rule);border-radius:999px}
 .prose details.ab{margin:18px 0 0;border-top:1px solid var(--rule);padding-top:10px}
@@ -209,19 +210,19 @@ const FORM={url:"https://docs.google.com/forms/d/e/1FAIpQLSeRNM-ISUi6BZZaEfFv3aH
 const T={
  my:{sub:"အသိပညာကို မြန်မာလို လွယ်လွယ်ကူကူ နားလည်နိုင်ဖို့ ဝေါဟာရတွေကို စုစည်းထားတဲ့ နေရာ",words:"ဝေါဟာရများ",about:"ဒီနေရာအကြောင်း",join:"ပါဝင်ကူညီရန်",
   q:"အင်္ဂလိပ်၊ မြန်မာ သို့မဟုတ် တရုတ်လို ရှာပါ",n:"ခု",all:"အားလုံး",allst:"အားလုံး",
-  translit:"အခြား အသုံးများ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"အားလုံး",gDom:"နယ်ပယ်",gSt:"အခြေအနေ",sci:"သိပ္ပံအမည်",moreW:"ဆက်ကြည့်ရန်",share:"မျှဝေရန်",fb:"Facebook မှာ မျှဝေရန်",copy:"လိပ်စာ ကူးရန်",copied:"ကူးပြီးပါပြီ",voteQ:"ဘယ်အခေါ်အဝေါ်ကို သုံးလဲ? နှိပ်ပြီး ရွေးပေးပါ။",votedQ:"ကျေးဇူးပါ၊ ရွေးချယ်မှုကို မှတ်ထားပါပြီ။",pdf:"📄 ပုံနှိပ်နိုင်တဲ့ စာရင်း (PDF)",newF:"🆕 မကြာသေးခင်က ထည့်ထားတာ",unrev:"မစစ်ဆေးရသေး",unrevNote:"⚠️ ဒီအခေါ်အဝေါ်ကို စုစည်းသူ မစစ်ဆေးရသေးပါ။ အရေးကြီးတဲ့ စာတွေမှာ မသုံးခင် ထပ်စစ်ကြည့်တာ ကောင်းပါတယ်။",unrevF:"မစစ်ဆေးရသေးတဲ့ ဝေါဟာရ",usedTxt:"👍 ကျေးဇူးပါ၊ မှတ်ထားပါပြီ",more:"အခြား",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
+  translit:"အခြား အသုံးများ",form:"ဖွဲ့စည်းပုံ",wf:"ဖွဲ့ပုံ နည်းလမ်း",allwf:"အားလုံး",gDom:"နယ်ပယ်",gSt:"အခြေအနေ",sci:"သိပ္ပံအမည်",moreW:"ဆက်ကြည့်ရန်",share:"မျှဝေရန်",fb:"Facebook မှာ မျှဝေရန်",copy:"လိပ်စာ ကူးရန်",copied:"ကူးပြီးပါပြီ",voteQ:"ဘယ်အခေါ်အဝေါ်ကို သုံးလဲ? နှိပ်ပြီး ရွေးပေးပါ။",votedQ:"ကျေးဇူးပါ၊ ရွေးချယ်မှုကို မှတ်ထားပါပြီ။",pdf:"📄 ပုံနှိပ်နိုင်တဲ့ စာရင်း (PDF)",newF:"🆕 မကြာသေးခင်က ထည့်ထားတာ",unrev:"မစစ်ဆေးရသေး",cn:"တရုတ်ပြည်မ",unrevNote:"⚠️ ဒီအခေါ်အဝေါ်ကို စုစည်းသူ မစစ်ဆေးရသေးပါ။ အရေးကြီးတဲ့ စာတွေမှာ မသုံးခင် ထပ်စစ်ကြည့်တာ ကောင်းပါတယ်။",unrevF:"မစစ်ဆေးရသေးတဲ့ ဝေါဟာရ",usedTxt:"👍 ကျေးဇူးပါ၊ မှတ်ထားပါပြီ",more:"အခြား",zh:"တရုတ်",dom:"နယ်ပယ်",note:"မှတ်ချက်",ref:"ကိုးကား",
   use:"👍 ဒီစကားလုံးကို သုံးပါမယ်",idea:"💭 အခြားအကြံ ရှိပါတယ်",suggest:"➕ စကားလုံးအသစ် အကြံပြုရန်",propose:"💭 ဘာသာပြန် အကြံပြုရန်",
   none:"ရှာမတွေ့ပါ။",noneAsk:"ဒီစကားလုံးကို အကြံပြုချင်ပါသလား?",back:"← ဝေါဟာရများ",nolink:"(ပုံစံ ချိတ်ဆက်ရန် ကျန်ပါသေးတယ်)",openTxt:"အခုလောလောဆယ် မူလ အသံထွက်အတိုင်း ပြထားပါတယ်။ မြန်မာ ဘာသာပြန် ရှာဆဲ ဖြစ်လို့ အကြံပြုပေးပါ။",
   lic:"CC BY 4.0 ဖြင့် လွတ်လပ်စွာ ကူးယူ မျှဝေနိုင်ပါတယ်။ ကိုးကားရင် ဒီစာရင်းကို ဖော်ပြပေးပါ။",foot2:"စုစည်းသူ: သွန်းသစ်သူ"},
  en:{sub:"How do we say it in Burmese? Making knowledge accessible in Burmese",words:"Words",about:"About",join:"Take part",
   q:"Search in English, Burmese or Chinese",n:"entries",all:"All",allst:"All",
-  translit:"Other forms in use",form:"Formation",wf:"Word formation",allwf:"All",gDom:"Field",gSt:"Status",sci:"Scientific name",moreW:"Show more",share:"Share",fb:"Share on Facebook",copy:"Copy link",copied:"Copied",voteQ:"Which one do you use? Tap to choose.",votedQ:"Thanks, your choice is noted.",pdf:"📄 Printable list (PDF)",newF:"🆕 Recently added",unrev:"Not yet reviewed",unrevNote:"⚠️ The editor has not reviewed this term yet. Please double-check before using it in important documents.",unrevF:"Not yet reviewed",usedTxt:"👍 Thanks, noted",more:"More",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
+  translit:"Other forms in use",form:"Formation",wf:"Word formation",allwf:"All",gDom:"Field",gSt:"Status",sci:"Scientific name",moreW:"Show more",share:"Share",fb:"Share on Facebook",copy:"Copy link",copied:"Copied",voteQ:"Which one do you use? Tap to choose.",votedQ:"Thanks, your choice is noted.",pdf:"📄 Printable list (PDF)",newF:"🆕 Recently added",unrev:"Not yet reviewed",cn:"Mainland China",unrevNote:"⚠️ The editor has not reviewed this term yet. Please double-check before using it in important documents.",unrevF:"Not yet reviewed",usedTxt:"👍 Thanks, noted",more:"More",zh:"Chinese",dom:"Field",note:"Note",ref:"References",
   use:"👍 I'll use this word",idea:"💭 I have another idea",suggest:"➕ Suggest a new word",propose:"💭 Propose a rendering",
   none:"No match.",noneAsk:"Would you like to suggest this word?",back:"← Words",nolink:"(form not linked yet)",openTxt:"Shown as borrowed for now. A Burmese rendering is wanted; suggestions welcome.",
   lic:"Free to copy and share under CC BY 4.0, with attribution.",foot2:"Compiled by Dahlia (သွန်းသစ်သူ)"},
  zh:{sub:"緬甸文怎麼說？讓知識用緬甸文也能讀懂",words:"詞條",about:"關於本站",join:"參與",
   q:"用英文、緬甸文或中文搜尋",n:"筆",all:"全部",allst:"全部",
-  translit:"其他說法",form:"構詞",wf:"構詞方式",allwf:"全部",gDom:"領域",gSt:"狀態",sci:"學名",moreW:"顯示更多",share:"分享",fb:"分享到 Facebook",copy:"複製連結",copied:"已複製",voteQ:"你平常用哪一個？點選投票。",votedQ:"謝謝，已記下你的選擇。",pdf:"📄 可列印的詞彙表（PDF）",newF:"🆕 最近新增",unrev:"尚未審核",unrevNote:"⚠️ 這個說法編者尚未審核。用在重要文件之前，建議再確認。",unrevF:"尚未審核的詞",usedTxt:"👍 謝謝，已記下",more:"其他",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
+  translit:"其他說法",form:"構詞",wf:"構詞方式",allwf:"全部",gDom:"領域",gSt:"狀態",sci:"學名",moreW:"顯示更多",share:"分享",fb:"分享到 Facebook",copy:"複製連結",copied:"已複製",voteQ:"你平常用哪一個？點選投票。",votedQ:"謝謝，已記下你的選擇。",pdf:"📄 可列印的詞彙表（PDF）",newF:"🆕 最近新增",unrev:"尚未審核",cn:"中國大陸",unrevNote:"⚠️ 這個說法編者尚未審核。用在重要文件之前，建議再確認。",unrevF:"尚未審核的詞",usedTxt:"👍 謝謝，已記下",more:"其他",zh:"中文",dom:"領域",note:"說明",ref:"參考資料",
   use:"👍 我會用這個詞",idea:"💭 我有別的想法",suggest:"➕ 提議新詞",propose:"💭 提議譯法",
   none:"找不到。",noneAsk:"要提議這個詞嗎？",back:"← 詞條",nolink:"（表單尚未連結）",openTxt:"目前先顯示音譯，正在徵求緬甸文譯法，歡迎提議。",
   lic:"採用 CC BY 4.0 授權，歡迎複製、分享，請註明出處。",foot2:"編者：晨韞（သွန်းသစ်သူ）"}};
@@ -272,7 +273,7 @@ const JOIN={
  en:`<h2>Take part</h2><p>Everyone is welcome to help. The editor reviews every suggestion before it is added; accepted suggestions are credited by name, with the contributor's consent.</p><h3>Three ways to help</h3><ol><li><b>Suggest a word</b> that needs a Burmese rendering.</li><li><b>Respond to an entry</b> with "I'll use this word" or "I have another idea".</li><li><b>Write to the editor</b> using the <a href="https://imprint-of-a-life.blogspot.com/p/about.html#contact" target="_blank" rel="noopener">contact form</a> on the blog Imprint of a Life; messages go straight to the editor.</li></ol><h3>Thanks</h3><p>The first accepted contributor will be credited here.</p>`,
  my:`<h2>ပါဝင်ကူညီရန်</h2><p>ဒီစာရင်းကို အားလုံး ပါဝင်ပြီး ဖြည့်စွက်နိုင်ပါတယ်။ အကြံပြုချက် တိုင်းကို စုစည်းသူက စစ်ဆေးပြီးမှ ထည့်သွင်းပါတယ်။ လက်ခံထားတဲ့ အကြံပြုချက်တွေအတွက် ခွင့်ပြုချက်နဲ့ အမည် ဖော်ပြ ကျေးဇူးတင်ပါတယ်။</p><h3>ပါဝင်နိုင်ပုံ</h3><ol><li><b>စကားလုံးအသစ် အကြံပြုခြင်း</b></li><li><b>ဝေါဟာရ တစ်ခုချင်းအပေါ် ထင်မြင်ချက် ပေးခြင်း</b></li><li><b>စုစည်းသူထံ စာပို့ခြင်း</b>: ကျန်ရစ်ခဲ့သောခြေရာများ ရဲ့ <a href="https://imprint-of-a-life.blogspot.com/p/about.html#contact" target="_blank" rel="noopener">ဆက်သွယ်ရန် ပုံစံ</a>ကို ဖြည့်ပြီး ပို့နိုင်ပါတယ်။ စာက စုစည်းသူဆီ တိုက်ရိုက် ရောက်ပါတယ်။</li></ol><h3>ကျေးဇူးတင်လွှာ</h3><p>ပထမဆုံး လက်ခံထားတဲ့ အကြံပြုသူရဲ့ အမည်ကို ဒီမှာ ဖော်ပြပါမယ်။</p>`};
 
-let ZG={},W=[],S={nw:false,un:false,lim:50,lang:"my",q:"",dom:"",st:"",wf:"",sel:"hybrid",view:"words",rv:false,msg:""};
+let ZG={},ZHS={},W=[],S={nw:false,un:false,lim:50,lang:"my",q:"",dom:"",st:"",wf:"",sel:"hybrid",view:"words",rv:false,msg:""};
 try{S.lang=localStorage.getItem("wl-lang")||"my";S.rv=localStorage.getItem("wl-rv")==="1"}catch(e){}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
@@ -298,7 +299,7 @@ function hit(w,o){
   if(F.un&&w.reviewed)return false;
   if(F.nw&&!isNew(w))return false;
   if(!q)return true;
-  return [w.en,w.zh,w.term,w.sci,...(w.others||[])].some(v=>nz(v).includes(q))||(ZG[w.id]||"").includes(S.q.trim());
+  return [w.en,w.zh,w.zh_cn,w.term,w.sci,...(w.others||[])].some(v=>nz(v).includes(q))||(ZG[w.id]||"").includes(S.q.trim())||(ZHS[w.id]||"").includes(S.q.trim());
 }
 function formHref(w,kind){
   if(!FORM.url)return "";
@@ -362,7 +363,7 @@ function renderPlate(){
    <dl>
     ${w.form&&!w.form.includes("+")?`<dt>${t("form")}</dt><dd>${esc(w.form)}</dd>`:""}
     ${(w.wf||[]).length?`<dt>${t("wf")}</dt><dd class="tags">${w.wf.map(f=>`<span title="${esc(WFD[S.lang][f])}">${esc(WFT[f][LI[S.lang]-1])}</span>`).join("")}</dd>`:""}
-    <dt>${t("zh")}</dt><dd>${esc(w.zh)}</dd>
+    <dt>${t("zh")}</dt><dd>${esc(w.zh)}${w.zh_cn?` <span class="zhcn">（${t("cn")}：${esc(w.zh_cn)}）</span>`:""}</dd>
     ${w.sci?`<dt>${t("sci")}</dt><dd><i>${esc(w.sci)}</i></dd>`:""}
     <dt>${t("dom")}</dt><dd class="tags">${w.domains.map(d=>`<span>${esc(domName(d))}</span>`).join("")}</dd>
     ${note(w)?`<dt>${t("note")}</dt><dd>${esc(note(w))}</dd>`:""}
@@ -426,7 +427,7 @@ $("rv").addEventListener("change",e=>{S.rv=e.target.checked;try{localStorage.set
 addEventListener("hashchange",route);
 if(innerWidth<900)document.querySelector(".fgroup[open]")?.removeAttribute("open");
 try{const q=new URLSearchParams(location.search).get("w");if(q&&!location.hash)history.replaceState(null,"","#w-"+q)}catch(x){}
-fetch("words.json").then(r=>r.json()).then(d=>{W=d;const c={};W.forEach(w=>{const k=w.en.toLowerCase();c[k]=(c[k]||0)+1});DUP=new Set(Object.keys(c).filter(k=>c[k]>1));route();loadCounts();fetch("zg.json").then(r=>r.json()).then(z=>{ZG=z}).catch(()=>{})}).catch(()=>{$("list").innerHTML=`<div class="empty">words.json ?</div>`});
+fetch("words.json").then(r=>r.json()).then(d=>{W=d;const c={};W.forEach(w=>{const k=w.en.toLowerCase();c[k]=(c[k]||0)+1});DUP=new Set(Object.keys(c).filter(k=>c[k]>1));route();loadCounts();fetch("zhs.json").then(r=>r.json()).then(z=>{ZHS=z}).catch(()=>{});fetch("zg.json").then(r=>r.json()).then(z=>{ZG=z}).catch(()=>{})}).catch(()=>{$("list").innerHTML=`<div class="empty">words.json ?</div>`});
 }
 </script>
 

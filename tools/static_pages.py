@@ -113,6 +113,7 @@ def word_page(w, related):
     if w.get("form"): rows.append(("ဖွဲ့စည်းပုံ · Formation", e(w["form"])))
     if w.get("wf"): rows.append(("ဖွဲ့ပုံ နည်းလမ်း · Word formation", e("၊ ".join(WF.get(f, f) for f in w["wf"]))))
     if w.get("zh"): rows.append(("တရုတ် · 中文", f'<span lang="zh-Hant">{e(w["zh"])}</span>'))
+    if w.get("zh_cn"): rows.append(("တရုတ်ပြည်မ · 中國大陸", f'<span lang="zh-Hans">{e(w["zh_cn"])}</span>'))
     if w.get("sci"): rows.append(("သိပ္ပံအမည် · Scientific name", f"<i>{e(w['sci'])}</i>"))
     rows.append(("နယ်ပယ် · Field", " · ".join(f'<a href="{up}f/{d}/">{DOM[d][0]} {e(DOM[d][1])}</a>' for d in w["domains"] if d in DOM)))
     if w.get("note_my"): rows.append(("မှတ်ချက်", e(w["note_my"])))
@@ -127,7 +128,7 @@ def word_page(w, related):
     crumb = f'<div class="crumb"><a href="{up}">{e(SITE)}</a> › <a href="{up}f/{d0}/">{e(DOM[d0][1])}</a></div>' if d0 else ""
     rel = "".join(f'<li><a href="{up}w/{r["id"]}/">{e(r["en"])}</a>: {e(r.get("term") or "")}</li>' for r in related)
     data = {"@context": "https://schema.org", "@graph": [
-        {"@type": "DefinedTerm", "@id": url, "name": term, "alternateName": [w["en"]] + others + ([w["zh"]] if w.get("zh") else []),
+        {"@type": "DefinedTerm", "@id": url, "name": term, "alternateName": [w["en"]] + others + ([w["zh"]] if w.get("zh") else []) + ([w["zh_cn"]] if w.get("zh_cn") else []),
          "description": desc, "inLanguage": "my", "url": url, "author": AUTHOR,
          "inDefinedTermSet": {"@type": "DefinedTermSet", "@id": BASE, "name": SITE, "url": BASE}},
         {"@type": "BreadcrumbList", "itemListElement": [
