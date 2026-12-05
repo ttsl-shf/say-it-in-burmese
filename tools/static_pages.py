@@ -17,7 +17,7 @@ import html, json, os, re, shutil, threading, functools, http.server
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://ttsl-shf.github.io/say-it-in-burmese/"
 BLOG = "https://imprint-of-a-life.blogspot.com/"
-FB = "https://www.facebook.com/profile.php?id=100082145505169"
+FB = "https://www.facebook.com/ThoonThitThu"
 AUTHOR = {"@type": "Person", "name": "Dahlia (သွန်းသစ်သူ)", "alternateName": ["သွန်းသစ်သူ", "晨韞", "Dahlia"], "url": BLOG + "p/about.html", "sameAs": [BLOG, FB]}
 SITE = "မြန်မာလို ဘယ်လိုခေါ်မလဲ"
 SITE_EN = "How do we say it in Burmese?"
