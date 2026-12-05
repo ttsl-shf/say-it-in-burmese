@@ -1,7 +1,108 @@
 [
 {
+"id": "ac",
+"en": "AC",
+"zh": "",
+"zh_cn": "",
+"term": "အေစီ",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "academy",
+"en": "academy",
+"zh": "",
+"zh_cn": "",
+"term": "အကယ်ဒမီ",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "account-bank",
+"en": "account (bank)",
+"zh": "帳戶",
+"zh_cn": "账户",
+"term": "ဘဏ်စာရင်း",
+"others": [
+"ငွေစာရင်း"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+},
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 2
+},
+{
 "id": "account",
-"en": "account",
+"en": "account (online)",
 "zh": "帳戶",
 "term": "အကောင့်",
 "others": [],
@@ -25,7 +126,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 1
 },
 {
 "id": "acetic-acid",
@@ -56,7 +158,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "acidity",
@@ -87,7 +190,8 @@
 "zh_cn": "",
 "def_my": "အရည် ဒါမှမဟုတ် မြေ ဘယ်လောက် ချဉ်သလဲ ဆိုတဲ့ အတိုင်းအတာ၊ pH နဲ့ တိုင်းပါတယ်။",
 "def_en": "How acidic a liquid or soil is, measured as pH.",
-"def_zh": "液體或土壤偏酸的程度，以 pH 值表示。"
+"def_zh": "液體或土壤偏酸的程度，以 pH 值表示。",
+"sense": 0
 },
 {
 "id": "actinobacteria",
@@ -112,13 +216,47 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "action-film",
+"en": "action (film)",
+"zh": "",
+"zh_cn": "",
+"term": "အက်ရှင်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "activator",
 "en": "activator",
 "zh": "活化劑",
-"term": "ကြီးပြင်းဆေး တက်ကြွဆေး",
+"term": "တက်ကြွဆေး",
 "status": "rec",
 "domains": [
 "chem"
@@ -130,14 +268,17 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ကြီးပြင်းဆေး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "activator-solution",
@@ -162,7 +303,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "adzuki-bean",
@@ -187,7 +329,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "aerated-fermentation",
@@ -212,7 +355,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "aeroplane",
@@ -250,7 +394,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "african-marigold",
@@ -277,7 +422,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "agarwood",
@@ -302,7 +448,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "aids",
+"en": "AIDS",
+"zh": "",
+"zh_cn": "",
+"term": "အေအိုင်ဒီအက်စ်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "alkalinity",
@@ -327,7 +507,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ambarella",
@@ -352,7 +533,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "amino-acid",
@@ -382,7 +564,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ammonia",
@@ -416,7 +599,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ammonium-nitrogen",
@@ -441,7 +625,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "amomum-corynostachym",
@@ -466,7 +651,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "anabolism",
@@ -491,7 +677,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "anaerobic-fermentation",
@@ -516,13 +703,14 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "angular-leaf-spot",
 "en": "angular leaf spot",
 "zh": "",
-"term": "ဒေါင်းမြီးကွက်ရောဂါ (ဒင်္ဂါးကွက်ရောဂါ)",
+"term": "ဒေါင်းမြီးကွက်ရောဂါ",
 "status": "rec",
 "domains": [
 "pest"
@@ -534,31 +722,34 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဒင်္ဂါးကွက်ရောဂါ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "aniseed",
-"en": "aniseed, dill, fennel",
-"zh": "",
-"term": "စမှုန်စပါး",
+"en": "aniseed",
+"zh": "茴芹（洋茴香）",
+"term": "စမုန်စပါး",
 "status": "rec",
 "domains": [
 "agri"
 ],
 "form": "",
-"note_zh": "",
+"note_zh": "緬甸文常把茴芹、蒔蘿、茴香都叫做 စမုန်စပါး，但它們是不同的植物。",
 "refs": [],
 "wf": [],
-"note_my": "",
-"note_en": "",
-"sci": "",
+"note_my": "မြန်မာလို aniseed၊ dill၊ fennel သုံးမျိုးလုံးကို စမုန်စပါး လို့ ခေါ်လေ့ရှိပါတယ်။ အပင်မျိုး မတူပါဘူး။",
+"note_en": "In Burmese, aniseed, dill and fennel are often all called စမုန်စပါး, though they are different plants.",
+"sci": "Pimpinella anisum",
 "others": [],
 "reviewed": false,
 "added": "",
@@ -566,7 +757,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "antagonism",
@@ -591,7 +783,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "anthrax",
@@ -622,7 +815,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "antibiotic",
@@ -655,7 +849,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "aphids",
@@ -686,7 +881,8 @@
 "zh_cn": "",
 "def_my": "အပင်ရဲ့ အရွက်နုနဲ့ အညွန့်တွေမှာ စုနေပြီး အရည် စုပ်စားတဲ့ ပိုးကောင် သေးသေးလေးတွေ။",
 "def_en": "Small insects that cluster on young leaves and shoots and suck the sap.",
-"def_zh": "聚集在嫩葉和嫩梢上吸食汁液的小型昆蟲。"
+"def_zh": "聚集在嫩葉和嫩梢上吸食汁液的小型昆蟲。",
+"sense": 0
 },
 {
 "id": "app",
@@ -715,7 +911,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "armyworm",
@@ -740,7 +937,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "arrowhead",
@@ -765,7 +963,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "arsenic",
@@ -790,7 +989,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "artichoke",
@@ -815,7 +1015,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "article",
@@ -843,7 +1044,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "artificial-intelligence",
@@ -872,7 +1074,8 @@
 "zh_cn": "人工智能",
 "def_my": "ကွန်ပျူတာကို လူလို သင်ယူ၊ စဉ်းစား၊ ဆုံးဖြတ်နိုင်အောင် လုပ်ပေးတဲ့ နည်းပညာ။",
 "def_en": "Technology that lets computers learn, reason and make decisions in ways usually associated with people.",
-"def_zh": "讓電腦能像人一樣學習、推理和判斷的技術。"
+"def_zh": "讓電腦能像人一樣學習、推理和判斷的技術。",
+"sense": 0
 },
 {
 "id": "ashoka-tree",
@@ -901,7 +1104,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "asparagus",
@@ -928,7 +1132,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "atlas-moth",
@@ -953,7 +1158,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "automatic",
+"en": "automatic",
+"zh": "",
+"zh_cn": "",
+"term": "အော်တိုမက်တစ်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "auxin",
@@ -978,7 +1217,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "avocado",
@@ -1009,7 +1249,8 @@
 "zh_cn": "牛油果",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "azalea",
@@ -1034,7 +1275,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bacillus",
@@ -1059,7 +1301,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bacillus-amyloliquefaciens",
@@ -1084,7 +1327,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bacillus-safensis",
@@ -1111,7 +1355,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bacillus-subtilis",
@@ -1136,7 +1381,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bacterial-leaf-blight",
@@ -1161,7 +1407,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bacterial-leaf-spot",
@@ -1189,7 +1436,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bacterial-wilt",
@@ -1214,7 +1462,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bael",
@@ -1239,7 +1488,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "baking-soda",
@@ -1264,7 +1514,43 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "ball-football",
+"en": "ball (football)",
+"zh": "",
+"zh_cn": "",
+"term": "ဘော",
+"others": [
+"ဘောလ်"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "balsam-of-peru",
@@ -1289,7 +1575,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bamboo-vinegar",
@@ -1314,7 +1601,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bank",
@@ -1345,7 +1633,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "barley",
@@ -1377,7 +1666,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "base-fertilizer",
@@ -1402,7 +1692,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "basil",
@@ -1429,7 +1720,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "basil-leaf",
@@ -1454,7 +1746,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "basil-seed",
@@ -1481,7 +1774,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bath-salt",
@@ -1506,7 +1800,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "battery",
+"en": "battery",
+"zh": "",
+"zh_cn": "",
+"term": "ဓာတ်ခဲ",
+"others": [
+"ဘက်ထရီ"
+],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "bay-laurel",
@@ -1531,7 +1859,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bay-laurel-leaf",
@@ -1556,7 +1885,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bay-leaf",
@@ -1581,7 +1911,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bean-calabash",
@@ -1606,7 +1937,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bean-curd",
@@ -1631,7 +1963,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bean-sprouts",
@@ -1656,7 +1989,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "beauveria-bassiana",
@@ -1681,7 +2015,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bed-making",
@@ -1706,7 +2041,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "beet-armyworm",
@@ -1731,7 +2067,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "beetle",
@@ -1756,7 +2093,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "begonia",
@@ -1781,7 +2119,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bell-flower",
@@ -1806,7 +2145,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bell-pepper",
@@ -1833,7 +2173,8 @@
 "zh_cn": "甜椒、彩椒",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bellflower",
@@ -1858,7 +2199,74 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "bicycle",
+"en": "bicycle",
+"zh": "",
+"zh_cn": "",
+"term": "စက်ဘီး",
+"others": [
+"ဘိုင်ဆိုက်ကယ်"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "bike",
+"en": "bike",
+"zh": "",
+"zh_cn": "",
+"term": "ဘိုက်ခ်",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "bio-fertilizer",
@@ -1883,7 +2291,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "biofilm",
@@ -1908,7 +2317,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "biological-control",
@@ -1933,7 +2343,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bird-s-eye-chili",
@@ -1958,7 +2369,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bitter-gourd",
@@ -1983,7 +2395,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "black-cumin",
@@ -2010,7 +2423,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "black-heart",
@@ -2035,7 +2449,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "black-leg",
@@ -2062,7 +2477,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "black-pepper",
@@ -2087,7 +2503,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "black-soybean",
@@ -2112,7 +2529,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "black-spot",
@@ -2137,7 +2555,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "blackstrap-molasses",
@@ -2164,7 +2583,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "blanket-flower",
@@ -2189,7 +2609,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "blog",
+"en": "blog",
+"zh": "",
+"zh_cn": "",
+"term": "ဘလော့ဂ်",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "blossom-end-rot",
@@ -2214,7 +2668,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "blue-iris",
@@ -2239,7 +2694,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "blue-phaseolus",
@@ -2264,7 +2720,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bluebottle",
@@ -2289,7 +2746,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bodhi-tree",
@@ -2314,7 +2772,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "body-of-a-vehicle",
+"en": "body (of a vehicle)",
+"zh": "",
+"zh_cn": "",
+"term": "ဘောဒီ",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "bok-choy",
@@ -2339,13 +2831,49 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "bomb",
+"en": "bomb",
+"zh": "",
+"zh_cn": "",
+"term": "ဗုံး",
+"others": [
+"ဗုန်း"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "borage",
 "en": "borage",
 "zh": "琉璃苣",
-"term": "ခရေပန်းနှင့်ဆင်သောပန်းတစ်မျိုး Borage",
+"term": "ခရေပန်းနှင့်ဆင်သောပန်းတစ်မျိုး",
 "status": "rec",
 "domains": [
 "agri"
@@ -2364,7 +2892,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "borax",
@@ -2389,7 +2918,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bordeaux-mixture",
@@ -2414,7 +2944,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "boston-ivy",
@@ -2439,7 +2970,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "botrytis-cinerea",
@@ -2464,7 +2996,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bottle-gourd",
@@ -2489,7 +3022,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bougainvillea",
@@ -2514,7 +3048,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "braconid-wasp",
@@ -2539,7 +3074,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "brassicaceae",
@@ -2564,7 +3100,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "brinjal",
@@ -2589,7 +3126,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "broccoli",
@@ -2614,7 +3152,8 @@
 "zh_cn": "西兰花",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "brown-planthopper",
@@ -2639,7 +3178,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "brown-spot",
@@ -2666,7 +3206,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "brown-sugar",
@@ -2691,7 +3232,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bt",
@@ -2716,7 +3258,8 @@
 "zh_cn": "苏云金杆菌",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "buddha-s-hand",
@@ -2741,7 +3284,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "buddhist-pine",
@@ -2766,7 +3310,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "budget",
@@ -2796,7 +3341,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "budina",
@@ -2821,7 +3367,74 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "bumper",
+"en": "bumper",
+"zh": "",
+"zh_cn": "",
+"term": "ဘမ်ပါ",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "burger",
+"en": "burger",
+"zh": "",
+"zh_cn": "",
+"term": "ဘာဂာ",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "burma-padauk",
@@ -2848,7 +3461,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "burmese-rosewood",
@@ -2873,7 +3487,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "bus",
@@ -2903,6 +3518,10 @@
 },
 {
 "text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+},
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
 }
 ],
 "reviewed": false,
@@ -2911,7 +3530,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "butter-bean",
@@ -2936,7 +3556,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cabbage",
@@ -2971,7 +3592,8 @@
 "zh_cn": "卷心菜、甘蓝",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cabbage-white-caterpillar",
@@ -2996,7 +3618,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "calcium",
@@ -3033,7 +3656,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cambium",
@@ -3058,7 +3682,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "camellia",
@@ -3083,7 +3708,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "camellia-seed",
@@ -3108,7 +3734,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "camphor-oil",
@@ -3133,7 +3760,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "camphor-tree",
@@ -3158,7 +3786,74 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "cancel",
+"en": "cancel",
+"zh": "",
+"zh_cn": "",
+"term": "ပယ်ဖျက်",
+"others": [
+"ကင်ဆယ်"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "cancer",
+"en": "cancer",
+"zh": "",
+"zh_cn": "",
+"term": "ကင်ဆာ",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက ကင်စာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that ကင်စာ is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "candyleaf",
@@ -3183,7 +3878,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "canna-lily",
@@ -3208,7 +3904,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cantaloupe",
@@ -3233,7 +3930,76 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "cap-hat",
+"en": "cap (hat)",
+"zh": "",
+"zh_cn": "",
+"term": "ကက်",
+"others": [
+"ကက်ပ်"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "car",
+"en": "car",
+"zh": "",
+"zh_cn": "",
+"term": "ကား",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "car-malt-grass",
@@ -3258,7 +4024,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "caraway-seed",
@@ -3283,7 +4050,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "carbine",
+"en": "carbine",
+"zh": "",
+"zh_cn": "",
+"term": "ကာဘိုင်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "en": "carbohydrate",
@@ -3314,7 +4115,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "card",
@@ -3343,7 +4145,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cardamom-seed",
@@ -3368,7 +4171,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "carnation",
@@ -3399,7 +4203,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "carrot",
@@ -3424,7 +4229,43 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "cartoon",
+"en": "cartoon",
+"zh": "",
+"zh_cn": "",
+"term": "ကာတွန်း",
+"others": [
+"ကာတူးန်"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "cassava",
@@ -3449,7 +4290,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "castor-bean",
@@ -3474,7 +4316,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "catabolism",
@@ -3499,7 +4342,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "catalogue",
+"en": "catalogue",
+"zh": "",
+"zh_cn": "",
+"term": "ကက်တလော့",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "caterpillar",
@@ -3531,7 +4408,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "catnip",
@@ -3556,7 +4434,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cauliflower",
@@ -3593,7 +4472,8 @@
 "zh_cn": "菜花",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "celery",
@@ -3625,7 +4505,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cell-division",
@@ -3650,7 +4531,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "cell-phone",
+"en": "cell phone",
+"zh": "",
+"zh_cn": "",
+"term": "ဆဲလ်ဖုန်း",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "cell-wall",
@@ -3675,7 +4590,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "celtuce",
@@ -3702,7 +4618,74 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "centre",
+"en": "centre",
+"zh": "",
+"zh_cn": "",
+"term": "စင်တာ",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက ဆင်တာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that ဆင်တာ is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "century",
+"en": "century",
+"zh": "",
+"zh_cn": "",
+"term": "စင်ကျူရီ",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက ဆင်ကျူရီ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that ဆင်ကျူရီ is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "ceylon-ironwood",
@@ -3727,7 +4710,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chamomile",
@@ -3752,7 +4736,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chayote",
@@ -3780,7 +4765,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chemical-fertilizer",
@@ -3805,7 +4791,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chemical-reaction",
@@ -3830,7 +4817,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cherry",
@@ -3855,7 +4843,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cherry-blossom",
@@ -3880,13 +4869,14 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chestnut",
 "en": "chestnut",
 "zh": "栗子",
-"term": "သစ်ချသီး သစ်အယ်သီး",
+"term": "သစ်အယ်သီး",
 "status": "rec",
 "domains": [
 "agri"
@@ -3898,14 +4888,17 @@
 "note_my": "",
 "note_en": "",
 "sci": "Castanea",
-"others": [],
+"others": [
+"သစ်ချသီး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chick-pea",
@@ -3930,7 +4923,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chilli",
@@ -3955,7 +4949,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chilly",
@@ -3980,7 +4975,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "china-rose",
@@ -4005,7 +5001,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chinaberry",
@@ -4032,7 +5029,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chinese-artichoke",
@@ -4057,7 +5055,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chinese-box-orange",
@@ -4084,7 +5083,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chinese-globeflower",
@@ -4109,7 +5109,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chinese-honey-locust",
@@ -4134,7 +5135,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chinese-kale",
@@ -4159,7 +5161,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chinese-mahogany",
@@ -4184,7 +5187,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chinese-olive",
@@ -4209,7 +5213,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chinese-potato",
@@ -4234,7 +5239,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chinese-rice-flower",
@@ -4259,7 +5265,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chinese-yam",
@@ -4284,7 +5291,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chitin-solution",
@@ -4312,7 +5320,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chitosan",
@@ -4342,7 +5351,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "chlorophyll",
@@ -4373,7 +5383,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chloroplast",
@@ -4398,7 +5409,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "choy-sum",
@@ -4423,7 +5435,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "chrysanthenum",
@@ -4448,7 +5461,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cicada",
@@ -4473,7 +5487,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cinnamon",
@@ -4500,7 +5515,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cinnamon-basil",
@@ -4525,7 +5541,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "citronella",
@@ -4550,7 +5567,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "citrus",
@@ -4575,7 +5593,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "citrus-foot-rot",
@@ -4600,7 +5619,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "citrus-greening",
@@ -4625,7 +5645,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "citrus-long-horned-beetle",
@@ -4650,7 +5671,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "citrus-mealybug",
@@ -4675,7 +5697,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "clausena",
@@ -4700,7 +5723,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "click-beetle",
@@ -4725,7 +5749,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "clinic",
+"en": "clinic",
+"zh": "",
+"zh_cn": "",
+"term": "ကလင်းနစ်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "clove",
@@ -4756,7 +5814,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cluster-bean",
@@ -4781,7 +5840,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "clutch",
@@ -4808,7 +5868,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cocoa",
@@ -4839,7 +5900,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "coconut-fibre",
@@ -4864,7 +5926,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "coconut-flower",
@@ -4889,7 +5952,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "coconut-leaf-beetle",
@@ -4914,7 +5978,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cofactor",
@@ -4939,7 +6004,43 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "coffee",
+"en": "coffee",
+"zh": "",
+"zh_cn": "",
+"term": "ကော်ဖီ",
+"others": [
+"ကာဖီ"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "coffee-berry-borer",
@@ -4964,7 +6065,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "coffee-hard-scale",
@@ -4989,7 +6091,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "coffee-stemborer",
@@ -5014,7 +6117,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "collar",
+"en": "collar",
+"zh": "",
+"zh_cn": "",
+"term": "ကော်လာ",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "collar-rot",
@@ -5039,7 +6176,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "college",
+"en": "college",
+"zh": "",
+"zh_cn": "",
+"term": "ကောလိပ်",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "colloid",
@@ -5064,7 +6235,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "comment",
@@ -5098,10 +6270,46 @@
 "zh_cn": "评论",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
-"en": "company",
+"id": "communist",
+"en": "communist",
+"zh": "",
+"zh_cn": "",
+"term": "ကွန်မြူနစ်",
+"others": [
+"ကွန်မျူနစ်"
+],
+"status": "open",
+"domains": [
+"law"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"en": "company (business)",
 "zh": "公司",
 "term": "ကုမ္ပဏီ",
 "status": "open",
@@ -5125,7 +6333,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 1
+},
+{
+"id": "company-companionship",
+"en": "company (companionship)",
+"zh": "陪伴、同伴",
+"zh_cn": "",
+"term": "အဖော်",
+"others": [
+"အပေါင်းအသင်း",
+"အဖော်အပေါင်း"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 2
 },
 {
 "id": "compost",
@@ -5150,7 +6392,8 @@
 "zh_cn": "",
 "def_my": "သစ်ရွက်၊ မြက်၊ မီးဖိုချောင် အကြွင်းအကျန် စတဲ့ ဇီဝ ပစ္စည်းတွေကို ဆွေးမြေ့စေပြီး ရတဲ့ မြေဩဇာ။",
 "def_en": "Fertiliser made by letting leaves, grass, kitchen scraps and other organic matter decompose.",
-"def_zh": "落葉、草、廚餘等有機物分解後製成的肥料。"
+"def_zh": "落葉、草、廚餘等有機物分解後製成的肥料。",
+"sense": 0
 },
 {
 "id": "compost-accelerator",
@@ -5179,7 +6422,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "composting",
@@ -5204,7 +6448,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "composting-site",
@@ -5229,7 +6474,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "computer",
@@ -5254,6 +6500,10 @@
 "refs": [
 {
 "text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+},
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
 }
 ],
 "reviewed": false,
@@ -5262,7 +6512,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "conference",
+"en": "conference",
+"zh": "",
+"zh_cn": "",
+"term": "ညီလာခံ",
+"others": [
+"ကွန်ဖရင့်"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "conima-leaves",
@@ -5287,7 +6571,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "copper",
@@ -5316,7 +6601,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "copper-sulfate",
@@ -5341,7 +6627,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "coriander-leaf",
@@ -5366,7 +6653,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "coriander-plant",
@@ -5391,7 +6679,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "coriander-seed",
@@ -5416,7 +6705,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "corn-borer",
@@ -5441,7 +6731,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "corn-earworm",
@@ -5466,7 +6757,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cornflower",
@@ -5491,7 +6783,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "cost of ownership",
@@ -5519,7 +6812,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cottony-cushion-scale",
@@ -5544,7 +6838,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cow-pea",
@@ -5569,7 +6864,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cowpea",
@@ -5594,7 +6890,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cress",
@@ -5619,7 +6916,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "crop-rotation",
@@ -5644,7 +6942,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "croton",
@@ -5669,7 +6968,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cucumber",
@@ -5694,7 +6994,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cumin",
@@ -5725,7 +7026,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cumin-seed-sweet-cumin",
@@ -5750,7 +7052,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "curry-leaf",
@@ -5775,7 +7078,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cuticle",
@@ -5800,7 +7104,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cutting-propagation",
@@ -5825,7 +7130,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cyanobacteria",
@@ -5850,7 +7156,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "cycle-motorcycle",
+"en": "cycle (motorcycle)",
+"zh": "",
+"zh_cn": "",
+"term": "ဆိုင်ကယ်",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "cypress",
@@ -5875,7 +7215,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "cytochrome",
@@ -5900,7 +7241,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "dahlia",
@@ -5931,7 +7273,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "daikon-radish",
@@ -5956,7 +7299,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "daisy",
@@ -5981,7 +7325,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "dandelion",
@@ -6012,7 +7357,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "data",
@@ -6032,14 +7378,20 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "decomposition",
@@ -6064,7 +7416,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "democracy",
+"en": "democracy",
+"zh": "",
+"zh_cn": "",
+"term": "ဒီမိုကရေစီ",
+"others": [],
+"status": "open",
+"domains": [
+"law"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "derivative",
@@ -6089,7 +7475,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "diameter",
@@ -6118,7 +7505,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "diamondback-moth",
@@ -6143,7 +7531,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "diatomaceous-earth",
@@ -6170,7 +7559,8 @@
 "zh_cn": "硅藻土",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "dieback",
@@ -6195,7 +7585,73 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "dill",
+"en": "dill",
+"zh": "蒔蘿",
+"term": "စမုံစပါး",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "緬甸文常把茴芹、蒔蘿、茴香都叫做 စမုန်စပါး，但它們是不同的植物。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
+"wf": [],
+"note_my": "မြန်မာလို aniseed၊ dill၊ fennel သုံးမျိုးလုံးကို စမုန်စပါး လို့ ခေါ်လေ့ရှိပါတယ်။ အပင်မျိုး မတူပါဘူး။",
+"note_en": "In Burmese, aniseed, dill and fennel are often all called စမုန်စပါး, though they are different plants.",
+"sci": "Anethum graveolens",
+"others": [
+"စမုန်စပါး"
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": "莳萝",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "director",
+"en": "director",
+"zh": "",
+"zh_cn": "",
+"term": "ညွှန်ကြားရေးမှူး",
+"others": [
+"ဒါရိုက်တာ"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "distillation",
@@ -6220,7 +7676,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "djankol-bean",
@@ -6245,7 +7702,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "doctor",
+"en": "doctor",
+"zh": "",
+"zh_cn": "",
+"term": "ဆရာဝန်",
+"others": [
+"ဒေါက်တာ"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "dodder",
@@ -6270,7 +7761,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "dollar",
+"en": "dollar",
+"zh": "",
+"zh_cn": "",
+"term": "ဒေါ်လာ",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "en": "dolomite (soil amendment)",
@@ -6299,7 +7824,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "downy-mildew",
@@ -6324,7 +7850,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "drum-stick",
@@ -6356,7 +7883,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "early-blight",
@@ -6381,7 +7909,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "ecg",
+"en": "ECG",
+"zh": "",
+"zh_cn": "",
+"term": "အီးစီဂျီ",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "ecology",
@@ -6406,7 +7968,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "eggplant",
@@ -6433,7 +7996,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "elder",
@@ -6464,7 +8028,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "electric car",
@@ -6493,7 +8058,8 @@
 "zh_cn": "电动汽车",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "elephant-grans-fruit",
@@ -6518,7 +8084,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "elongation",
@@ -6543,14 +8110,17 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "email",
 "en": "email",
 "zh": "電子郵件",
 "term": "အီးမေးလ်",
-"others": [],
+"others": [
+"အီးမေး"
+],
 "status": "open",
 "domains": [
 "tech"
@@ -6563,14 +8133,20 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "emulsification",
@@ -6595,7 +8171,74 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "engine",
+"en": "engine",
+"zh": "",
+"zh_cn": "",
+"term": "စက်",
+"others": [
+"အင်ဂျင်"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "engineer",
+"en": "engineer",
+"zh": "",
+"zh_cn": "",
+"term": "အင်ဂျင်နီယာ",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "environmental-protection",
@@ -6620,7 +8263,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "enzyme",
@@ -6649,7 +8293,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "eruca-sativa",
@@ -6674,7 +8319,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "essential-oil-distiller",
@@ -6699,7 +8345,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ethanol",
@@ -6728,7 +8375,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "eucalyptus",
@@ -6760,7 +8408,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "euro",
+"en": "euro",
+"zh": "",
+"zh_cn": "",
+"term": "ယူရို",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "farmyard-manure",
@@ -6785,7 +8467,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fennel",
@@ -6797,11 +8480,11 @@
 "agri"
 ],
 "form": "",
-"note_zh": "",
+"note_zh": "緬甸文常把茴芹、蒔蘿、茴香都叫做 စမုန်စပါး，但它們是不同的植物。",
 "refs": [],
 "wf": [],
-"note_my": "",
-"note_en": "",
+"note_my": "မြန်မာလို aniseed၊ dill၊ fennel သုံးမျိုးလုံးကို စမုန်စပါး လို့ ခေါ်လေ့ရှိပါတယ်။ အပင်မျိုး မတူပါဘူး။",
+"note_en": "In Burmese, aniseed, dill and fennel are often all called စမုန်စပါး, though they are different plants.",
 "sci": "Foeniculum vulgare",
 "others": [
 "စမုံစပါး"
@@ -6812,7 +8495,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fennel-leaf",
@@ -6837,7 +8521,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fennel-seed",
@@ -6862,7 +8547,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fennel-tuber",
@@ -6887,7 +8573,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fenugreek",
@@ -6912,7 +8599,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fenugreek-leaf",
@@ -6937,7 +8625,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fenugreek-seed",
@@ -6962,7 +8651,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fermentation",
@@ -6987,7 +8677,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ferredoxin",
@@ -7012,7 +8703,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ferritin",
@@ -7037,7 +8729,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fertilizer",
@@ -7068,7 +8761,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fertilizer-bag",
@@ -7093,7 +8787,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fig",
@@ -7125,7 +8820,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fire-ant",
@@ -7150,7 +8846,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fixative",
@@ -7175,13 +8872,14 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "flame-tree",
 "en": "flame tree",
 "zh": "鳳凰木",
-"term": "စိန်ပန်း(နီ)",
+"term": "စိန်ပန်းနီ",
 "status": "rec",
 "domains": [
 "agri"
@@ -7193,14 +8891,17 @@
 "note_my": "",
 "note_en": "",
 "sci": "Delonix regia",
-"others": [],
+"others": [
+"စိန်ပန်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "flame-vine",
@@ -7225,7 +8926,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "flamingo-flower",
@@ -7250,7 +8952,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "flax",
@@ -7275,7 +8978,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "flaxseed",
@@ -7300,7 +9004,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "flea",
@@ -7325,7 +9030,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "flea-beetle",
@@ -7350,7 +9056,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "flower-bud-differentiation",
@@ -7375,7 +9082,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "foliar-fertilizer",
@@ -7400,7 +9108,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "food-waste",
@@ -7425,7 +9134,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "frankincense",
@@ -7450,7 +9160,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "french-marigold",
@@ -7475,7 +9186,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fruit-enzyme",
@@ -7500,7 +9212,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "function",
@@ -7528,7 +9241,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "fungicide",
@@ -7553,7 +9267,8 @@
 "zh_cn": "",
 "def_my": "အပင်ရောဂါ ဖြစ်စေတဲ့ မှိုကို သတ်တဲ့ ဒါမှမဟုတ် ကြီးထွားမှု ဟန့်တားတဲ့ ဆေး။",
 "def_en": "A substance that kills fungi or stops them growing.",
-"def_zh": "殺死真菌或抑制真菌生長的藥劑。"
+"def_zh": "殺死真菌或抑制真菌生長的藥劑。",
+"sense": 0
 },
 {
 "id": "galangal",
@@ -7578,7 +9293,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "galingale",
@@ -7603,7 +9319,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "gall-nut",
@@ -7628,7 +9345,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "game",
@@ -7655,7 +9373,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "garam-masala",
@@ -7680,7 +9399,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "gardenia",
@@ -7711,7 +9431,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "garland-chrysanthemum",
@@ -7738,7 +9459,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "garlic",
@@ -7767,7 +9489,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "garlic-chives",
@@ -7794,7 +9517,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "garlic-pear",
@@ -7819,7 +9543,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "gasket",
@@ -7848,7 +9573,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "gauze",
@@ -7879,13 +9605,47 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "gear",
+"en": "gear",
+"zh": "",
+"zh_cn": "",
+"term": "ဂီယာ",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက ဂီရာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that ဂီရာ is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "giant-taro",
 "en": "giant taro",
 "zh": "海芋",
-"term": "ကုက္ကိုပွင့် Arum",
+"term": "ကုက္ကိုပွင့်",
 "status": "rec",
 "domains": [
 "agri"
@@ -7904,7 +9664,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ginger",
@@ -7935,7 +9696,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ginger-salad",
@@ -7960,7 +9722,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ginger-wort",
@@ -7988,7 +9751,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ginseng",
@@ -8013,7 +9777,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "give way",
@@ -8040,7 +9805,8 @@
 "zh_cn": "让行",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "gmelina",
@@ -8067,7 +9833,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "goa-bean",
@@ -8092,7 +9859,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "goji-berry",
@@ -8117,7 +9885,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "golden-shower-tree",
@@ -8142,7 +9911,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "golden-thryallis",
@@ -8167,7 +9937,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "golden-trumpet-tree",
@@ -8194,7 +9965,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "goldenberry",
@@ -8219,7 +9991,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "gooseberry",
@@ -8244,7 +10017,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "grade",
+"en": "grade",
+"zh": "",
+"zh_cn": "",
+"term": "ဂရိတ်",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "greasy-spot",
@@ -8269,7 +10076,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "green-gram",
@@ -8294,7 +10102,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "green-scale",
@@ -8319,7 +10128,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "green-stem-lettuce",
@@ -8344,7 +10154,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "green-stink-bug",
@@ -8371,7 +10182,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "grey-mould-fungus",
@@ -8396,7 +10208,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "groundwater",
@@ -8421,7 +10234,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "grow-bag",
@@ -8446,7 +10260,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "guava",
@@ -8471,7 +10286,43 @@
 "zh_cn": "番石榴",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "guitar",
+"en": "guitar",
+"zh": "",
+"zh_cn": "",
+"term": "ဂီတာ",
+"others": [
+"ဂစ်တား"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "gummy-stem-blight",
@@ -8498,7 +10349,143 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "gym",
+"en": "gym",
+"zh": "",
+"zh_cn": "",
+"term": "ဂျင်မ်",
+"others": [
+"ဂျင်"
+],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hack",
+"en": "hack",
+"zh": "",
+"zh_cn": "",
+"term": "ဟက်",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hacker",
+"en": "hacker",
+"zh": "",
+"zh_cn": "",
+"term": "ဟက်ကာ",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hall",
+"en": "hall",
+"zh": "",
+"zh_cn": "",
+"term": "ခန်းမ",
+"others": [
+"ဟော",
+"ဟောလ်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "heart-leaved-moonseed",
@@ -8523,7 +10510,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "hemoglobin",
@@ -8553,7 +10541,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "herb",
@@ -8578,7 +10567,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "hibiscus",
@@ -8609,7 +10599,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "high-value-cash-crop",
@@ -8634,7 +10625,74 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "hip-hop",
+"en": "hip hop",
+"zh": "",
+"zh_cn": "",
+"term": "ဟဟ်ဟော့",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hiv",
+"en": "HIV",
+"zh": "",
+"zh_cn": "",
+"term": "အိတ်ချ်အိုင်ဗွီ",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "hollyhock",
@@ -8659,7 +10717,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "holy-basil",
@@ -8684,7 +10743,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "honeysuckle",
@@ -8709,7 +10769,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "hortensia",
@@ -8734,7 +10795,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "host-plant",
@@ -8759,7 +10821,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "humidity",
@@ -8784,7 +10847,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "humus",
@@ -8815,7 +10879,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "hyacinth",
@@ -8846,7 +10911,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "hybrid (car)",
@@ -8875,10 +10941,72 @@
 "zh_cn": "混合动力汽车",
 "def_my": "ဓာတ်ဆီ အင်ဂျင်နဲ့ လျှပ်စစ်မော်တာ နှစ်မျိုးလုံး ပေါင်းသုံးပြီး မောင်းတဲ့ ကား။",
 "def_en": "A car driven by both a petrol engine and an electric motor.",
-"def_zh": "同時使用汽油引擎和電動馬達驅動的汽車。"
+"def_zh": "同時使用汽油引擎和電動馬達驅動的汽車。",
+"sense": 0
 },
 {
-"en": "immigration",
+"id": "idol",
+"en": "idol",
+"zh": "",
+"zh_cn": "",
+"term": "အိုင်ဒိုးလ်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "immigration-control",
+"en": "immigration (border control)",
+"zh": "入出境管理、移民署",
+"zh_cn": "出入境管理、移民局",
+"term": "လူဝင်မှုကြီးကြပ်ရေး",
+"others": [
+"လူဝင်မှုကြီးကြပ်ရေးဌာန"
+],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 2
+},
+{
+"en": "immigration (moving to another country)",
 "zh": "移民",
 "term": "ရွှေ့ပြောင်းနေထိုင်ခြင်း",
 "status": "rec",
@@ -8905,7 +11033,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 1
 },
 {
 "id": "immune-system",
@@ -8930,7 +11059,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "indian-leek",
@@ -8955,7 +11085,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "indian-nightshade",
@@ -8980,7 +11111,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "indian-saffron",
@@ -9005,32 +11137,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
-},
-{
-"id": "indian-sandalwood",
-"en": "Indian sandalwood",
-"zh": "印度檀香",
-"term": "စန္ဒကူး",
-"status": "rec",
-"domains": [
-"agri"
-],
-"form": "",
-"note_zh": "",
-"refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
-"sci": "Santalum album",
-"others": [],
-"reviewed": false,
-"added": "",
-"examples": [],
-"zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "indian-trumpet-fruit",
@@ -9055,7 +11163,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "indian-trumpet-tree",
@@ -9080,7 +11189,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "information-technology",
@@ -9109,7 +11219,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ingredient",
@@ -9134,7 +11245,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "initiator",
@@ -9159,7 +11271,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "inorganic-copper-fungicide",
@@ -9184,7 +11297,42 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "inspector",
+"en": "inspector",
+"zh": "",
+"zh_cn": "",
+"term": "စစ်ဆေးရေးမှူး",
+"others": [
+"အင်စပက်တာ",
+"အင်စပက်တော်"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "en": "insurance",
@@ -9212,7 +11360,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "intercropping",
@@ -9237,7 +11386,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "internet",
@@ -9257,14 +11407,20 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "ion",
@@ -9298,7 +11454,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "iris",
@@ -9329,7 +11486,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "iron-molybdenum-protein",
@@ -9354,7 +11512,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "jacaranda",
@@ -9379,7 +11538,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "japanese-honeysuckle",
@@ -9404,7 +11564,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "jasmine",
@@ -9440,7 +11601,78 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "jeans",
+"en": "jeans",
+"zh": "",
+"zh_cn": "",
+"term": "ဂျင်း",
+"others": [
+"ဂျီးန်"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "jersey",
+"en": "jersey",
+"zh": "",
+"zh_cn": "",
+"term": "ဂျာဆီ",
+"others": [
+"ဂျာစီ"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "jerusalem-artichoke",
@@ -9465,7 +11697,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "jute",
@@ -9490,7 +11723,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "k2o",
@@ -9515,7 +11749,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "kabocha-squash",
@@ -9542,7 +11777,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "kilometre",
+"en": "kilometre",
+"zh": "",
+"zh_cn": "",
+"term": "ကီလိုမီတာ",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "king-of-bitters",
@@ -9569,7 +11838,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "kiwi",
@@ -9594,7 +11864,8 @@
 "zh_cn": "猕猴桃",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "knol-kohl",
@@ -9619,7 +11890,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "knotgrass",
@@ -9644,7 +11916,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "konjac",
@@ -9669,7 +11942,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "kudzu-root",
@@ -9694,7 +11968,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "k-co",
@@ -9719,7 +11994,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lablab-bean",
@@ -9744,7 +12020,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "laburnum",
@@ -9769,7 +12046,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lactic-acid-bacteria",
@@ -9794,7 +12072,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ladybird",
@@ -9825,7 +12104,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lakh",
@@ -9854,13 +12134,47 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "laptop",
+"en": "laptop",
+"zh": "",
+"zh_cn": "",
+"term": "လက်ပ်တော့",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "larch",
 "en": "larch",
 "zh": "落葉松",
-"term": "ထင်းရှုးပင်တစ်မျိုး Larch",
+"term": "ထင်းရှူးပင်တစ်မျိုး",
 "status": "rec",
 "domains": [
 "agri"
@@ -9879,7 +12193,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "larva",
@@ -9910,7 +12225,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "late-blight",
@@ -9937,7 +12253,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "latency",
@@ -9962,7 +12279,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "lavender",
@@ -9991,7 +12309,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "leaf-beetle",
@@ -10016,7 +12335,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "leaf-blight",
@@ -10041,7 +12361,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "leaf-miner",
@@ -10069,7 +12390,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "leaf-sheath",
@@ -10094,7 +12416,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "leaf-spot",
@@ -10122,7 +12445,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "leek",
@@ -10147,7 +12471,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lemon-balm",
@@ -10172,7 +12497,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lemon-eucaly",
@@ -10197,7 +12523,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lemon-grass",
@@ -10222,7 +12549,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lemongrass",
@@ -10247,7 +12575,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lentil",
@@ -10278,7 +12607,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lettuce",
@@ -10309,7 +12639,41 @@
 "zh_cn": "生菜、莴苣",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "liberal",
+"en": "liberal",
+"zh": "",
+"zh_cn": "",
+"term": "လစ်ဘရယ်",
+"others": [],
+"status": "open",
+"domains": [
+"law"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "licence",
@@ -10337,7 +12701,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lichen",
@@ -10362,7 +12727,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "licorice",
@@ -10387,7 +12753,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "like-social-media",
+"en": "like (social media)",
+"zh": "",
+"zh_cn": "",
+"term": "လိုက်ခ်",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "lime-bean",
@@ -10412,7 +12812,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lime-sulfur",
@@ -10437,7 +12838,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "limestone-cave",
@@ -10462,7 +12864,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "limited (company)",
@@ -10492,7 +12895,8 @@
 "zh_cn": "",
 "def_my": "ကုမ္ပဏီ အကြွေးအတွက် အစုရှယ်ယာရှင်တွေ တာဝန်ယူရတာ သူတို့ ထည့်ဝင်ထားတဲ့ ငွေပမာဏ အထိသာ ဖြစ်ခြင်း။",
 "def_en": "Shareholders are liable for the company's debts only up to the amount they have put in.",
-"def_zh": "股東對公司債務的責任，以其出資額為限。"
+"def_zh": "股東對公司債務的責任，以其出資額為限。",
+"sense": 0
 },
 {
 "id": "link",
@@ -10521,7 +12925,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "liquorice",
@@ -10546,7 +12951,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "litchi-downy-blight",
@@ -10571,7 +12977,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "loanword",
@@ -10598,7 +13005,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "loofah",
@@ -10623,7 +13031,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "loquat",
@@ -10648,7 +13057,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lotus",
@@ -10683,7 +13093,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "lotus-root",
@@ -10708,7 +13119,42 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "loudspeaker",
+"en": "loudspeaker",
+"zh": "",
+"zh_cn": "",
+"term": "အသံချဲ့စက်",
+"others": [
+"လောက်စပီကာ",
+"လော်စပီကာ"
+],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "lutein",
@@ -10737,7 +13183,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "macadamia",
@@ -10762,7 +13209,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "machine-gun",
+"en": "machine gun",
+"zh": "",
+"zh_cn": "",
+"term": "မရှင်းဂန်း",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "madder",
@@ -10787,7 +13268,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "mahogany",
@@ -10819,7 +13301,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "maize",
@@ -10844,7 +13327,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "makeup",
+"en": "makeup",
+"zh": "",
+"zh_cn": "",
+"term": "မိတ်ကပ်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "malabar-plum",
@@ -10869,7 +13386,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "manager",
@@ -10902,7 +13420,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "mancozeb",
@@ -10927,7 +13446,43 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "mandolin",
+"en": "mandolin",
+"zh": "",
+"zh_cn": "",
+"term": "မယ်ဒလင်",
+"others": [
+"မယ်ဒိုလင်"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "mango",
@@ -10956,7 +13511,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "manuka",
@@ -10984,7 +13540,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "marathon",
+"en": "marathon",
+"zh": "",
+"zh_cn": "",
+"term": "မာရသွန်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "membrane",
@@ -11015,7 +13605,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "mentha",
@@ -11040,7 +13631,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "menthol",
@@ -11065,7 +13657,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "metabolism",
@@ -11090,7 +13683,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "metarhizium-anisopliae",
@@ -11115,7 +13709,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "methanol",
@@ -11144,7 +13739,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "metre",
+"en": "metre",
+"zh": "",
+"zh_cn": "",
+"term": "မီတာ",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "mexican",
@@ -11169,7 +13798,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "mexican-marigold",
@@ -11194,7 +13824,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "microbe",
@@ -11219,7 +13850,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "microbial-activation-method",
@@ -11244,7 +13876,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "microbial-fertilizer",
@@ -11271,7 +13904,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "microbial-inoculant-fertilizer",
@@ -11296,7 +13930,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "microbial-solution",
@@ -11321,7 +13956,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "microorganism",
@@ -11346,7 +13982,74 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "microphone",
+"en": "microphone",
+"zh": "",
+"zh_cn": "",
+"term": "မိုက်ကရိုဖုန်း",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "mile",
+"en": "mile",
+"zh": "",
+"zh_cn": "",
+"term": "မိုင်",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "milk-powder",
@@ -11371,7 +14074,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "milk-tomato",
@@ -11396,7 +14100,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "millipede",
@@ -11421,7 +14126,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "mine-explosive",
+"en": "mine (explosive)",
+"zh": "",
+"zh_cn": "",
+"term": "မိုင်း",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "mint",
@@ -11446,7 +14185,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "mizuna",
@@ -11471,7 +14211,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "model-fashion-product",
+"en": "model (fashion, product)",
+"zh": "",
+"zh_cn": "",
+"term": "မော်ဒယ်",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "molecule",
@@ -11500,7 +14274,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "moluccan-albizia",
@@ -11527,7 +14302,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "moringa",
@@ -11552,7 +14328,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "moses-in-the-cradle",
@@ -11577,13 +14354,14 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "moss",
 "en": "moss",
 "zh": "青苔",
-"term": "မြေပြစ်ပင် (ရေညှိ)",
+"term": "မြေပြစ်ပင်",
 "status": "rec",
 "domains": [
 "agri"
@@ -11595,14 +14373,17 @@
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ရေညှိ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "moth",
@@ -11627,7 +14408,74 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "motorboat",
+"en": "motorboat",
+"zh": "",
+"zh_cn": "",
+"term": "မော်တော်ဘုတ်",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "motorcar",
+"en": "motorcar",
+"zh": "",
+"zh_cn": "",
+"term": "မော်တော်ကား",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "mulberry",
@@ -11652,7 +14500,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "mung-bean",
@@ -11679,7 +14528,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "muscovado",
@@ -11704,7 +14554,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "mushroom-grow-bag",
@@ -11729,7 +14580,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "musk",
@@ -11754,7 +14606,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "mustard-greens",
@@ -11779,7 +14632,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "mustard-oil",
@@ -11804,7 +14658,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "mustard-seed",
@@ -11829,7 +14684,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "myrrh",
@@ -11860,7 +14716,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nano-chitin-from-shrimp-shell",
@@ -11885,7 +14742,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nanohana",
@@ -11910,7 +14768,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "napa-cabbage",
@@ -11935,7 +14794,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "narcissus",
@@ -11960,7 +14820,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "narrow-leaf-water-spinach",
@@ -11985,7 +14846,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "narrow-leaved-paperbark",
@@ -12010,7 +14872,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "narrow-range-oil",
@@ -12037,7 +14900,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "natto",
@@ -12062,7 +14926,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "natural-enemy",
@@ -12087,7 +14952,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "necktie",
+"en": "necktie",
+"zh": "",
+"zh_cn": "",
+"term": "လည်စည်း",
+"others": [
+"နက္ကတိုင်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "neem-oil",
@@ -12112,7 +15011,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nematicide",
@@ -12137,7 +15037,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nematode",
@@ -12162,7 +15063,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nettle",
@@ -12187,7 +15089,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nitrate-reductase",
@@ -12212,7 +15115,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nitrifying-bacteria",
@@ -12237,7 +15141,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nitrogenase",
@@ -12262,7 +15167,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nodding-clerodendron",
@@ -12287,7 +15193,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nomuraea-rileyi",
@@ -12312,7 +15219,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "noni",
@@ -12337,7 +15245,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "north-china-red-elder",
@@ -12362,7 +15271,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nucleotide",
@@ -12387,7 +15297,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nursery-shed",
@@ -12412,7 +15323,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nutmeg",
@@ -12439,7 +15351,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "nutrient-soil",
@@ -12464,7 +15377,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "oak",
@@ -12499,7 +15413,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "oats",
@@ -12530,7 +15445,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "odometer",
@@ -12559,7 +15475,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "oil-seal",
@@ -12584,7 +15501,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "okra",
@@ -12609,7 +15527,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "olive-oil",
@@ -12634,7 +15553,43 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "olympic",
+"en": "olympic",
+"zh": "",
+"zh_cn": "",
+"term": "အိုလံပစ်",
+"others": [
+"အိုလန်ပစ်"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "onion",
@@ -12659,7 +15614,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "online",
@@ -12689,7 +15645,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "oocyst",
@@ -12714,7 +15671,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "orange-jasmine",
@@ -12745,7 +15703,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "orange-blossom",
@@ -12770,7 +15729,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "orchid",
@@ -12795,7 +15755,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "order-purchase",
+"en": "order (purchase)",
+"zh": "",
+"zh_cn": "",
+"term": "အော်ဒါ",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "oregano",
@@ -12822,7 +15816,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "organic",
@@ -12847,7 +15842,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "organic-fertilizer",
@@ -12872,7 +15868,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "organic-matter",
@@ -12897,7 +15894,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "oriental-fruit-fly",
@@ -12922,7 +15920,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "oriental-melon",
@@ -12947,7 +15946,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "osmanthus",
@@ -12974,7 +15974,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "osmosis",
@@ -12999,7 +16000,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "oven",
@@ -13024,7 +16026,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "oxidase",
@@ -13049,7 +16052,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "oyster-shell-powder",
@@ -13074,7 +16078,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "p2o5",
@@ -13099,7 +16104,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "paddy",
@@ -13124,7 +16130,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "paprika",
@@ -13151,7 +16158,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "parthenium-weed",
@@ -13176,7 +16184,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "passion-fruit",
@@ -13201,7 +16210,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "patchouli",
@@ -13226,7 +16236,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pathogen",
@@ -13251,7 +16262,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pea",
@@ -13283,7 +16295,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "peace-lily",
@@ -13308,7 +16321,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "peach-brown-rot",
@@ -13333,7 +16347,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "peach-leaf-curl",
@@ -13358,7 +16373,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "peanut",
@@ -13387,7 +16403,8 @@
 "zh_cn": "花生",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pear",
@@ -13412,7 +16429,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pectin",
@@ -13437,7 +16455,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "peeled-pickled-chili",
@@ -13462,7 +16481,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "penicillium",
@@ -13491,7 +16511,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pennyroyal",
@@ -13516,7 +16537,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "pension",
+"en": "pension",
+"zh": "",
+"zh_cn": "",
+"term": "ပင်စင်",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "peony",
@@ -13541,7 +16596,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pepper",
@@ -13566,7 +16622,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "peppermint",
@@ -13591,7 +16648,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "percent",
+"en": "percent",
+"zh": "",
+"zh_cn": "",
+"term": "ရာခိုင်နှုန်း",
+"others": [
+"ပါဆင့်"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "pest",
@@ -13616,7 +16707,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pesticide",
@@ -13641,7 +16733,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ph",
@@ -13666,7 +16759,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "phloem",
@@ -13691,7 +16785,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "phone",
@@ -13699,7 +16794,8 @@
 "zh": "電話、手機",
 "term": "ဖုန်း",
 "others": [
-"တယ်လီဖုန်း"
+"တယ်လီဖုန်း",
+"ဖုံး"
 ],
 "status": "open",
 "domains": [
@@ -13720,6 +16816,10 @@
 },
 {
 "text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+},
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
 }
 ],
 "reviewed": false,
@@ -13728,7 +16828,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "phospholipid",
@@ -13753,7 +16854,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "phosphorus",
@@ -13784,7 +16886,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "phosphorylation",
@@ -13809,14 +16912,17 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "photo",
 "en": "photo",
 "zh": "照片",
 "term": "ဓာတ်ပုံ",
-"others": [],
+"others": [
+"ဖိုတို"
+],
 "status": "rec",
 "domains": [
 "daily"
@@ -13829,14 +16935,20 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "photosynthesis",
@@ -13861,7 +16973,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "photosynthetic-bacteria",
@@ -13886,7 +16999,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "physiological-process",
@@ -13913,7 +17027,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "phytophthora-leaf-sport",
@@ -13938,7 +17053,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pigeon-pea",
@@ -13963,7 +17079,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pimpernel",
@@ -13994,7 +17111,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pine",
@@ -14019,7 +17137,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pineapple",
@@ -14050,7 +17169,43 @@
 "zh_cn": "菠萝",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "ping-pong",
+"en": "ping pong",
+"zh": "",
+"zh_cn": "",
+"term": "ပိန်ပေါင်",
+"others": [
+"ပင်ပေါင်း"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "pink",
@@ -14075,7 +17230,78 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "pistol",
+"en": "pistol",
+"zh": "",
+"zh_cn": "",
+"term": "ပစ်တို",
+"others": [
+"ပစ္စတို"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "pizza",
+"en": "pizza",
+"zh": "",
+"zh_cn": "",
+"term": "ပီဇာ",
+"others": [
+"ပစ်ဇာ"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "plant-ash",
@@ -14100,7 +17326,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "plant-hormone",
@@ -14125,7 +17352,74 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "plaza",
+"en": "plaza",
+"zh": "",
+"zh_cn": "",
+"term": "ပလာဇာ",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "plug-electric",
+"en": "plug (electric)",
+"zh": "",
+"zh_cn": "",
+"term": "ပလပ်ဂ်",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "plum-bossom",
@@ -14150,7 +17444,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "polish-shoe",
+"en": "polish (shoe)",
+"zh": "",
+"zh_cn": "",
+"term": "ပေါလစ်ရှ်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "poppy-seed",
@@ -14175,7 +17503,68 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "post-job",
+"en": "post (job)",
+"zh": "職位",
+"zh_cn": "",
+"term": "ရာထူး",
+"others": [
+"တာဝန်"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 2
+},
+{
+"id": "post-mail",
+"en": "post (mail)",
+"zh": "郵件；郵局",
+"zh_cn": "邮件；邮局",
+"term": "စာ",
+"others": [
+"စာတိုက်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 3
 },
 {
 "id": "post",
@@ -14205,7 +17594,8 @@
 "zh_cn": "帖子、动态",
 "def_my": "Facebook လို လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ် တင်လိုက်တဲ့ စာ၊ ဓာတ်ပုံ ဒါမှမဟုတ် ဗီဒီယို တစ်ခု။",
 "def_en": "A single item of text, photo or video published on social media or a blog.",
-"def_zh": "在社群網站或部落格上發布的一則文字、照片或影片。"
+"def_zh": "在社群網站或部落格上發布的一則文字、照片或影片。",
+"sense": 1
 },
 {
 "id": "pot-marigold",
@@ -14230,7 +17620,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "potassium-manganate",
@@ -14257,7 +17648,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "potato",
@@ -14286,7 +17678,8 @@
 "zh_cn": "马铃薯、土豆",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "potting-soil",
@@ -14311,7 +17704,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "powdery mildew",
@@ -14341,7 +17735,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "power-tiller",
@@ -14366,7 +17761,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "probiotic",
@@ -14391,7 +17787,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "processed-product",
@@ -14416,7 +17813,43 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "profile",
+"en": "profile",
+"zh": "",
+"zh_cn": "",
+"term": "ပရိုဖိုင်း",
+"others": [
+"ပရိဖိုင်းလ်"
+],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "protein",
@@ -14443,7 +17876,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "psycho",
+"en": "psycho",
+"zh": "",
+"zh_cn": "",
+"term": "ဆိုက်ကို",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "psyllid",
@@ -14468,7 +17935,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pumpkin",
@@ -14499,7 +17967,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "purple-basil",
@@ -14524,7 +17993,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "purpureocillium-lilacinum",
@@ -14549,7 +18019,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "pythium",
@@ -14574,7 +18045,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "radio",
+"en": "radio",
+"zh": "",
+"zh_cn": "",
+"term": "ရေဒီယို",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက လေဒီယို လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that လေဒီယို is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "red-kuri-squash",
@@ -14599,7 +18104,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "red-leaf-lettuce",
@@ -14624,7 +18130,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "red-oak-leaf-lettuce",
@@ -14649,7 +18156,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "red-phaseolus",
@@ -14674,7 +18182,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "red-sandalwood",
@@ -14699,7 +18208,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "red-spider-mite",
@@ -14724,7 +18234,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "red-stem-lettuce",
@@ -14749,7 +18260,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "refrigerator",
@@ -14777,7 +18289,8 @@
 "zh_cn": "",
 "def_my": "အစားအစာ မပုပ်အောင် အအေးခံ သိမ်းထားပေးတဲ့ လျှပ်စစ် ပစ္စည်း။",
 "def_en": "An electric appliance that keeps food cold so it stays fresh.",
-"def_zh": "用低溫保存食物、讓食物不易腐壞的電器。"
+"def_zh": "用低溫保存食物、讓食物不易腐壞的電器。",
+"sense": 0
 },
 {
 "id": "relative-humidity",
@@ -14802,7 +18315,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "repellent-plant",
@@ -14827,7 +18341,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "reproductive-organ",
@@ -14852,7 +18367,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rhinoceros-beetle",
@@ -14877,7 +18393,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "rhizobium",
@@ -14909,7 +18426,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rhizome",
@@ -14940,7 +18458,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rice",
@@ -14965,7 +18484,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rice-bean",
@@ -14990,7 +18510,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rice-blast",
@@ -15015,7 +18536,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rice-blast-fungus",
@@ -15040,7 +18562,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rice-bran",
@@ -15065,7 +18588,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rice-husk",
@@ -15090,7 +18614,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rice-husk-ash",
@@ -15115,7 +18640,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rice-water-weevil",
@@ -15140,7 +18666,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "ridge-gourd",
@@ -15165,7 +18692,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "rifle",
+"en": "rifle",
+"zh": "",
+"zh_cn": "",
+"term": "ရိုင်ဖယ်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "ring-trenching",
@@ -15190,7 +18751,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "rocket",
+"en": "rocket",
+"zh": "",
+"zh_cn": "",
+"term": "ဒုံးပျံ",
+"others": [
+"ရော့ကက်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "root-rot",
@@ -15217,7 +18812,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "root-feeding-grub",
@@ -15242,7 +18838,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "root-knot nematode",
@@ -15273,7 +18870,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rose",
@@ -15304,7 +18902,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rose-apple",
@@ -15329,7 +18928,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "roselle",
@@ -15354,7 +18954,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rosemary",
@@ -15381,7 +18982,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rosewood",
@@ -15406,7 +19008,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "roundabout",
@@ -15433,7 +19036,8 @@
 "zh_cn": "环岛",
 "def_my": "လမ်းဆုံ အလယ်မှာ အဝိုင်း ထားပြီး ယာဉ်တွေ တစ်ဖက်တည်း လှည့်ပတ်မောင်းရတဲ့ လမ်းဆုံ။",
 "def_en": "A junction where traffic goes one way around a central island.",
-"def_zh": "車輛繞著中央圓形島單向行駛的路口。"
+"def_zh": "車輛繞著中央圓形島單向行駛的路口。",
+"sense": 0
 },
 {
 "id": "runner-bean",
@@ -15458,7 +19062,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "rupee",
+"en": "rupee",
+"zh": "",
+"zh_cn": "",
+"term": "ရူးပီး",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက ယူပီး လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that ယူပီး is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "rust",
@@ -15483,7 +19121,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "rye",
@@ -15514,7 +19153,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sacha-inchi",
@@ -15539,7 +19179,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "safety rating",
@@ -15566,7 +19207,8 @@
 "zh_cn": "安全评级",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "safflower",
@@ -15597,7 +19239,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "saffron",
@@ -15629,7 +19272,8 @@
 "zh_cn": "藏红花",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sage",
@@ -15654,7 +19298,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sago-palm",
@@ -15679,7 +19324,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sal-tree",
@@ -15704,7 +19350,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "salad",
@@ -15729,7 +19376,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "salad-garden-lettuce",
@@ -15754,12 +19402,13 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sandal-wood",
-"en": "sandalwood",
-"zh": "白檀",
+"en": "sandalwood (Indian sandalwood)",
+"zh": "檀香（白檀）",
 "term": "နံ့သာဖြူ",
 "status": "rec",
 "domains": [
@@ -15772,14 +19421,17 @@
 "note_my": "",
 "note_en": "",
 "sci": "Santalum album",
-"others": [],
+"others": [
+"စန္ဒကူး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sawdust",
@@ -15804,7 +19456,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "scale-insect",
@@ -15829,7 +19482,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "scam",
@@ -15859,7 +19513,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "scarab-beetle",
@@ -15884,7 +19539,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "schima-wallichii",
@@ -15909,7 +19565,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sclerotinia-drop",
@@ -15934,7 +19591,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sclerotium-wilt",
@@ -15959,7 +19617,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sea-weed",
@@ -15984,7 +19643,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "seatbelt",
@@ -16013,7 +19673,8 @@
 "zh_cn": "",
 "def_my": "ယာဉ်တိုက်မိတဲ့အခါ စီးနင်းသူကို ထိုင်ခုံမှာ ထိန်းထားပေးတဲ့ ခါးပတ်။",
 "def_en": "A belt that holds a person in the seat if the vehicle crashes.",
-"def_zh": "車輛碰撞時把人固定在座位上的帶子。"
+"def_zh": "車輛碰撞時把人固定在座位上的帶子。",
+"sense": 0
 },
 {
 "id": "seaweed-powder",
@@ -16038,7 +19699,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sedge",
@@ -16069,7 +19731,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "seed-fertilizer",
@@ -16094,7 +19757,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "seed-scarification",
@@ -16119,7 +19783,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "seedling-pot",
@@ -16144,7 +19809,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "semi-looper",
@@ -16169,7 +19835,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sensitive-plants",
@@ -16194,7 +19861,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "septoria-leaf-spot",
@@ -16219,7 +19887,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "service record",
@@ -16247,7 +19916,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sesame",
@@ -16272,7 +19942,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sesame-flower",
@@ -16297,7 +19968,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sesame-meal",
@@ -16322,7 +19994,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sesame-oil",
@@ -16347,7 +20020,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sesame-seed",
@@ -16372,7 +20046,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sesames",
@@ -16397,7 +20072,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sesbania-grandiflora",
@@ -16422,7 +20098,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "shanghai-bok-choy",
@@ -16447,7 +20124,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sheath-blight",
@@ -16474,7 +20152,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "shirt",
+"en": "shirt",
+"zh": "",
+"zh_cn": "",
+"term": "အင်္ကျီ",
+"others": [
+"ရှပ်တ်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "shiso",
@@ -16499,7 +20211,77 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "shock",
+"en": "shock",
+"zh": "",
+"zh_cn": "",
+"term": "ရှော့",
+"others": [
+"ရှော့ခ်"
+],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "shoes",
+"en": "shoes",
+"zh": "",
+"zh_cn": "",
+"term": "ဖိနပ်",
+"others": [
+"ရှူး",
+"ရှူးစ်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "shoot-leaf-roller",
@@ -16524,7 +20306,74 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "shooting",
+"en": "shooting",
+"zh": "",
+"zh_cn": "",
+"term": "ရှူတင်း",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "show-performance",
+"en": "show (performance)",
+"zh": "",
+"zh_cn": "",
+"term": "ရှိုး",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "silky-oak",
@@ -16551,7 +20400,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "silt",
@@ -16582,7 +20432,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "silvery-wormwood",
@@ -16607,7 +20458,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sim-card",
@@ -16638,7 +20490,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sinkhole",
@@ -16663,7 +20516,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "slaked-lime",
@@ -16688,7 +20542,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "slug",
@@ -16713,7 +20568,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "slug-caterpillar-moth",
@@ -16738,7 +20594,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "snake-gourd",
@@ -16765,7 +20622,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "snowdrop",
@@ -16790,7 +20648,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "soap-acacia-leaves",
@@ -16815,7 +20674,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "soap-nut",
@@ -16840,7 +20700,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "soapberry",
@@ -16867,7 +20728,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "socialist",
+"en": "socialist",
+"zh": "",
+"zh_cn": "",
+"term": "ဆိုရှယ်လစ်",
+"others": [],
+"status": "open",
+"domains": [
+"law"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "aloes",
@@ -16892,7 +20787,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "soft-rot",
@@ -16917,7 +20813,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "solanum-molongena",
@@ -16942,7 +20839,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "solanum-nigrum",
@@ -16967,7 +20865,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "solar",
+"en": "solar",
+"zh": "",
+"zh_cn": "",
+"term": "နေရောင်ခြည်သုံး",
+"others": [
+"ဆိုလာ"
+],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "sooty-moulds",
@@ -16992,7 +20924,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "south-american-palm-weevil",
@@ -17017,7 +20950,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "southern-blight",
@@ -17042,7 +20976,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "soya-bean",
@@ -17069,7 +21004,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "soybean",
@@ -17094,7 +21030,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "soybean-meal",
@@ -17119,7 +21056,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "speaker-audio",
+"en": "speaker (audio)",
+"zh": "",
+"zh_cn": "",
+"term": "စပီကာ",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "spearmint",
@@ -17144,7 +21115,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "spider-mite",
@@ -17169,7 +21141,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "spinach",
@@ -17200,7 +21173,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "sponsor",
+"en": "sponsor",
+"zh": "",
+"zh_cn": "",
+"term": "စပွန်ဆာ",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက စပွန်စာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that စပွန်စာ is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "en": "spore",
@@ -17230,7 +21237,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "spreader",
@@ -17257,7 +21265,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "star-celebrity",
+"en": "star (celebrity)",
+"zh": "",
+"zh_cn": "",
+"term": "စတား",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "star-anise",
@@ -17282,7 +21324,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "star-fruit",
@@ -17307,7 +21350,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "starch",
@@ -17332,7 +21376,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "steinernema-abbasi",
@@ -17357,7 +21402,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "stem-borer",
@@ -17382,7 +21428,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "stem-rot",
@@ -17407,7 +21454,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "stoma",
@@ -17432,7 +21480,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "store",
+"en": "store",
+"zh": "",
+"zh_cn": "",
+"term": "စတိုးဆိုင်",
+"others": [
+"စတိုး"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "string-bean",
@@ -17457,7 +21539,76 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "studio",
+"en": "studio",
+"zh": "",
+"zh_cn": "",
+"term": "စတူဒီယို",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "style",
+"en": "style",
+"zh": "",
+"zh_cn": "",
+"term": "စတိုင်",
+"others": [
+"စတိုင်လ်"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "en": "sulfur",
@@ -17487,7 +21638,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sulfur-concentrate",
@@ -17512,7 +21664,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sunflower",
@@ -17543,7 +21696,107 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "super",
+"en": "super",
+"zh": "",
+"zh_cn": "",
+"term": "ဆူပါ",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက စူပါ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that စူပါ is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "supermarket",
+"en": "supermarket",
+"zh": "",
+"zh_cn": "",
+"term": "ဆူပါမားကက်",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက စူပါမားက် လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that စူပါမားက် is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "survey",
+"en": "survey",
+"zh": "",
+"zh_cn": "",
+"term": "စစ်တမ်း",
+"others": [
+"ဆာရ်ဗေး"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက စာဗေး လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that စာဗေး is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "sweet-basil",
@@ -17570,7 +21823,8 @@
 "zh_cn": "罗勒",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sweet-potato",
@@ -17595,7 +21849,8 @@
 "zh_cn": "红薯",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sweet-potato-weevil",
@@ -17620,7 +21875,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sweet-scented-geranium",
@@ -17645,7 +21901,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "sword-bean",
@@ -17670,7 +21927,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "symbiosis",
@@ -17695,7 +21953,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "synthesis",
@@ -17720,7 +21979,74 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "t-shirt",
+"en": "t-shirt",
+"zh": "",
+"zh_cn": "",
+"term": "တီရှပ်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "tablet-computer",
+"en": "tablet (computer)",
+"zh": "",
+"zh_cn": "",
+"term": "တက်ဘလက်",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "tamarind-leaf",
@@ -17745,7 +22071,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "tamarind-pod",
@@ -17770,7 +22097,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "taro",
@@ -17795,7 +22123,109 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "tattoo",
+"en": "tattoo",
+"zh": "",
+"zh_cn": "",
+"term": "တက်တူး",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "taxi",
+"en": "taxi",
+"zh": "",
+"zh_cn": "",
+"term": "တက်စီ",
+"others": [
+"တက္ကစီ"
+],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "tb",
+"en": "TB",
+"zh": "",
+"zh_cn": "",
+"term": "တီဘီ",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "tea-oil-camellia",
@@ -17820,7 +22250,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "tea-seed-oil",
@@ -17845,7 +22276,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "teasel",
@@ -17870,7 +22302,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "television",
@@ -17890,6 +22323,10 @@
 },
 {
 "text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+},
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
 }
 ],
 "wf": [
@@ -17897,7 +22334,8 @@
 ],
 "others": [
 "တီဗီ",
-"ရုပ်မြင်သံကြားစက်"
+"ရုပ်မြင်သံကြားစက်",
+"တီဗွီ"
 ],
 "note_my": "ပစ္စည်းအသစ် ဝင်လာချိန်မှာ မြန်မာ စကားလုံးနဲ့ ဖွဲ့ခဲ့တဲ့ ဥပမာကောင်း ဖြစ်ပါတယ်။ အင်္ဂလိပ် tele-vision က အဝေး + မြင်၊ တရုတ် 電視 က လျှပ်စစ် + ကြည့်၊ မြန်မာက ရုပ်မြင် + သံကြား ဖြစ်ပါတယ်။",
 "note_en": "A classic Burmese coinage from when the object arrived. English tele-vision is 'far + see', Chinese 電視 'electric + look', Burmese 'see images + hear sounds'.",
@@ -17908,7 +22346,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "tennis",
+"en": "tennis",
+"zh": "",
+"zh_cn": "",
+"term": "တင်းနစ်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "termite",
@@ -17933,7 +22405,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "termite-mushroom",
@@ -17958,7 +22431,41 @@
 "zh_cn": "鸡枞菌",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "test-exam",
+"en": "test (exam)",
+"zh": "",
+"zh_cn": "",
+"term": "တက်စ်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "en": "test drive",
@@ -17985,7 +22492,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "thermopsis-lupinoides",
@@ -18012,7 +22520,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "three-leaved-caper",
@@ -18037,7 +22546,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "thrips",
@@ -18062,7 +22572,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "thyme",
@@ -18089,7 +22600,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "tobacco",
@@ -18114,7 +22626,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "tobacco-cutworm",
@@ -18139,7 +22652,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "tomato",
@@ -18164,7 +22678,8 @@
 "zh_cn": "番茄、西红柿",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "top-dressing",
@@ -18189,7 +22704,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "torsion-beam",
@@ -18214,7 +22730,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "tower",
+"en": "tower",
+"zh": "",
+"zh_cn": "",
+"term": "မျှော်စင်",
+"others": [
+"တာဝါ"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "trace-element",
@@ -18239,7 +22789,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "trichoderma",
@@ -18264,7 +22815,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "tropical-almond",
@@ -18289,7 +22841,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "trumpet",
@@ -18314,7 +22867,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "tulip",
@@ -18339,7 +22893,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "turmeric",
@@ -18364,7 +22919,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "turmeric-powder",
@@ -18389,7 +22945,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "turning-the-compost-pile",
@@ -18414,7 +22971,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "turnip",
@@ -18446,7 +23004,77 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "tyre",
+"en": "tyre",
+"zh": "",
+"zh_cn": "",
+"term": "တိုင်ယာ",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက တာရာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that တာရာ is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ultrasound",
+"en": "ultrasound",
+"zh": "",
+"zh_cn": "",
+"term": "အာထွာဆောင်း",
+"others": [
+"အာထရာဆောင်း",
+"အာလ်ထွာဆောင်း"
+],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက အာထွာစောင်း လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that အာထွာစောင်း is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "underground-river",
@@ -18471,7 +23099,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "uniform",
+"en": "uniform",
+"zh": "",
+"zh_cn": "",
+"term": "ယူနီဖောင်း",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "en": "urea",
@@ -18501,7 +23163,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "vascular-bundle",
@@ -18526,7 +23189,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "velvet-bean",
@@ -18551,7 +23215,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "vessel",
@@ -18576,7 +23241,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "vetiver",
@@ -18606,7 +23272,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "vibe coding",
@@ -18633,7 +23300,8 @@
 "zh_cn": "氛围编程",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "video",
@@ -18660,7 +23328,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "vinyl",
+"en": "vinyl",
+"zh": "",
+"zh_cn": "",
+"term": "ဗိုင်နဲလ်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက ဗီနိုင်း လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that ဗီနိုင်း is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "visa",
@@ -18687,7 +23389,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "viscous-substance",
@@ -18712,7 +23415,77 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "vitamin",
+"en": "vitamin",
+"zh": "",
+"zh_cn": "",
+"term": "ဗီတာမင်",
+"others": [
+"ဗစ်တာမင်",
+"ဗိုက်တာမင်"
+],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "volleyball",
+"en": "volleyball",
+"zh": "",
+"zh_cn": "",
+"term": "ဘော်လီဘော",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "wasp",
@@ -18737,7 +23510,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "water-chestnut",
@@ -18762,7 +23536,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "water-cress",
@@ -18787,7 +23562,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "water-green",
@@ -18812,7 +23588,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "water-spinach",
@@ -18837,7 +23614,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "watercooler",
+"en": "watercooler",
+"zh": "",
+"zh_cn": "",
+"term": "ဝါတာကူလာ",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "wax-apple",
@@ -18862,7 +23673,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "webpage",
@@ -18891,7 +23703,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "en": "website",
@@ -18920,7 +23733,8 @@
 "zh_cn": "",
 "def_my": "အင်တာနက်ပေါ်မှာ လိပ်စာ တစ်ခုတည်းအောက် စုထားတဲ့ ကွန်ရက်စာမျက်နှာ အစုအဝေး။",
 "def_en": "A set of web pages grouped under one address on the internet.",
-"def_zh": "網際網路上同一個網址底下的一組網頁。"
+"def_zh": "網際網路上同一個網址底下的一組網頁。",
+"sense": 0
 },
 {
 "id": "weeding",
@@ -18945,7 +23759,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "wheat",
@@ -18974,7 +23789,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "wheat-bran",
@@ -18999,7 +23815,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "white-bean",
@@ -19024,7 +23841,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "white-champaca",
@@ -19049,7 +23867,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "white-chrysanthemum",
@@ -19074,7 +23893,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "white-grub",
@@ -19099,7 +23919,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "white-leadtree",
@@ -19124,7 +23945,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "white-leaf-disease",
@@ -19149,7 +23971,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "white-orchid-tree",
@@ -19174,7 +23997,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "white-pumpkin",
@@ -19199,7 +24023,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "white-rust",
@@ -19224,7 +24049,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "whitefly",
@@ -19249,7 +24075,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "wi-fi",
+"en": "wi-fi",
+"zh": "",
+"zh_cn": "",
+"term": "ဝိုင်ဖိုင်",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "wild-snake-gourd",
@@ -19274,7 +24134,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "wilt",
@@ -19301,7 +24162,41 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "wiper",
+"en": "wiper",
+"zh": "",
+"zh_cn": "",
+"term": "ဝိုက်ပါ",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "wood-apple",
@@ -19326,7 +24221,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "wood-vinegar",
@@ -19351,7 +24247,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "wormwood",
@@ -19382,7 +24279,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "xanthine-dehydrogenase-xdh",
@@ -19407,7 +24305,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "xylem",
@@ -19432,7 +24331,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "yarrow",
@@ -19457,7 +24357,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "yeast",
@@ -19484,7 +24385,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "yellow-champaca",
@@ -19509,7 +24411,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "yellow-zucchini",
@@ -19534,7 +24437,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "yesterday-today-and-tomorrow",
@@ -19559,7 +24463,107 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
+},
+{
+"id": "yoga",
+"en": "yoga",
+"zh": "",
+"zh_cn": "",
+"term": "ယောဂ",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "ဒေါက်တာတင့်ဆွေက ရောဂ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
+"note_en": "Dr Tint Swe notes that ရောဂ is a misspelling.",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yuan",
+"en": "yuan",
+"zh": "",
+"zh_cn": "",
+"term": "ယွန်",
+"others": [],
+"status": "open",
+"domains": [
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero",
+"en": "zero",
+"zh": "",
+"zh_cn": "",
+"term": "သုည",
+"others": [
+"ဇီးရိုး"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
+"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "zinc",
@@ -19584,7 +24588,8 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 },
 {
 "id": "zineb",
@@ -19609,6 +24614,7 @@
 "zh_cn": "",
 "def_my": "",
 "def_en": "",
-"def_zh": ""
+"def_zh": "",
+"sense": 0
 }
 ]

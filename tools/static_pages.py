@@ -98,7 +98,7 @@ def ld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
 
 
-def word_page(w, related):
+def word_page(w, related, sibs=()):
     term = w.get("term") or w["en"]
     others = w.get("others", [])
     if w["status"] == "open":
@@ -144,6 +144,7 @@ def word_page(w, related):
 {'' if w.get('reviewed') else '<p class="unrevn">⚠️ ဒီအခေါ်အဝေါ်ကို စုစည်းသူ မစစ်ဆေးရသေးပါ။ အရေးကြီးတဲ့ စာတွေမှာ မသုံးခင် ထပ်စစ်ကြည့်တာ ကောင်းပါတယ်။ <span lang="en">Not yet reviewed by the editor; please double-check before using it in important documents.</span></p>'}
 <dl>{dl}</dl>
 <a class="go" href="{up}#w-{e(w['id'])}">ဝေါဟာရ အားလုံး ရှာကြည့်ရန် · Search all words</a>
+{f'<h2>အခြား အဓိပ္ပာယ်များ · Other meanings</h2><ul class="rel">' + "".join(f'<li><a href="{up}w/{x["id"]}/">{e(x["en"])}</a>: {e(x.get("term") or "")}</li>' for x in sibs) + '</ul>' if sibs else ''}
 {f'<h2>ဆက်စပ် ဝေါဟာရ · Related words</h2><ul class="rel">{rel}</ul>' if rel else ''}
 """ + foot(up)
 
@@ -305,7 +306,9 @@ def build(W):
         i = next((k for k, x in enumerate(pool) if x["id"] == w["id"]), 0)
         related = [x for x in pool[max(0, i - 5): i + 6] if x["id"] != w["id"]][:10]
         d = os.path.join(wdir, w["id"]); os.makedirs(d)
-        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(word_page(w, related))
+        b = lambda x: re.sub(r"\s*\(.*?\)", "", x["en"]).strip().lower()
+        sibs = sorted([x for x in W if x["id"] != w["id"] and b(x) == b(w)], key=lambda x: x.get("sense") or 9)
+        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(word_page(w, related, sibs))
     fdir = os.path.join(ROOT, "f")
     if os.path.isdir(fdir): shutil.rmtree(fdir)
     fields = []
