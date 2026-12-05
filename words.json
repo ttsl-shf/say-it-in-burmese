@@ -237,27 +237,6 @@
 "examples": []
 },
 {
-"id": "aloes",
-"en": "Aloes,socotrine",
-"zh": "蘆薈",
-"term": "ရှားစောင်းလက်ပပ်",
-"status": "rec",
-"domains": [
-"agri"
-],
-"form": "",
-"note_zh": "",
-"refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
-"sci": "",
-"others": [],
-"reviewed": false,
-"added": "",
-"examples": []
-},
-{
 "id": "ambarella",
 "en": "ambarella",
 "zh": "菴摩羅果",
@@ -280,7 +259,7 @@
 },
 {
 "id": "amino-acid",
-"en": "Amino acid",
+"en": "amino acid",
 "zh": "胺基酸 / 氨基酸",
 "term": "အသားဓာတ်အချဉ်ဒြပ်",
 "status": "rec",
@@ -306,7 +285,7 @@
 },
 {
 "id": "ammonia",
-"en": "Ammonia",
+"en": "ammonia",
 "zh": "氨",
 "term": "ဆီးနံ့ဓာတ်ငွေ့",
 "status": "rec",
@@ -331,7 +310,7 @@
 },
 {
 "id": "ammonium-nitrogen",
-"en": "Ammonium-Nitrogen",
+"en": "ammonium nitrogen",
 "zh": "銨態氮",
 "term": "အမိုးနီးယားနိုက်ထရိုဂျင်",
 "status": "open",
@@ -415,7 +394,7 @@
 },
 {
 "id": "angular-leaf-spot",
-"en": "Angular Leaf Spot",
+"en": "angular leaf spot",
 "zh": "",
 "term": "ဒေါင်းမြီးကွက်ရောဂါ (ဒင်္ဂါးကွက်ရောဂါ)",
 "status": "rec",
@@ -457,7 +436,7 @@
 },
 {
 "id": "antagonism",
-"en": "Antagonism",
+"en": "antagonism",
 "zh": "拮抗作用",
 "term": "ဆန့်ကျင်မှု",
 "status": "rec",
@@ -478,7 +457,7 @@
 },
 {
 "id": "anthrax",
-"en": "Anthrax",
+"en": "anthrax",
 "zh": "炭疽病",
 "term": "ထောင့်သန်းရောဂါ",
 "status": "rec",
@@ -504,7 +483,8 @@
 "status": "rec",
 "domains": [
 "chem",
-"health"
+"health",
+"agri"
 ],
 "form": "ပဋိ (Pali paṭi, against) + ဇီဝ (Pali jīva, life) + ဓာတ် (element)",
 "note_zh": "用巴利語詞根逐一對應 anti + bio + tic。",
@@ -521,29 +501,6 @@
 "note_my": "ပါဠိ ဝေါဟာရရင်းနဲ့ anti + bio + tic ကို တစ်ပိုင်းချင်း ကိုက်ညီအောင် ဖွဲ့ထားပါတယ်။",
 "note_en": "Pali roots matching anti + bio + tic part by part.",
 "sci": "",
-"reviewed": false,
-"added": "",
-"examples": []
-},
-{
-"id": "antibiotics",
-"en": "Antibiotics",
-"zh": "抗生素",
-"term": "ပဋိဇီဝဓာတ်",
-"status": "rec",
-"domains": [
-"agri"
-],
-"form": "",
-"note_zh": "",
-"refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
-"sci": "",
-"others": [
-"အင်တီဘိုင်အောတစ်"
-],
 "reviewed": false,
 "added": "",
 "examples": []
@@ -752,7 +709,7 @@
 },
 {
 "id": "atlas-moth",
-"en": "Atlas moth",
+"en": "atlas moth",
 "zh": "皇蛾",
 "term": "မြွေခေါင်း ပိုးဖလံ",
 "status": "rec",
@@ -943,7 +900,7 @@
 },
 {
 "id": "bacterial-leaf-spot",
-"en": "BACTERIAL LEAF SPOT",
+"en": "bacterial leaf spot",
 "zh": "",
 "term": "ဘက်တီးရီးယားရွက်ပြောက်ရောဂါ",
 "status": "rec",
@@ -1030,7 +987,7 @@
 },
 {
 "id": "balsam-of-peru",
-"en": "Balsam of peru",
+"en": "balsam of Peru",
 "zh": "秘鲁香",
 "term": "ဒန်းပန်း",
 "status": "rec",
@@ -1114,7 +1071,7 @@
 },
 {
 "id": "basil",
-"en": "Basil",
+"en": "basil",
 "zh": "羅勒",
 "term": "ပင်စိမ်းမွှေး",
 "status": "rec",
@@ -1433,7 +1390,7 @@
 },
 {
 "id": "bell-flower",
-"en": "Bell flower",
+"en": "bell flower",
 "zh": "风铃草",
 "term": "ခေါင်းလောင်းပန်း",
 "status": "rec",
@@ -1498,7 +1455,7 @@
 },
 {
 "id": "bio-fertilizer",
-"en": "Bio Fertilizer",
+"en": "bio fertilizer",
 "zh": "生物肥料",
 "term": "ဇီဝမြေသြဇာ",
 "status": "rec",
@@ -1603,7 +1560,7 @@
 },
 {
 "id": "black-cumin",
-"en": "black Cumin",
+"en": "black cumin",
 "zh": "",
 "term": "ဇီယာစေ့ အနက်",
 "status": "rec",
@@ -1626,7 +1583,7 @@
 },
 {
 "id": "black-heart",
-"en": "Black heart",
+"en": "black heart",
 "zh": "黑心病",
 "term": "အလည်မည်းရောဂါ",
 "status": "rec",
@@ -1647,7 +1604,7 @@
 },
 {
 "id": "black-leg",
-"en": "Black Leg",
+"en": "black leg",
 "zh": "",
 "term": "ရိုးမဲ",
 "status": "rec",
@@ -1670,7 +1627,7 @@
 },
 {
 "id": "black-pepper",
-"en": "Black Pepper",
+"en": "black pepper",
 "zh": "",
 "term": "ငရုတ်ကောင်းစေ့ (အနက်)",
 "status": "rec",
@@ -1840,7 +1797,7 @@
 },
 {
 "id": "bluebottle",
-"en": "Bluebottle",
+"en": "bluebottle",
 "zh": "天车花",
 "term": "ယင်မမဲရိုင်း",
 "status": "rec",
@@ -1924,7 +1881,7 @@
 },
 {
 "id": "borax",
-"en": "Borax",
+"en": "borax",
 "zh": "硼砂",
 "term": "လက်ချား",
 "status": "rec",
@@ -2134,7 +2091,7 @@
 },
 {
 "id": "brown-planthopper",
-"en": "Brown planthopper",
+"en": "brown planthopper",
 "zh": "褐飛蝨",
 "term": "စပါးဖြုတ်ညို",
 "status": "rec",
@@ -2467,7 +2424,7 @@
 },
 {
 "id": "camellia",
-"en": "Camellia",
+"en": "camellia",
 "zh": "茶花",
 "term": "တရုတ်ဖယောင်းပန်း",
 "status": "rec",
@@ -2488,7 +2445,7 @@
 },
 {
 "id": "camellia-seed",
-"en": "Camellia seed",
+"en": "camellia seed",
 "zh": "苦茶籽",
 "term": "豐本效速",
 "status": "rec",
@@ -2551,7 +2508,7 @@
 },
 {
 "id": "candyleaf",
-"en": "Candyleaf",
+"en": "candyleaf",
 "zh": "甜菊",
 "term": "ပျားရည်မြက်",
 "status": "rec",
@@ -2614,7 +2571,7 @@
 },
 {
 "id": "car-malt-grass",
-"en": "Car Malt Grass",
+"en": "car malt grass",
 "zh": "貓穗草",
 "term": "ကြောင်ဆေးပင်",
 "status": "rec",
@@ -2704,7 +2661,7 @@
 },
 {
 "id": "carnation",
-"en": "Carnation",
+"en": "carnation",
 "zh": "康乃馨",
 "term": "ဇော်မွားပန်း",
 "status": "rec",
@@ -2832,7 +2789,7 @@
 },
 {
 "id": "catnip",
-"en": "Catnip",
+"en": "catnip",
 "zh": "貓薄荷",
 "term": "ကြောင်ပူစီနံ",
 "status": "rec",
@@ -3031,7 +2988,7 @@
 },
 {
 "id": "chemical-fertilizer",
-"en": "Chemical Fertilizer",
+"en": "chemical fertilizer",
 "zh": "化肥",
 "term": "ဓာတ်မြေသြဇာ",
 "status": "rec",
@@ -3052,7 +3009,7 @@
 },
 {
 "id": "chemical-reaction",
-"en": "Chemical reaction",
+"en": "chemical reaction",
 "zh": "化學反應",
 "term": "ဓာတ်ပြုခြင်း",
 "status": "rec",
@@ -3094,7 +3051,7 @@
 },
 {
 "id": "cherry-blossom",
-"en": "Cherry blossom",
+"en": "cherry blossom",
 "zh": "櫻花",
 "term": "ချယ်ရီပန်း",
 "status": "rec",
@@ -3479,7 +3436,7 @@
 },
 {
 "id": "chitosan",
-"en": "Chitosan",
+"en": "chitosan",
 "zh": "殼聚糖",
 "term": "အမာခွံသကြားဒြပ်",
 "status": "rec",
@@ -3532,7 +3489,7 @@
 },
 {
 "id": "chloroplast",
-"en": "Chloroplast",
+"en": "chloroplast",
 "zh": "葉綠體",
 "term": "အရွက်စိမ်းတုံး",
 "status": "rec",
@@ -3553,7 +3510,7 @@
 },
 {
 "id": "choy-sum",
-"en": "Choy Sum",
+"en": "choy sum",
 "zh": "菜心",
 "term": "တာချီလန်",
 "status": "rec",
@@ -3574,7 +3531,7 @@
 },
 {
 "id": "chrysanthenum",
-"en": "Chrysanthenum",
+"en": "chrysanthemum",
 "zh": "菊花",
 "term": "ဂန္ဓမာပန်း",
 "status": "rec",
@@ -3723,7 +3680,7 @@
 },
 {
 "id": "citrus-greening",
-"en": "Citrus greening",
+"en": "citrus greening",
 "zh": "立枯病",
 "term": "ထောင်ညိုးရောဂါ",
 "status": "rec",
@@ -3956,7 +3913,7 @@
 },
 {
 "id": "coconut-leaf-beetle",
-"en": "Coconut leaf beetle",
+"en": "coconut leaf beetle",
 "zh": "紅胸葉蟲",
 "term": "ရင်နီရွက်ပိုး",
 "status": "rec",
@@ -3998,7 +3955,7 @@
 },
 {
 "id": "coffee-berry-borer",
-"en": "Coffee berry borer (CBB)",
+"en": "coffee berry borer (CBB)",
 "zh": "咖啡果小蠹",
 "term": "ကော်ဖီသီးလုံးဖောက်ပိုး",
 "status": "rec",
@@ -4040,7 +3997,7 @@
 },
 {
 "id": "coffee-stemborer",
-"en": "Coffee stemborer",
+"en": "coffee stemborer",
 "zh": "咖啡木蠹蛾",
 "term": "ကော်ဖီဆစ်ပိုး",
 "status": "rec",
@@ -4061,7 +4018,7 @@
 },
 {
 "id": "collar-rot",
-"en": "Collar Rot",
+"en": "collar rot",
 "zh": "",
 "term": "ပင်ခြေပုပ်ရောဂါ",
 "status": "rec",
@@ -4302,7 +4259,7 @@
 },
 {
 "id": "coriander-leaf",
-"en": "coriander Leaf, fresh coriander green",
+"en": "coriander leaf, fresh coriander green",
 "zh": "",
 "term": "နံနံပင်",
 "status": "rec",
@@ -4344,7 +4301,7 @@
 },
 {
 "id": "coriander-seed",
-"en": "Coriander seed",
+"en": "coriander seed",
 "zh": "",
 "term": "နံနံစေ့",
 "status": "rec",
@@ -4620,7 +4577,7 @@
 },
 {
 "id": "cumin-seed-sweet-cumin",
-"en": "Cumin seed – Sweet Cumin –",
+"en": "cumin seed",
 "zh": "",
 "term": "ဇီယာစေ့",
 "status": "rec",
@@ -4767,7 +4724,7 @@
 },
 {
 "id": "dahlia",
-"en": "Dahlia",
+"en": "dahlia",
 "zh": "大力花",
 "term": "ဒေလီယာပန်း",
 "status": "rec",
@@ -4809,7 +4766,7 @@
 },
 {
 "id": "daisy",
-"en": "Daisy",
+"en": "daisy",
 "zh": "成对雏 菊",
 "term": "ဒေစီပန်း",
 "status": "rec",
@@ -4830,7 +4787,7 @@
 },
 {
 "id": "dandelion",
-"en": "Dandelion",
+"en": "dandelion",
 "zh": "蒲公英",
 "term": "ဒုဓလီပန်း",
 "status": "rec",
@@ -4872,7 +4829,7 @@
 },
 {
 "id": "derivative",
-"en": "Derivative",
+"en": "derivative",
 "zh": "衍生物",
 "term": "ဆင်းသက်ပစ္စည်း",
 "status": "rec",
@@ -5021,7 +4978,7 @@
 },
 {
 "id": "dodder",
-"en": "Dodder",
+"en": "dodder",
 "zh": "莬丝子",
 "term": "ရွှေနွယ်ပန်း",
 "status": "rec",
@@ -5067,7 +5024,7 @@
 },
 {
 "id": "downy-mildew",
-"en": "Downy mildew",
+"en": "downy mildew",
 "zh": "露菌病",
 "term": "ကွက်ကျားမှိုရောဂါ",
 "status": "rec",
@@ -5176,7 +5133,7 @@
 },
 {
 "id": "elder",
-"en": "Elder",
+"en": "elder",
 "zh": "西洋接骨木",
 "term": "ပုလဲပန်း",
 "status": "rec",
@@ -5570,7 +5527,7 @@
 },
 {
 "id": "fenugreek-seed",
-"en": "fenugreek Seed",
+"en": "fenugreek seed",
 "zh": "",
 "term": "ပဲနံ့သာစေ့",
 "status": "rec",
@@ -5612,7 +5569,7 @@
 },
 {
 "id": "ferredoxin",
-"en": "Ferredoxin",
+"en": "ferredoxin",
 "zh": "鐵氧還蛋白",
 "term": "သံအောက်ဆီဂျင်ပြန်ဖြစ်အသားဓာတ်",
 "status": "rec",
@@ -5633,7 +5590,7 @@
 },
 {
 "id": "ferritin",
-"en": "Ferritin",
+"en": "ferritin",
 "zh": "鐵蛋白",
 "term": "သံအသားဓာတ်",
 "status": "rec",
@@ -5719,7 +5676,7 @@
 },
 {
 "id": "fire-ant",
-"en": "Fire ant",
+"en": "fire ant",
 "zh": "紅火蟻",
 "term": "ခါချဉ်",
 "status": "rec",
@@ -5824,7 +5781,7 @@
 },
 {
 "id": "flax",
-"en": "Flax",
+"en": "flax",
 "zh": "亚林yàlín",
 "term": "ဗီသွာပင်",
 "status": "rec",
@@ -6058,7 +6015,7 @@
 },
 {
 "id": "fungicide",
-"en": "Fungicide",
+"en": "fungicide",
 "zh": "殺菌劑",
 "term": "မှိုသတ်ဆေး",
 "status": "rec",
@@ -6163,7 +6120,7 @@
 },
 {
 "id": "gardenia",
-"en": "Gardenia",
+"en": "gardenia",
 "zh": "梔子花",
 "term": "ဇီဇဝါ",
 "status": "rec",
@@ -6537,7 +6494,7 @@
 },
 {
 "id": "golden-thryallis",
-"en": "Golden Thryallis",
+"en": "golden thryallis",
 "zh": "金英花/金黃花",
 "term": "ခိုင်ရွှေဝါ",
 "status": "rec",
@@ -6905,7 +6862,7 @@
 },
 {
 "id": "hibiscus",
-"en": "Hibiscus",
+"en": "hibiscus",
 "zh": "木槿",
 "term": "ခေါင်ရန်းပန်း",
 "status": "rec",
@@ -6947,7 +6904,7 @@
 },
 {
 "id": "hollyhock",
-"en": "Hollyhock",
+"en": "hollyhock",
 "zh": "数葵",
 "term": "ပန်းချဉ်ပေါင်",
 "status": "rec",
@@ -6989,7 +6946,7 @@
 },
 {
 "id": "honeysuckle",
-"en": "Honeysuckle",
+"en": "honeysuckle",
 "zh": "金锒花",
 "term": "ပျားရည်စုပ်ပန်း",
 "status": "rec",
@@ -7010,7 +6967,7 @@
 },
 {
 "id": "hortensia",
-"en": "Hortensia",
+"en": "hortensia",
 "zh": "绣球花",
 "term": "ခြောက်လပန်း",
 "status": "rec",
@@ -7094,7 +7051,7 @@
 },
 {
 "id": "hyacinth",
-"en": "Hyacinth",
+"en": "hyacinth",
 "zh": "风信子",
 "term": "ဗေဒါပန်း",
 "status": "rec",
@@ -7166,7 +7123,7 @@
 },
 {
 "id": "immune-system",
-"en": "Immune system",
+"en": "immune system",
 "zh": "免疫系統",
 "term": "ကိုယ်ခံအားစနစ်",
 "status": "rec",
@@ -7530,7 +7487,7 @@
 },
 {
 "id": "jasmine",
-"en": "Jasmine",
+"en": "jasmine",
 "zh": "茉莉",
 "term": "စံပယ်",
 "status": "rec",
@@ -7663,7 +7620,7 @@
 },
 {
 "id": "kiwi",
-"en": "Kiwi",
+"en": "kiwi",
 "zh": "奇異果",
 "term": "ကီဝီသီး",
 "status": "rec",
@@ -7747,7 +7704,7 @@
 },
 {
 "id": "kudzu-root",
-"en": "Kudzu root",
+"en": "kudzu root",
 "zh": "葛根",
 "term": "ကုဇုမြစ်",
 "status": "rec",
@@ -7810,7 +7767,7 @@
 },
 {
 "id": "laburnum",
-"en": "Laburnum",
+"en": "laburnum",
 "zh": "金链花",
 "term": "ငုဝါပန်းတစ်မျိုး",
 "status": "rec",
@@ -7831,7 +7788,7 @@
 },
 {
 "id": "lactic-acid-bacteria",
-"en": "Lactic acid bacteria",
+"en": "lactic acid bacteria",
 "zh": "乳酸菌",
 "term": "နို့ချဉ်မှို",
 "status": "rec",
@@ -7873,7 +7830,7 @@
 },
 {
 "id": "lakh",
-"en": "Lakh",
+"en": "lakh",
 "zh": "十萬",
 "term": "သိန်း",
 "status": "rec",
@@ -8158,7 +8115,7 @@
 },
 {
 "id": "lemon-eucaly",
-"en": "Lemon Eucaly",
+"en": "lemon eucalyptus",
 "zh": "檸檬桉",
 "term": "သံပရာငှက်ခြောက်ပင်",
 "status": "rec",
@@ -8242,7 +8199,7 @@
 },
 {
 "id": "lettuce",
-"en": "Lettuce",
+"en": "lettuce",
 "zh": "萵苣",
 "term": "ဆလတ်",
 "status": "rec",
@@ -8263,7 +8220,7 @@
 },
 {
 "id": "lichen",
-"en": "Lichen",
+"en": "lichen",
 "zh": "地衣",
 "term": "ရေညှိ",
 "status": "rec",
@@ -8501,7 +8458,7 @@
 },
 {
 "id": "lotus",
-"en": "Lotus",
+"en": "lotus",
 "zh": "荷花",
 "term": "ကြာပန်း",
 "status": "rec",
@@ -8543,7 +8500,7 @@
 },
 {
 "id": "lutein",
-"en": "Lutein",
+"en": "lutein",
 "zh": "葉黃素",
 "term": "ရွက်ဝါဒြပ်",
 "status": "rec",
@@ -8589,7 +8546,7 @@
 },
 {
 "id": "madder",
-"en": "Madder",
+"en": "madder",
 "zh": "洋西",
 "term": "ဆေးဆိုးပန်းရိုက်မှာသုံးသောပန်းတစ်မျိုး",
 "status": "rec",
@@ -8700,7 +8657,7 @@
 },
 {
 "id": "mancozeb",
-"en": "Mancozeb",
+"en": "mancozeb",
 "zh": "鋅錳乃浦",
 "term": "မန်ကိုဇက်",
 "status": "open",
@@ -8809,7 +8766,7 @@
 {
 "id": "menthol",
 "en": "menthol",
-"zh": "薄荷腦",
+"zh": "薄荷腦（薄荷醇）",
 "term": "ပရုတ်အေး",
 "status": "rec",
 "domains": [
@@ -8821,7 +8778,7 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "薄荷醇",
+"sci": "",
 "others": [],
 "reviewed": false,
 "added": "",
@@ -8871,7 +8828,7 @@
 },
 {
 "id": "methanol",
-"en": "Methanol",
+"en": "methanol",
 "zh": "甲醇",
 "term": "သစ်သားအရက်ပျံ",
 "status": "rec",
@@ -9511,7 +9468,7 @@
 },
 {
 "id": "nanohana",
-"en": "Nanohana",
+"en": "nanohana",
 "zh": "油菜",
 "term": "ဆီရွက်",
 "status": "rec",
@@ -9553,7 +9510,7 @@
 },
 {
 "id": "narcissus",
-"en": "Narcissus",
+"en": "narcissus",
 "zh": "水仙",
 "term": "လေးကျွန်းကြာခိုင်ပန်း",
 "status": "rec",
@@ -9595,7 +9552,7 @@
 },
 {
 "id": "narrow-leaved-paperbark",
-"en": "Narrow-leaved paperbark",
+"en": "narrow-leaved paperbark",
 "zh": "澳洲茶樹",
 "term": "ဩစတြေးလျလက်ဖက်ပင်",
 "status": "rec",
@@ -9702,7 +9659,7 @@
 },
 {
 "id": "nematicide",
-"en": "Nematicide",
+"en": "nematicide",
 "zh": "殺線蟲病",
 "term": "နီမတုတ်သတ်ဆေး",
 "status": "rec",
@@ -9744,7 +9701,7 @@
 },
 {
 "id": "nettle",
-"en": "Nettle",
+"en": "nettle",
 "zh": "蕁麻",
 "term": "ဖက်ယားပင်",
 "status": "rec",
@@ -9807,7 +9764,7 @@
 },
 {
 "id": "nitrogenase",
-"en": "Nitrogenase",
+"en": "nitrogenase",
 "zh": "固氮酶",
 "term": "နိုက်ထရိုဂျင်ကစော်ဒြပ်ခဲ",
 "status": "rec",
@@ -10191,7 +10148,7 @@
 },
 {
 "id": "orange-blossom",
-"en": "Orange-blossom",
+"en": "orange-blossom",
 "zh": "橘子花",
 "term": "လိမ္မော်ပန်း",
 "status": "rec",
@@ -10212,7 +10169,7 @@
 },
 {
 "id": "orchid",
-"en": "Orchid",
+"en": "orchid",
 "zh": "兰花",
 "term": "သစ်ခွပန်း",
 "status": "rec",
@@ -10277,7 +10234,7 @@
 },
 {
 "id": "organic-fertilizer",
-"en": "Organic Fertilizer",
+"en": "organic fertilizer",
 "zh": "有機肥料",
 "term": "သဘာဝမြေသြဇာ",
 "status": "rec",
@@ -10319,7 +10276,7 @@
 },
 {
 "id": "oriental-fruit-fly",
-"en": "Oriental fruit fly",
+"en": "oriental fruit fly",
 "zh": "東方果實蠅",
 "term": "အရှေ့တိုင်းသီးထိုးယင်",
 "status": "rec",
@@ -10361,7 +10318,7 @@
 },
 {
 "id": "osmanthus",
-"en": "Osmanthus",
+"en": "osmanthus",
 "zh": "桂花",
 "term": "ပင်လုံးကြိုင်",
 "status": "rec",
@@ -10813,7 +10770,7 @@
 },
 {
 "id": "pennyroyal",
-"en": "Pennyroyal",
+"en": "pennyroyal",
 "zh": "普列薄荷",
 "term": "တောကြောမြက်",
 "status": "rec",
@@ -10834,7 +10791,7 @@
 },
 {
 "id": "peony",
-"en": "Peony",
+"en": "peony",
 "zh": "芍药",
 "term": "ပိုနီပန်း",
 "status": "rec",
@@ -10918,7 +10875,7 @@
 },
 {
 "id": "pesticide",
-"en": "Pesticide",
+"en": "pesticide",
 "zh": "殺蟲劑",
 "term": "ပိုးသတ်ဆေး",
 "status": "rec",
@@ -11002,7 +10959,7 @@
 },
 {
 "id": "phosphorus",
-"en": "Phosphorus",
+"en": "phosphorus",
 "zh": "磷",
 "term": "ဖော့စဖရပ်",
 "status": "open",
@@ -11109,7 +11066,7 @@
 },
 {
 "id": "phytophthora-leaf-sport",
-"en": "Phytophthora leaf sport",
+"en": "Phytophthora leaf spot",
 "zh": "",
 "term": "ပင်ခြေပုပ်ဒေါင်းမြီးကွက်ရောဂါ",
 "status": "rec",
@@ -11151,7 +11108,7 @@
 },
 {
 "id": "pimpernel",
-"en": "Pimpernel",
+"en": "pimpernel",
 "zh": "红海绿",
 "term": "မြတ်လေး",
 "status": "rec",
@@ -11172,7 +11129,7 @@
 },
 {
 "id": "pine",
-"en": "Pine",
+"en": "pine",
 "zh": "松樹",
 "term": "ထင်းရှူး",
 "status": "rec",
@@ -11214,7 +11171,7 @@
 },
 {
 "id": "pink",
-"en": "Pink",
+"en": "pink",
 "zh": "右竹花",
 "term": "ဇော်မွားပန်း",
 "status": "rec",
@@ -11277,7 +11234,7 @@
 },
 {
 "id": "plum-bossom",
-"en": "Plum bossom",
+"en": "plum blossom",
 "zh": "梅花",
 "term": "ဇီးပန်း",
 "status": "rec",
@@ -11585,7 +11542,7 @@
 },
 {
 "id": "purple-basil",
-"en": "Purple basil",
+"en": "purple basil",
 "zh": "紫羅勒",
 "term": "ခရမ်းပင်စိမ်းမွှေး",
 "status": "rec",
@@ -11931,7 +11888,7 @@
 },
 {
 "id": "rhizome",
-"en": "Rhizome",
+"en": "rhizome",
 "zh": "根莖類",
 "term": "မြေအောက်ပင်စည်",
 "status": "rec",
@@ -12233,7 +12190,7 @@
 },
 {
 "id": "rose",
-"en": "Rose",
+"en": "rose",
 "zh": "玫瑰",
 "term": "နှင်းဆီပန်း",
 "status": "rec",
@@ -12296,7 +12253,7 @@
 },
 {
 "id": "rosemary",
-"en": "Rosemary",
+"en": "rosemary",
 "zh": "迷迭香",
 "term": "ရို့စ်မေရီ",
 "status": "open",
@@ -12491,7 +12448,7 @@
 },
 {
 "id": "saffron",
-"en": "Saffron",
+"en": "saffron",
 "zh": "藏红花",
 "term": "ကုံကုမာ",
 "status": "rec",
@@ -12619,7 +12576,7 @@
 },
 {
 "id": "sandal-wood",
-"en": "Sandal-Wood",
+"en": "sandalwood",
 "zh": "白檀",
 "term": "နံ့သာဖြူ",
 "status": "rec",
@@ -12632,7 +12589,7 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "Santalum album Linn",
+"sci": "Santalum album",
 "others": [],
 "reviewed": false,
 "added": "",
@@ -12771,7 +12728,7 @@
 },
 {
 "id": "sclerotium-wilt",
-"en": "SCLEROTIUM WILT",
+"en": "Sclerotium wilt",
 "zh": "",
 "term": "ပင်ရင်းပုပ်ရောဂါ",
 "status": "rec",
@@ -12964,7 +12921,7 @@
 },
 {
 "id": "sensitive-plants",
-"en": "Sensitive plants,mimosa",
+"en": "sensitive plant (mimosa)",
 "zh": "含羞草",
 "term": "ထိကရုန်း",
 "status": "rec",
@@ -13198,7 +13155,7 @@
 },
 {
 "id": "sheath-blight",
-"en": "Sheath blight",
+"en": "sheath blight",
 "zh": "紋枯病",
 "term": "ရွက်ဖုံးခြောက်ရောဂါ",
 "status": "rec",
@@ -13221,7 +13178,7 @@
 },
 {
 "id": "shiso",
-"en": "Shiso",
+"en": "shiso",
 "zh": "紫蘇",
 "term": "ရှီဆို",
 "status": "open",
@@ -13435,7 +13392,7 @@
 },
 {
 "id": "snowdrop",
-"en": "Snowdrop",
+"en": "snowdrop",
 "zh": "雪莲",
 "term": "နှင်းခေါင်းလောင်းပန်း",
 "status": "rec",
@@ -13520,8 +13477,29 @@
 "examples": []
 },
 {
+"id": "aloes",
+"en": "Socotrine aloe",
+"zh": "蘆薈",
+"term": "ရှားစောင်းလက်ပပ်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [],
+"reviewed": false,
+"added": "",
+"examples": []
+},
+{
 "id": "soft-rot",
-"en": "Soft rot",
+"en": "soft rot",
 "zh": "軟腐病",
 "term": "ပျော့ပုပ်ရောဂါ",
 "status": "rec",
@@ -13584,7 +13562,7 @@
 },
 {
 "id": "sooty-moulds",
-"en": "Sooty moulds",
+"en": "sooty moulds",
 "zh": "煙煤病",
 "term": "ကြပ်ခိုးမှိုရောဂါ",
 "status": "rec",
@@ -13626,7 +13604,7 @@
 },
 {
 "id": "southern-blight",
-"en": "Southern Blight",
+"en": "southern blight",
 "zh": "",
 "term": "မှိုဖြူ ပင်ခြေပုတ်ရောဂါ",
 "status": "rec",
@@ -13826,7 +13804,7 @@
 },
 {
 "id": "star-anise",
-"en": "star Anise",
+"en": "star anise",
 "zh": "",
 "term": "နာနတ်ပွင့်",
 "status": "rec",
@@ -14127,7 +14105,7 @@
 },
 {
 "id": "sweet-scented-geranium",
-"en": "Sweet scented geranium",
+"en": "sweet scented geranium",
 "zh": "玫瑰天竺葵",
 "term": "ချိုမွှေးကြွေပန်း",
 "status": "rec",
@@ -14211,7 +14189,7 @@
 },
 {
 "id": "tamarind-leaf",
-"en": "tamarind Leaf",
+"en": "tamarind leaf",
 "zh": "",
 "term": "မန်ကျည်းရွက်",
 "status": "rec",
@@ -14295,7 +14273,7 @@
 },
 {
 "id": "tea-seed-oil",
-"en": "Tea seed oil",
+"en": "tea seed oil",
 "zh": "苦茶油",
 "term": "လက်ဖက်စိမ်းစေ့အဆီ",
 "status": "rec",
@@ -14316,7 +14294,7 @@
 },
 {
 "id": "teasel",
-"en": "Teasel",
+"en": "teasel",
 "zh": "起容草",
 "term": "ဆပ်သဖူးပန်း",
 "status": "rec",
@@ -14493,7 +14471,7 @@
 },
 {
 "id": "thyme",
-"en": "Thyme",
+"en": "thyme",
 "zh": "百里香",
 "term": "စမုန်ဖြူ",
 "status": "rec",
@@ -14600,7 +14578,7 @@
 },
 {
 "id": "torsion-beam",
-"en": "Torsion Beam",
+"en": "torsion beam",
 "zh": "扭力梁",
 "term": "တောရှင်း",
 "status": "rec",
@@ -14705,7 +14683,7 @@
 },
 {
 "id": "tulip",
-"en": "Tulip",
+"en": "tulip",
 "zh": "郁金香",
 "term": "ကျူးလစ်ပန်း",
 "status": "rec",
@@ -14726,7 +14704,7 @@
 },
 {
 "id": "turmeric",
-"en": "Turmeric",
+"en": "turmeric",
 "zh": "薑黃",
 "term": "နနွင်း",
 "status": "rec",
@@ -14857,7 +14835,7 @@
 },
 {
 "id": "vascular-bundle",
-"en": "Vascular bundle",
+"en": "vascular bundle",
 "zh": "維管束",
 "term": "အစာရည်ကြောစည်း",
 "status": "rec",
@@ -14990,7 +14968,7 @@
 },
 {
 "id": "wasp",
-"en": "Wasp",
+"en": "wasp",
 "zh": "黃蜂",
 "term": "နကျယ်ကောင်",
 "status": "rec",
@@ -15525,7 +15503,7 @@
 },
 {
 "id": "wormwood",
-"en": "Wormwood",
+"en": "wormwood",
 "zh": "苦艾",
 "term": "ဒေါနခါးပန်း",
 "status": "rec",
@@ -15538,7 +15516,7 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "Artemisia Herba-Alba",
+"sci": "Artemisia herba-alba",
 "others": [],
 "reviewed": false,
 "added": "",
@@ -15609,7 +15587,7 @@
 },
 {
 "id": "yeast",
-"en": "Yeast",
+"en": "yeast",
 "zh": "酵母菌",
 "term": "ရစ်မှို",
 "status": "rec",
@@ -15716,7 +15694,7 @@
 },
 {
 "id": "zineb",
-"en": "Zineb",
+"en": "zineb",
 "zh": "鋅乃浦",
 "term": "ဇင့်နက်",
 "status": "open",

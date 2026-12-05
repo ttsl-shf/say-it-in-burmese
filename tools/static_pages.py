@@ -58,6 +58,7 @@ h1{{font-family:Georgia,serif;font-size:32px;margin:20px 0 0;line-height:1.25}}h
 dt{{color:var(--mute);font-size:14px}}dd{{margin:0}}
 table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-align:top}}th{{font-size:14px;color:var(--mute)}}
 ul.rel{{padding-left:18px}}.go{{display:inline-block;margin-top:24px;border:1px solid var(--ink);border-radius:6px;padding:8px 14px;text-decoration:none;color:var(--ink)}}
+.unrevn{{padding:8px 12px;border-left:3px solid #c1121f;font-size:14px;color:var(--mute)}}
 footer{{border-top:1px solid var(--rule);margin-top:36px;padding-top:12px;font-size:14px;color:var(--mute)}}footer a{{color:var(--mute)}}"""
 
 
@@ -137,6 +138,7 @@ def word_page(w, related):
 <h1 lang="en">{e(w['en'])}</h1>
 <div class="st">{e(ST.get(w['status'], ''))}{'' if w.get('reviewed') else ' · မစစ်ဆေးရသေး · Not yet reviewed'}</div>
 <div class="term{' open' if w['status']=='open' else ''}">{e(term)}</div>
+{'' if w.get('reviewed') else '<p class="unrevn">⚠️ ဒီအခေါ်အဝေါ်ကို စုစည်းသူ မစစ်ဆေးရသေးပါ။ အရေးကြီးတဲ့ စာတွေမှာ မသုံးခင် ထပ်စစ်ကြည့်တာ ကောင်းပါတယ်။ <span lang="en">Not yet reviewed by the editor; please double-check before using it in important documents.</span></p>'}
 <dl>{dl}</dl>
 <a class="go" href="{up}#w-{e(w['id'])}">ဝေါဟာရ အားလုံး ရှာကြည့်ရန် · Search all words</a>
 {f'<h2>ဆက်စပ် ဝေါဟာရ · Related words</h2><ul class="rel">{rel}</ul>' if rel else ''}
