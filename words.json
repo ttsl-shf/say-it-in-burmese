@@ -7830,6 +7830,32 @@
 "zh_cn": ""
 },
 {
+"id": "information-technology",
+"en": "information technology (IT)",
+"zh": "資訊科技",
+"term": "သတင်းအချက်အလက် နည်းပညာ",
+"others": [
+"အိုင်တီ"
+],
+"status": "both",
+"domains": [
+"tech"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "သတင်းအချက်အလက် (information) + နည်းပညာ (technology)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
+},
+{
 "id": "ingredient",
 "en": "ingredient, component",
 "zh": "成分",
@@ -9006,6 +9032,32 @@
 "sci": "",
 "reviewed": true,
 "added": "",
+"examples": [],
+"zh_cn": ""
+},
+{
+"id": "link",
+"en": "link (web)",
+"zh": "連結",
+"term": "လင့်ခ်",
+"others": [
+"လင့်"
+],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
 "examples": [],
 "zh_cn": ""
 },
@@ -10843,6 +10895,33 @@
 "others": [],
 "reviewed": false,
 "added": "",
+"examples": [],
+"zh_cn": ""
+},
+{
+"id": "online",
+"en": "online",
+"zh": "線上",
+"term": "လိုင်းပေါ်",
+"others": [
+"အွန်လိုင်း"
+],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing",
+"compound"
+],
+"sci": "",
+"form": "လိုင်း (line) + ပေါ် (on)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
 "examples": [],
 "zh_cn": ""
 },

@@ -345,6 +345,7 @@ indian-saffron,Indian saffron,,,နနွင်း,,rec,agri,,,,,,,False,
 indian-sandalwood,Indian sandalwood,印度檀香,,စန္ဒကူး,,rec,agri,,Santalum album,,,,,False,
 indian-trumpet-fruit,Indian trumpet fruit,,,ကြောင်လျာသီး,,rec,agri,,,,,,,False,
 indian-trumpet-tree,Indian trumpet tree,木蝴蝶,,ကြောင်လျှာပင်,,rec,agri,,Oroxylum indicum,,,,,False,
+information-technology,information technology (IT),資訊科技,,သတင်းအချက်အလက် နည်းပညာ,အိုင်တီ,both,tech,calque,,သတင်းအချက်အလက် (information) + နည်းပညာ (technology),,,,False,2026-12-06
 ingredient,"ingredient, component",成分,,ပါဝင်ပစ္စည်း,,rec,agri,,,,,,,False,
 initiator,initiator,起爆劑,,အစဖောက်ဆေး,,rec,agri,,,,,,,False,
 inorganic-copper-fungicide,inorganic copper fungicide,無機銅劑,,သက်မဲ့ကြေးနီဆေး,,rec,chem,,,,,,,False,
@@ -397,6 +398,7 @@ lime-bean,lime bean,,,ပဲကြား,,rec,agri,,,,,,,False,
 lime-sulfur,lime sulfur,石灰硫磺合劑,,ထုံးဆာလဖာရောဆေး,,rec,agri,,,,,,,False,
 limestone-cave,limestone cave,溶洞,,ဥမင်,,rec,agri,,,,,,,False,
 limited,limited (company),有限公司,,တာဝန်ကန့်သတ်,လီမိတက်,rec,work;law,calque,,တာဝန် (liability) + ကန့်သတ် (limit),limited liability (တာဝန် + ကန့်သတ်) ကို ဘာသာပြန်ထားတာ ဖြစ်ပါတယ်။ ကုမ္ပဏီအမည်မှာ ABC ကုမ္ပဏီ (တာဝန်ကန့်သတ်) လို့ ရေးနိုင်ပါတယ်။,"'Limited liability', matching English and Chinese 有限公司. A company name can read ABC ကုမ္ပဏီ (တာဝန်ကန့်သတ်).",「責任有限」：對應英文 limited liability 和中文「有限（責任）公司」。公司名稱可寫成 ABC ကုမ္ပဏီ (တာဝန်ကန့်သတ်)。,True,
+link,link (web),連結,,လင့်ခ်,လင့်,open,tech,borrowing,,,,,,False,2026-12-06
 liquorice,liquorice,,,နွယ်ချို,,rec,agri,,,,,,,False,
 litchi-downy-blight,litchi downy blight,荔枝露疫病,,လိုင်ချီးဆီးနှင်းကူးစက်ရောဂါ,,rec,pest,,,,,,,False,
 loanword,loanword,外來語、借詞,,ချေးငှားစကားလုံး,,rec,daily,calque,,ချေးငှား (borrow) + စကားလုံး (word),,,,True,2026-12-05
@@ -479,6 +481,7 @@ oil-seal,oil seal,油封,,ဝိုက်စီး,,rec,transport,,,,,,,False,
 okra,okra,秋葵,,ရုံးပတီသီး,,rec,agri,,Abelmoschus esculentus,,,,,False,
 olive-oil,olive oil,橄欖油,,သံလွင်ဆီ,,rec,agri,,,,,,,False,
 onion,onion,洋蔥,,ကြက်သွန်နီ,,rec,agri,,,,,,,False,
+online,online,線上,,လိုင်းပေါ်,အွန်လိုင်း,rec,tech,borrowing;compound,,လိုင်း (line) + ပေါ် (on),,,,False,2026-12-06
 oocyst,oocyst,卵囊,,ဥအိတ်,,rec,agri,,,,,,,False,
 orange-jasmine,orange jasmine,七里香,,ယုဇနပင်,,rec,agri,,Murraya paniculata,,,,,False,
 orange-blossom,orange-blossom,橘子花,,လိမ္မော်ပန်း,,rec,agri,,,,,,,False,
