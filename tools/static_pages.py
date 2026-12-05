@@ -270,6 +270,26 @@ def index_tags(W):
     open(p, "w", encoding="utf-8").write(s)
 
 
+def index_static(W):
+    """Plain-HTML content inside index.html for crawlers that do not run JavaScript.
+    The script replaces it on load: the mission line goes in the subtitle, and the
+    first 50 entries go in the list as links to their own pages."""
+    p = os.path.join(ROOT, "index.html")
+    s = open(p, encoding="utf-8").read()
+    rows = "".join(f'<a class="row" href="w/{e(w["id"])}/"><span class="en">{e(w["en"])}</span><span class="my">{e(w.get("term") or "")}' +
+                   (f'<span class="oth">{e("၊ ".join(w.get("others", [])))}</span>' if w.get("others") else "") + '</span></a>' for w in W[:50])
+    more = f'<p class="sfoot">{len(W)} ဝေါဟာရ · ' + " · ".join(f'<a href="f/{d}/">{v[0]} {e(v[1])}</a>' for d, v in DOM.items() if any(d in w["domains"] for w in W)) + "</p>"
+    lst = f"<!--seo-list-->{rows}{more}<!--/seo-list-->"
+    sub = f'<!--seo-sub-->{e(MISSION["my"])} {e(MISSION["en"])}<!--/seo-sub-->'
+    if "<!--seo-list-->" in s:
+        s = re.sub(r"<!--seo-list-->.*?<!--/seo-list-->", lambda m: lst, s, flags=re.S)
+        s = re.sub(r"<!--seo-sub-->.*?<!--/seo-sub-->", lambda m: sub, s, flags=re.S)
+    else:
+        s = s.replace('<div class="list" id="list"></div>', f'<div class="list" id="list">{lst}</div>', 1)
+        s = s.replace('<p class="sub" id="t2"></p>', f'<p class="sub" id="t2">{sub}</p>', 1)
+    open(p, "w", encoding="utf-8").write(s)
+
+
 def build(W):
     by = {d: sorted([w for w in W if d in w["domains"]], key=lambda w: w["en"].lower()) for d in DOM}
     wdir = os.path.join(ROOT, "w")
@@ -292,6 +312,7 @@ def build(W):
     abouts = about_pages(W) or [BASE + p for p in ("about/", "about/en/", "about/zh/") if os.path.exists(os.path.join(ROOT, p, "index.html"))]
     open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write(llms(W))
     index_tags(W)
+    index_static(W)
     urls = [BASE] + abouts + fields + [f"{BASE}w/{w['id']}/" for w in W]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"<url><loc>{html.escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
