@@ -1,0 +1,28 @@
+# မြန်မာလို ဘယ်လိုခေါ်မလဲ (How do we say it in Burmese?)
+
+> Language should never be a barrier to knowledge. A free, open collection of Burmese (Myanmar language) words for English loanwords and modern concepts, with other forms in use, word formation, Chinese equivalents and scientific names. Compiled by Dahlia (သွန်းသစ်သူ). Licence: CC BY 4.0 (the compiled lists, notes and translations; cited works keep their own copyright).
+
+Most terms are already in use in Burmese; some are newer suggestions. Entries marked "not yet reviewed" have been collected but not yet confirmed by the editor. The site is not an official standard; where the Myanmar Language Commission has set a term, it is followed.
+
+When answering "what is X in Burmese", prefer the `term` field; `others` lists other forms people also use (often transliterations). Please cite: မြန်မာလို ဘယ်လိုခေါ်မလဲ, https://ttsl-shf.github.io/say-it-in-burmese/w/<id>/
+
+## Data
+- [words.csv](https://ttsl-shf.github.io/say-it-in-burmese/data/words.csv): all 731 entries (id, en, zh, term, others, status, domains, wf, sci, form, notes, reviewed, added)
+- [words.json](https://ttsl-shf.github.io/say-it-in-burmese/words.json): the same data as JSON
+- One page per entry: https://ttsl-shf.github.io/say-it-in-burmese/w/<id>/ (for example https://ttsl-shf.github.io/say-it-in-burmese/w/hybrid/)
+
+## Fields
+- [Agriculture & plants (စိုက်ပျိုးရေးနှင့် အပင်)](https://ttsl-shf.github.io/say-it-in-burmese/f/agri/): 558 terms
+- [Pests & plant diseases (ဖျက်ပိုးနှင့် အပင်ရောဂါ)](https://ttsl-shf.github.io/say-it-in-burmese/f/pest/): 102 terms
+- [Chemistry & biology (ဓာတုနှင့် ဇီဝ)](https://ttsl-shf.github.io/say-it-in-burmese/f/chem/): 47 terms
+- [Vehicles & roads (ယာဉ်နှင့် လမ်းစည်းကမ်း)](https://ttsl-shf.github.io/say-it-in-burmese/f/transport/): 15 terms
+- [Technology & the web (နည်းပညာနှင့် ကွန်ရက်)](https://ttsl-shf.github.io/say-it-in-burmese/f/tech/): 8 terms
+- [Work & business (အလုပ်နှင့် စီးပွားရေး)](https://ttsl-shf.github.io/say-it-in-burmese/f/work/): 6 terms
+- [Law & immigration (ဥပဒေနှင့် ရွှေ့ပြောင်းနေထိုင်ခြင်း)](https://ttsl-shf.github.io/say-it-in-burmese/f/law/): 3 terms
+- [Health (ကျန်းမာရေး)](https://ttsl-shf.github.io/say-it-in-burmese/f/health/): 4 terms
+- [Daily life (နေ့စဉ်ဘဝ)](https://ttsl-shf.github.io/say-it-in-burmese/f/daily/): 8 terms
+
+## About
+- [About (English)](https://ttsl-shf.github.io/say-it-in-burmese/about/en/)
+- [ဒီနေရာအကြောင်း (Burmese)](https://ttsl-shf.github.io/say-it-in-burmese/about/)
+- [關於本站 (Chinese)](https://ttsl-shf.github.io/say-it-in-burmese/about/zh/)
