@@ -16,6 +16,9 @@ import html, json, os, re, shutil, threading, functools, http.server
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://ttsl-shf.github.io/say-it-in-burmese/"
+BLOG = "https://imprint-of-a-life.blogspot.com/"
+FB = "https://www.facebook.com/profile.php?id=100082145505169"
+AUTHOR = {"@type": "Person", "name": "Dahlia (သွန်းသစ်သူ)", "alternateName": ["သွန်းသစ်သူ", "晨韞", "Dahlia"], "url": BLOG + "p/about.html", "sameAs": [BLOG, FB]}
 SITE = "မြန်မာလို ဘယ်လိုခေါ်မလဲ"
 SITE_EN = "How do we say it in Burmese?"
 SITE_ZH = "緬甸文怎麼說？"
@@ -83,7 +86,7 @@ def head(title, desc, url, up, lang="my", extra=""):
 
 def foot(up):
     fl = " · ".join(f'<a href="{up}f/{d}/">{v[0]} {e(v[1])}</a>' for d, v in DOM.items())
-    return f"""<footer><p>{fl}</p><p><a href="{up}about/">ဒီနေရာအကြောင်း</a> · <a href="{up}about/en/">About</a> · <a href="{up}about/zh/">關於本站</a> · <a href="{up}data/words.csv">CSV</a> · <a href="{up}words.json">JSON</a> · CC BY 4.0</p></footer>
+    return f"""<footer><p>{fl}</p><p><a href="{up}about/">ဒီနေရာအကြောင်း</a> · <a href="{up}about/en/">About</a> · <a href="{up}about/zh/">關於本站</a> · <a href="{up}data/words.csv">CSV</a> · <a href="{up}words.json">JSON</a> · CC BY 4.0</p><p>စုစည်းသူ: <a href="{BLOG}">သွန်းသစ်သူ · ကျန်ရစ်ခဲ့သောခြေရာများ</a> · <a href="{FB}">Facebook</a></p></footer>
 </main></body>
 </html>
 """
@@ -123,7 +126,7 @@ def word_page(w, related):
     rel = "".join(f'<li><a href="{up}w/{r["id"]}/">{e(r["en"])}</a>: {e(r.get("term") or "")}</li>' for r in related)
     data = {"@context": "https://schema.org", "@graph": [
         {"@type": "DefinedTerm", "@id": url, "name": term, "alternateName": [w["en"]] + others + ([w["zh"]] if w.get("zh") else []),
-         "description": desc, "inLanguage": "my", "url": url,
+         "description": desc, "inLanguage": "my", "url": url, "author": AUTHOR,
          "inDefinedTermSet": {"@type": "DefinedTermSet", "@id": BASE, "name": SITE, "url": BASE}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE}] +
@@ -212,7 +215,7 @@ def llms(W):
     fields = "\n".join(f"- [{v[2]} ({v[1]})]({BASE}f/{d}/): {n[d]} terms" for d, v in DOM.items() if n[d])
     return f"""# {SITE} ({SITE_EN})
 
-> {MISSION['en']} A free, open collection of Burmese (Myanmar language) words for English loanwords and modern concepts, with other forms in use, word formation, Chinese equivalents and scientific names. Compiled by Dahlia (သွန်းသစ်သူ). Licence: CC BY 4.0 (the compiled lists, notes and translations; cited works keep their own copyright).
+> {MISSION['en']} A free, open collection of Burmese (Myanmar language) words for English loanwords and modern concepts, with other forms in use, word formation, Chinese equivalents and scientific names. Compiled by Dahlia (သွန်းသစ်သူ), who also writes the Burmese blog {BLOG} ({FB}). Licence: CC BY 4.0 (the compiled lists, notes and translations; cited works keep their own copyright).
 
 Most terms are already in use in Burmese; some are newer suggestions. Entries marked "not yet reviewed" have been collected but not yet confirmed by the editor. The site is not an official standard; where the Myanmar Language Commission has set a term, it is followed.
 
@@ -239,11 +242,11 @@ def index_tags(W):
     s = open(p, encoding="utf-8").read()
     desc = f"{MISSION['my']} {SITE}: {SITE_EN} A free collection of Burmese words for loanwords and modern concepts, with other forms in use, word formation and Chinese equivalents."
     data = {"@context": "https://schema.org", "@graph": [
-        {"@type": "WebSite", "@id": BASE + "#site", "name": SITE, "alternateName": [SITE_EN, SITE_ZH, "Say it in Burmese"], "url": BASE, "inLanguage": ["my", "en", "zh-Hant"]},
+        {"@type": "WebSite", "@id": BASE + "#site", "name": SITE, "alternateName": [SITE_EN, SITE_ZH, "Say it in Burmese"], "url": BASE, "inLanguage": ["my", "en", "zh-Hant"], "publisher": AUTHOR},
         {"@type": "Dataset", "name": f"{SITE} · {SITE_EN}", "alternateName": "Say it in Burmese",
          "description": f"{MISSION['en']} An open collection of {len(W)} Burmese (Myanmar language) terms for English loanwords and modern concepts, with other forms in use, word formation, Chinese equivalents and scientific names, in fields such as agriculture, plant pests and diseases, chemistry, vehicles, technology, work, law and health.",
          "url": BASE, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
-         "creator": {"@type": "Person", "name": "Dahlia (သွန်းသစ်သူ)"}, "inLanguage": ["my", "en", "zh-Hant"],
+         "creator": AUTHOR, "inLanguage": ["my", "en", "zh-Hant"],
          "keywords": ["Burmese", "Myanmar language", "loanwords", "terminology", "glossary", "မြန်မာ ဝေါဟာရ", "緬甸文"],
          "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": BASE + "data/words.csv"},
                           {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": BASE + "words.json"}]}]}
@@ -255,7 +258,7 @@ def index_tags(W):
     fl = " · ".join(f'<a href="f/{d}/">{v[0]} {e(v[1])}</a>' for d, v in DOM.items() if any(d in w["domains"] for w in W))
     footer = (f'<!--seo--><nav class="sfoot" aria-label="Static pages"><p>{fl}</p><p><a href="about/">ဒီနေရာအကြောင်း</a> · '
               f'<a href="about/en/">About</a> · <a href="about/zh/">關於本站</a> · <a href="data/words.csv">CSV</a> · '
-              f'<a href="words.json">JSON</a> · <a href="llms.txt">llms.txt</a></p></nav><!--/seo-->')
+              f'<a href="words.json">JSON</a> · <a href="llms.txt">llms.txt</a></p><p><a href="{BLOG}">ကျန်ရစ်ခဲ့သောခြေရာများ · Imprint of a Life</a> · <a href="{FB}">Facebook</a></p></nav><!--/seo-->')
     if "<!--seo-->" in s:
         s = re.sub(r"<!--seo-->.*?<!--/seo-->", "\0", s, flags=re.S)
         a, b, c = s.split("\0")
