@@ -81,7 +81,7 @@ main{padding-block:22px 48px}
 .chip[aria-pressed=true]{background:var(--pr);border-color:var(--pr);color:var(--bg)}
 .chip.st[aria-pressed=true]{background:var(--ink);border-color:var(--ink)}
 .grid{display:grid;gap:28px;margin-top:16px}
-@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}.plate{position:sticky;top:16px;align-self:start}}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}.plate{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}}
 .list{border-top:1px solid var(--ink)}
 .row{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;border-bottom:1px solid var(--rule);padding:11px 6px;cursor:pointer}
 .row:hover{background:var(--soft)}
@@ -340,6 +340,7 @@ function renderList(){
 }
 function renderPlate(){
   const w=W.find(x=>x.id===S.sel);if(!w){$("plate").innerHTML="";return}
+  if(renderPlate.last!==w.id){renderPlate.last=w.id;$("plate").scrollTop=0}
   if(S.view==="words"&&location.hash.startsWith("#w-"))document.title=`${w.en} မြန်မာလို ဘယ်လိုခေါ်မလဲ: ${w.term||w.en}`;
   const parts=(w.form||"").split(" + ").filter(Boolean).map(p=>{const m=p.match(/^(.*?)\s*(?:\((.*)\))?$/);return `<div class="part"><b>${esc(m[1])}</b><i>${esc(m[2]||"")}</i></div>`}).join("");
   const refs=(w.refs||[]).map(r=>`<li>${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.text)}</a>`:esc(r.text)}</li>`).join("");
