@@ -334,6 +334,7 @@ function renderPlate(){
    <div class="p-st"><span class="mark ${w.status}"></span>${esc(stName(w.status))}${w.reviewed?"":`<span class="unrev">${t("unrev")}</span>`}</div>
    ${w.term?`<div class="p-term${w.status==="open"?" tl":""}">${esc(w.term)}</div>`:""}${w.status==="open"?`<div class="from">${t("openTxt")}</div>`:""}
    ${voteBox(w)}
+   <div class="acts">${w.status!=="open"?act(t("idea"),w,"idea"):act(t("propose"),w,"idea",true)}</div>
    ${parts&&parts.includes("</b><i>")&&w.form.includes("+")?`<div class="bridge"><div class="parts">${parts}</div></div>`:""}
    <dl>
     ${w.form&&!w.form.includes("+")?`<dt>${t("form")}</dt><dd>${esc(w.form)}</dd>`:""}
@@ -344,7 +345,6 @@ function renderPlate(){
     ${note(w)?`<dt>${t("note")}</dt><dd>${esc(note(w))}</dd>`:""}
     ${refs?`<dt>${t("ref")}</dt><dd><ul>${refs}</ul></dd>`:""}
    </dl>
-   <div class="acts">${w.status!=="open"?act(t("idea"),w,"idea"):act(t("propose"),w,"idea",true)}</div>
    <div class="share"><span>${t("share")}</span><a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl(w))}" target="_blank" rel="noopener">${t("fb")}</a><button class="btn sm" data-copy="${esc(w.id)}">${t("copy")}</button>${navigator.share?`<button class="btn sm" data-nshare="${esc(w.id)}">${t("more")}</button>`:""}</div>
    ${S.msg?`<div class="msg">${t("nolink")}</div>`:""}
    ${S.rv&&w.review?`<div class="review"><b>審稿意見</b>　${esc(w.review)}</div>`:""}`;
