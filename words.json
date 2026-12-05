@@ -22,7 +22,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "acetic-acid",
@@ -50,7 +53,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "acidity",
@@ -78,7 +84,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "အရည် ဒါမှမဟုတ် မြေ ဘယ်လောက် ချဉ်သလဲ ဆိုတဲ့ အတိုင်းအတာ၊ pH နဲ့ တိုင်းပါတယ်။",
+"def_en": "How acidic a liquid or soil is, measured as pH.",
+"def_zh": "液體或土壤偏酸的程度，以 pH 值表示。"
 },
 {
 "id": "actinobacteria",
@@ -100,7 +109,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "activator",
@@ -122,7 +134,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "activator-solution",
@@ -144,7 +159,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "adzuki-bean",
@@ -166,7 +184,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "aerated-fermentation",
@@ -188,7 +209,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "aeroplane",
@@ -205,6 +229,9 @@
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+},
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
 }
 ],
 "wf": [
@@ -220,7 +247,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "african-marigold",
@@ -244,7 +274,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "agarwood",
@@ -266,7 +299,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "alkalinity",
@@ -288,7 +324,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ambarella",
@@ -310,7 +349,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "amino-acid",
@@ -337,7 +379,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ammonia",
@@ -368,7 +413,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ammonium-nitrogen",
@@ -390,7 +438,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "amomum-corynostachym",
@@ -412,7 +463,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "anabolism",
@@ -434,7 +488,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "anaerobic-fermentation",
@@ -456,7 +513,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "angular-leaf-spot",
@@ -478,7 +538,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "aniseed",
@@ -500,7 +563,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "antagonism",
@@ -522,7 +588,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "anthrax",
@@ -550,7 +619,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "antibiotic",
@@ -580,7 +652,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "aphids",
@@ -608,7 +683,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "အပင်ရဲ့ အရွက်နုနဲ့ အညွန့်တွေမှာ စုနေပြီး အရည် စုပ်စားတဲ့ ပိုးကောင် သေးသေးလေးတွေ။",
+"def_en": "Small insects that cluster on young leaves and shoots and suck the sap.",
+"def_zh": "聚集在嫩葉和嫩梢上吸食汁液的小型昆蟲。"
 },
 {
 "id": "app",
@@ -634,7 +712,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "armyworm",
@@ -656,7 +737,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "arrowhead",
@@ -678,7 +762,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "arsenic",
@@ -700,7 +787,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "artichoke",
@@ -722,7 +812,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "article",
@@ -747,7 +840,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "artificial-intelligence",
@@ -773,7 +869,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "人工智能"
+"zh_cn": "人工智能",
+"def_my": "ကွန်ပျူတာကို လူလို သင်ယူ၊ စဉ်းစား၊ ဆုံးဖြတ်နိုင်အောင် လုပ်ပေးတဲ့ နည်းပညာ။",
+"def_en": "Technology that lets computers learn, reason and make decisions in ways usually associated with people.",
+"def_zh": "讓電腦能像人一樣學習、推理和判斷的技術。"
 },
 {
 "id": "ashoka-tree",
@@ -799,7 +898,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "asparagus",
@@ -823,7 +925,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "atlas-moth",
@@ -845,7 +950,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "auxin",
@@ -867,7 +975,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "avocado",
@@ -895,7 +1006,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "牛油果"
+"zh_cn": "牛油果",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "azalea",
@@ -917,7 +1031,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bacillus",
@@ -939,7 +1056,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bacillus-amyloliquefaciens",
@@ -961,7 +1081,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bacillus-safensis",
@@ -985,7 +1108,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bacillus-subtilis",
@@ -1007,7 +1133,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bacterial-leaf-blight",
@@ -1029,7 +1158,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bacterial-leaf-spot",
@@ -1054,7 +1186,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bacterial-wilt",
@@ -1076,7 +1211,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bael",
@@ -1098,7 +1236,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "baking-soda",
@@ -1120,7 +1261,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "balsam-of-peru",
@@ -1142,7 +1286,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bamboo-vinegar",
@@ -1164,7 +1311,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bank",
@@ -1184,11 +1334,18 @@
 "note_my": "မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။",
 "note_en": "Fully absorbed into Burmese; listed to record its origin.",
 "note_zh": "已完全融入緬甸文，收錄是為了說明來源。",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "barley",
@@ -1217,7 +1374,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "base-fertilizer",
@@ -1239,7 +1399,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "basil",
@@ -1263,7 +1426,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "basil-leaf",
@@ -1285,7 +1451,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "basil-seed",
@@ -1309,7 +1478,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bath-salt",
@@ -1331,7 +1503,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bay-laurel",
@@ -1353,7 +1528,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bay-laurel-leaf",
@@ -1375,7 +1553,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bay-leaf",
@@ -1397,7 +1578,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bean-calabash",
@@ -1419,7 +1603,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bean-curd",
@@ -1441,7 +1628,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bean-sprouts",
@@ -1463,7 +1653,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "beauveria-bassiana",
@@ -1485,7 +1678,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bed-making",
@@ -1507,7 +1703,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "beet-armyworm",
@@ -1529,7 +1728,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "beetle",
@@ -1551,7 +1753,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "begonia",
@@ -1573,7 +1778,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bell-flower",
@@ -1595,7 +1803,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bell-pepper",
@@ -1619,7 +1830,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "甜椒、彩椒"
+"zh_cn": "甜椒、彩椒",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bellflower",
@@ -1641,7 +1855,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bio-fertilizer",
@@ -1663,7 +1880,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "biofilm",
@@ -1685,7 +1905,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "biological-control",
@@ -1707,7 +1930,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bird-s-eye-chili",
@@ -1729,7 +1955,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bitter-gourd",
@@ -1751,7 +1980,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "black-cumin",
@@ -1775,7 +2007,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "black-heart",
@@ -1797,7 +2032,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "black-leg",
@@ -1821,7 +2059,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "black-pepper",
@@ -1843,7 +2084,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "black-soybean",
@@ -1865,7 +2109,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "black-spot",
@@ -1887,7 +2134,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "blackstrap-molasses",
@@ -1911,7 +2161,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "blanket-flower",
@@ -1933,7 +2186,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "blossom-end-rot",
@@ -1955,7 +2211,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "blue-iris",
@@ -1977,7 +2236,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "blue-phaseolus",
@@ -1999,7 +2261,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bluebottle",
@@ -2021,7 +2286,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bodhi-tree",
@@ -2043,7 +2311,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bok-choy",
@@ -2065,7 +2336,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "borage",
@@ -2087,7 +2361,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "borax",
@@ -2109,7 +2386,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bordeaux-mixture",
@@ -2131,7 +2411,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "boston-ivy",
@@ -2153,7 +2436,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "botrytis-cinerea",
@@ -2175,7 +2461,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bottle-gourd",
@@ -2197,7 +2486,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bougainvillea",
@@ -2219,7 +2511,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "braconid-wasp",
@@ -2241,7 +2536,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "brassicaceae",
@@ -2263,7 +2561,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "brinjal",
@@ -2285,7 +2586,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "broccoli",
@@ -2307,7 +2611,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "西兰花"
+"zh_cn": "西兰花",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "brown-planthopper",
@@ -2329,7 +2636,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "brown-spot",
@@ -2353,7 +2663,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "brown-sugar",
@@ -2375,7 +2688,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bt",
@@ -2397,7 +2713,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "苏云金杆菌"
+"zh_cn": "苏云金杆菌",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "buddha-s-hand",
@@ -2419,7 +2738,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "buddhist-pine",
@@ -2441,7 +2763,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "budget",
@@ -2468,7 +2793,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "budina",
@@ -2490,7 +2818,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "burma-padauk",
@@ -2514,7 +2845,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "burmese-rosewood",
@@ -2536,7 +2870,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "bus",
@@ -2563,12 +2900,18 @@
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+},
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
 }
 ],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "butter-bean",
@@ -2590,7 +2933,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cabbage",
@@ -2606,6 +2952,9 @@
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+},
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
 }
 ],
 "wf": [],
@@ -2619,7 +2968,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "卷心菜、甘蓝"
+"zh_cn": "卷心菜、甘蓝",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cabbage-white-caterpillar",
@@ -2641,7 +2993,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "calcium",
@@ -2675,7 +3030,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cambium",
@@ -2697,7 +3055,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "camellia",
@@ -2719,7 +3080,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "camellia-seed",
@@ -2741,7 +3105,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "camphor-oil",
@@ -2763,7 +3130,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "camphor-tree",
@@ -2785,7 +3155,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "candyleaf",
@@ -2807,7 +3180,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "canna-lily",
@@ -2829,7 +3205,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cantaloupe",
@@ -2851,7 +3230,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "car-malt-grass",
@@ -2873,7 +3255,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "caraway-seed",
@@ -2895,7 +3280,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "carbohydrate",
@@ -2923,7 +3311,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "card",
@@ -2949,7 +3340,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cardamom-seed",
@@ -2971,7 +3365,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "carnation",
@@ -2999,7 +3396,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "carrot",
@@ -3021,7 +3421,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cassava",
@@ -3043,7 +3446,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "castor-bean",
@@ -3065,7 +3471,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "catabolism",
@@ -3087,7 +3496,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "caterpillar",
@@ -3116,7 +3528,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "catnip",
@@ -3138,7 +3553,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cauliflower",
@@ -3154,6 +3572,9 @@
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+},
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
 }
 ],
 "wf": [],
@@ -3163,12 +3584,16 @@
 "others": [
 "ပန်းမုန်လာ",
 "မုန်လာပန်း",
-"ပန်းဂော်ဖီ"
+"ပန်းဂော်ဖီ",
+"ဂေါ်ဖီပန်း"
 ],
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "菜花"
+"zh_cn": "菜花",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "celery",
@@ -3197,7 +3622,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cell-division",
@@ -3219,7 +3647,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cell-wall",
@@ -3241,7 +3672,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "celtuce",
@@ -3265,7 +3699,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ceylon-ironwood",
@@ -3287,7 +3724,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chamomile",
@@ -3309,7 +3749,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chayote",
@@ -3334,7 +3777,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chemical-fertilizer",
@@ -3356,7 +3802,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chemical-reaction",
@@ -3378,7 +3827,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cherry",
@@ -3400,7 +3852,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cherry-blossom",
@@ -3422,7 +3877,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chestnut",
@@ -3444,7 +3902,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chick-pea",
@@ -3466,7 +3927,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chilli",
@@ -3488,7 +3952,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chilly",
@@ -3510,7 +3977,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "china-rose",
@@ -3532,7 +4002,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chinaberry",
@@ -3556,7 +4029,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chinese-artichoke",
@@ -3578,7 +4054,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chinese-box-orange",
@@ -3602,7 +4081,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chinese-globeflower",
@@ -3624,7 +4106,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chinese-honey-locust",
@@ -3646,7 +4131,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chinese-kale",
@@ -3668,7 +4156,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chinese-mahogany",
@@ -3690,7 +4181,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chinese-olive",
@@ -3712,7 +4206,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chinese-potato",
@@ -3734,7 +4231,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chinese-rice-flower",
@@ -3756,7 +4256,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chinese-yam",
@@ -3778,7 +4281,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chitin-solution",
@@ -3803,7 +4309,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chitosan",
@@ -3830,7 +4339,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "chlorophyll",
@@ -3858,7 +4370,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chloroplast",
@@ -3880,7 +4395,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "choy-sum",
@@ -3902,7 +4420,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "chrysanthenum",
@@ -3924,7 +4445,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cicada",
@@ -3946,7 +4470,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cinnamon",
@@ -3970,7 +4497,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cinnamon-basil",
@@ -3992,7 +4522,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "citronella",
@@ -4014,7 +4547,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "citrus",
@@ -4036,7 +4572,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "citrus-foot-rot",
@@ -4058,7 +4597,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "citrus-greening",
@@ -4080,7 +4622,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "citrus-long-horned-beetle",
@@ -4102,7 +4647,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "citrus-mealybug",
@@ -4124,7 +4672,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "clausena",
@@ -4146,7 +4697,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "click-beetle",
@@ -4168,7 +4722,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "clove",
@@ -4196,7 +4753,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cluster-bean",
@@ -4218,7 +4778,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "clutch",
@@ -4242,7 +4805,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cocoa",
@@ -4270,7 +4836,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "coconut-fibre",
@@ -4292,7 +4861,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "coconut-flower",
@@ -4314,7 +4886,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "coconut-leaf-beetle",
@@ -4336,7 +4911,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cofactor",
@@ -4358,7 +4936,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "coffee-berry-borer",
@@ -4380,7 +4961,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "coffee-hard-scale",
@@ -4402,7 +4986,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "coffee-stemborer",
@@ -4424,7 +5011,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "collar-rot",
@@ -4446,7 +5036,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "colloid",
@@ -4468,7 +5061,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "comment",
@@ -4499,7 +5095,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": "评论"
+"zh_cn": "评论",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "company",
@@ -4523,7 +5122,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "compost",
@@ -4545,7 +5147,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "သစ်ရွက်၊ မြက်၊ မီးဖိုချောင် အကြွင်းအကျန် စတဲ့ ဇီဝ ပစ္စည်းတွေကို ဆွေးမြေ့စေပြီး ရတဲ့ မြေဩဇာ။",
+"def_en": "Fertiliser made by letting leaves, grass, kitchen scraps and other organic matter decompose.",
+"def_zh": "落葉、草、廚餘等有機物分解後製成的肥料。"
 },
 {
 "id": "compost-accelerator",
@@ -4571,7 +5176,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "composting",
@@ -4593,7 +5201,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "composting-site",
@@ -4615,14 +5226,19 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "computer",
 "en": "computer",
 "zh": "電腦",
 "term": "ကွန်ပျူတာ",
-"others": [],
+"others": [
+"ကွန်ပြူတာ"
+],
 "status": "open",
 "domains": [
 "tech"
@@ -4635,11 +5251,18 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "conima-leaves",
@@ -4661,7 +5284,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "copper",
@@ -4674,7 +5300,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -4683,7 +5313,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "copper-sulfate",
@@ -4705,7 +5338,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "coriander-leaf",
@@ -4727,7 +5363,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "coriander-plant",
@@ -4749,7 +5388,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "coriander-seed",
@@ -4771,7 +5413,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "corn-borer",
@@ -4793,7 +5438,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "corn-earworm",
@@ -4815,7 +5463,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cornflower",
@@ -4837,7 +5488,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "cost of ownership",
@@ -4862,7 +5516,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cottony-cushion-scale",
@@ -4884,7 +5541,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cow-pea",
@@ -4906,7 +5566,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cowpea",
@@ -4928,7 +5591,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cress",
@@ -4950,7 +5616,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "crop-rotation",
@@ -4972,7 +5641,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "croton",
@@ -4994,7 +5666,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cucumber",
@@ -5016,7 +5691,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cumin",
@@ -5044,7 +5722,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cumin-seed-sweet-cumin",
@@ -5066,7 +5747,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "curry-leaf",
@@ -5088,7 +5772,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cuticle",
@@ -5110,7 +5797,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cutting-propagation",
@@ -5132,7 +5822,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cyanobacteria",
@@ -5154,7 +5847,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cypress",
@@ -5176,7 +5872,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cytochrome",
@@ -5198,7 +5897,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "dahlia",
@@ -5211,16 +5913,25 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဒေလီယာ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "daikon-radish",
@@ -5242,7 +5953,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "daisy",
@@ -5264,7 +5978,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "dandelion",
@@ -5292,7 +6009,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "data",
@@ -5316,7 +6036,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "decomposition",
@@ -5338,7 +6061,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "derivative",
@@ -5360,7 +6086,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "diameter",
@@ -5373,7 +6102,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -5382,7 +6115,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "diamondback-moth",
@@ -5404,7 +6140,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "diatomaceous-earth",
@@ -5428,7 +6167,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "硅藻土"
+"zh_cn": "硅藻土",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "dieback",
@@ -5450,7 +6192,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "distillation",
@@ -5472,7 +6217,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "djankol-bean",
@@ -5494,7 +6242,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "dodder",
@@ -5516,7 +6267,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "dolomite (soil amendment)",
@@ -5542,7 +6296,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "downy-mildew",
@@ -5564,7 +6321,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "drum-stick",
@@ -5593,7 +6353,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "early-blight",
@@ -5615,7 +6378,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ecology",
@@ -5637,7 +6403,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "eggplant",
@@ -5661,7 +6430,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "elder",
@@ -5689,7 +6461,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "electric car",
@@ -5715,7 +6490,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": "电动汽车"
+"zh_cn": "电动汽车",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "elephant-grans-fruit",
@@ -5737,7 +6515,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "elongation",
@@ -5759,7 +6540,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "email",
@@ -5783,7 +6567,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "emulsification",
@@ -5805,7 +6592,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "environmental-protection",
@@ -5827,7 +6617,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "enzyme",
@@ -5853,7 +6646,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "eruca-sativa",
@@ -5875,7 +6671,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "essential-oil-distiller",
@@ -5897,7 +6696,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ethanol",
@@ -5923,7 +6725,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "eucalyptus",
@@ -5952,7 +6757,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "farmyard-manure",
@@ -5974,7 +6782,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fennel",
@@ -5998,7 +6809,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fennel-leaf",
@@ -6020,7 +6834,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fennel-seed",
@@ -6042,7 +6859,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fennel-tuber",
@@ -6064,7 +6884,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fenugreek",
@@ -6086,7 +6909,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fenugreek-leaf",
@@ -6108,7 +6934,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fenugreek-seed",
@@ -6130,7 +6959,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fermentation",
@@ -6152,7 +6984,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ferredoxin",
@@ -6174,7 +7009,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ferritin",
@@ -6196,7 +7034,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fertilizer",
@@ -6224,7 +7065,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fertilizer-bag",
@@ -6246,7 +7090,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fig",
@@ -6275,7 +7122,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fire-ant",
@@ -6297,7 +7147,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fixative",
@@ -6319,7 +7172,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "flame-tree",
@@ -6341,7 +7197,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "flame-vine",
@@ -6363,7 +7222,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "flamingo-flower",
@@ -6385,7 +7247,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "flax",
@@ -6407,7 +7272,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "flaxseed",
@@ -6429,7 +7297,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "flea",
@@ -6451,7 +7322,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "flea-beetle",
@@ -6473,7 +7347,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "flower-bud-differentiation",
@@ -6495,7 +7372,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "foliar-fertilizer",
@@ -6517,7 +7397,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "food-waste",
@@ -6539,7 +7422,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "frankincense",
@@ -6561,7 +7447,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "french-marigold",
@@ -6583,7 +7472,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fruit-enzyme",
@@ -6605,7 +7497,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "function",
@@ -6630,7 +7525,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fungicide",
@@ -6652,7 +7550,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "အပင်ရောဂါ ဖြစ်စေတဲ့ မှိုကို သတ်တဲ့ ဒါမှမဟုတ် ကြီးထွားမှု ဟန့်တားတဲ့ ဆေး။",
+"def_en": "A substance that kills fungi or stops them growing.",
+"def_zh": "殺死真菌或抑制真菌生長的藥劑。"
 },
 {
 "id": "galangal",
@@ -6674,7 +7575,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "galingale",
@@ -6696,7 +7600,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "gall-nut",
@@ -6718,7 +7625,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "game",
@@ -6742,7 +7652,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "garam-masala",
@@ -6764,7 +7677,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "gardenia",
@@ -6792,7 +7708,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "garland-chrysanthemum",
@@ -6816,7 +7735,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "garlic",
@@ -6829,7 +7751,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -6838,7 +7764,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "garlic-chives",
@@ -6862,7 +7791,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "garlic-pear",
@@ -6884,7 +7816,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "gasket",
@@ -6910,7 +7845,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "gauze",
@@ -6938,7 +7876,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "giant-taro",
@@ -6960,7 +7901,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ginger",
@@ -6988,7 +7932,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ginger-salad",
@@ -7010,7 +7957,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ginger-wort",
@@ -7035,7 +7985,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ginseng",
@@ -7057,7 +8010,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "give way",
@@ -7081,7 +8037,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": "让行"
+"zh_cn": "让行",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "gmelina",
@@ -7105,7 +8064,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "goa-bean",
@@ -7127,7 +8089,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "goji-berry",
@@ -7149,7 +8114,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "golden-shower-tree",
@@ -7171,7 +8139,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "golden-thryallis",
@@ -7193,7 +8164,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "golden-trumpet-tree",
@@ -7217,7 +8191,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "goldenberry",
@@ -7239,7 +8216,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "gooseberry",
@@ -7261,7 +8241,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "greasy-spot",
@@ -7283,7 +8266,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "green-gram",
@@ -7305,7 +8291,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "green-scale",
@@ -7327,7 +8316,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "green-stem-lettuce",
@@ -7349,7 +8341,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "green-stink-bug",
@@ -7373,7 +8368,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "grey-mould-fungus",
@@ -7395,7 +8393,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "groundwater",
@@ -7417,7 +8418,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "grow-bag",
@@ -7439,7 +8443,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "guava",
@@ -7461,7 +8468,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "番石榴"
+"zh_cn": "番石榴",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "gummy-stem-blight",
@@ -7485,7 +8495,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "heart-leaved-moonseed",
@@ -7507,7 +8520,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "hemoglobin",
@@ -7534,7 +8550,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "herb",
@@ -7556,7 +8575,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "hibiscus",
@@ -7584,7 +8606,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "high-value-cash-crop",
@@ -7606,7 +8631,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "hollyhock",
@@ -7628,7 +8656,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "holy-basil",
@@ -7650,7 +8681,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "honeysuckle",
@@ -7672,7 +8706,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "hortensia",
@@ -7694,7 +8731,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "host-plant",
@@ -7716,7 +8756,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "humidity",
@@ -7738,7 +8781,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "humus",
@@ -7766,7 +8812,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "hyacinth",
@@ -7794,7 +8843,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "hybrid (car)",
@@ -7820,7 +8872,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": "混合动力汽车"
+"zh_cn": "混合动力汽车",
+"def_my": "ဓာတ်ဆီ အင်ဂျင်နဲ့ လျှပ်စစ်မော်တာ နှစ်မျိုးလုံး ပေါင်းသုံးပြီး မောင်းတဲ့ ကား။",
+"def_en": "A car driven by both a petrol engine and an electric motor.",
+"def_zh": "同時使用汽油引擎和電動馬達驅動的汽車。"
 },
 {
 "en": "immigration",
@@ -7847,7 +8902,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "immune-system",
@@ -7869,7 +8927,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "indian-leek",
@@ -7891,7 +8952,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "indian-nightshade",
@@ -7913,7 +8977,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "indian-saffron",
@@ -7935,7 +9002,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "indian-sandalwood",
@@ -7957,7 +9027,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "indian-trumpet-fruit",
@@ -7979,7 +9052,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "indian-trumpet-tree",
@@ -8001,7 +9077,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "information-technology",
@@ -8027,7 +9106,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ingredient",
@@ -8049,7 +9131,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "initiator",
@@ -8071,7 +9156,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "inorganic-copper-fungicide",
@@ -8093,7 +9181,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "insurance",
@@ -8118,7 +9209,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "intercropping",
@@ -8140,7 +9234,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "internet",
@@ -8164,7 +9261,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "ion",
@@ -8195,7 +9295,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "iris",
@@ -8223,7 +9326,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "iron-molybdenum-protein",
@@ -8245,7 +9351,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "jacaranda",
@@ -8267,7 +9376,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "japanese-honeysuckle",
@@ -8289,7 +9401,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "jasmine",
@@ -8305,6 +9420,9 @@
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+},
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
 }
 ],
 "wf": [],
@@ -8319,7 +9437,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "jerusalem-artichoke",
@@ -8341,7 +9462,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "jute",
@@ -8363,7 +9487,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "k2o",
@@ -8385,7 +9512,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "kabocha-squash",
@@ -8409,7 +9539,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "king-of-bitters",
@@ -8433,7 +9566,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "kiwi",
@@ -8455,7 +9591,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "猕猴桃"
+"zh_cn": "猕猴桃",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "knol-kohl",
@@ -8477,7 +9616,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "knotgrass",
@@ -8499,7 +9641,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "konjac",
@@ -8521,7 +9666,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "kudzu-root",
@@ -8543,7 +9691,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "k-co",
@@ -8565,7 +9716,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lablab-bean",
@@ -8587,7 +9741,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "laburnum",
@@ -8609,7 +9766,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lactic-acid-bacteria",
@@ -8631,7 +9791,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ladybird",
@@ -8659,7 +9822,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lakh",
@@ -8672,7 +9838,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -8681,7 +9851,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "larch",
@@ -8703,7 +9876,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "larva",
@@ -8731,7 +9907,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "late-blight",
@@ -8755,7 +9934,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "latency",
@@ -8777,7 +9959,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "lavender",
@@ -8803,7 +9988,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "leaf-beetle",
@@ -8825,7 +10013,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "leaf-blight",
@@ -8847,7 +10038,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "leaf-miner",
@@ -8872,7 +10066,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "leaf-sheath",
@@ -8894,7 +10091,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "leaf-spot",
@@ -8919,7 +10119,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "leek",
@@ -8941,7 +10144,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lemon-balm",
@@ -8963,7 +10169,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lemon-eucaly",
@@ -8985,7 +10194,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lemon-grass",
@@ -9007,7 +10219,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lemongrass",
@@ -9029,7 +10244,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lentil",
@@ -9057,7 +10275,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lettuce",
@@ -9085,7 +10306,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "生菜、莴苣"
+"zh_cn": "生菜、莴苣",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "licence",
@@ -9110,7 +10334,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lichen",
@@ -9132,7 +10359,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "licorice",
@@ -9154,7 +10384,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lime-bean",
@@ -9176,7 +10409,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lime-sulfur",
@@ -9198,7 +10434,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "limestone-cave",
@@ -9220,7 +10459,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "limited (company)",
@@ -9247,7 +10489,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "ကုမ္ပဏီ အကြွေးအတွက် အစုရှယ်ယာရှင်တွေ တာဝန်ယူရတာ သူတို့ ထည့်ဝင်ထားတဲ့ ငွေပမာဏ အထိသာ ဖြစ်ခြင်း။",
+"def_en": "Shareholders are liable for the company's debts only up to the amount they have put in.",
+"def_zh": "股東對公司債務的責任，以其出資額為限。"
 },
 {
 "id": "link",
@@ -9273,7 +10518,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "liquorice",
@@ -9295,7 +10543,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "litchi-downy-blight",
@@ -9317,7 +10568,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "loanword",
@@ -9341,7 +10595,10 @@
 "reviewed": true,
 "added": "2026-12-05",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "loofah",
@@ -9363,7 +10620,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "loquat",
@@ -9385,7 +10645,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lotus",
@@ -9401,6 +10664,9 @@
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+},
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
 }
 ],
 "wf": [],
@@ -9408,12 +10674,16 @@
 "note_en": "",
 "sci": "",
 "others": [
-"ကြာပင်"
+"ကြာပင်",
+"ကြာ"
 ],
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lotus-root",
@@ -9435,7 +10705,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lutein",
@@ -9461,7 +10734,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "macadamia",
@@ -9483,7 +10759,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "madder",
@@ -9505,7 +10784,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mahogany",
@@ -9534,7 +10816,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "maize",
@@ -9556,7 +10841,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "malabar-plum",
@@ -9578,7 +10866,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "manager",
@@ -9608,7 +10899,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mancozeb",
@@ -9630,7 +10924,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mango",
@@ -9643,7 +10940,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -9652,7 +10953,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "manuka",
@@ -9677,7 +10981,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "membrane",
@@ -9705,7 +11012,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mentha",
@@ -9727,7 +11037,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "menthol",
@@ -9749,7 +11062,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "metabolism",
@@ -9771,7 +11087,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "metarhizium-anisopliae",
@@ -9793,7 +11112,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "methanol",
@@ -9819,7 +11141,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mexican",
@@ -9841,7 +11166,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mexican-marigold",
@@ -9863,7 +11191,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "microbe",
@@ -9885,7 +11216,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "microbial-activation-method",
@@ -9907,7 +11241,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "microbial-fertilizer",
@@ -9931,7 +11268,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "microbial-inoculant-fertilizer",
@@ -9953,7 +11293,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "microbial-solution",
@@ -9975,7 +11318,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "microorganism",
@@ -9997,7 +11343,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "milk-powder",
@@ -10019,7 +11368,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "milk-tomato",
@@ -10041,7 +11393,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "millipede",
@@ -10063,7 +11418,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mint",
@@ -10085,7 +11443,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mizuna",
@@ -10107,7 +11468,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "molecule",
@@ -10120,7 +11484,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -10129,7 +11497,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "moluccan-albizia",
@@ -10153,7 +11524,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "moringa",
@@ -10175,7 +11549,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "moses-in-the-cradle",
@@ -10197,7 +11574,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "moss",
@@ -10219,7 +11599,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "moth",
@@ -10241,7 +11624,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mulberry",
@@ -10263,7 +11649,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mung-bean",
@@ -10287,7 +11676,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "muscovado",
@@ -10309,7 +11701,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mushroom-grow-bag",
@@ -10331,7 +11726,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "musk",
@@ -10353,7 +11751,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mustard-greens",
@@ -10375,7 +11776,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mustard-oil",
@@ -10397,7 +11801,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mustard-seed",
@@ -10419,7 +11826,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "myrrh",
@@ -10447,7 +11857,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nano-chitin-from-shrimp-shell",
@@ -10469,7 +11882,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nanohana",
@@ -10491,7 +11907,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "napa-cabbage",
@@ -10513,7 +11932,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "narcissus",
@@ -10535,7 +11957,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "narrow-leaf-water-spinach",
@@ -10557,7 +11982,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "narrow-leaved-paperbark",
@@ -10579,7 +12007,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "narrow-range-oil",
@@ -10603,7 +12034,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "natto",
@@ -10625,7 +12059,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "natural-enemy",
@@ -10647,7 +12084,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "neem-oil",
@@ -10669,7 +12109,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nematicide",
@@ -10691,7 +12134,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nematode",
@@ -10713,7 +12159,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nettle",
@@ -10735,7 +12184,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nitrate-reductase",
@@ -10757,7 +12209,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nitrifying-bacteria",
@@ -10779,7 +12234,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nitrogenase",
@@ -10801,7 +12259,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nodding-clerodendron",
@@ -10823,7 +12284,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nomuraea-rileyi",
@@ -10845,7 +12309,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "noni",
@@ -10867,7 +12334,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "north-china-red-elder",
@@ -10889,7 +12359,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nucleotide",
@@ -10911,7 +12384,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nursery-shed",
@@ -10933,7 +12409,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nutmeg",
@@ -10957,7 +12436,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "nutrient-soil",
@@ -10979,7 +12461,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "oak",
@@ -10995,6 +12480,9 @@
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+},
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
 }
 ],
 "wf": [],
@@ -11002,12 +12490,16 @@
 "note_en": "",
 "sci": "Quercus",
 "others": [
-"ဝက်သစ်ချပင်"
+"ဝက်သစ်ချပင်",
+"ဝက်သစ်ချ"
 ],
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "oats",
@@ -11035,7 +12527,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "odometer",
@@ -11061,7 +12556,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "oil-seal",
@@ -11083,7 +12581,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "okra",
@@ -11105,7 +12606,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "olive-oil",
@@ -11127,7 +12631,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "onion",
@@ -11149,7 +12656,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "online",
@@ -11176,7 +12686,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "oocyst",
@@ -11198,7 +12711,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "orange-jasmine",
@@ -11226,7 +12742,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "orange-blossom",
@@ -11248,7 +12767,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "orchid",
@@ -11270,7 +12792,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "oregano",
@@ -11294,7 +12819,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "organic",
@@ -11316,7 +12844,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "organic-fertilizer",
@@ -11338,7 +12869,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "organic-matter",
@@ -11360,7 +12894,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "oriental-fruit-fly",
@@ -11382,7 +12919,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "oriental-melon",
@@ -11404,7 +12944,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "osmanthus",
@@ -11428,7 +12971,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "osmosis",
@@ -11450,7 +12996,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "oven",
@@ -11472,7 +13021,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "oxidase",
@@ -11494,7 +13046,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "oyster-shell-powder",
@@ -11516,7 +13071,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "p2o5",
@@ -11538,7 +13096,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "paddy",
@@ -11560,7 +13121,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "paprika",
@@ -11584,7 +13148,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "parthenium-weed",
@@ -11606,7 +13173,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "passion-fruit",
@@ -11628,7 +13198,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "patchouli",
@@ -11650,7 +13223,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pathogen",
@@ -11672,7 +13248,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pea",
@@ -11685,7 +13264,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -11697,7 +13280,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "peace-lily",
@@ -11719,7 +13305,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "peach-brown-rot",
@@ -11741,7 +13330,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "peach-leaf-curl",
@@ -11763,7 +13355,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "peanut",
@@ -11776,7 +13371,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -11785,7 +13384,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "花生"
+"zh_cn": "花生",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pear",
@@ -11807,7 +13409,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pectin",
@@ -11829,7 +13434,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "peeled-pickled-chili",
@@ -11851,7 +13459,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "penicillium",
@@ -11877,7 +13488,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pennyroyal",
@@ -11899,7 +13513,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "peony",
@@ -11921,7 +13538,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pepper",
@@ -11943,7 +13563,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "peppermint",
@@ -11965,7 +13588,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pest",
@@ -11987,7 +13613,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pesticide",
@@ -12009,7 +13638,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ph",
@@ -12031,7 +13663,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "phloem",
@@ -12053,7 +13688,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "phone",
@@ -12079,12 +13717,18 @@
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+},
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
 }
 ],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "phospholipid",
@@ -12106,7 +13750,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "phosphorus",
@@ -12134,7 +13781,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "phosphorylation",
@@ -12156,7 +13806,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "photo",
@@ -12180,7 +13833,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "photosynthesis",
@@ -12202,7 +13858,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "photosynthetic-bacteria",
@@ -12224,7 +13883,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "physiological-process",
@@ -12248,7 +13910,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "phytophthora-leaf-sport",
@@ -12270,7 +13935,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pigeon-pea",
@@ -12292,7 +13960,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pimpernel",
@@ -12320,7 +13991,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pine",
@@ -12342,7 +14016,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pineapple",
@@ -12355,16 +14032,25 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Ananas comosus",
-"others": [],
+"others": [
+"နာနတ်"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "菠萝"
+"zh_cn": "菠萝",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pink",
@@ -12386,7 +14072,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "plant-ash",
@@ -12408,7 +14097,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "plant-hormone",
@@ -12430,7 +14122,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "plum-bossom",
@@ -12452,7 +14147,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "poppy-seed",
@@ -12474,7 +14172,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "post",
@@ -12501,7 +14202,10 @@
 "reviewed": true,
 "added": "2026-12-05",
 "examples": [],
-"zh_cn": "帖子、动态"
+"zh_cn": "帖子、动态",
+"def_my": "Facebook လို လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ် တင်လိုက်တဲ့ စာ၊ ဓာတ်ပုံ ဒါမှမဟုတ် ဗီဒီယို တစ်ခု။",
+"def_en": "A single item of text, photo or video published on social media or a blog.",
+"def_zh": "在社群網站或部落格上發布的一則文字、照片或影片。"
 },
 {
 "id": "pot-marigold",
@@ -12523,7 +14227,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "potassium-manganate",
@@ -12547,7 +14254,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "potato",
@@ -12560,7 +14270,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -12569,7 +14283,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "马铃薯、土豆"
+"zh_cn": "马铃薯、土豆",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "potting-soil",
@@ -12591,7 +14308,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "powdery mildew",
@@ -12618,7 +14338,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "power-tiller",
@@ -12640,7 +14363,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "probiotic",
@@ -12662,7 +14388,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "processed-product",
@@ -12684,7 +14413,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "protein",
@@ -12708,7 +14440,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "psyllid",
@@ -12730,7 +14465,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pumpkin",
@@ -12758,7 +14496,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "purple-basil",
@@ -12780,7 +14521,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "purpureocillium-lilacinum",
@@ -12802,7 +14546,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "pythium",
@@ -12824,7 +14571,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "red-kuri-squash",
@@ -12846,7 +14596,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "red-leaf-lettuce",
@@ -12868,7 +14621,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "red-oak-leaf-lettuce",
@@ -12890,7 +14646,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "red-phaseolus",
@@ -12912,7 +14671,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "red-sandalwood",
@@ -12934,7 +14696,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "red-spider-mite",
@@ -12956,7 +14721,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "red-stem-lettuce",
@@ -12978,7 +14746,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "refrigerator",
@@ -13003,7 +14774,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "အစားအစာ မပုပ်အောင် အအေးခံ သိမ်းထားပေးတဲ့ လျှပ်စစ် ပစ္စည်း။",
+"def_en": "An electric appliance that keeps food cold so it stays fresh.",
+"def_zh": "用低溫保存食物、讓食物不易腐壞的電器。"
 },
 {
 "id": "relative-humidity",
@@ -13025,7 +14799,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "repellent-plant",
@@ -13047,7 +14824,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "reproductive-organ",
@@ -13069,7 +14849,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rhinoceros-beetle",
@@ -13091,7 +14874,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "rhizobium",
@@ -13120,7 +14906,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rhizome",
@@ -13148,7 +14937,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rice",
@@ -13170,7 +14962,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rice-bean",
@@ -13192,7 +14987,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rice-blast",
@@ -13214,7 +15012,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rice-blast-fungus",
@@ -13236,7 +15037,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rice-bran",
@@ -13258,7 +15062,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rice-husk",
@@ -13280,7 +15087,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rice-husk-ash",
@@ -13302,7 +15112,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rice-water-weevil",
@@ -13324,7 +15137,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ridge-gourd",
@@ -13346,7 +15162,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ring-trenching",
@@ -13368,7 +15187,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "root-rot",
@@ -13392,7 +15214,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "root-feeding-grub",
@@ -13414,7 +15239,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "root-knot nematode",
@@ -13442,7 +15270,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rose",
@@ -13455,16 +15286,25 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"နှင်းဆီ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rose-apple",
@@ -13486,7 +15326,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "roselle",
@@ -13508,7 +15351,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rosemary",
@@ -13532,7 +15378,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rosewood",
@@ -13554,7 +15403,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "roundabout",
@@ -13578,7 +15430,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": "环岛"
+"zh_cn": "环岛",
+"def_my": "လမ်းဆုံ အလယ်မှာ အဝိုင်း ထားပြီး ယာဉ်တွေ တစ်ဖက်တည်း လှည့်ပတ်မောင်းရတဲ့ လမ်းဆုံ။",
+"def_en": "A junction where traffic goes one way around a central island.",
+"def_zh": "車輛繞著中央圓形島單向行駛的路口。"
 },
 {
 "id": "runner-bean",
@@ -13600,7 +15455,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rust",
@@ -13622,7 +15480,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "rye",
@@ -13650,7 +15511,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sacha-inchi",
@@ -13672,7 +15536,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "safety rating",
@@ -13696,7 +15563,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": "安全评级"
+"zh_cn": "安全评级",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "safflower",
@@ -13724,7 +15594,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "saffron",
@@ -13753,7 +15626,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "藏红花"
+"zh_cn": "藏红花",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sage",
@@ -13775,7 +15651,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sago-palm",
@@ -13797,7 +15676,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sal-tree",
@@ -13819,7 +15701,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "salad",
@@ -13841,7 +15726,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "salad-garden-lettuce",
@@ -13863,7 +15751,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sandal-wood",
@@ -13885,7 +15776,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sawdust",
@@ -13907,7 +15801,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "scale-insect",
@@ -13929,7 +15826,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "scam",
@@ -13956,7 +15856,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "scarab-beetle",
@@ -13978,7 +15881,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "schima-wallichii",
@@ -14000,7 +15906,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sclerotinia-drop",
@@ -14022,7 +15931,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sclerotium-wilt",
@@ -14044,7 +15956,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sea-weed",
@@ -14066,7 +15981,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "seatbelt",
@@ -14092,7 +16010,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "ယာဉ်တိုက်မိတဲ့အခါ စီးနင်းသူကို ထိုင်ခုံမှာ ထိန်းထားပေးတဲ့ ခါးပတ်။",
+"def_en": "A belt that holds a person in the seat if the vehicle crashes.",
+"def_zh": "車輛碰撞時把人固定在座位上的帶子。"
 },
 {
 "id": "seaweed-powder",
@@ -14114,7 +16035,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sedge",
@@ -14142,7 +16066,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "seed-fertilizer",
@@ -14164,7 +16091,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "seed-scarification",
@@ -14186,7 +16116,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "seedling-pot",
@@ -14208,7 +16141,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "semi-looper",
@@ -14230,7 +16166,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sensitive-plants",
@@ -14252,7 +16191,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "septoria-leaf-spot",
@@ -14274,7 +16216,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "service record",
@@ -14299,7 +16244,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sesame",
@@ -14321,7 +16269,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sesame-flower",
@@ -14343,7 +16294,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sesame-meal",
@@ -14365,7 +16319,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sesame-oil",
@@ -14387,7 +16344,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sesame-seed",
@@ -14409,7 +16369,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sesames",
@@ -14431,7 +16394,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sesbania-grandiflora",
@@ -14453,7 +16419,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "shanghai-bok-choy",
@@ -14475,7 +16444,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sheath-blight",
@@ -14499,7 +16471,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "shiso",
@@ -14521,7 +16496,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "shoot-leaf-roller",
@@ -14543,7 +16521,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "silky-oak",
@@ -14567,7 +16548,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "silt",
@@ -14595,7 +16579,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "silvery-wormwood",
@@ -14617,7 +16604,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sim-card",
@@ -14645,7 +16635,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sinkhole",
@@ -14667,7 +16660,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "slaked-lime",
@@ -14689,7 +16685,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "slug",
@@ -14711,7 +16710,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "slug-caterpillar-moth",
@@ -14733,7 +16735,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "snake-gourd",
@@ -14757,7 +16762,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "snowdrop",
@@ -14779,7 +16787,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "soap-acacia-leaves",
@@ -14801,7 +16812,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "soap-nut",
@@ -14823,7 +16837,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "soapberry",
@@ -14847,7 +16864,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "aloes",
@@ -14869,7 +16889,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "soft-rot",
@@ -14891,7 +16914,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "solanum-molongena",
@@ -14913,7 +16939,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "solanum-nigrum",
@@ -14935,7 +16964,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sooty-moulds",
@@ -14957,7 +16989,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "south-american-palm-weevil",
@@ -14979,7 +17014,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "southern-blight",
@@ -15001,7 +17039,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "soya-bean",
@@ -15025,7 +17066,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "soybean",
@@ -15047,7 +17091,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "soybean-meal",
@@ -15069,7 +17116,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "spearmint",
@@ -15091,7 +17141,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "spider-mite",
@@ -15113,7 +17166,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "spinach",
@@ -15126,7 +17182,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -15137,7 +17197,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "spore",
@@ -15164,7 +17227,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "spreader",
@@ -15188,7 +17254,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "star-anise",
@@ -15210,7 +17279,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "star-fruit",
@@ -15232,7 +17304,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "starch",
@@ -15254,7 +17329,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "steinernema-abbasi",
@@ -15276,7 +17354,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "stem-borer",
@@ -15298,7 +17379,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "stem-rot",
@@ -15320,7 +17404,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "stoma",
@@ -15342,7 +17429,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "string-bean",
@@ -15364,7 +17454,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "sulfur",
@@ -15391,7 +17484,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sulfur-concentrate",
@@ -15413,7 +17509,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sunflower",
@@ -15441,7 +17540,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sweet-basil",
@@ -15465,7 +17567,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "罗勒"
+"zh_cn": "罗勒",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sweet-potato",
@@ -15487,7 +17592,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "红薯"
+"zh_cn": "红薯",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sweet-potato-weevil",
@@ -15509,7 +17617,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sweet-scented-geranium",
@@ -15531,7 +17642,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sword-bean",
@@ -15553,7 +17667,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "symbiosis",
@@ -15575,7 +17692,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "synthesis",
@@ -15597,7 +17717,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "tamarind-leaf",
@@ -15619,7 +17742,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "tamarind-pod",
@@ -15641,7 +17767,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "taro",
@@ -15663,7 +17792,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "tea-oil-camellia",
@@ -15685,7 +17817,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "tea-seed-oil",
@@ -15707,7 +17842,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "teasel",
@@ -15729,7 +17867,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "television",
@@ -15746,6 +17887,9 @@
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+},
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
 }
 ],
 "wf": [
@@ -15761,7 +17905,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "termite",
@@ -15783,7 +17930,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "termite-mushroom",
@@ -15805,7 +17955,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "鸡枞菌"
+"zh_cn": "鸡枞菌",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "test drive",
@@ -15829,7 +17982,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "thermopsis-lupinoides",
@@ -15853,7 +18009,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "three-leaved-caper",
@@ -15875,7 +18034,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "thrips",
@@ -15897,7 +18059,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "thyme",
@@ -15921,7 +18086,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "tobacco",
@@ -15943,7 +18111,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "tobacco-cutworm",
@@ -15965,7 +18136,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "tomato",
@@ -15987,7 +18161,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "番茄、西红柿"
+"zh_cn": "番茄、西红柿",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "top-dressing",
@@ -16009,7 +18186,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "torsion-beam",
@@ -16031,7 +18211,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "trace-element",
@@ -16053,7 +18236,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "trichoderma",
@@ -16075,7 +18261,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "tropical-almond",
@@ -16097,7 +18286,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "trumpet",
@@ -16119,7 +18311,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "tulip",
@@ -16141,7 +18336,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "turmeric",
@@ -16163,7 +18361,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "turmeric-powder",
@@ -16185,7 +18386,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "turning-the-compost-pile",
@@ -16207,7 +18411,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "turnip",
@@ -16236,7 +18443,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "underground-river",
@@ -16258,7 +18468,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "urea",
@@ -16285,7 +18498,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "vascular-bundle",
@@ -16307,7 +18523,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "velvet-bean",
@@ -16329,7 +18548,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "vessel",
@@ -16351,7 +18573,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "vetiver",
@@ -16378,7 +18603,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "vibe coding",
@@ -16402,7 +18630,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": "氛围编程"
+"zh_cn": "氛围编程",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "video",
@@ -16426,7 +18657,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "visa",
@@ -16450,7 +18684,10 @@
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "viscous-substance",
@@ -16472,7 +18709,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "wasp",
@@ -16494,7 +18734,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "water-chestnut",
@@ -16516,7 +18759,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "water-cress",
@@ -16538,7 +18784,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "water-green",
@@ -16560,7 +18809,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "water-spinach",
@@ -16582,7 +18834,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "wax-apple",
@@ -16604,7 +18859,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "webpage",
@@ -16630,7 +18888,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "website",
@@ -16656,7 +18917,10 @@
 "reviewed": true,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "အင်တာနက်ပေါ်မှာ လိပ်စာ တစ်ခုတည်းအောက် စုထားတဲ့ ကွန်ရက်စာမျက်နှာ အစုအဝေး။",
+"def_en": "A set of web pages grouped under one address on the internet.",
+"def_zh": "網際網路上同一個網址底下的一組網頁。"
 },
 {
 "id": "weeding",
@@ -16678,7 +18942,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "wheat",
@@ -16691,7 +18958,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -16700,7 +18971,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "wheat-bran",
@@ -16722,7 +18996,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "white-bean",
@@ -16744,7 +19021,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "white-champaca",
@@ -16766,7 +19046,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "white-chrysanthemum",
@@ -16788,7 +19071,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "white-grub",
@@ -16810,7 +19096,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "white-leadtree",
@@ -16832,7 +19121,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "white-leaf-disease",
@@ -16854,7 +19146,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "white-orchid-tree",
@@ -16876,7 +19171,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "white-pumpkin",
@@ -16898,7 +19196,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "white-rust",
@@ -16920,7 +19221,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "whitefly",
@@ -16942,7 +19246,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "wild-snake-gourd",
@@ -16964,7 +19271,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "wilt",
@@ -16988,7 +19298,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "wood-apple",
@@ -17010,7 +19323,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "wood-vinegar",
@@ -17032,7 +19348,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "wormwood",
@@ -17060,7 +19379,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "xanthine-dehydrogenase-xdh",
@@ -17082,7 +19404,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "xylem",
@@ -17104,7 +19429,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "yarrow",
@@ -17126,7 +19454,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "yeast",
@@ -17150,7 +19481,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "yellow-champaca",
@@ -17172,7 +19506,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "yellow-zucchini",
@@ -17194,7 +19531,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "yesterday-today-and-tomorrow",
@@ -17216,7 +19556,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "zinc",
@@ -17238,7 +19581,10 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "zineb",
@@ -17260,6 +19606,9 @@
 "reviewed": false,
 "added": "",
 "examples": [],
-"zh_cn": ""
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 }
 ]

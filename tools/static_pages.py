@@ -109,6 +109,8 @@ def word_page(w, related):
     url = f"{BASE}w/{w['id']}/"
     up = "../../"
     rows = []
+    if w.get("def_my") or w.get("def_en") or w.get("def_zh"):
+        rows.append(("အဓိပ္ပာယ် · Meaning", "<br>".join(x for x in [e(w.get("def_my")), f'<span lang="en">{e(w.get("def_en"))}</span>' if w.get("def_en") else "", f'<span lang="zh-Hant">{e(w.get("def_zh"))}</span>' if w.get("def_zh") else ""] if x)))
     if others: rows.append(("အခြား အသုံးများ · Other forms", e("၊ ".join(others))))
     if w.get("form"): rows.append(("ဖွဲ့စည်းပုံ · Formation", e(w["form"])))
     if w.get("wf"): rows.append(("ဖွဲ့ပုံ နည်းလမ်း · Word formation", e("၊ ".join(WF.get(f, f) for f in w["wf"]))))
@@ -129,7 +131,7 @@ def word_page(w, related):
     rel = "".join(f'<li><a href="{up}w/{r["id"]}/">{e(r["en"])}</a>: {e(r.get("term") or "")}</li>' for r in related)
     data = {"@context": "https://schema.org", "@graph": [
         {"@type": "DefinedTerm", "@id": url, "name": term, "alternateName": [w["en"]] + others + ([w["zh"]] if w.get("zh") else []) + ([w["zh_cn"]] if w.get("zh_cn") else []),
-         "description": desc, "inLanguage": "my", "url": url, "author": AUTHOR,
+         "description": (w.get("def_en") or desc), "inLanguage": "my", "url": url, "author": AUTHOR,
          "inDefinedTermSet": {"@type": "DefinedTermSet", "@id": BASE, "name": SITE, "url": BASE}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE}] +

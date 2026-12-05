@@ -11,7 +11,7 @@ STATUS = {"rec", "both", "open"}
 DOMAINS = {"agri", "pest", "chem", "transport", "tech", "work", "law", "health", "daily"}
 WF = {"existing", "extension", "compound", "derivation", "calque", "pali", "borrowing", "phrase"}
 FIELDS = ["id", "en", "zh", "zh_cn", "term", "others", "status", "domains", "wf", "sci", "form",
-          "note_my", "note_en", "note_zh", "refs", "reviewed", "added", "examples"]
+          "def_my", "def_en", "def_zh", "note_my", "note_en", "note_zh", "refs", "reviewed", "added", "examples"]
 # Zawgyi signs: characters Unicode Burmese never uses, or an asat-style ္ not followed by a consonant
 ZAWGYI = re.compile(r"[ၚၠ-႗]|္(?![က-အ])")
 INVISIBLE = re.compile(r"[​⁠﻿]")
@@ -50,14 +50,14 @@ def main():
         for ex in w.setdefault("examples", []):
             if not isinstance(ex, dict) or not ex.get("my"): errs.append(f"{where}: each example needs a Burmese sentence in 'my'")
         for k in ("others", "wf", "refs"): w.setdefault(k, [])
-        for k in ("zh", "zh_cn", "term", "sci", "form", "note_my", "note_en", "note_zh"): w.setdefault(k, "")
+        for k in ("zh", "zh_cn", "term", "sci", "form", "def_my", "def_en", "def_zh", "note_my", "note_en", "note_zh"): w.setdefault(k, "")
     if errs:
         print("\n".join(errs)); print(f"\n{len(errs)} problem(s)."); sys.exit(1)
     W.sort(key=lambda w: w["en"].lower())
     with open(path, "w", encoding="utf-8") as f:
         json.dump(W, f, ensure_ascii=False, indent=0)
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
-    cols = ["id", "en", "zh", "zh_cn", "term", "others", "status", "domains", "wf", "sci", "form", "note_my", "note_en", "note_zh", "reviewed", "added"]
+    cols = ["id", "en", "zh", "zh_cn", "term", "others", "status", "domains", "wf", "sci", "form", "def_my", "def_en", "def_zh", "note_my", "note_en", "note_zh", "reviewed", "added"]
     with open(os.path.join(ROOT, "data", "words.csv"), "w", encoding="utf-8-sig", newline="") as f:
         wr = csv.writer(f); wr.writerow(cols)
         for w in W: wr.writerow([";".join(w[c]) if isinstance(w[c], list) else w[c] for c in cols])
