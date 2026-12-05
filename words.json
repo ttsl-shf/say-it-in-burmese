@@ -35,12 +35,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"အက်ဆီးတစ်အက်စစ်"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -57,12 +63,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"အက်စစ်ဓာတ်"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -190,12 +202,18 @@
 "form": "လေ (air) + ယာဉ် (Pali yāna, vehicle) + ပျံ (fly)",
 "note_zh": "緬甸文詞與巴利語詞根合成。",
 "id": "aeroplane",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [
 "compound",
 "pali"
 ],
-"others": [],
+"others": [
+"လေယာဉ်"
+],
 "note_my": "မြန်မာ စကားလုံးနဲ့ ပါဠိ ဝေါဟာရရင်း ပေါင်းဖွဲ့ထားပါတယ်။",
 "note_en": "Burmese words combined with a Pali root.",
 "sci": "",
@@ -332,7 +350,11 @@
 ],
 "form": "ဆီးနံ့ (urine smell) + ဓာတ်ငွေ့ (gas)",
 "note_zh": "尿味＋氣體，與 urea（ဆီးဒြပ်）同一系列。",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [
 "compound"
 ],
@@ -340,7 +362,8 @@
 "note_en": "Urine smell + gas; same family as urea (ဆီးဒြပ်).",
 "sci": "",
 "others": [
-"အမ်မိုးနီးယား"
+"အမ်မိုးနီးယား",
+"အမိုးနီးယားဓာတ်ငွေ့"
 ],
 "reviewed": true,
 "added": "",
@@ -512,12 +535,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ထောင့်သန်းနာ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -564,12 +593,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဖြုတ်စိမ်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -845,12 +880,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Persea americana",
-"others": [],
+"others": [
+"ထောပတ်သီး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -1160,12 +1201,19 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Hordeum vulgare",
-"others": [],
+"others": [
+"မုယောစပါး",
+"ဘာလီ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -2496,7 +2544,8 @@
 "zh": "公車",
 "term": "ဘတ်စ်ကား",
 "others": [
-"ဘတ်စ်"
+"ဘတ်စ်",
+"ဘတ်စကား"
 ],
 "status": "rec",
 "domains": [
@@ -2511,7 +2560,11 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -2550,13 +2603,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Brassica oleracea var. capitata",
 "others": [
-"မုန်လာထုပ်"
+"မုန်လာထုပ်",
+"ဂော်ဖီထုပ်"
 ],
 "reviewed": false,
 "added": "",
@@ -2598,13 +2656,18 @@
 "form": "",
 "note_zh": "沒有傳統緬甸名稱的元素保留國際音譯。",
 "id": "calcium",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [
 "borrowing"
 ],
 "others": [
 "ကယ်လဆီယမ်",
-"အရိုးဓာတ်"
+"အရိုးဓာတ်",
+"ထုံးဓာတ်"
 ],
 "note_my": "မြန်မာ မူလ အမည် မရှိတဲ့ ဒြပ်စင်တွေကို နိုင်ငံတကာ အသံထွက်အတိုင်း ထားပါတယ်။",
 "note_en": "Elements without a traditional Burmese name keep their international name.",
@@ -2921,12 +2984,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဇော်မွှားပန်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -3031,13 +3100,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
 "others": [
-"ခူယားပိုး"
+"ခူယားပိုး",
+"ခူကောင်"
 ],
 "reviewed": false,
 "added": "",
@@ -3077,14 +3151,19 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Brassica oleracea var. botrytis",
 "others": [
 "ပန်းမုန်လာ",
-"မုန်လာပန်း"
+"မုန်လာပန်း",
+"ပန်းဂော်ဖီ"
 ],
 "reviewed": false,
 "added": "",
@@ -3102,13 +3181,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Apium graveolens",
 "others": [
-"တရုတ်နံနံ"
+"တရုတ်နံနံ",
+"တရုတ်နံနံကြီး"
 ],
 "reviewed": false,
 "added": "",
@@ -4097,12 +4181,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"လေးညှင်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -4165,12 +4255,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ကိုးကိုး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -4385,12 +4481,17 @@
 "form": "ထင်မြင် (think, view) + ချက်",
 "id": "comment",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [
 "derivation"
 ],
 "others": [
-"ကွန်မန့်"
+"ကွန်မန့်",
+"သုံးသပ်ချက်"
 ],
 "note_my": "",
 "note_en": "",
@@ -4928,12 +5029,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဇီရာ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -5170,12 +5277,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဒုဓလီ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -5464,13 +5577,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
 "others": [
-"ဒန့်သလွန်သီး"
+"ဒန့်သလွန်သီး",
+"ဒန့်ဒလွန်သီး"
 ],
 "reviewed": false,
 "added": "",
@@ -5556,12 +5674,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Sambucus nigra",
-"others": [],
+"others": [
+"အယ်ဒါပင်"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -5812,13 +5936,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Eucalyptus",
 "others": [
-"ယူကလစ်တပ်ပင်"
+"ယူကလစ်တပ်ပင်",
+"ယူကလစ်ပင်"
 ],
 "reviewed": false,
 "added": "",
@@ -6080,12 +6209,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဓာတ်မြေဩဇာ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -6124,13 +6259,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Ficus carica",
 "others": [
-"ရေတဖန်း?"
+"ရေတဖန်း?",
+"သဖန်းသီး"
 ],
 "reviewed": false,
 "added": "",
@@ -6637,12 +6777,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဇီဇဝါပန်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -6777,12 +6923,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ပိတ်ကျဲ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -6821,7 +6973,11 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -7413,12 +7569,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ခေါင်ရန်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -7589,12 +7751,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"မြေဆွေး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -7611,12 +7779,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဟိုင်ယာဆင့်ပင်"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -8003,12 +8177,17 @@
 "form": "ထွက်ခွာ (depart) + လျှပ်စစ် (electric) + ဒြပ်လုံး (particle)",
 "note_zh": "構詞與中文「離子」相同：希臘語 ion 原意是「行走、離開者」。",
 "id": "ion",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [
 "calque"
 ],
 "others": [
-"အိုင်ယွန်"
+"အိုင်ယွန်",
+"အိုင်းယွန်း"
 ],
 "note_my": "ဂရိ ion ရဲ့ မူလ အဓိပ္ပာယ်က သွားသူ၊ ထွက်ခွာသူ ဖြစ်ပါတယ်။ တရုတ် 離子 (ထွက်ခွာသော အမှုန်) နဲ့ ဖွဲ့ပုံ တူပါတယ်။",
 "note_en": "Greek ion means 'one that goes'. Same formation as Chinese 離子, 'departing particle'.",
@@ -8029,12 +8208,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Iris",
-"others": [],
+"others": [
+"အိုင်းရစ်ပန်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -8117,14 +8302,19 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Jasminum",
 "others": [
 "မြက်လေးပန်း",
-"မြတ်လေးပန်း"
+"မြတ်လေးပန်း",
+"စံပယ်ပန်း"
 ],
 "reviewed": false,
 "added": "",
@@ -8454,12 +8644,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"လေဒီဘတ်ပိုးတောင်မာ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -8520,12 +8716,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ပိုးတီ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -8840,12 +9042,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ပဲနီကလေး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -8862,12 +9070,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဆလတ်ရွက်"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -9184,12 +9398,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ကြာပင်"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -9298,13 +9518,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Swietenia",
 "others": [
-"သင်းဝံ"
+"သင်းဝံ",
+"မဟော်ဂနီပင်"
 ],
 "reviewed": false,
 "added": "",
@@ -9366,7 +9591,11 @@
 "form": "တာဝန် (duty) + ခံ (bear)",
 "id": "manager",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [
 "extension"
 ],
@@ -9461,12 +9690,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"အမြှေး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -10197,12 +10432,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Commiphora myrrha",
-"others": [],
+"others": [
+"မုရန်စေး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -10751,12 +10992,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Quercus",
-"others": [],
+"others": [
+"ဝက်သစ်ချပင်"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -10773,12 +11020,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Avena sativa",
-"others": [],
+"others": [
+"မြင်းစားဂျုံ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -10958,12 +11211,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Murraya paniculata",
-"others": [],
+"others": [
+"ယုဇနပန်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -11801,7 +12060,9 @@
 "en": "phone",
 "zh": "電話、手機",
 "term": "ဖုန်း",
-"others": [],
+"others": [
+"တယ်လီဖုန်း"
+],
 "status": "open",
 "domains": [
 "daily",
@@ -11815,7 +12076,11 @@
 "note_my": "မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။",
 "note_en": "Fully absorbed into Burmese; listed to record its origin.",
 "note_zh": "已完全融入緬甸文，收錄是為了說明來源。",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -11854,12 +12119,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဖော့စဖရတ်"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -12034,12 +12305,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"မြတ်လေးပန်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -12466,12 +12743,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Cucurbita",
-"others": [],
+"others": [
+"ရွှေဖရုံ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -12850,12 +13133,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ရိုင်ဇုမ်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -13346,12 +13635,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Secale cereale",
-"others": [],
+"others": [
+"ရိုင်းစပါး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -13414,12 +13709,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဆူးပန်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -13436,13 +13737,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
 "others": [
-"ကံုကမံ"
+"ကံုကမံ",
+"ကုံကုမံ"
 ],
 "reviewed": false,
 "added": "",
@@ -13821,12 +14127,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Carex",
-"others": [],
+"others": [
+"မြက်မုန်ညင်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -14268,12 +14580,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"နုန်းမြေ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -15108,12 +15426,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Helianthus annuus",
-"others": [],
+"others": [
+"နေကြာပင်"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -15419,12 +15743,17 @@
 "form": "ရုပ် (image) + မြင် (see) + သံ (sound) + ကြား (hear)",
 "note_zh": "新物品引進時，緬甸文用自己的詞造出的經典例子。英文 tele-vision 是「遠＋看」，中文「電視」是「電＋看」，緬甸文則是「看見影像、聽見聲音」。",
 "id": "television",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [
 "compound"
 ],
 "others": [
-"တီဗီ"
+"တီဗီ",
+"ရုပ်မြင်သံကြားစက်"
 ],
 "note_my": "ပစ္စည်းအသစ် ဝင်လာချိန်မှာ မြန်မာ စကားလုံးနဲ့ ဖွဲ့ခဲ့တဲ့ ဥပမာကောင်း ဖြစ်ပါတယ်။ အင်္ဂလိပ် tele-vision က အဝေး + မြင်၊ တရုတ် 電視 က လျှပ်စစ် + ကြည့်၊ မြန်မာက ရုပ်မြင် + သံကြား ဖြစ်ပါတယ်။",
 "note_en": "A classic Burmese coinage from when the object arrived. English tele-vision is 'far + see', Chinese 電視 'electric + look', Burmese 'see images + hear sounds'.",
@@ -15891,12 +16220,19 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"မုန်လာဥဖြူ",
+"တရုတ်မုန်လာ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -16709,12 +17045,18 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Artemisia herba-alba",
-"others": [],
+"others": [
+"ဒေါနပန်း"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
