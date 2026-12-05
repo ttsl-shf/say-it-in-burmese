@@ -1,4 +1,5 @@
 ﻿id,en,zh,zh_cn,term,others,status,domains,wf,sci,form,note_my,note_en,note_zh,reviewed,added
+account,account,帳戶,,အကောင့်,,open,daily;tech,borrowing,,,,,,False,2026-12-06
 acetic-acid,acetic acid,醋酸,,ရှလကာအချဉ်ဒြပ်,,rec,chem,,,,,,,False,
 acidity,acidity,酸性,,အချဉ်ဓာတ်,,rec,chem,,,,,,,False,
 actinobacteria,Actinobacteria,放線菌,,အန်တီနိုမှို,,rec,agri,,,,,,,False,
@@ -23,6 +24,7 @@ antagonism,antagonism,拮抗作用,,ဆန့်ကျင်မှု,,rec,agri,
 anthrax,anthrax,炭疽病,,ထောင့်သန်းရောဂါ,,rec,pest,,,,,,,False,
 antibiotic,antibiotic,抗生素,,ပဋိဇီဝဓာတ်,အင်တီဘိုင်အောတစ်;ပဋိဇီဝဆေး,rec,chem;health;agri,pali;calque,,"ပဋိ (Pali paṭi, against) + ဇီဝ (Pali jīva, life) + ဓာတ် (element)",ပါဠိ ဝေါဟာရရင်းနဲ့ anti + bio + tic ကို တစ်ပိုင်းချင်း ကိုက်ညီအောင် ဖွဲ့ထားပါတယ်။,Pali roots matching anti + bio + tic part by part.,用巴利語詞根逐一對應 anti + bio + tic。,False,
 aphids,aphids,蚜蟲,,ပျပိုး,,rec,pest,,,,,,,False,
+app,app,應用程式（App）,,အက်ပ်,အက်ပလီကေးရှင်း,open,tech,borrowing,,,,,,False,2026-12-06
 armyworm,armyworm,夜盜蟲,,ငမြှောင်တောင်,,rec,pest,,,,,,,False,
 arrowhead,arrowhead,慈菇/茨菰,,မြှားခေါင်းရွက်မှို,,rec,agri,,Sagittaria sagittifolia L.,,,,,False,
 arsenic,arsenic,砷,,အာဆင်းနစ်,,rec,chem,,,,,,,False,
@@ -46,6 +48,7 @@ bael,bael,木橘,,ဥသျှစ်သီး,,rec,agri,,Aegle marmelos,,,,,Fals
 baking-soda,baking soda,小蘇打,,မုန့်ဖုတ်ဆိုဒါ,,rec,agri,,,,,,,False,
 balsam-of-peru,balsam of Peru,秘魯香脂,,ဒန်းပန်း,,rec,agri,,,,,,,False,
 bamboo-vinegar,bamboo vinegar,竹醋液,,ဝါးချဉ်ရည်,,rec,agri,,,,,,,False,
+bank,bank,銀行,,ဘဏ်,,open,daily,borrowing,,,မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။,Fully absorbed into Burmese; listed to record its origin.,已完全融入緬甸文，收錄是為了說明來源。,False,2026-12-06
 barley,barley,大麥,,မုယော,,rec,agri,,Hordeum vulgare,,,,,False,
 base-fertilizer,base fertilizer,底肥/基肥,,အောက်ခြေမြေသြဇာ,,rec,agri,,,,,,,False,
 basil,basil,羅勒,,ပင်စိမ်းမွှေး,ပင်စိမ်းရွက်,rec,agri,,Ocimum basilicum,,,,,False,
@@ -106,6 +109,7 @@ budget,budget,預算,,ငွေသုံး စီမံချက်,ဘတ်�
 budina,"budina, mint",,,ပူစီနံ,,rec,agri,,,,,,,False,
 burma-padauk,Burma padauk,花梨木/大果紫檀,,သစ်ပိတောက်,တမလန်း(သစ်နှင်းဆီ),rec,agri,,Pterocarpus macrocarpus,,,,,False,
 burmese-rosewood,Burmese rosewood (padauk),緬甸花梨（大果紫檀）,,သစ်လှ,,rec,agri,,,,,,,False,
+bus,bus,公車,,ဘတ်စ်ကား,ဘတ်စ်,rec,transport,borrowing;compound,,ဘတ်စ် (bus) + ကား (car),,,,False,2026-12-06
 butter-bean,butter bean,,,ထောပတ်ပဲ,,rec,agri,,,,,,,False,
 cabbage,cabbage,高麗菜/甘藍,卷心菜、甘蓝,ဂေါ်ဖီထုပ်,မုန်လာထုပ်,rec,agri,,Brassica oleracea var. capitata,,,,,False,
 cabbage-white-caterpillar,cabbage white caterpillar,菜青蟲,,လိပ်ပြာဖြူပိုးလောင်းပေါက်ဖတ်,,rec,pest,,Pieris rapae,,,,,False,
@@ -121,6 +125,7 @@ cantaloupe,"cantaloupe, honeydew melon",哈密瓜,,သခွားမွှေ�
 car-malt-grass,car malt grass,貓穗草,,ကြောင်ဆေးပင်,,rec,agri,,,,,,,False,
 caraway-seed,caraway seed,,,ကရဝေးစေ့,,rec,agri,,,,,,,False,
 carbohydrate,carbohydrate,碳水化合物,,ကစီ,ကာဘိုဟိုက်ဒရိတ်;ကာဗွန်နှင့်ရေဒြပ်ပေါင်း,rec,chem;health,existing,,,,,,False,
+card,card,卡,,ကဒ်,ကတ်,open,daily,borrowing,,,,,,False,2026-12-06
 cardamom-seed,cardamom seed,,,ဖာလာစေ့,,rec,agri,,,,,,,False,
 carnation,carnation,康乃馨,,ဇော်မွားပန်း,,rec,agri,,,,,,,False,
 carrot,carrot,紅蘿蔔,,မုန်လာဥနီ,,rec,agri,,Daucus carota subsp. sativus,,,,,False,
@@ -193,6 +198,7 @@ compost,compost,堆肥,,မြေဆွေး,,rec,agri,,,,,,,False,
 compost-accelerator,compost accelerator,腐熟劑,,ဆွေးမြန်မှို,ပုပ်မြန်ပိုး;ဆွေးမြန်အားစွမ်းမှို;မြေဆွေးပုပ်မြန်အားစွမ်းပိုး,rec,agri,,,,,,,False,
 composting,composting (maturation),腐熟,,ပုပ်ဆွေး,,rec,agri,,,,,,,False,
 composting-site,composting site,堆肥場,,မြေဆွေးရုံ,,rec,agri,,,,,,,False,
+computer,computer,電腦,,ကွန်ပျူတာ,,open,tech,borrowing,,,,,,False,2026-12-06
 conima-leaves,"conima leaves, concinna leaves",,,ဆူးပုတ်ရွက်,,rec,agri,,,,,,,False,
 copper,copper,銅,,ကြေးနီ,,rec,chem,,,,,,,False,
 copper-sulfate,copper sulfate,硫酸銅,,ဒုတ္ထာ,,rec,chem,,,,,,,False,
@@ -222,6 +228,7 @@ dahlia,dahlia,大力花,,ဒေလီယာပန်း,,rec,agri,,,,,,,False,
 daikon-radish,daikon radish,白蘿蔔,,မုန်လာဥ,,rec,agri,,Raphanus sativus var. longipinnatus,,,,,False,
 daisy,daisy,雛菊,,ဒေစီပန်း,,rec,agri,,,,,,,False,
 dandelion,dandelion,蒲公英,,ဒုဓလီပန်း,,rec,agri,,,,,,,False,
+data,data (mobile),行動數據,,ဒေတာ,,open,tech,borrowing,,,,,,False,2026-12-06
 decomposition,decomposition,分解,,ဖြိုခွဲခြင်း,,rec,agri,,,,,,,False,
 derivative,derivative,衍生物,,ဆင်းသက်ပစ္စည်း,,rec,agri,,,,,,,False,
 diameter,diameter,直徑,,အချင်း,,rec,agri,,,,,,,False,
@@ -241,6 +248,7 @@ elder,elder,西洋接骨木,,ပုလဲပန်း,,rec,agri,,Sambucus nigra,
 electric-car,electric car,電動車,电动汽车,လျှပ်စစ်ကား,အီးဗွီ (EV),rec,transport,calque,,လျှပ်စစ် (electricity) + ကား (car),,,,True,
 elephant-grans-fruit,elephant grans fruit,,,ကိုင်းဥ,,rec,agri,,,,,,,False,
 elongation,elongation,伸長,,ရှည်ထွက်ခြင်း,,rec,agri,,,,,,,False,
+email,email,電子郵件,,အီးမေးလ်,,open,tech,borrowing,,,,,,False,2026-12-06
 emulsification,emulsification,乳化,,ဖြူပျစ်ခြင်း,,rec,agri,,,,,,,False,
 environmental-protection,environmental protection,環保,,သဘာ၀ပတ်၀န်းကျင်ကာကွယ်ရေး,,rec,agri,,,,,,,False,
 enzyme,enzyme,酵素、酶,,ကစော်ဒြပ်,အင်ဇိုင်း,rec,chem,compound,,ကစော် + ဒြပ် (substance),,,,False,
@@ -282,6 +290,7 @@ fungicide,fungicide,殺菌劑,,မှိုသတ်ဆေး,,rec,agri,,,,,,,Fa
 galangal,galangal,,,ပဒဲကော,,rec,agri,,,,,,,False,
 galingale,galingale,,,ပဒဲကော,,rec,agri,,,,,,,False,
 gall-nut,gall nut,,,ပဉ္စကာနီသီး,,rec,agri,,,,,,,False,
+game,game,遊戲,,ဂိမ်း,,open,tech,borrowing,,,,,,False,2026-12-06
 garam-masala,"garam masala, spice mixture, curry powder",,,ဟင်းချက်မှုန့်,,rec,agri,,,,,,,False,
 gardenia,gardenia,梔子花,,ဇီဇဝါ,,rec,agri,,,,,,,False,
 garland-chrysanthemum,garland chrysanthemum (wild),山茼蒿山茼蒿,,တောင်အော်ရွက်ရိုင်း,တောင်အော်ရွက်,rec,agri,,Glebionis coronaria,,,,,False,
@@ -341,6 +350,7 @@ initiator,initiator,起爆劑,,အစဖောက်ဆေး,,rec,agri,,,,,,,Fa
 inorganic-copper-fungicide,inorganic copper fungicide,無機銅劑,,သက်မဲ့ကြေးနီဆေး,,rec,chem,,,,,,,False,
 insurance,insurance,保險,,အာမခံ,,rec,daily;work,existing,,,,,,True,
 intercropping,intercropping,套種,,ရောစိုက်ခြင်း,,rec,agri,,,,,,,False,
+internet,internet,網際網路,,အင်တာနက်,,open,tech,borrowing,,,,,,False,2026-12-06
 ion,ion,離子,,ထွက်ခွာလျှပ်စစ်ဒြပ်လုံး,အိုင်ယွန်,both,chem,calque,,ထွက်ခွာ (depart) + လျှပ်စစ် (electric) + ဒြပ်လုံး (particle),ဂရိ ion ရဲ့ မူလ အဓိပ္ပာယ်က သွားသူ၊ ထွက်ခွာသူ ဖြစ်ပါတယ်။ တရုတ် 離子 (ထွက်ခွာသော အမှုန်) နဲ့ ဖွဲ့ပုံ တူပါတယ်။,"Greek ion means 'one that goes'. Same formation as Chinese 離子, 'departing particle'.",構詞與中文「離子」相同：希臘語 ion 原意是「行走、離開者」。,False,
 iris,iris,鳶尾,,စွန်မြီး,,rec,agri,,Iris,,,,,False,
 iron-molybdenum-protein,iron-molybdenum protein,鐵鉬蛋白,,သံမိုလစ်ဒီနမ်အသားဓာတ်,,rec,agri,,,,,,,False,
@@ -380,6 +390,7 @@ lemon-grass,lemon grass,,,စပါးလင်,,rec,agri,,,,,,,False,
 lemongrass,lemongrass,香茅,,စပါးလင်,,rec,agri,,Cymbopogon,,,,,False,
 lentil,lentil,,,ပဲနီလေး,,rec,agri,,,,,,,False,
 lettuce,lettuce,萵苣,生菜、莴苣,ဆလတ်,,rec,agri,,,,,,,False,
+licence,licence,執照、許可證,,လိုင်စင်,,open,law;work,borrowing,,,,,,False,2026-12-06
 lichen,lichen,地衣,,ရေညှိ,,rec,agri,,,,,,,False,
 licorice,licorice,,,နွယ်ချို,,rec,agri,,,,,,,False,
 lime-bean,lime bean,,,ပဲကြား,,rec,agri,,,,,,,False,
@@ -507,9 +518,11 @@ pest,pest (insect),害蟲,,ဖျက်ပိုး,,rec,pest,,,,,,,False,
 pesticide,pesticide,殺蟲劑,,ပိုးသတ်ဆေး,,rec,agri,,,,,,,False,
 ph,pH,酸鹼值,,ချဉ်ငံဓာတ်,,rec,agri,,,,,,,False,
 phloem,phloem,韌皮部,,သစ်မာတစ်ရှူး,,rec,agri,,,,,,,False,
+phone,phone,電話、手機,,ဖုန်း,,open,daily;tech,borrowing,,,မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။,Fully absorbed into Burmese; listed to record its origin.,已完全融入緬甸文，收錄是為了說明來源。,False,2026-12-06
 phospholipid,phospholipid,磷脂,,ဖော့စဖရပ်အက်ဆစ်အဆီ,,rec,chem,,,,,,,False,
 phosphorus,phosphorus,磷,,ဖော့စဖရပ်,,open,chem,,,,,,,False,
 phosphorylation,phosphorylation,光合磷酸化,,အလင်းဖြင့်ဖော့စဖရပ်အက်ဆစ်ဖွဲ့စည်းခြင်း,,rec,agri,,,,,,,False,
+photo,photo,照片,,ဓာတ်ပုံ,,rec,daily,existing,,ဓာတ် (element) + ပုံ (picture),,,,False,2026-12-06
 photosynthesis,photosynthesis,光合作用,,အလင်းဖြင့်အစာဖွဲ့စည်းခြင်း,,rec,agri,,,,,,,False,
 photosynthetic-bacteria,photosynthetic bacteria,光合菌,,အလင်းဖွဲ့စည်းမှို,,rec,agri,,,,,,,False,
 physiological-process,physiological process,生理作用,,ဇီဝအတွင်းဖြစ်စဉ်,ဇီဝကမ္မ,rec,agri,,,,,,,False,
@@ -616,6 +629,7 @@ shoot-leaf-roller,shoot leaf roller,梢卷葉蛾,,ရွက်လိတ်ပိ
 silky-oak,silky oak,銀樺樹,,ခါတော်မီ,ခါတော်မှီ,rec,agri,,Grevillea robust,,,,,False,
 silt,silt,泥沙,,သဲနှုံး,,rec,agri,,,,,,,False,
 silvery-wormwood,silvery wormwood,艾草,,ဒေါနပန်း,,rec,agri,,Artemisia vulgaris,,,,,False,
+sim-card,SIM card,SIM 卡,,ဆင်းကဒ်,SIM ကဒ်;ဆင်းကတ်,open,tech,borrowing;compound,,ဆင်း (SIM) + ကဒ် (card),,,,False,2026-12-06
 sinkhole,sinkhole,天坑,,သဘာဝတွင်း,,rec,agri,,,,,,,False,
 slaked-lime,slaked lime,白石灰,,ထုံး,,rec,agri,,,,,,,False,
 slug,slug,鼻涕蟲,,ပက်ကျိ,,rec,pest,,,,,,,False,
@@ -693,6 +707,8 @@ velvet-bean,velvet bean,,,ပဲကတ္တီပါ,,rec,agri,,,,,,,False,
 vessel,vessel (xylem),導管,,ပြွန်,,rec,agri,,,,,,,False,
 vetiver,vetiver,岩蘭草、香根草,,မြက်မြစ်မွှေး,ဗက်တီဗာ;ကုန်းလျောမြက်,rec,agri,calque,Chrysopogon zizanioides,မြက် (grass) + မြစ် (root) + မွှေး (fragrant),,,,False,
 vibe-coding,vibe coding,氛圍程式設計（vibe coding）,氛围编程,,,open,tech,borrowing,,,၂၀၂၅ ခုနှစ်ကစပြီး ခေတ်စားလာတဲ့ စကားလုံး ဖြစ်ပါတယ်။ လိုချင်တာကို သာမန်စကားနဲ့ ပြောပြပြီး AI က ကုဒ်ရေးပေးတာ၊ ကိုယ်တိုင် ကုဒ် မရေး၊ သေချာ မစစ်ဆေးတဲ့ နည်းကို ဆိုလိုပါတယ်။,"A term popular since 2025: describing what you want in plain language and letting AI write the code, without writing or closely reading it yourself.",2025 年起流行的說法：用自然語言描述想要的結果，由 AI 寫程式，使用者自己不寫、也不細看程式碼。,False,
+video,video,影片,,ဗီဒီယို,,open,tech,borrowing,,,,,,False,2026-12-06
+visa,visa,簽證,,ဗီဇာ,,open,law,borrowing,,,,,,False,2026-12-06
 viscous-substance,viscous substance,黏稠物質,,စေးကပ်ပစ္စည်းများ,,rec,agri,,,,,,,False,
 wasp,wasp,黃蜂,,နကျယ်ကောင်,,rec,pest,,,,,,,False,
 water-chestnut,water chestnut,荸薺,,ဝက်မျှင်ဥ,,rec,agri,,Eleocharis dulcis,,,,,False,

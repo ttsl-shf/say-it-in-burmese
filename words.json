@@ -1,5 +1,30 @@
 [
 {
+"id": "account",
+"en": "account",
+"zh": "帳戶",
+"term": "အကောင့်",
+"others": [],
+"status": "open",
+"domains": [
+"daily",
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
+},
+{
 "id": "acetic-acid",
 "en": "acetic acid",
 "zh": "醋酸",
@@ -551,6 +576,32 @@
 "zh_cn": ""
 },
 {
+"id": "app",
+"en": "app",
+"zh": "應用程式（App）",
+"term": "အက်ပ်",
+"others": [
+"အက်ပလီကေးရှင်း"
+],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
+},
+{
 "id": "armyworm",
 "en": "armyworm",
 "zh": "夜盜蟲",
@@ -1071,6 +1122,30 @@
 "others": [],
 "reviewed": false,
 "added": "",
+"examples": [],
+"zh_cn": ""
+},
+{
+"id": "bank",
+"en": "bank",
+"zh": "銀行",
+"term": "ဘဏ်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။",
+"note_en": "Fully absorbed into Burmese; listed to record its origin.",
+"note_zh": "已完全融入緬甸文，收錄是為了說明來源。",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
 "examples": [],
 "zh_cn": ""
 },
@@ -2416,6 +2491,33 @@
 "zh_cn": ""
 },
 {
+"id": "bus",
+"en": "bus",
+"zh": "公車",
+"term": "ဘတ်စ်ကား",
+"others": [
+"ဘတ်စ်"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing",
+"compound"
+],
+"sci": "",
+"form": "ဘတ်စ် (bus) + ကား (car)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
+},
+{
 "id": "butter-bean",
 "en": "butter bean",
 "zh": "",
@@ -2757,6 +2859,32 @@
 "sci": "",
 "reviewed": false,
 "added": "",
+"examples": [],
+"zh_cn": ""
+},
+{
+"id": "card",
+"en": "card",
+"zh": "卡",
+"term": "ကဒ်",
+"others": [
+"ကတ်"
+],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
 "examples": [],
 "zh_cn": ""
 },
@@ -4389,6 +4517,30 @@
 "zh_cn": ""
 },
 {
+"id": "computer",
+"en": "computer",
+"zh": "電腦",
+"term": "ကွန်ပျူတာ",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
+},
+{
 "id": "conima-leaves",
 "en": "conima leaves, concinna leaves",
 "zh": "",
@@ -5030,6 +5182,30 @@
 "zh_cn": ""
 },
 {
+"id": "data",
+"en": "data (mobile)",
+"zh": "行動數據",
+"term": "ဒေတာ",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
+},
+{
 "id": "decomposition",
 "en": "decomposition",
 "zh": "分解",
@@ -5458,6 +5634,30 @@
 "others": [],
 "reviewed": false,
 "added": "",
+"examples": [],
+"zh_cn": ""
+},
+{
+"id": "email",
+"en": "email",
+"zh": "電子郵件",
+"term": "အီးမေးလ်",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
 "examples": [],
 "zh_cn": ""
 },
@@ -6377,6 +6577,30 @@
 "others": [],
 "reviewed": false,
 "added": "",
+"examples": [],
+"zh_cn": ""
+},
+{
+"id": "game",
+"en": "game",
+"zh": "遊戲",
+"term": "ဂိမ်း",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
 "examples": [],
 "zh_cn": ""
 },
@@ -7719,6 +7943,30 @@
 "zh_cn": ""
 },
 {
+"id": "internet",
+"en": "internet",
+"zh": "網際網路",
+"term": "အင်တာနက်",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
+},
+{
 "en": "ion",
 "zh": "離子",
 "term": "ထွက်ခွာလျှပ်စစ်ဒြပ်လုံး",
@@ -8598,6 +8846,31 @@
 "added": "",
 "examples": [],
 "zh_cn": "生菜、莴苣"
+},
+{
+"id": "licence",
+"en": "licence",
+"zh": "執照、許可證",
+"term": "လိုင်စင်",
+"others": [],
+"status": "open",
+"domains": [
+"law",
+"work"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "lichen",
@@ -11445,6 +11718,31 @@
 "zh_cn": ""
 },
 {
+"id": "phone",
+"en": "phone",
+"zh": "電話、手機",
+"term": "ဖုန်း",
+"others": [],
+"status": "open",
+"domains": [
+"daily",
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။",
+"note_en": "Fully absorbed into Burmese; listed to record its origin.",
+"note_zh": "已完全融入緬甸文，收錄是為了說明來源。",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
+},
+{
 "id": "phospholipid",
 "en": "phospholipid",
 "zh": "磷脂",
@@ -11507,6 +11805,30 @@
 "others": [],
 "reviewed": false,
 "added": "",
+"examples": [],
+"zh_cn": ""
+},
+{
+"id": "photo",
+"en": "photo",
+"zh": "照片",
+"term": "ဓာတ်ပုံ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ဓာတ် (element) + ပုံ (picture)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
 "examples": [],
 "zh_cn": ""
 },
@@ -13901,6 +14223,34 @@
 "zh_cn": ""
 },
 {
+"id": "sim-card",
+"en": "SIM card",
+"zh": "SIM 卡",
+"term": "ဆင်းကဒ်",
+"others": [
+"SIM ကဒ်",
+"ဆင်းကတ်"
+],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing",
+"compound"
+],
+"sci": "",
+"form": "ဆင်း (SIM) + ကဒ် (card)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
+},
+{
 "id": "sinkhole",
 "en": "sinkhole",
 "zh": "天坑",
@@ -15638,6 +15988,54 @@
 "added": "",
 "examples": [],
 "zh_cn": "氛围编程"
+},
+{
+"id": "video",
+"en": "video",
+"zh": "影片",
+"term": "ဗီဒီယို",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
+},
+{
+"id": "visa",
+"en": "visa",
+"zh": "簽證",
+"term": "ဗီဇာ",
+"others": [],
+"status": "open",
+"domains": [
+"law"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"zh_cn": ""
 },
 {
 "id": "viscous-substance",
