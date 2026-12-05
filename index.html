@@ -193,6 +193,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <footer><div class="wrap"><span id="lic"></span><span id="foot2"></span><!--seo--><nav class="sfoot" aria-label="Static pages"><p><a href="f/agri/">🌱 စိုက်ပျိုးရေးနှင့် အပင်</a> · <a href="f/pest/">🐛 ဖျက်ပိုးနှင့် အပင်ရောဂါ</a> · <a href="f/chem/">⚗️ ဓာတုနှင့် ဇီဝ</a> · <a href="f/transport/">🚗 ယာဉ်နှင့် လမ်းစည်းကမ်း</a> · <a href="f/tech/">💻 နည်းပညာနှင့် ကွန်ရက်</a> · <a href="f/work/">💼 အလုပ်နှင့် စီးပွားရေး</a> · <a href="f/law/">🏛️ ဥပဒေနှင့် ရွှေ့ပြောင်းနေထိုင်ခြင်း</a> · <a href="f/health/">🩺 ကျန်းမာရေး</a> · <a href="f/daily/">🏠 နေ့စဉ်ဘဝ</a></p><p><a href="about/">ဒီနေရာအကြောင်း</a> · <a href="about/en/">About</a> · <a href="about/zh/">關於本站</a> · <a href="data/words.csv">CSV</a> · <a href="words.json">JSON</a> · <a href="llms.txt">llms.txt</a></p><p><a href="https://imprint-of-a-life.blogspot.com/">ကျန်ရစ်ခဲ့သောခြေရာများ · Imprint of a Life</a> · <a href="https://www.facebook.com/ThoonThitThu">Facebook</a></p></nav><!--/seo--></div></footer>
 
 <script>
+// Reading stats: GoatCounter (https://ttsl-shf.goatcounter.com), no cookies, no personal data.
+window.goatcounter={no_onload:true};window.GCQ=[];
+function gc(o){try{if(window.goatcounter.count)window.goatcounter.count(o);else window.GCQ.push(o)}catch(x){}}
+</script>
+<script data-goatcounter="https://ttsl-shf.goatcounter.com/count" async src="https://gc.zgo.at/count.js" onload="window.GCQ.splice(0).forEach(gc)"></script>
+<script>
 {
 // Google Form, filled in once the form exists. Leave url empty to show the "not yet linked" note.
 const FORM={url:"https://docs.google.com/forms/d/e/1FAIpQLSeRNM-ISUi6BZZaEfFv3aHRlIVh42jS0ej-fPv1tGyBtwlgaw/viewform",en:"entry.1054061643",term:"entry.1320616708",kind:"entry.2105632167",
@@ -390,6 +396,7 @@ function route(){
   if(h.startsWith("w-")){S.view="words";S.sel=h.slice(2);S.msg=""}
   else if(h==="about"||h==="join"||h==="words")S.view=h;
   render();
+  gc({path:h.startsWith("w-")?location.pathname.replace(/index\.html$/,"")+"w/"+S.sel+"/":location.pathname+(h?"#"+h:"")});
   if(h.startsWith("w-")&&innerWidth<900)$("plate").scrollIntoView({block:"start"});
 }
 function setTheme(v){try{if(v)localStorage.setItem("wl-theme",v)}catch(x){}const d=v||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=d;$("theme").textContent=d==="dark"?"☀":"☾";$("theme").setAttribute("aria-label",d==="dark"?"Light mode":"Dark mode")}
@@ -410,7 +417,9 @@ document.addEventListener("click",e=>{
   const vb=e.target.closest("[data-vote]");if(vb){const w=W.find(x=>x.id===vb.dataset.vote);if(!w)return;const v=votes();if(v[w.id])return;const f=formsOf(w)[+vb.dataset.i];sendUse(w,f);v[w.id]=f;try{localStorage.setItem("wl-vote",JSON.stringify(v))}catch(x){}VOTES[w.id]=VOTES[w.id]||{};VOTES[w.id][f]=(VOTES[w.id][f]||0)+1;renderPlate();return}
   const b=e.target.closest("[data-act]");if(b){const a=b.closest(".acts");if(a&&!(a.nextElementSibling&&a.nextElementSibling.classList.contains("msg")))a.insertAdjacentHTML("afterend",`<div class="msg">${t("nolink")}</div>`);return}
 });
-$("q").addEventListener("input",e=>{S.q=e.target.value;S.lim=50;render()});
+$("q").addEventListener("input",e=>{S.q=e.target.value;S.lim=50;render();
+  // Reading stats (GoatCounter, no cookies): what people search for, and searches that find nothing.
+  clearTimeout(S.gt);S.gt=setTimeout(()=>{const q=S.q.trim().toLowerCase().slice(0,60);if(q.length<2)return;const n=W.filter(hit).length;gc({path:(n?"search: ":"search-none: ")+q,title:n+" results",event:true})},1500)});
 $("rv").addEventListener("change",e=>{S.rv=e.target.checked;try{localStorage.setItem("wl-rv",S.rv?"1":"0")}catch(x){}renderPlate()});
 addEventListener("hashchange",route);
 if(innerWidth<900)document.querySelector(".fgroup[open]")?.removeAttribute("open");

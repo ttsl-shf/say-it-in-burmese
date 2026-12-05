@@ -78,6 +78,7 @@ def head(title, desc, url, up, lang="my", extra=""):
 <meta property="og:image" content="{BASE}assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 {extra}<style>{css(up)}</style>
+<script data-goatcounter="https://ttsl-shf.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body><main>
 <a class="site" href="{up}">{e(SITE)}</a>
