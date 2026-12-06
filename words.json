@@ -1,5 +1,36 @@
 [
 {
+"id": "abaca",
+"en": "abaca",
+"zh": "馬尼拉麻",
+"zh_cn": "",
+"term": "ငှက်ပျောလျှော်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခိုင်တဲ့ အမျှင်အတွက် စိုက်တဲ့ ငှက်ပျောနဲ့ တူတဲ့ အပင်။",
+"def_en": "A banana-like plant grown for strong fibre.",
+"def_zh": "類似香蕉、為了強韌纖維而種的植物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ငှက်ပျောလျှော်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_227"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "abandon",
 "en": "abandon",
 "zh": "丟棄、拋棄、放棄",
@@ -1395,6 +1426,37 @@
 "sense": 1
 },
 {
+"id": "adventitious-root",
+"en": "adventitious root",
+"zh": "不定根",
+"zh_cn": "",
+"term": "မူခြားမြစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဓိက အမြစ်ကမဟုတ်ဘဲ ပင်စည်၊ အရွက်က ထွက်တဲ့ အမြစ်။",
+"def_en": "A root that grows from a stem or leaf instead of from the main root.",
+"def_zh": "從莖或葉而非主根長出的根。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မူခြားမြစ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_193"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "advice",
 "en": "advice",
 "zh": "勸告、建議、忠告",
@@ -1487,6 +1549,37 @@
 "def_my": "လေ ဒါမှမဟုတ် အောက်ဆီဂျင် ပေးပြီး ကစော်ဖောက်တဲ့ နည်း၊ ဆွေးမြေဩဇာ လုပ်ရာမှာ သုံးတယ်။",
 "def_en": "Fermenting with air or oxygen, used in making compost.",
 "def_zh": "通入空氣或氧氣的發酵方法，用於堆肥（曝氣發酵）。",
+"sense": 0
+},
+{
+"id": "aeration",
+"en": "aeration",
+"zh": "曝氣",
+"zh_cn": "",
+"term": "လေသွင်းပေးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေ၊ မြေထဲကို လေထည့်ပေးခြင်း။",
+"def_en": "Adding air to water or soil.",
+"def_zh": "給水或土壤補充空氣。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လေသွင်းပေးခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/livestockarticles/control_after_earthquake"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -2074,6 +2167,37 @@
 "sense": 0
 },
 {
+"id": "agricultural-economics",
+"en": "agricultural economics",
+"zh": "農業經濟學",
+"zh_cn": "",
+"term": "စိုက်ပျိုးစီးပွားရေးပညာ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိုက်ပျိုးရေးဆိုင်ရာ စီးပွားရေး လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of the business and economics of farming.",
+"def_zh": "研究農業經營與經濟的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စိုက်ပျိုးစီးပွားရေးပညာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_224"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "agricultural-engineering",
 "en": "agricultural engineering",
 "zh": "農業工程",
@@ -2097,6 +2221,68 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စိုက်ပျိုးရေးအင်ဂျင်နီယာ",
 "url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_235"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "agricultural-microbiology",
+"en": "agricultural microbiology",
+"zh": "農業微生物學",
+"zh_cn": "",
+"term": "စိုက်ပျိုးရေးအဏုဇီဝဗေဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိုက်ပျိုးရေးနဲ့ မြေထဲက အဏုဇီဝတွေ လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of microbes in farming and soil.",
+"def_zh": "研究農業與土壤中微生物的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စိုက်ပျိုးရေးအဏုဇီဝဗေဒ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_224"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "agroecology",
+"en": "agroecology",
+"zh": "農業生態學",
+"zh_cn": "",
+"term": "လယ်ယာသီးနှံဆိုင်ရာဂေဟဗေဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သဘာဝဂေဟစနစ်နဲ့ လိုက်လျောညီထွေ စိုက်ပျိုးတဲ့ နည်းနဲ့ ပညာ။",
+"def_en": "Farming that works with natural ecological processes.",
+"def_zh": "順應自然生態運作的農業及其學問。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လယ်ယာသီးနှံဆိုင်ရာဂေဟဗေဒ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_224"
 }
 ],
 "reviewed": false,
@@ -2557,6 +2743,37 @@
 "def_my": "အရည် ဒါမှမဟုတ် မြေ ဘယ်လောက် ငံသလဲ ဆိုတဲ့ အတိုင်းအတာ၊ pH ၇ ထက် များတယ်။",
 "def_en": "PH values above 7.",
 "def_zh": "液體或土壤偏鹼的程度，pH 值大於 7。",
+"sense": 0
+},
+{
+"id": "allelopathy",
+"en": "allelopathy",
+"zh": "相剋作用",
+"zh_cn": "",
+"term": "အလီလိုပက်သီ",
+"others": [],
+"status": "open",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်တစ်ပင်က ဓာတုဒြပ်ထုတ်ပြီး တခြားအပင် မကြီးအောင် တားခြင်း။",
+"def_en": "A plant releasing chemicals that stop other plants from growing.",
+"def_zh": "植物釋放化學物質抑制其他植物生長。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အလီလိုပက်သီ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_110"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -3089,6 +3306,37 @@
 "sense": 0
 },
 {
+"id": "analog-forestry",
+"en": "analog forestry",
+"zh": "類比林業",
+"zh_cn": "",
+"term": "သစ်တောပုံတူစိုက်ခင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သဘာဝသစ်တောရဲ့ ပုံစံကို အတုယူပြီး စိုက်တဲ့ စိုက်ခင်း။",
+"def_en": "Planting farms that copy the structure of a natural forest.",
+"def_zh": "模仿天然林結構來經營的種植方式。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သစ်တောပုံတူစိုက်ခင်း",
+"url": "https://www.greenwaymyanmar.com/articles/analog_forestry/analog_forestry_economic_adventageous"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "anchor",
 "en": "anchor",
 "zh": "錨、錨泊索具、錨泊裝置",
@@ -3122,6 +3370,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "angiosperm",
+"en": "angiosperm",
+"zh": "被子植物",
+"zh_cn": "",
+"term": "အစေ့ဝှက်ပင်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အစေ့ကို အသီးထဲမှာ ဖုံးထားတဲ့ ပန်းပွင့်ပင်။",
+"def_en": "A flowering plant whose seeds grow inside fruit.",
+"def_zh": "種子包在果實內的開花植物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အစေ့ဝှက်ပင်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_143"
 }
 ],
 "reviewed": false,
@@ -3199,6 +3478,37 @@
 "sense": 0
 },
 {
+"id": "animal-science",
+"en": "animal science",
+"zh": "畜牧學",
+"zh_cn": "",
+"term": "မွေးမြူရေးသိပ္ပံ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မွေးမြူရေး တိရစ္ဆာန်တွေ ပြုစုမွေးမြူခြင်း လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of raising farm animals.",
+"def_zh": "研究飼養家畜的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မွေးမြူရေးသိပ္ပံ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_224"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "aniseed",
 "en": "aniseed",
 "zh": "茴芹（洋茴香）",
@@ -3258,6 +3568,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "annual-crop",
+"en": "annual crop",
+"zh": "一年生作物",
+"zh_cn": "",
+"term": "တစ်နှစ်ခံသီးနှံ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တစ်နှစ်အတွင်း ကြီး အစေ့ချ သေတဲ့ သီးနှံ။",
+"def_en": "A crop that grows, seeds and dies within one year.",
+"def_zh": "一年內完成生長、結籽和死亡的作物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — တစ်နှစ်ခံသီးနှံ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_225"
 }
 ],
 "reviewed": false,
@@ -3376,6 +3717,37 @@
 "def_my": "သက်ရှိ တစ်မျိုးက တခြား တစ်မျိုးကို ကြီးထွားမှု ဟန့်တားတာ၊ ဖျက်ပိုး ထိန်းရာမှာ အသုံးဝင်တယ်။",
 "def_en": "One organism holding back another, useful for controlling pests and diseases.",
 "def_zh": "一種生物抑制另一種生物生長的作用，可用於病蟲害防治（拮抗作用）。",
+"sense": 0
+},
+{
+"id": "anthracnose",
+"en": "anthracnose",
+"zh": "炭疽病",
+"zh_cn": "",
+"term": "မှဲ့ပြောက်စွန်းရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရွက်၊ အသီးပေါ်မှာ အမည်းရောင် ချိုင့်ကွက်တွေ ဖြစ်စေတဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease causing dark sunken spots on leaves and fruit.",
+"def_zh": "在葉和果實上造成深色凹陷斑點的真菌病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မှဲ့ပြောက်စွန်းရောဂါ",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/banyan_tree_turns_yellow_color"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -3964,6 +4336,39 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "aquaculture",
+"en": "aquaculture",
+"zh": "水產養殖",
+"zh_cn": "",
+"term": "ငါးမွေးမြူရေး",
+"others": [
+"ရေထွက်ပစ္စည်းမွေးမြူရေး"
+],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ငါး၊ ပုစွန် စတဲ့ ရေနေသတ္တဝါ မွေးမြူခြင်း။",
+"def_en": "Farming fish, prawns and other water animals.",
+"def_zh": "養殖魚、蝦等水產動物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ငါးမွေးမြူရေး",
+"url": "https://www.greenwaymyanmar.com/articles/biosecurity/Best_Aquaculture_Practice"
 }
 ],
 "reviewed": false,
@@ -5521,6 +5926,70 @@
 "def_my": "အရောင်စုံ ပန်းအုပ်လိုက် ပွင့်တဲ့ ချုံပင်။",
 "def_en": "A shrub with clusters of colourful flowers.",
 "def_zh": "開成簇彩色花朵的灌木（杜鵑）。",
+"sense": 0
+},
+{
+"id": "azolla",
+"en": "azolla",
+"zh": "滿江紅（紅萍）",
+"zh_cn": "",
+"term": "ရေကျောက်ခက်",
+"others": [
+"အဇိုလာ"
+],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စပါးခင်းမှာ မြေဩဇာအဖြစ် သုံးတဲ့ ရေပေါ်မျောတဲ့ ဖန်းပင်သေး။",
+"def_en": "A small floating water fern used in rice fields as green manure.",
+"def_zh": "稻田中用作綠肥的小型浮水蕨類。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေကျောက်ခက်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_223"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "azotobacter",
+"en": "Azotobacter",
+"zh": "固氮菌",
+"zh_cn": "",
+"term": "အဇိုတိုဘက်တာ",
+"others": [],
+"status": "open",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လေထဲက နိုက်ထရိုဂျင်ကို ကိုယ်တိုင် ဖမ်းယူတဲ့ မြေထဲက ဘက်တီးရီးယား။",
+"def_en": "Soil bacteria that fix nitrogen from the air on their own.",
+"def_zh": "能獨立從空氣固氮的土壤細菌。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အဇိုတိုဘက်တာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_223"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -7297,6 +7766,37 @@
 "sense": 0
 },
 {
+"id": "betta-fish",
+"en": "betta fish",
+"zh": "鬥魚",
+"zh_cn": "",
+"term": "ဖိုက်တာငါး",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အိမ်မွေးအဖြစ် မွေးတဲ့ အရောင်စုံ ငါးသေးလေး။",
+"def_en": "A small colourful fighting fish kept as a pet.",
+"def_zh": "作為寵物飼養的彩色小型鬥魚。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဖိုက်တာငါး",
+"url": "https://www.greenwaymyanmar.com/articles/international_news/thailand_post_offer_global_fish_delivery"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "bhutan",
 "en": "Bhutan",
 "zh": "",
@@ -7707,6 +8207,37 @@
 "sense": 0
 },
 {
+"id": "biochemistry",
+"en": "biochemistry",
+"zh": "生物化學",
+"zh_cn": "",
+"term": "ဇီဝဓာတုဗေဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သက်ရှိတွေထဲက ဓာတုဗေဒ။",
+"def_en": "The chemistry of living things.",
+"def_zh": "研究生物體內化學的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဇီဝဓာတုဗေဒ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_191"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "biodiesel",
 "en": "biodiesel",
 "zh": "生質柴油",
@@ -7764,6 +8295,37 @@
 "sense": 0
 },
 {
+"id": "biofuel",
+"en": "biofuel",
+"zh": "生質燃料",
+"zh_cn": "",
+"term": "ဇီဝလောင်စာ",
+"others": [],
+"status": "rec",
+"domains": [
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင် စတဲ့ သက်ရှိကနေ လုပ်တဲ့ လောင်စာ။",
+"def_en": "Fuel made from plants or other living matter.",
+"def_zh": "由植物或其他生物質製成的燃料。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဇီဝလောင်စာ",
+"url": "https://www.greenwaymyanmar.com/articles/general/disel_produce_from_soybean"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "biological-control",
 "en": "biological control",
 "zh": "生物防治",
@@ -7813,6 +8375,37 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဇီဝနိုက်ထရိုဂျင်ဖမ်းယူခြင်း",
 "url": "https://www.greenwaymyanmar.com/articles/plantnutrients/biofertilizer"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "biology",
+"en": "biology",
+"zh": "生物學",
+"zh_cn": "",
+"term": "ဇီဝဗေဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သက်ရှိတွေကို လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of living things.",
+"def_zh": "研究生物的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဇီဝဗေဒ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_knoweledge_117"
 }
 ],
 "reviewed": false,
@@ -7914,6 +8507,37 @@
 "sense": 0
 },
 {
+"id": "biotechnology",
+"en": "biotechnology",
+"zh": "生物技術",
+"zh_cn": "",
+"term": "ဇီဝနည်းပညာ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သက်ရှိ ဒါမှမဟုတ် အစိတ်အပိုင်းကို သုံးပြီး အသုံးဝင်တာ ထုတ်တဲ့ နည်းပညာ။",
+"def_en": "Using living things or their parts to make useful products.",
+"def_zh": "利用生物或其部分製造有用產品的技術。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဇီဝနည်းပညာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_203"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "bird-s-eye-chili",
 "en": "bird's eye chili",
 "zh": "朝天椒",
@@ -7937,6 +8561,37 @@
 "def_my": "မိုးဘက် ထောင်ပြီး သီးတဲ့ အလွန် စပ်တဲ့ ငရုတ်သီး သေးသေးလေး။",
 "def_en": "A small, very hot chilli that grows pointing up.",
 "def_zh": "朝上生長的小而很辣的辣椒（朝天椒）。",
+"sense": 0
+},
+{
+"id": "biscuit",
+"en": "biscuit",
+"zh": "餅乾",
+"zh_cn": "",
+"term": "ဘီစကွတ်",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မုန့်ဖုတ်ပြား သေးလေး။",
+"def_en": "A small flat baked snack, crisp or soft.",
+"def_zh": "小而扁、烘烤的點心。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဘီစကွတ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_137"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -9144,6 +9799,37 @@
 "sense": 0
 },
 {
+"id": "bone-meal",
+"en": "bone meal",
+"zh": "骨粉",
+"zh_cn": "",
+"term": "အရိုးဆွေးမြေဩဇာ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဖော့စဖရပ်မြေဩဇာအဖြစ် သုံးတဲ့ အရိုးမှုန့်။",
+"def_en": "Ground animal bones used as a phosphorus fertiliser.",
+"def_zh": "磨碎的動物骨頭，作磷肥用。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အရိုးဆွေးမြေဩဇာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_159"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "bonsai",
 "en": "bonsai",
 "zh": "盆栽",
@@ -9411,6 +10097,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "border-irrigation",
+"en": "border irrigation",
+"zh": "畦灌",
+"zh_cn": "",
+"term": "ဘေးတန်းစနစ်ရေသွင်းနည်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကန်သင်းနိမ့်တွေကြား မြေကွက်ရှည်ကို ရေသွင်းနည်း။",
+"def_en": "Watering long strips of land between low banks.",
+"def_zh": "在低埂之間的長條田區灌水。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဘေးတန်းစနစ်ရေသွင်းနည်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_235"
 }
 ],
 "reviewed": false,
@@ -12376,6 +13093,37 @@
 "sense": 0
 },
 {
+"id": "canola",
+"en": "canola",
+"zh": "芥花",
+"zh_cn": "",
+"term": "ကနိုလာ",
+"others": [],
+"status": "open",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စားသုံးဆီအတွက် စိုက်တဲ့ မုန်ညင်းမျိုး။",
+"def_en": "A rapeseed crop grown for cooking oil.",
+"def_zh": "為食用油而種的油菜作物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကနိုလာ",
+"url": "https://www.greenwaymyanmar.com/articles/general/disel_produce_from_soybean"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "cant",
 "en": "cant",
 "zh": "",
@@ -12561,6 +13309,37 @@
 "sense": 0
 },
 {
+"id": "capsaicin",
+"en": "capsaicin",
+"zh": "辣椒素",
+"zh_cn": "",
+"term": "ကပ်ဆိုက်စင်",
+"others": [],
+"status": "open",
+"domains": [
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ငရုတ်သီး စပ်စေတဲ့ ဒြပ်။",
+"def_en": "The substance that makes chilli hot.",
+"def_zh": "讓辣椒產生辣味的物質。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကပ်ဆိုက်စင်",
+"url": "https://www.greenwaymyanmar.com/articles/general/chilli_background"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "car",
 "en": "car",
 "zh": "",
@@ -12656,6 +13435,37 @@
 "def_my": "မုန့်နဲ့ ဟင်းထဲ ထည့်တဲ့ အနံ့မွှေးတဲ့ အစေ့ ကွေးကွေးလေး။",
 "def_en": "Aromatic seeds of the caraway plant; used widely as seasoning.",
 "def_zh": "用來為麵包和料理調味的小彎形種子（葛縷子）。",
+"sense": 0
+},
+{
+"id": "carbamate",
+"en": "carbamate",
+"zh": "胺基甲酸鹽類（殺蟲劑）",
+"zh_cn": "",
+"term": "ကာဘာမိတ်",
+"others": [],
+"status": "open",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အင်းဆက် အာရုံကြောကို တိုက်တဲ့ ပိုးသတ်ဆေးအုပ်စု။",
+"def_en": "A group of insecticides that act on insects' nerves.",
+"def_zh": "作用於昆蟲神經的一類殺蟲劑。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကာဘာမိတ်",
+"url": "https://www.greenwaymyanmar.com/articles/international_news/aphid_insecticide_resistance_researcher_warn"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -12760,6 +13570,37 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကာဘွန်ခရက်ဒစ်",
 "url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_251"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "carbon-dioxide",
+"en": "carbon dioxide",
+"zh": "二氧化碳",
+"zh_cn": "",
+"term": "ကာဘွန်ဒိုင်အောက်ဆိုက်",
+"others": [],
+"status": "open",
+"domains": [
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်တွေ အစာချက်ဖို့ စုပ်ယူပြီး လူတွေ ရှူထုတ်တဲ့ ဓာတ်ငွေ့။",
+"def_en": "The gas plants take in for photosynthesis and people breathe out.",
+"def_zh": "植物行光合作用吸收、人呼出的氣體。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကာဘွန်ဒိုင်အောက်ဆိုက်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_224"
 }
 ],
 "reviewed": false,
@@ -13006,6 +13847,37 @@
 "def_my": "အနားသတ် ကွဲနေတဲ့ ပွင့်ချပ် ရှိတဲ့ ပန်း။",
 "def_en": "A flower with frilly-edged petals.",
 "def_zh": "花瓣邊緣有鋸齒的花（康乃馨）。",
+"sense": 0
+},
+{
+"id": "carotenoid",
+"en": "carotenoid",
+"zh": "類胡蘿蔔素",
+"zh_cn": "",
+"term": "ကာရိုတီးနွိုက်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မုန်လာဥနီထဲက လို အဝါ၊ လိမ္မော်၊ အနီ အပင်အရောင်ဒြပ်။",
+"def_en": "Yellow, orange and red plant pigments, such as those in carrots.",
+"def_zh": "植物中的黃、橙、紅色素，如胡蘿蔔中的色素。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကာရိုတီးနွိုက်",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/banyan_tree_turns_yellow_color"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -14332,6 +15204,39 @@
 "sense": 0
 },
 {
+"id": "cheese",
+"en": "cheese",
+"zh": "起司",
+"zh_cn": "",
+"term": "ဒိန်ခဲ",
+"others": [
+"ချိစ်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နို့ခဲကနေ လုပ်တဲ့ အခဲ အစားအစာ။",
+"def_en": "A solid food made from milk curds.",
+"def_zh": "用凝乳做成的固體食品。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဒိန်ခဲ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_206"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "chemical-fertilizer",
 "en": "chemical fertilizer",
 "zh": "化肥",
@@ -14395,6 +15300,37 @@
 "def_my": "ဒြပ်တွေ ပေါင်းစပ်ပြီး ဒြပ်အသစ် ဖြစ်လာတာ။",
 "def_en": "(chemistry) a process in which one or more substances are changed into others.",
 "def_zh": "物質結合或改變而產生新物質的過程（化學反應）。",
+"sense": 0
+},
+{
+"id": "chemotherapy",
+"en": "chemotherapy",
+"zh": "化學治療",
+"zh_cn": "",
+"term": "ဆေးသွင်းကုသမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကင်ဆာကို ပြင်းတဲ့ ဆေးဝါးနဲ့ ကုသခြင်း။",
+"def_en": "Treating cancer with strong medicines.",
+"def_zh": "以強效藥物治療癌症。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဆေးသွင်းကုသမှု",
+"url": "https://www.greenwaymyanmar.com/articles/health/cancer_prevalence"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -14480,6 +15416,37 @@
 "def_my": "အခွံ မာမာ အထဲက အသားကို ဖုတ် ဒါမှမဟုတ် ပြုတ်စားတဲ့ အစေ့။",
 "def_en": "A nut in a hard shell, roasted or boiled to eat.",
 "def_zh": "硬殼內的果仁，可烤或煮來吃（栗子）。",
+"sense": 0
+},
+{
+"id": "chia-seed",
+"en": "chia seed",
+"zh": "奇亞籽",
+"zh_cn": "",
+"term": "ချီယာစေ့",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေထဲ ဖောင်းလာတဲ့ အစေ့သေးလေး၊ အမျှင်နဲ့ အိုမီဂါ-၃ ပါတယ်။",
+"def_en": "Tiny seeds that swell in water, eaten for fibre and omega-3.",
+"def_zh": "遇水膨脹的小種子，富含纖維和 omega-3。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ချီယာစေ့",
+"url": "https://www.greenwaymyanmar.com/articles/health/5_food_combine_coconut_boost_nutrient"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -15270,6 +16237,39 @@
 "def_my": "အပင်ဆဲလ်ထဲမှာ အလင်းကို သုံးပြီး အစာ ချက်တဲ့ အစိမ်းရောင် အစိတ်အပိုင်း။",
 "def_en": "Plastid containing chlorophyll and other pigments; in plants that carry out photosynthesis.",
 "def_zh": "植物細胞中利用光製造養分的綠色胞器（葉綠體）。",
+"sense": 0
+},
+{
+"id": "cholesterol",
+"en": "cholesterol",
+"zh": "膽固醇",
+"zh_cn": "",
+"term": "ကိုလက်စထရော",
+"others": [
+"ကိုလက်စတရော"
+],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွေးထဲက အဆီဓာတ်၊ များရင် သွေးကြော ပိတ်စေနိုင်တယ်။",
+"def_en": "A fatty substance in blood; too much can clog blood vessels.",
+"def_zh": "血液中的脂質，過多會堵塞血管。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကိုလက်စထရော",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_184"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -16322,6 +17322,37 @@
 "sense": 0
 },
 {
+"id": "climatology",
+"en": "climatology",
+"zh": "氣候學",
+"zh_cn": "",
+"term": "ရာသီဥတုပညာ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရာသီဥတုကို လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of climate.",
+"def_zh": "研究氣候的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရာသီဥတုပညာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_180"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "clinic",
 "en": "clinic",
 "zh": "",
@@ -16536,6 +17567,37 @@
 "def_my": "ဟင်းနဲ့ ဆေးမှာ သုံးတဲ့ အနံ့ပြင်းတဲ့ ပန်းဖူးခြောက်။",
 "def_en": "A dried flower bud with a strong smell, used as a spice and medicine.",
 "def_zh": "氣味濃烈、用作香料和藥的乾花苞（丁香）。",
+"sense": 0
+},
+{
+"id": "clubroot",
+"en": "clubroot",
+"zh": "根瘤病",
+"zh_cn": "",
+"term": "တင်းပုတ်မြစ်ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂေါ်ဖီမျိုးတွေရဲ့ အမြစ်ကို ဖောင်းကားစေတဲ့ ရောဂါ။",
+"def_en": "A disease of cabbages that makes roots swell into clubs.",
+"def_zh": "使甘藍類根部腫大成棒狀的病害。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — တင်းပုတ်မြစ်ရောဂါ",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/disease_traingle"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -17177,6 +18239,37 @@
 "sense": 0
 },
 {
+"id": "cold-storage",
+"en": "cold storage",
+"zh": "冷藏",
+"zh_cn": "",
+"term": "အအေးခန်းသိုလှောင်ရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကြာကြာခံအောင် အစားအစာကို အအေးခန်းထဲ သိမ်းခြင်း။",
+"def_en": "Keeping food in a cold room so it lasts longer.",
+"def_zh": "把食物放在冷藏室延長保存。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အအေးခန်းသိုလှောင်ရေး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_206"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "collagen",
 "en": "collagen",
 "zh": "膠原蛋白",
@@ -17536,6 +18629,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "combine-harvester",
+"en": "combine harvester",
+"zh": "聯合收割機",
+"zh_cn": "",
+"term": "ရိတ်သိမ်းခြွေလှေ့စက်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရိတ်တာနဲ့ ခြွေတာ တစ်ခါတည်း လုပ်တဲ့ စက်။",
+"def_en": "A machine that cuts and threshes grain in one go.",
+"def_zh": "一次完成收割和脫粒的機器。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရိတ်သိမ်းခြွေလှေ့စက်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_187"
 }
 ],
 "reviewed": false,
@@ -19174,6 +20298,37 @@
 "sense": 0
 },
 {
+"id": "cooking-oil",
+"en": "cooking oil",
+"zh": "食用油",
+"zh_cn": "",
+"term": "စားသုံးဆီ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဟင်းချက်ဖို့ သုံးတဲ့ ဆီ။",
+"def_en": "Oil used for cooking food.",
+"def_zh": "烹飪用的油。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စားသုံးဆီ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/coconut_plant"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "copper",
 "en": "copper",
 "zh": "銅",
@@ -20262,6 +21417,37 @@
 "sense": 0
 },
 {
+"id": "crayfish",
+"en": "crayfish",
+"zh": "小龍蝦",
+"zh_cn": "",
+"term": "ရေချိုပုစွန်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျောက်ပုစွန်လို ရေချိုမှာ နေတဲ့ ပုစွန်။",
+"def_en": "A small freshwater lobster-like animal.",
+"def_zh": "像小龍蝦的淡水甲殼動物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေချိုပုစွန်",
+"url": "https://www.greenwaymyanmar.com/articles/aquaculture/cray_fish"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "credit-card",
 "en": "credit card",
 "zh": "信用卡",
@@ -20438,6 +21624,37 @@
 "sense": 0
 },
 {
+"id": "crop-physiology",
+"en": "crop physiology",
+"zh": "作物生理學",
+"zh_cn": "",
+"term": "သီးနှံပင်ဇီဝကမ္မဗေဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သီးနှံပင်တွေ ဘယ်လို ကြီးထွား လုပ်ဆောင်သလဲ လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of how crop plants grow and work inside.",
+"def_zh": "研究作物如何生長和運作的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သီးနှံပင်ဇီဝကမ္မဗေဒ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "crop-rotation",
 "en": "crop rotation",
 "zh": "輪作",
@@ -20500,6 +21717,37 @@
 "sense": 0
 },
 {
+"id": "cross-pollination",
+"en": "cross-pollination",
+"zh": "異花授粉",
+"zh_cn": "",
+"term": "ပင်ခြားဝတ်မှုံကူးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်တစ်ပင်ရဲ့ ဝတ်မှုံ နောက်တစ်ပင်ရဲ့ ပန်းဆီ ကူးခြင်း။",
+"def_en": "Pollen moving from one plant's flower to another plant's flower.",
+"def_zh": "花粉從一株植物的花傳到另一株的花。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပင်ခြားဝတ်မှုံကူးခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "croton",
 "en": "croton",
 "zh": "變葉木",
@@ -20528,6 +21776,37 @@
 "def_my": "အရောင်စုံ အရွက်လှလှ ရှိတဲ့ အလှစိုက် ချုံပင်။",
 "def_en": "An ornamental shrub with colourful leaves.",
 "def_zh": "葉色多彩的觀賞灌木（變葉木）。",
+"sense": 0
+},
+{
+"id": "crustacean",
+"en": "crustacean",
+"zh": "甲殼動物",
+"zh_cn": "",
+"term": "အခွံမာသတ္တဝါ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကဏန်း၊ ပုစွန် လို အခွံမာပြီး ခြေထောက်အဆစ်ပါတဲ့ သတ္တဝါ။",
+"def_en": "An animal with a hard shell and jointed legs, such as crab or prawn.",
+"def_zh": "有硬殼和分節腳的動物，如蟹、蝦。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အခွံမာသတ္တဝါ",
+"url": "https://www.greenwaymyanmar.com/articles/aquaculture/zooplankton_farming"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -20915,6 +22194,37 @@
 "sense": 0
 },
 {
+"id": "cut-flowers",
+"en": "cut flowers",
+"zh": "切花",
+"zh_cn": "",
+"term": "ဖြတ်ပန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပန်းအိုး၊ ပန်းစည်းအတွက် ဖြတ်ပြီး ရောင်းတဲ့ ပန်း။",
+"def_en": "Flowers cut from the plant and sold for vases and bouquets.",
+"def_zh": "剪下來作花瓶或花束販售的花。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဖြတ်ပန်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_141"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "cuticle",
 "en": "cuticle",
 "zh": "角質層",
@@ -20995,6 +22305,37 @@
 "def_my": "နေရောင်ကို သုံးပြီး အစာ ချက်နိုင်တဲ့ အစိမ်းပြာရောင် ဘက်တီးရီးယား၊ နိုက်ထရိုဂျင် ဖမ်းနိုင်တဲ့ အမျိုးလည်း ရှိတယ်။",
 "def_en": "Blue-green bacteria that make food from sunlight; some fix nitrogen.",
 "def_zh": "能行光合作用的藍綠色細菌，有些能固氮（藍菌）。",
+"sense": 0
+},
+{
+"id": "cyber-crime",
+"en": "cyber crime",
+"zh": "網路犯罪",
+"zh_cn": "",
+"term": "ဆိုက်ဘာရာဇဝတ်မှု",
+"others": [],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကွန်ပျူတာ၊ အင်တာနက် သုံးပြီး ကျူးလွန်တဲ့ ရာဇဝတ်မှု။",
+"def_en": "Crime done using computers or the internet.",
+"def_zh": "利用電腦或網路犯下的罪行。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဆိုက်ဘာရာဇဝတ်မှု",
+"url": "https://www.greenwaymyanmar.com/articles/general/Cyber_Crime_and_social_media_two"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -21332,6 +22673,37 @@
 "def_my": "အလယ် အဝါ၊ ပွင့်ချပ် အဖြူ ပန်းလေး။",
 "def_en": "Any of numerous composite plants having flower heads with well-developed ray flowers usually arranged in a single whorl.",
 "def_zh": "白色花瓣、黃色花心的小花（雛菊）。",
+"sense": 0
+},
+{
+"id": "damping-off",
+"en": "damping-off",
+"zh": "猝倒病",
+"zh_cn": "",
+"term": "ခါးရိရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပျိုးပင်ငယ်တွေ ခြေရင်းပုပ်ပြီး လဲကျစေတဲ့ ရောဂါ။",
+"def_en": "A disease that makes young seedlings rot at the base and fall over.",
+"def_zh": "讓幼苗基部腐爛倒伏的病害。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ခါးရိရောဂါ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_189"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -22944,6 +24316,37 @@
 "sense": 0
 },
 {
+"id": "diamide-insecticide",
+"en": "diamide insecticide",
+"zh": "二醯胺類殺蟲劑",
+"zh_cn": "",
+"term": "ဒိုင်အေမိုက်",
+"others": [],
+"status": "open",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အင်းဆက်ရဲ့ ကြွက်သားကို အလုပ်မလုပ်အောင် လုပ်တဲ့ ပိုးသတ်ဆေးအုပ်စု။",
+"def_en": "A group of insecticides that stop insects' muscles working.",
+"def_zh": "使昆蟲肌肉失能的一類殺蟲劑。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဒိုင်အေမိုက်",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/pesticide_history"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "diamondback-moth",
 "en": "diamondback moth",
 "zh": "小菜蛾(吊絲蟲)",
@@ -23005,6 +24408,37 @@
 "def_my": "ရေညှိ ကျောက်ဖြစ်ကနေ ရတဲ့ အမှုန့်၊ ဖျက်ပိုးကို အခွံ ပွန်းပြီး သတ်ဖို့ သုံးတယ်။",
 "def_en": "A light soil consisting of siliceous diatom remains and often used as a filtering material.",
 "def_zh": "由矽藻化石製成的粉末，可磨損昆蟲外殼以殺蟲（矽藻土）。",
+"sense": 0
+},
+{
+"id": "dicotyledon",
+"en": "dicotyledon",
+"zh": "雙子葉植物",
+"zh_cn": "",
+"term": "စေ့ရွက်စုံပင်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပဲလို မျိုးစေ့မှာ စေ့ရွက် နှစ်ရွက်ပါတဲ့ အပင်။",
+"def_en": "A flowering plant whose seed has two first leaves, such as beans.",
+"def_zh": "種子有兩片子葉的開花植物，如豆類。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စေ့ရွက်စုံပင်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -23182,6 +24616,37 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 6
+},
+{
+"id": "digital-agriculture",
+"en": "digital agriculture",
+"zh": "數位農業",
+"zh_cn": "",
+"term": "ဒီဂျစ်တယ်စိုက်ပျိုးမွေးမြူရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အက်ပ်၊ အာရုံခံကိရိယာ၊ ဒေတာ သုံးတဲ့ စိုက်ပျိုးမွေးမြူရေး။",
+"def_en": "Farming that uses digital tools such as apps, sensors and data.",
+"def_zh": "使用應用程式、感測器和數據等數位工具的農業。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဒီဂျစ်တယ်စိုက်ပျိုးမွေးမြူရေး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_176"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "dill",
@@ -23653,6 +25118,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "dissolved-oxygen",
+"en": "dissolved oxygen",
+"zh": "溶氧",
+"zh_cn": "",
+"term": "ပျော်ဝင်အောက်ဆီဂျင်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ငါးနဲ့ အမြစ်တွေ လိုအပ်တဲ့ ရေထဲ ပျော်နေတဲ့ အောက်ဆီဂျင်။",
+"def_en": "Oxygen mixed in water, needed by fish and roots.",
+"def_zh": "溶在水中、魚和根所需的氧氣。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပျော်ဝင်အောက်ဆီဂျင်",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/why_inle_floating_crops_dont_get_waterlogged"
 }
 ],
 "reviewed": false,
@@ -24344,6 +25840,37 @@
 "sense": 0
 },
 {
+"id": "dormancy",
+"en": "dormancy",
+"zh": "休眠",
+"zh_cn": "",
+"term": "ငုတ်လျိုးနေခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်၊ မျိုးစေ့ ခဏ ကြီးထွားမှုရပ်နေတဲ့ ကာလ။",
+"def_en": "A resting period when a plant or seed stops growing for a while.",
+"def_zh": "植物或種子暫停生長的休息期。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ငုတ်လျိုးနေခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_189"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "downy-mildew",
 "en": "downy mildew",
 "zh": "露菌病",
@@ -24403,6 +25930,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "drainage",
+"en": "drainage",
+"zh": "排水",
+"zh_cn": "",
+"term": "ရေထုတ်စနစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လယ်ထဲက ရေပိုကို ထုတ်ပစ်ခြင်း။",
+"def_en": "Removing extra water from fields.",
+"def_zh": "把田中多餘的水排出。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေထုတ်စနစ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_236"
 }
 ],
 "reviewed": false,
@@ -24557,6 +26115,37 @@
 "sense": 0
 },
 {
+"id": "drone",
+"en": "drone",
+"zh": "無人機",
+"zh_cn": "",
+"term": "ဒရုံး",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လူမပါဘဲ ပျံတဲ့ စက်ငယ်။",
+"def_en": "A small flying machine with no pilot on board.",
+"def_zh": "無人駕駛的小型飛行器。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဒရုံး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_231"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "droppings",
 "en": "droppings",
 "zh": "屎、糞、糞肥",
@@ -24629,6 +26218,39 @@
 "sense": 0
 },
 {
+"id": "drought-tolerance",
+"en": "drought tolerance",
+"zh": "耐旱性",
+"zh_cn": "",
+"term": "မိုးခေါင်ဒဏ်ခံနိုင်ရည်",
+"others": [
+"မိုးခေါင်ဒါဏ်ခံနိုင်ရည်"
+],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေနည်းနည်းနဲ့ အပင် ရှင်သန်နိုင်စွမ်း။",
+"def_en": "A plant's ability to survive with little water.",
+"def_zh": "植物在缺水時存活的能力。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မိုးခေါင်ဒဏ်ခံနိုင်ရည်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_223"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "drug-tolerance",
 "en": "drug tolerance",
 "zh": "耐藥性",
@@ -24693,6 +26315,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "drum-seeder",
+"en": "drum seeder",
+"zh": "滾筒播種機",
+"zh_cn": "",
+"term": "စပါးမျိုးစေ့ချကိရိယာ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စပါးမျိုးစေ့ကို တန်းလိုက် ချပေးတဲ့ လက်ဆွဲ ဒရမ်ကိရိယာ။",
+"def_en": "A hand-pulled drum that sows rice seed in rows.",
+"def_zh": "手拉、把稻種成行播下的滾筒器具。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စပါးမျိုးစေ့ချကိရိယာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_187"
 }
 ],
 "reviewed": false,
@@ -27265,6 +28918,37 @@
 "sense": 0
 },
 {
+"id": "essential-oil",
+"en": "essential oil",
+"zh": "精油",
+"zh_cn": "",
+"term": "အနံ့ဆီ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်ကနေ ထုတ်ယူတဲ့ အနံ့ပြင်းတဲ့ ဆီ။",
+"def_en": "Strong-smelling oil taken from plants.",
+"def_zh": "從植物提取、氣味濃郁的油。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အနံ့ဆီ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_195"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "essential-oil-distiller",
 "en": "essential oil distiller",
 "zh": "精油提煉機",
@@ -28583,6 +30267,37 @@
 "sense": 0
 },
 {
+"id": "fallowing",
+"en": "fallowing",
+"zh": "休耕",
+"zh_cn": "",
+"term": "မြေလှပ်ထားခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေနားအောင် လယ်ကို တစ်ရာသီ မစိုက်ဘဲ ထားခြင်း။",
+"def_en": "Leaving a field unplanted for a season so the soil can rest.",
+"def_zh": "讓田地休息一季不種植。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေလှပ်ထားခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "falsehood",
 "en": "falsehood",
 "zh": "",
@@ -28612,6 +30327,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "family-biology",
+"en": "family (biology)",
+"zh": "科（生物分類）",
+"zh_cn": "",
+"term": "မျိုးရင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သက်ရှိ ခွဲခြားရာမှာ ဆက်စပ်တဲ့ မျိုးစုတွေ စုထားတဲ့ အုပ်စု။",
+"def_en": "A group of related genera in the naming of living things.",
+"def_zh": "生物分類中由相近的屬組成的類群。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မျိုးရင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_194"
 }
 ],
 "reviewed": false,
@@ -28846,6 +30592,68 @@
 "sense": 0
 },
 {
+"id": "fattening",
+"en": "fattening",
+"zh": "育肥",
+"zh_cn": "",
+"term": "အသားတိုးမွေးမြူခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မရောင်းခင် အလေးချိန်တက်အောင် တိရစ္ဆာန် ကျွေးမွေးခြင်း။",
+"def_en": "Feeding animals so they gain weight before sale.",
+"def_zh": "出售前餵養牲畜使其增重。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အသားတိုးမွေးမြူခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/livestock_knowledge/the_best_finishing_period"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "fatty-acid",
+"en": "fatty acid",
+"zh": "脂肪酸",
+"zh_cn": "",
+"term": "ဖက်တီးအက်ဆစ်",
+"others": [],
+"status": "open",
+"domains": [
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဆီ၊ ဆီတွေကို ဖွဲ့စည်းထားတဲ့ အခြေခံယူနစ်။",
+"def_en": "A building block of fats and oils.",
+"def_zh": "構成油脂的基本單位。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဖက်တီးအက်ဆစ်",
+"url": "https://www.greenwaymyanmar.com/articles/aquaculture/about_promfret_fish"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "february",
 "en": "February",
 "zh": "2月、二月",
@@ -28987,6 +30795,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "feed-pellet",
+"en": "feed pellet",
+"zh": "飼料顆粒",
+"zh_cn": "",
+"term": "အစာတောင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အတောင့်သေးလေးတွေ ဖြစ်အောင် ဖိထားတဲ့ တိရစ္ဆာန်အစာ။",
+"def_en": "Animal feed pressed into small hard pieces.",
+"def_zh": "壓成小硬粒的動物飼料。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အစာတောင့်",
+"url": "https://www.greenwaymyanmar.com/articles/animalnutriton/boiler_chicken_feeding_method"
 }
 ],
 "reviewed": false,
@@ -29438,6 +31277,37 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အမျှင်ထွက်သီးနှံ",
 "url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_227"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "fibrous-root",
+"en": "fibrous root",
+"zh": "鬚根",
+"zh_cn": "",
+"term": "မြစ်ဖွာ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရွယ်တူ အမြစ်သေးလေး အများကြီးနဲ့ ဖွဲ့ထားတဲ့ အမြစ်စနစ်။",
+"def_en": "A root system of many thin roots of similar size.",
+"def_zh": "由許多粗細相近的細根組成的根系。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြစ်ဖွာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/palm_oil"
 }
 ],
 "reviewed": false,
@@ -30778,6 +32648,68 @@
 "sense": 0
 },
 {
+"id": "floret",
+"en": "floret",
+"zh": "小花",
+"zh_cn": "",
+"term": "ပန်းပွင့်ငယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပန်းအစုထဲက ပန်းပွင့်သေးလေး တစ်ပွင့်။",
+"def_en": "One of the small flowers that make up a flower head.",
+"def_zh": "組成花序的小花之一。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပန်းပွင့်ငယ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_196"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "floriculture",
+"en": "floriculture",
+"zh": "花卉栽培",
+"zh_cn": "",
+"term": "ပန်းမာန်စိုက်ပျိုးရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပန်းနဲ့ အလှပင် စိုက်ပျိုးခြင်း။",
+"def_en": "Growing flowers and ornamental plants.",
+"def_zh": "栽培花卉和觀賞植物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပန်းမာန်စိုက်ပျိုးရေး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_215"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "flour",
 "en": "flour",
 "zh": "麵粉",
@@ -31285,6 +33217,37 @@
 "sense": 0
 },
 {
+"id": "food-system",
+"en": "food system",
+"zh": "糧食體系",
+"zh_cn": "",
+"term": "အစားအစာစနစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အစားအစာ ထုတ်လုပ်၊ ပို့ဆောင်၊ စားသုံးတဲ့ အရာအားလုံး။",
+"def_en": "Everything involved in producing, moving and eating food.",
+"def_zh": "食物從生產、運送到食用的整個體系。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အစားအစာစနစ်",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/demand_side_climate_change"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "food-waste",
 "en": "food waste",
 "zh": "廚餘",
@@ -31495,6 +33458,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "forestry",
+"en": "forestry",
+"zh": "林學",
+"zh_cn": "",
+"term": "သစ်တောပညာ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သစ်တော စိုက်ပျိုး ထိန်းသိမ်းရေး ပညာ။",
+"def_en": "The science of growing and caring for forests.",
+"def_zh": "培育和管理森林的學問。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သစ်တောပညာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_224"
 }
 ],
 "reviewed": false,
@@ -32322,6 +34316,37 @@
 "sense": 0
 },
 {
+"id": "fructose",
+"en": "fructose",
+"zh": "果糖",
+"zh_cn": "",
+"term": "ပျားရည်သကြား",
+"others": [],
+"status": "rec",
+"domains": [
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သစ်သီးနဲ့ ပျားရည်ထဲက ချိုတဲ့ သကြား။",
+"def_en": "The sweet sugar found in fruit and honey.",
+"def_zh": "水果和蜂蜜中的甜味糖。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပျားရည်သကြား",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/differences_molasses_and_sugar_fluid"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "fruit-enzyme",
 "en": "fruit enzyme (fermented fruit liquid)",
 "zh": "水果酵素",
@@ -32345,6 +34370,37 @@
 "def_my": "သစ်သီးကို သကြားနဲ့ ချဉ်ဖောက်ထားတဲ့ အရည်၊ သန့်ရှင်းရေးနဲ့ စိုက်ပျိုးရေးမှာ သုံးတယ်။",
 "def_en": "A liquid of fruit fermented with sugar, used for cleaning and gardening.",
 "def_zh": "水果加糖發酵而成的液體，用於清潔和栽培（水果酵素）。",
+"sense": 0
+},
+{
+"id": "fruit-set",
+"en": "fruit set",
+"zh": "著果",
+"zh_cn": "",
+"term": "အသီးဖြစ်ပေါ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဝတ်မှုံကူးပြီး ပန်းကနေ အသီး စဖြစ်လာခြင်း။",
+"def_en": "When a flower starts to turn into fruit after pollination.",
+"def_zh": "授粉後花開始發育成果實。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အသီးဖြစ်ပေါ်ခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_189"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -32479,6 +34535,37 @@
 "def_my": "အပင်ရောဂါ ဖြစ်စေတဲ့ မှိုကို သတ်တဲ့ ဒါမှမဟုတ် ကြီးထွားမှု ဟန့်တားတဲ့ ဆေး။",
 "def_en": "A substance that kills fungi or stops them growing.",
 "def_zh": "殺死真菌或抑制真菌生長的藥劑。",
+"sense": 0
+},
+{
+"id": "fungus-gnat",
+"en": "fungus gnat",
+"zh": "蕈蚋",
+"zh_cn": "",
+"term": "မှက်",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိုစွတ်တဲ့ အိုးမြေထဲ ပိုးလောက်နေတဲ့ အမည်းရောင် ယင်သေးလေး။",
+"def_en": "Tiny dark flies whose larvae live in damp potting soil.",
+"def_zh": "幼蟲生活在潮濕盆土中的小型黑色蚋蟲。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မှက်",
+"url": "https://www.greenwaymyanmar.com/articles/general/quiz_answer_79"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -33319,6 +35406,37 @@
 "sense": 0
 },
 {
+"id": "genetics",
+"en": "genetics",
+"zh": "遺傳學",
+"zh_cn": "",
+"term": "မျိုးရိုးဗီဇပညာ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မျိုးရိုးဗီဇနဲ့ လက္ခဏာ လက်ဆင့်ကမ်းပုံ လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of genes and how traits pass from parents to young.",
+"def_zh": "研究基因及性狀遺傳的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မျိုးရိုးဗီဇပညာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_228"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "genocide",
 "en": "genocide",
 "zh": "種族滅絕",
@@ -33352,6 +35470,68 @@
 "sense": 0
 },
 {
+"id": "genotype",
+"en": "genotype",
+"zh": "基因型",
+"zh_cn": "",
+"term": "ဗီဇရုပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သက်ရှိတစ်ခုမှာ ပါတဲ့ မျိုးရိုးဗီဇအစုံ။",
+"def_en": "The set of genes a living thing carries.",
+"def_zh": "生物所帶的整套基因。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဗီဇရုပ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_146"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "genus",
+"en": "genus",
+"zh": "屬（生物分類）",
+"zh_cn": "",
+"term": "မျိုးစု",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆက်စပ်တဲ့ မျိုးစိတ်တွေ စုထားတဲ့ အုပ်စု၊ သိပ္ပံအမည်ရဲ့ ပထမစကားလုံး။",
+"def_en": "A group of closely related species; the first word of a scientific name.",
+"def_zh": "親緣相近的物種組成的類群，學名的第一個字。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မျိုးစု",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_193"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "geological-fault",
 "en": "geological fault",
 "zh": "斷層",
@@ -33375,6 +35555,37 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အက်ကွဲကြောင်း",
 "url": "https://www.bbc.com/burmese/articles/c5yz80gw7jno"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "geology",
+"en": "geology",
+"zh": "地質學",
+"zh_cn": "",
+"term": "ဘူမိဗေဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျောက်နဲ့ ကမ္ဘာမြေကို လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of rocks and the Earth.",
+"def_zh": "研究岩石與地球的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဘူမိဗေဒ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_180"
 }
 ],
 "reviewed": false,
@@ -33909,6 +36120,37 @@
 {
 "text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 81 · CC BY-NC-SA — မမြင်နိုင်သောအတားအဆီးများ",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=81"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "global-warming",
+"en": "global warming",
+"zh": "全球暖化",
+"zh_cn": "",
+"term": "ကမ္ဘာကြီးပူနွေးမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကမ္ဘာ့ပျမ်းမျှ အပူချိန် မြင့်တက်လာခြင်း။",
+"def_en": "The rise in the Earth's average temperature.",
+"def_zh": "地球平均溫度上升。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကမ္ဘာကြီးပူနွေးမှု",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
 }
 ],
 "reviewed": false,
@@ -34902,6 +37144,37 @@
 "sense": 0
 },
 {
+"id": "green-revolution",
+"en": "green revolution",
+"zh": "綠色革命",
+"zh_cn": "",
+"term": "အစိမ်းရောင်တော်လှန်ရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "၁၉၆၀ ခုနှစ်တွေက မျိုးသစ်နဲ့ မြေဩဇာကြောင့် အထွက် အများကြီးတိုးလာခြင်း။",
+"def_en": "The big rise in crop yields from new varieties and fertilisers in the 1960s.",
+"def_zh": "1960 年代因新品種和肥料帶來的作物大增產。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အစိမ်းရောင်တော်လှန်ရေး",
+"url": "https://www.greenwaymyanmar.com/articles/agrinews/smart_farming"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "green-scale",
 "en": "green scale",
 "zh": "黃綠介殼蟲",
@@ -34979,6 +37252,70 @@
 "def_my": "ကိုင်ရင် အနံ့ဆိုး ထွက်ပြီး အသီးတွေကို စုပ်တဲ့ ကြမ်းပိုး အစိမ်း။",
 "def_en": "A green bug that smells bad when touched and sucks juice from pods and fruit.",
 "def_zh": "碰觸會發出臭味、吸食豆莢和果實汁液的綠色椿象。",
+"sense": 0
+},
+{
+"id": "green-tea",
+"en": "green tea",
+"zh": "綠茶",
+"zh_cn": "",
+"term": "လဘက်ခြောက်စိမ်း",
+"others": [
+"လက်ဖက်စိမ်း"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အချဉ်မဖောက်ထားတဲ့ လက်ဖက်ရွက်နဲ့ လုပ်တဲ့ လက်ဖက်ရည်။",
+"def_en": "Tea made from unfermented tea leaves.",
+"def_zh": "未經發酵的茶葉製成的茶。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လဘက်ခြောက်စိမ်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_212"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "green-turtle",
+"en": "green turtle",
+"zh": "綠蠵龜",
+"zh_cn": "",
+"term": "ပြင်သာလိပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပင်လယ်မြက်စားတဲ့ ပင်လယ်လိပ်ကြီး။",
+"def_en": "A large sea turtle that eats seagrass.",
+"def_zh": "以海草為食的大型海龜。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပြင်သာလိပ်",
+"url": "https://www.greenwaymyanmar.com/articles/environment/extinct_sea_turtle"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -35254,6 +37591,39 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "guano",
+"en": "guano",
+"zh": "鳥糞肥",
+"zh_cn": "",
+"term": "ငှက်ချေးမြေဩဇာ",
+"others": [
+"လင်းနို့ချေး"
+],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေဩဇာအဖြစ် သုံးတဲ့ ငှက်ချေး၊ လင်းနို့ချေး။",
+"def_en": "Bird or bat droppings used as a rich fertiliser.",
+"def_zh": "鳥或蝙蝠糞便，作高效肥料。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ငှက်ချေးမြေဩဇာ",
+"url": "https://www.greenwaymyanmar.com/articles/plantnutrients/basic_agricultural_science_part_101"
 }
 ],
 "reviewed": false,
@@ -35769,6 +38139,37 @@
 "sense": 0
 },
 {
+"id": "hardpan",
+"en": "hardpan",
+"zh": "硬盤層",
+"zh_cn": "",
+"term": "မြေမာကြော",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပေါ်ယံမြေအောက်က အမြစ်နဲ့ ရေ မဖောက်နိုင်တဲ့ မာကျောတဲ့ မြေလွှာ။",
+"def_en": "A hard layer under the topsoil that roots and water cannot pass.",
+"def_zh": "表土下根和水都穿不過的堅硬土層。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေမာကြော",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/previous_bean_field_analysis"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "hat",
 "en": "hat",
 "zh": "帽子",
@@ -35802,6 +38203,68 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hatchery",
+"en": "hatchery",
+"zh": "孵化場",
+"zh_cn": "",
+"term": "ငါးသားပေါက်ထုတ်လုပ်ရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ငါးသားပေါက်၊ ကြက်ပေါက် ဖောက်ပြီး ပြုစုတဲ့ နေရာ။",
+"def_en": "A place where fish or chicks are hatched and raised young.",
+"def_zh": "孵化並培育魚苗或雛雞的場所。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ငါးသားပေါက်ထုတ်လုပ်ရေး",
+"url": "https://www.greenwaymyanmar.com/articles/biosecurity/Best_Aquaculture_Practice"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hawksbill-turtle",
+"en": "hawksbill turtle",
+"zh": "玳瑁",
+"zh_cn": "",
+"term": "လိပ်ကြက်တူရွေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကြက်တူရွေးလို နှုတ်သီးကောက်တဲ့ ပင်လယ်လိပ်။",
+"def_en": "A sea turtle with a hooked beak like a parrot.",
+"def_zh": "嘴部像鸚鵡般彎鉤的海龜。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လိပ်ကြက်တူရွေး",
+"url": "https://www.greenwaymyanmar.com/articles/environment/extinct_sea_turtle"
 }
 ],
 "reviewed": false,
@@ -36751,6 +39214,37 @@
 "sense": 0
 },
 {
+"id": "home-garden",
+"en": "home garden",
+"zh": "家庭菜園",
+"zh_cn": "",
+"term": "အိမ်တွင်းဥယျာဉ်ခြံ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အိမ်မှာ ဟင်းသီးဟင်းရွက်၊ သစ်သီး စိုက်တဲ့ ခြံငယ်။",
+"def_en": "A small garden at home for vegetables, fruit and herbs.",
+"def_zh": "在家種蔬菜、水果和香草的小園子。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အိမ်တွင်းဥယျာဉ်ခြံ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_147"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "homo",
 "en": "homo",
 "zh": "人、人類",
@@ -36856,6 +39350,37 @@
 "def_my": "အနံ့မွှေးပြီး ပျားရည် ပါတဲ့ ပန်းပွင့်တဲ့ နွယ်ပင်၊ ဆေးဖက်ဝင်တယ်။",
 "def_en": "A climbing plant with sweet-scented, nectar-filled flowers, used in medicine.",
 "def_zh": "花香甜、有花蜜、可入藥的攀緣植物（金銀花）。",
+"sense": 0
+},
+{
+"id": "hops",
+"en": "hops",
+"zh": "啤酒花",
+"zh_cn": "",
+"term": "ဗျစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဘီယာ အရသာ ထည့်ဖို့ သုံးတဲ့ နွယ်ပင်ရဲ့ ပန်း။",
+"def_en": "The flowers of a climbing plant used to flavour beer.",
+"def_zh": "攀緣植物的花，用來為啤酒調味。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဗျစ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_162"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -37534,6 +40059,37 @@
 "def_my": "ဓာတ်ဆီ အင်ဂျင်နဲ့ လျှပ်စစ်မော်တာ နှစ်မျိုးလုံး ပေါင်းသုံးပြီး မောင်းတဲ့ ကား။",
 "def_en": "A car driven by both a petrol engine and an electric motor.",
 "def_zh": "同時使用汽油引擎和電動馬達驅動的汽車。",
+"sense": 0
+},
+{
+"id": "hydroponics",
+"en": "hydroponics",
+"zh": "水耕栽培",
+"zh_cn": "",
+"term": "မြေမဲ့စိုက်ပျိုးရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေမသုံးဘဲ အာဟာရရည်ထဲမှာ အပင်စိုက်ခြင်း။",
+"def_en": "Growing plants in nutrient water without soil.",
+"def_zh": "不用土、在營養液中種植植物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေမဲ့စိုက်ပျိုးရေး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_216"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -38574,6 +41130,37 @@
 "def_my": "ကြေးနီ ပါဝင်ပြီး မှိုရောဂါကို ကာကွယ်တဲ့ သက်မဲ့ ဓာတုဆေး။",
 "def_en": "A non-carbon copper chemical used to prevent fungal disease.",
 "def_zh": "含銅、用來預防真菌病害的無機藥劑。",
+"sense": 0
+},
+{
+"id": "input-farming",
+"en": "input (farming)",
+"zh": "農業投入物",
+"zh_cn": "",
+"term": "သွင်းအားစု",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မျိုးစေ့၊ မြေဩဇာ၊ ဆေး လို လယ်သမား ဝယ်သုံးရတဲ့ ပစ္စည်း။",
+"def_en": "Things a farmer buys to grow crops, such as seed, fertiliser and chemicals.",
+"def_zh": "農民種作物所購買的東西，如種子、肥料、農藥。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သွင်းအားစု",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_203"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -39985,6 +42572,37 @@
 "sense": 0
 },
 {
+"id": "jellyfish",
+"en": "jellyfish",
+"zh": "水母",
+"zh_cn": "",
+"term": "ရေခူ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခေါင်းလောင်းပုံ ကိုယ်ခန္ဓာနဲ့ အဆိပ်ရှိ လက်တံပါတဲ့ ပင်လယ်သတ္တဝါ။",
+"def_en": "A soft sea animal with a bell-shaped body and stinging tentacles.",
+"def_zh": "身體呈鐘形、有螫人觸手的海洋動物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေခူ",
+"url": "https://www.greenwaymyanmar.com/articles/health/jelly_fish_benefits"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "jersey",
 "en": "jersey",
 "zh": "",
@@ -41323,6 +43941,37 @@
 "sense": 0
 },
 {
+"id": "lactose",
+"en": "lactose",
+"zh": "乳糖",
+"zh_cn": "",
+"term": "လပ်တို့စ်",
+"others": [],
+"status": "open",
+"domains": [
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နို့ထဲက သဘာဝသကြား။",
+"def_en": "The natural sugar in milk.",
+"def_zh": "牛奶中的天然糖分。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လပ်တို့စ်",
+"url": "https://www.greenwaymyanmar.com/articles/health/health_benefit_winged_pea"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ladybird",
 "en": "ladybird",
 "zh": "瓢蟲",
@@ -41467,6 +44116,37 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 2
+},
+{
+"id": "landslide",
+"en": "landslide",
+"zh": "山崩",
+"zh_cn": "",
+"term": "မြေပြိုခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တောင်စောင်းက မြေ၊ ကျောက် ပြိုကျခြင်း။",
+"def_en": "Earth and rock sliding down a slope.",
+"def_zh": "土石沿山坡滑落。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေပြိုခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/weather/weather_forecast_Aug_28_2026"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "language",
@@ -42052,6 +44732,37 @@
 "sense": 0
 },
 {
+"id": "leaf-area",
+"en": "leaf area",
+"zh": "葉面積",
+"zh_cn": "",
+"term": "အရွက်ဧရိယာ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်ရဲ့ အရွက်တွေ စုစုပေါင်း မျက်နှာပြင်။",
+"def_en": "The total surface of a plant's leaves.",
+"def_zh": "植物葉片的總面積。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အရွက်ဧရိယာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_132"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "leaf-beetle",
 "en": "leaf beetle",
 "zh": "猿葉蟲",
@@ -42346,6 +45057,37 @@
 "sense": 0
 },
 {
+"id": "leatherback-turtle",
+"en": "leatherback turtle",
+"zh": "革龜",
+"zh_cn": "",
+"term": "လိပ်စောင်းလျား",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေခွံလို ကျောခွံရှိတဲ့ အကြီးဆုံး ပင်လယ်လိပ်။",
+"def_en": "The largest sea turtle, with a leathery shell.",
+"def_zh": "背甲如皮革的最大型海龜。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လိပ်စောင်းလျား",
+"url": "https://www.greenwaymyanmar.com/articles/environment/extinct_sea_turtle"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "leek",
 "en": "leek, onion tops, onion shoots, spring onion",
 "zh": "蔥",
@@ -42439,6 +45181,37 @@
 {
 "text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 93 · CC BY-NC-SA — တရားဝင်ဖြစ်ခြင်း",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=93"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "legume",
+"en": "legume",
+"zh": "豆科植物",
+"zh_cn": "",
+"term": "ပဲမျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေထဲ နိုက်ထရိုဂျင် ဖြည့်ပေးလေ့ရှိတဲ့ ပဲမျိုးရင်းဝင် အပင်။",
+"def_en": "A plant of the bean family, which often adds nitrogen to soil.",
+"def_zh": "豆科植物，常能為土壤增加氮。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပဲမျိုး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_219"
 }
 ],
 "reviewed": false,
@@ -43187,6 +45960,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "life-cycle",
+"en": "life cycle",
+"zh": "生命週期",
+"zh_cn": "",
+"term": "ဘဝသံသရာ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သက်ရှိတစ်ခု မွေးကနေ သေတဲ့အထိ ဖြတ်သန်းတဲ့ အဆင့်တွေ။",
+"def_en": "All the stages a living thing goes through from birth to death.",
+"def_zh": "生物從出生到死亡經歷的所有階段。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဘဝသံသရာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_191"
 }
 ],
 "reviewed": false,
@@ -44176,6 +46980,37 @@
 "sense": 0
 },
 {
+"id": "loam",
+"en": "loam",
+"zh": "壤土",
+"zh_cn": "",
+"term": "နုန်းဆန်မြေ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သဲ၊ နုန်း၊ မြေစေး မျှတစွာ ရောနေတဲ့ ကောင်းတဲ့ လယ်မြေ။",
+"def_en": "Good farm soil with a balanced mix of sand, silt and clay.",
+"def_zh": "砂、粉砂、黏土比例均衡的優良農地土壤。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — နုန်းဆန်မြေ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_235"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "loanword",
 "en": "loanword",
 "zh": "外來語、借詞",
@@ -44234,6 +47069,37 @@
 {
 "text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 95 · CC BY-NC-SA — ဒေသန္တရအစိုးရ",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=95"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "loggerhead-turtle",
+"en": "loggerhead turtle",
+"zh": "赤蠵龜",
+"zh_cn": "",
+"term": "လိပ်ခွေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခေါင်းကြီးတဲ့ ပင်လယ်လိပ်။",
+"def_en": "A sea turtle with a very large head.",
+"def_zh": "頭部特別大的海龜。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လိပ်ခွေး",
+"url": "https://www.greenwaymyanmar.com/articles/environment/extinct_sea_turtle"
 }
 ],
 "reviewed": false,
@@ -45173,6 +48039,37 @@
 "sense": 0
 },
 {
+"id": "lysine",
+"en": "lysine",
+"zh": "離胺酸",
+"zh_cn": "",
+"term": "လိုင်ဆင်း",
+"others": [],
+"status": "open",
+"domains": [
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပဲနဲ့ အသားထဲမှာ ပါတဲ့ မရှိမဖြစ် အမိုင်နိုအက်စစ်။",
+"def_en": "An essential amino acid found in beans and meat.",
+"def_zh": "豆類和肉類中的必需胺基酸。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လိုင်ဆင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/horse_gram"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "macadamia",
 "en": "macadamia",
 "zh": "夏威夷豆",
@@ -45786,6 +48683,37 @@
 "sense": 0
 },
 {
+"id": "male-flower",
+"en": "male flower",
+"zh": "雄花",
+"zh_cn": "",
+"term": "အဖိုပွင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဝတ်မှုံထုတ်ပေမဲ့ အသီးမသီးတဲ့ ပန်း။",
+"def_en": "A flower that makes pollen but no fruit.",
+"def_zh": "只產生花粉不結果的花。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အဖိုပွင့်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_196"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "en": "manager",
 "zh": "經理、主管",
 "term": "တာဝန်ခံ",
@@ -46037,6 +48965,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "mangrove",
+"en": "mangrove",
+"zh": "紅樹林",
+"zh_cn": "",
+"term": "ဒီရေတော",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဒီရေ ဆားငန်ရေထဲ ပေါက်တဲ့ ကမ်းခြေ သစ်တော။",
+"def_en": "Coastal forest of trees that grow in salty tidal water.",
+"def_zh": "生長在潮間帶鹹水中的海岸森林。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဒီရေတော",
+"url": "https://www.greenwaymyanmar.com/articles/environment/Myanmar_mangrove_types"
 }
 ],
 "reviewed": false,
@@ -46902,6 +49861,68 @@
 "sense": 0
 },
 {
+"id": "meteorology",
+"en": "meteorology",
+"zh": "氣象學",
+"zh_cn": "",
+"term": "မိုးလေဝသပညာ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မိုးလေဝသကို လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of weather.",
+"def_zh": "研究天氣的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မိုးလေဝသပညာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_180"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "methane",
+"en": "methane",
+"zh": "甲烷",
+"zh_cn": "",
+"term": "မီသိန်း",
+"others": [],
+"status": "open",
+"domains": [
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စပါးခင်း၊ နွား၊ ဆွေးမြည့်ပစ္စည်းတွေက ထုတ်တဲ့ ဖန်လုံအိမ်ဓာတ်ငွေ့။",
+"def_en": "A greenhouse gas given off by rice fields, cattle and rotting matter.",
+"def_zh": "稻田、牛隻和腐爛物釋放的溫室氣體。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မီသိန်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_217"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "methanol",
 "en": "methanol",
 "zh": "甲醇",
@@ -47389,6 +50410,39 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=microphone"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "microscope",
+"en": "microscope",
+"zh": "顯微鏡",
+"zh_cn": "",
+"term": "မိုက်ကရိုစကုပ်",
+"others": [
+"အဏုကြည့်မှန်ပြောင်း"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရမ်းသေးတဲ့ အရာတွေကို ချဲ့ပြီး ကြည့်တဲ့ ကိရိယာ။",
+"def_en": "An instrument that makes very small things look bigger.",
+"def_zh": "把極小東西放大來看的儀器。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မိုက်ကရိုစကုပ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_153"
 }
 ],
 "reviewed": false,
@@ -47951,6 +51005,37 @@
 "sense": 0
 },
 {
+"id": "millet",
+"en": "millet",
+"zh": "小米",
+"zh_cn": "",
+"term": "လူးဆပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခြောက်သွေ့ဒေသမှာ ပေါက်တဲ့ အစေ့သေး နှံစားသီးနှံ။",
+"def_en": "A small-seeded cereal that grows in dry areas.",
+"def_zh": "耐乾旱的小粒穀物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လူးဆပ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_194"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "millipede",
 "en": "millipede",
 "zh": "千足蟲",
@@ -48387,6 +51472,68 @@
 "sense": 0
 },
 {
+"id": "molasses",
+"en": "molasses",
+"zh": "糖蜜",
+"zh_cn": "",
+"term": "ကြံမြုတ်ချေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကြံကနေ သကြားထုတ်ပြီး ကျန်တဲ့ ပျစ်ပြီး ညိုတဲ့ အရည်။",
+"def_en": "Thick dark syrup left after making sugar from cane.",
+"def_zh": "甘蔗製糖後剩下的濃稠深色糖漿。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကြံမြုတ်ချေး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_205"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "molecular-biology",
+"en": "molecular biology",
+"zh": "分子生物學",
+"zh_cn": "",
+"term": "မော်လီကျူးဆိုင်ရာဇီဝဗေဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "DNA နဲ့ အသားဓာတ် အဆင့်မှာ သက်ရှိကို လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of life at the level of DNA and proteins.",
+"def_zh": "在 DNA 和蛋白質層次研究生命的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မော်လီကျူးဆိုင်ရာဇီဝဗေဒ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "molecule",
 "en": "molecule",
 "zh": "分子",
@@ -48633,6 +51780,68 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "monocotyledon",
+"en": "monocotyledon",
+"zh": "單子葉植物",
+"zh_cn": "",
+"term": "စေ့ရွက်ထီးပင်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စပါး၊ မြက်လို မျိုးစေ့မှာ စေ့ရွက် တစ်ရွက်ပါတဲ့ အပင်။",
+"def_en": "A flowering plant whose seed has one first leaf, such as rice and grasses.",
+"def_zh": "種子只有一片子葉的開花植物，如稻和禾草。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စေ့ရွက်ထီးပင်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "monoculture",
+"en": "monoculture",
+"zh": "單一栽培",
+"zh_cn": "",
+"term": "သီးနှံတစ်မျိုးတည်းစိုက်ပျိုးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လယ်တစ်ကွက်မှာ သီးနှံတစ်မျိုးတည်း နှစ်စဉ် စိုက်ခြင်း။",
+"def_en": "Growing only one crop on a field year after year.",
+"def_zh": "同一塊田年年只種一種作物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သီးနှံတစ်မျိုးတည်းစိုက်ပျိုးခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
 }
 ],
 "reviewed": false,
@@ -49381,6 +52590,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "mud-crab",
+"en": "mud crab",
+"zh": "青蟹",
+"zh_cn": "",
+"term": "ရွှံ့ကဏန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဒီရေတော ရွှံ့ထဲ နေတဲ့ ကဏန်းကြီး၊ စားဖို့ မွေးတယ်။",
+"def_en": "A large crab of mangrove mud, farmed for food.",
+"def_zh": "生活在紅樹林泥灘、可養殖食用的大型蟹。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရွှံ့ကဏန်း",
+"url": "https://www.greenwaymyanmar.com/articles/aquaculture/soft_shell_crab_nature"
 }
 ],
 "reviewed": false,
@@ -50388,6 +53628,37 @@
 "sense": 0
 },
 {
+"id": "napier-grass",
+"en": "napier grass",
+"zh": "象草",
+"zh_cn": "",
+"term": "နေပီယာမြက်",
+"others": [],
+"status": "open",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နွားကျွေးဖို့ စိုက်တဲ့ မြန်မြန်ကြီးတဲ့ မြက်ရှည်။",
+"def_en": "A tall fast-growing grass grown to feed cattle.",
+"def_zh": "長得快的高大牧草，用來餵牛。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — နေပီယာမြက်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_194"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "narcissus",
 "en": "narcissus",
 "zh": "水仙",
@@ -50706,6 +53977,37 @@
 "sense": 0
 },
 {
+"id": "natural-rubber",
+"en": "natural rubber",
+"zh": "天然橡膠",
+"zh_cn": "",
+"term": "သဘာဝရော်ဘာ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရော်ဘာပင်ရဲ့ အစေးကနေ လုပ်တဲ့ ရော်ဘာ။",
+"def_en": "Rubber made from the sap of rubber trees.",
+"def_zh": "由橡膠樹汁液製成的橡膠。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သဘာဝရော်ဘာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_155"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "naturalized-citizen",
 "en": "naturalized citizen",
 "zh": "歸化公民",
@@ -51016,6 +54318,37 @@
 "def_my": "မြေထဲမှာ နေပြီး အမြစ်ကို ဖျက်တတ်တဲ့ အလွန်သေးတဲ့ သံကောင်။",
 "def_en": "A tiny worm, often in soil, some of which damage roots.",
 "def_zh": "多生活在土中、有些會危害根部的微小線狀蟲（線蟲）。",
+"sense": 0
+},
+{
+"id": "neonicotinoid",
+"en": "neonicotinoid",
+"zh": "類尼古丁殺蟲劑",
+"zh_cn": "",
+"term": "နီအိုနီကိုတင်နွိုက်",
+"others": [],
+"status": "open",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အင်းဆက်ရဲ့ အာရုံကြောကို တိုက်ခိုက်တဲ့ ပိုးသတ်ဆေးအုပ်စု။",
+"def_en": "A group of insecticides that act on insects' nerves.",
+"def_zh": "作用於昆蟲神經的一類殺蟲劑。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — နီအိုနီကိုတင်နွိုက်",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/pesticide_history"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -52853,6 +56186,37 @@
 "sense": 0
 },
 {
+"id": "oilseed-crop",
+"en": "oilseed crop",
+"zh": "油料作物",
+"zh_cn": "",
+"term": "ဆီထွက်သီးနှံ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နှမ်း၊ မြေပဲ လို ဆီအတွက် စိုက်တဲ့ သီးနှံ။",
+"def_en": "A crop grown for oil, such as sesame or groundnut.",
+"def_zh": "為了榨油而種的作物，如芝麻、花生。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဆီထွက်သီးနှံ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_224"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "okra",
 "en": "okra",
 "zh": "秋葵",
@@ -52953,6 +56317,37 @@
 "def_my": "သံလွင်သီးကနေ ကြိတ်ယူတဲ့ ဆီ။",
 "def_en": "Oil from olives.",
 "def_zh": "由橄欖榨出的油（橄欖油）。",
+"sense": 0
+},
+{
+"id": "olive-ridley-turtle",
+"en": "olive ridley turtle",
+"zh": "欖蠵龜",
+"zh_cn": "",
+"term": "လိပ်လှောင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အုပ်လိုက် ဥချတဲ့ သံလွင်ရောင် ပင်လယ်လိပ်ငယ်။",
+"def_en": "A small olive-coloured sea turtle that nests in large groups.",
+"def_zh": "成群上岸產卵的橄欖色小型海龜。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လိပ်လှောင်း",
+"url": "https://www.greenwaymyanmar.com/articles/environment/extinct_sea_turtle"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -53592,6 +56987,37 @@
 "sense": 0
 },
 {
+"id": "organic-farming",
+"en": "organic farming",
+"zh": "有機農業",
+"zh_cn": "",
+"term": "အော်ဂဲနစ်စိုက်ပျိုးနည်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဓာတုမြေဩဇာ၊ ပိုးသတ်ဆေး မသုံးဘဲ စိုက်ပျိုးနည်း။",
+"def_en": "Farming without synthetic fertilisers or pesticides.",
+"def_zh": "不使用化學肥料和農藥的耕作方式。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အော်ဂဲနစ်စိုက်ပျိုးနည်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "organic-fertilizer",
 "en": "organic fertilizer",
 "zh": "有機肥料",
@@ -54014,6 +57440,37 @@
 "sense": 0
 },
 {
+"id": "paddle-wheel-aerator",
+"en": "paddle wheel aerator",
+"zh": "水車式增氧機",
+"zh_cn": "",
+"term": "ရေဒလက်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ငါးကန်ထဲ အောက်ဆီဂျင်ဝင်အောင် ရေကို ပက်ပေးတဲ့ လှည့်ဘီး။",
+"def_en": "A turning wheel that splashes water to add oxygen to fish ponds.",
+"def_zh": "轉動拍打水面、為魚池增氧的水車。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေဒလက်",
+"url": "https://www.greenwaymyanmar.com/articles/aqua_pathology/fish_dying_control_treatment"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "paddy",
 "en": "paddy",
 "zh": "稻穀、稻田",
@@ -54192,6 +57649,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "panicle",
+"en": "panicle",
+"zh": "圓錐花序（稻穗）",
+"zh_cn": "",
+"term": "အနှံ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စပါးနှံလို အကိုင်းခွဲနေတဲ့ ပန်းအစု၊ အနှံ။",
+"def_en": "The branched head of flowers or grain, as in rice.",
+"def_zh": "分枝狀的花序或穗，如稻穗。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အနှံ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_197"
 }
 ],
 "reviewed": false,
@@ -54767,6 +58255,37 @@
 "sense": 0
 },
 {
+"id": "pasture-science",
+"en": "pasture science",
+"zh": "牧草學",
+"zh_cn": "",
+"term": "စားကျက်သိပ္ပံ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန် ကျွေးဖို့ စားကျက်မြေတွေကို လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of grasslands used for feeding animals.",
+"def_zh": "研究餵養牲畜之草地的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စားကျက်သိပ္ပံ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_224"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "patchouli",
 "en": "patchouli",
 "zh": "廣藿香",
@@ -55264,6 +58783,37 @@
 "sense": 0
 },
 {
+"id": "peat-moss",
+"en": "peat moss",
+"zh": "泥炭苔",
+"zh_cn": "",
+"term": "ရေညှိဆွေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အိုးစိုက်မြေရောဖို့ သုံးတဲ့ ဆွေးနေတဲ့ ရေညှိ။",
+"def_en": "Partly rotted bog moss used in potting mixes.",
+"def_zh": "部分腐爛的泥炭蘚，用於盆栽介質。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေညှိဆွေး",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/sphagnum_moss"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "pectin",
 "en": "pectin",
 "zh": "果膠",
@@ -55318,6 +58868,37 @@
 "def_my": "အခွံ ချွတ်ပြီး ချဉ်ဖောက်ထားတဲ့ ငရုတ်သီး။",
 "def_en": "Chillies that are peeled and pickled.",
 "def_zh": "去皮後醃漬的辣椒（剝皮辣椒）。",
+"sense": 0
+},
+{
+"id": "pelagic-fish",
+"en": "pelagic fish",
+"zh": "遠洋（表層）魚類",
+"zh_cn": "",
+"term": "ရေပေါ်ငါး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ငါးကြင်းဆီ လို ရေမျက်နှာပြင်အနီး နေတဲ့ ငါး။",
+"def_en": "Fish that live in open water near the surface, such as mackerel.",
+"def_zh": "生活在開闊水域表層的魚，如鯖魚。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေပေါ်ငါး",
+"url": "https://www.greenwaymyanmar.com/articles/health/health_advantages_indian_mackerel"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -55573,6 +59154,37 @@
 "sense": 0
 },
 {
+"id": "perennial-crop",
+"en": "perennial crop",
+"zh": "多年生作物",
+"zh_cn": "",
+"term": "နှစ်ရှည်ပင်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သရက်လို နှစ်ပေါင်းများစွာ အသီးသီးတဲ့ အပင်။",
+"def_en": "A crop that lives and produces for many years, such as mango.",
+"def_zh": "可存活並生產多年的作物，如芒果。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — နှစ်ရှည်ပင်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/mango_physiology"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "perform",
 "en": "perform",
 "zh": "",
@@ -55764,6 +59376,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "perlite",
+"en": "perlite",
+"zh": "珍珠石",
+"zh_cn": "",
+"term": "ကျောက်ပွ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေစီးကောင်းအောင် မြေထဲ ရောတဲ့ ပေါ့ပါးတဲ့ ကျောက်ဖြူ။",
+"def_en": "A light white volcanic rock mixed into soil so it drains well.",
+"def_zh": "混入土壤幫助排水的輕質白色火山石。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကျောက်ပွ",
+"url": "https://www.greenwaymyanmar.com/articles/farming/Citronella_Plant_Cultivation"
 }
 ],
 "reviewed": false,
@@ -56424,6 +60067,37 @@
 "sense": 0
 },
 {
+"id": "phytoplankton",
+"en": "phytoplankton",
+"zh": "浮游植物",
+"zh_cn": "",
+"term": "အပင်မျှော",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေထဲမှာ မျောနေတဲ့ အပင်သေးလေးတွေ။",
+"def_en": "Tiny plants that drift in water.",
+"def_zh": "漂浮在水中的微小植物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အပင်မျှော",
+"url": "https://www.greenwaymyanmar.com/articles/environment/Lampi_Island_Marine_National_Park"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "piano",
 "en": "piano",
 "zh": "鋼琴",
@@ -57035,6 +60709,68 @@
 "sense": 0
 },
 {
+"id": "plant-biology",
+"en": "plant biology",
+"zh": "植物生物學",
+"zh_cn": "",
+"term": "အပင်ဇီဝဗေဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်တွေကို လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of plants.",
+"def_zh": "研究植物的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အပင်ဇီဝဗေဒ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_203"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "plant-breeding",
+"en": "plant breeding",
+"zh": "植物育種",
+"zh_cn": "",
+"term": "အပင်မျိုးမွေးမြူခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရွေးချယ်ခြင်း၊ မျိုးစပ်ခြင်းနဲ့ ပိုကောင်းတဲ့ အပင်မျိုး ထုတ်ခြင်း။",
+"def_en": "Developing better plant varieties by selection and crossing.",
+"def_zh": "以選拔和雜交培育更好的植物品種。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အပင်မျိုးမွေးမြူခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "plant-ecology",
 "en": "plant ecology",
 "zh": "植物生態學",
@@ -57155,6 +60891,134 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အပင်ဇီဝကမ္မဗေဒ",
 "url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_228"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "plant-science",
+"en": "plant science",
+"zh": "植物科學",
+"zh_cn": "",
+"term": "အပင်သိပ္ပံ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်ဆိုင်ရာ သိပ္ပံ။",
+"def_en": "The science of plants.",
+"def_zh": "研究植物的科學。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အပင်သိပ္ပံ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_116"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "plant-stress",
+"en": "plant stress",
+"zh": "植物逆境",
+"zh_cn": "",
+"term": "ဖိစီးမှု",
+"others": [
+"အပင်ဖိစီးမှု"
+],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပူ၊ မိုးခေါင်၊ အအေး စတဲ့ ဆိုးတဲ့ အခြေအနေကြောင့် အပင် ခံရတဲ့ ဒဏ်။",
+"def_en": "Harm to a plant from heat, drought, cold or other hard conditions.",
+"def_zh": "高溫、乾旱、寒冷等不良環境對植物造成的壓力。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဖိစီးမှု",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/points_consider_high_quality_tomato"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "plant-taxonomy",
+"en": "plant taxonomy",
+"zh": "植物分類學",
+"zh_cn": "",
+"term": "အပင်အမျိုးအစားခွဲခြားခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်တွေကို အမည်ပေး အုပ်စုခွဲခြင်း။",
+"def_en": "Naming and grouping plants.",
+"def_zh": "為植物命名和分類。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အပင်အမျိုးအစားခွဲခြားခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "plant-variety",
+"en": "plant variety",
+"zh": "品種",
+"zh_cn": "",
+"term": "မျိုးပြား",
+"others": [
+"မျိုးဖြား"
+],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သီးနှံမျိုးစိတ်တစ်ခုအတွင်း ကိုယ်ပိုင်လက္ခဏာရှိတဲ့ အမျိုးအစား။",
+"def_en": "A type within a crop species with its own traits.",
+"def_zh": "作物物種中具有自身特性的類型。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မျိုးပြား",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_199"
 }
 ],
 "reviewed": false,
@@ -57796,6 +61660,37 @@
 "sense": 0
 },
 {
+"id": "pollination",
+"en": "pollination",
+"zh": "授粉",
+"zh_cn": "",
+"term": "ဝတ်မှုံကူးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အစေ့ဖြစ်အောင် ဝတ်မှုံ ပန်းဆီ ကူးခြင်း။",
+"def_en": "Pollen moving to a flower so it can make seed.",
+"def_zh": "花粉傳到花上使其結籽。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဝတ်မှုံကူးခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_188"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "polling-booth",
 "en": "polling booth",
 "zh": "圈票處",
@@ -57856,6 +61751,37 @@
 {
 "text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 121 · CC BY-NC-SA — မဲရုံ",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=121"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "polyphenol",
+"en": "polyphenol",
+"zh": "多酚",
+"zh_cn": "",
+"term": "ပိုလီဖီနော",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လက်ဖက်၊ သစ်သီး၊ ဟင်းသီးဟင်းရွက်ထဲက ဓာတ်တိုးဆန့်ကျင် အပင်ဒြပ်။",
+"def_en": "Plant compounds in tea, fruit and vegetables that act as antioxidants.",
+"def_zh": "茶、水果和蔬菜中具抗氧化作用的植物化合物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပိုလီဖီနော",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_162"
 }
 ],
 "reviewed": false,
@@ -58813,6 +62739,37 @@
 "sense": 0
 },
 {
+"id": "price-index-insurance",
+"en": "price index insurance",
+"zh": "價格指數保險",
+"zh_cn": "",
+"term": "ဈေးနှုန်းအာမခံ",
+"others": [],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဈေးနှုန်း သတ်မှတ်ချက်အောက် ကျရင် လျော်ကြေးပေးတဲ့ အာမခံ။",
+"def_en": "Farm insurance that pays out when market prices fall below a set level.",
+"def_zh": "市場價格低於約定水準時理賠的農業保險。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဈေးနှုန်းအာမခံ",
+"url": "https://www.greenwaymyanmar.com/articles/livestockarticles/livestock_insurance_in_china_part_six"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "print",
 "en": "print",
 "zh": "印刷",
@@ -58954,6 +62911,37 @@
 "def_my": "ကုန်ကြမ်းကို ပြုပြင်ပြီး တန်ဖိုး မြှင့်ထားတဲ့ ထုတ်ကုန်။",
 "def_en": "A product made by processing raw produce to add value.",
 "def_zh": "原料經加工、提高價值的產品（加工品）。",
+"sense": 0
+},
+{
+"id": "productivity",
+"en": "productivity",
+"zh": "生產力",
+"zh_cn": "",
+"term": "ထုတ်လုပ်နိုင်စွမ်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လယ်ယာ၊ ဂေဟစနစ်၊ လူ တစ်ခု ဘယ်လောက် ထုတ်လုပ်နိုင်သလဲ။",
+"def_en": "How much a farm, ecosystem or worker can produce.",
+"def_zh": "農場、生態系或人員能生產的量。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ထုတ်လုပ်နိုင်စွမ်း",
+"url": "https://www.greenwaymyanmar.com/articles/analog_forestry/analog_forestry_part_thirteen"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -62223,6 +66211,37 @@
 "sense": 0
 },
 {
+"id": "revenue-insurance",
+"en": "revenue insurance",
+"zh": "收入保險",
+"zh_cn": "",
+"term": "ဝင်ငွေအာမခံ",
+"others": [],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အထွက်နည်း၊ ဈေးကျလို့ ဝင်ငွေ ဆုံးရှုံးတာကို ကာကွယ်တဲ့ အာမခံ။",
+"def_en": "Farm insurance that protects a farmer's income from low yields or prices.",
+"def_zh": "保障農民因減產或價跌造成收入損失的保險。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဝင်ငွေအာမခံ",
+"url": "https://www.greenwaymyanmar.com/articles/livestockarticles/livestock_insurance_in_china_part_six"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "revolve",
 "en": "revolve",
 "zh": "公轉、旋轉、繞轉",
@@ -62678,6 +66697,37 @@
 "sense": 0
 },
 {
+"id": "rice-transplanter",
+"en": "rice transplanter",
+"zh": "插秧機",
+"zh_cn": "",
+"term": "စပါးကောက်စိုက်စက်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စပါးပျိုးပင်ကို လယ်ထဲ စိုက်ပေးတဲ့ စက်။",
+"def_en": "A machine that plants rice seedlings in the field.",
+"def_zh": "把秧苗插到田裡的機器。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စပါးကောက်စိုက်စက်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_186"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "rice-water-weevil",
 "en": "rice water weevil",
 "zh": "水稻象鼻蟲",
@@ -62835,6 +66885,37 @@
 "def_my": "သစ်ပင် ပတ်လည် အဝိုင်းလိုက် မြောင်း တူးပြီး မြေဩဇာ ထည့်တာ။",
 "def_en": "Digging a ring-shaped trench around a tree to add fertiliser.",
 "def_zh": "在樹周圍挖環狀溝施肥（環狀溝施肥）。",
+"sense": 0
+},
+{
+"id": "ripening-phase",
+"en": "ripening phase",
+"zh": "成熟期",
+"zh_cn": "",
+"term": "ရင့်မှည့်သည့်ကာလ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အနှံ၊ အသီး ရင့်မှည့်လာတဲ့ ကာလ။",
+"def_en": "The period when grain or fruit becomes ripe.",
+"def_zh": "穀粒或果實成熟的時期。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရင့်မှည့်သည့်ကာလ",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/agri_knowledge_oct_2025"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -63328,6 +67409,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "root-hair",
+"en": "root hair",
+"zh": "根毛",
+"zh_cn": "",
+"term": "အမြစ်အမွှေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေစုပ်ယူတဲ့ အမြစ်ပေါ်က အမွှေးလေးတွေ။",
+"def_en": "Tiny hair-like parts of roots that take up water.",
+"def_zh": "根上吸收水分的細小毛狀構造。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အမြစ်အမွှေး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_233"
 }
 ],
 "reviewed": false,
@@ -64180,6 +68292,37 @@
 "sense": 0
 },
 {
+"id": "rural-development",
+"en": "rural development",
+"zh": "農村發展",
+"zh_cn": "",
+"term": "ကျေးလက်ဒေသဖွံ့ဖြိုးတိုးတက်ရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျေးလက်ရဲ့ လူနေမှုနဲ့ အလုပ်အကိုင် တိုးတက်အောင် လုပ်ခြင်း။",
+"def_en": "Improving life and work in the countryside.",
+"def_zh": "改善鄉村的生活和工作。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကျေးလက်ဒေသဖွံ့ဖြိုးတိုးတက်ရေး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_208"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "russia",
 "en": "Russia",
 "zh": "",
@@ -64705,6 +68848,37 @@
 "sense": 0
 },
 {
+"id": "salinity",
+"en": "salinity",
+"zh": "鹽度",
+"zh_cn": "",
+"term": "ငန်ဓာတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေ၊ ရေထဲမှာ ဆား ဘယ်လောက်ပါသလဲ။",
+"def_en": "How much salt is in soil or water.",
+"def_zh": "土壤或水中的含鹽量。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ငန်ဓာတ်",
+"url": "https://www.greenwaymyanmar.com/articles/plantnutrients/tomato_fertilizer_guide"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "salmonella",
 "en": "Salmonella",
 "zh": "沙門氏菌",
@@ -64892,6 +69066,37 @@
 "sense": 0
 },
 {
+"id": "sand-crab",
+"en": "sand crab",
+"zh": "沙蟹",
+"zh_cn": "",
+"term": "သဲကဏန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကမ်းခြေ သဲထဲ နေတဲ့ ကဏန်းသေး။",
+"def_en": "A small crab that lives in sand on beaches.",
+"def_zh": "生活在海灘沙中的小螃蟹。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သဲကဏန်း",
+"url": "https://www.greenwaymyanmar.com/articles/aquaculture/soft_shell_crab_nature"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "sandal-wood",
 "en": "sandalwood (Indian sandalwood)",
 "zh": "檀香（白檀）",
@@ -64951,6 +69156,68 @@
 "sense": 0
 },
 {
+"id": "sandy-soil",
+"en": "sandy soil",
+"zh": "砂土",
+"zh_cn": "",
+"term": "သဲဆန်သောမြေ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သဲများပြီး ရေမြန်မြန်စီးတဲ့ ပေါ့တဲ့ မြေ။",
+"def_en": "Light soil with much sand that drains fast.",
+"def_zh": "含砂多、排水快的輕質土壤。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သဲဆန်သောမြေ",
+"url": "https://www.greenwaymyanmar.com/articles/farm_management/house_system_cow"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "saponin",
+"en": "saponin",
+"zh": "皂素",
+"zh_cn": "",
+"term": "ဆက်ပိုနင်",
+"others": [],
+"status": "open",
+"domains": [
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆပ်ပြာလို အမြှုပ်ထွက်ပြီး ခါးတဲ့ အပင်ဒြပ်။",
+"def_en": "A soapy, bitter plant compound.",
+"def_zh": "有肥皂般泡沫、帶苦味的植物化合物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဆက်ပိုနင်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_151"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "sarong",
 "en": "sarong",
 "zh": "",
@@ -64980,6 +69247,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "satellite",
+"en": "satellite",
+"zh": "衛星",
+"zh_cn": "",
+"term": "ဂြိုဟ်တု",
+"others": [],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကမ္ဘာကို လှည့်ပတ်ဖို့ အာကာသထဲ လွှတ်တင်ထားတဲ့ စက်။",
+"def_en": "A machine sent into space to circle the Earth.",
+"def_zh": "送入太空繞地球運行的機器。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဂြိုဟ်တု",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_231"
 }
 ],
 "reviewed": false,
@@ -66380,6 +70678,37 @@
 "sense": 0
 },
 {
+"id": "seed-dormancy",
+"en": "seed dormancy",
+"zh": "種子休眠",
+"zh_cn": "",
+"term": "မျိုးစေ့ငုတ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အခြေအနေကောင်းပေမဲ့ မျိုးစေ့ ခဏ မပေါက်သေးခြင်း။",
+"def_en": "When a healthy seed does not sprout for a while even in good conditions.",
+"def_zh": "健康種子在適合條件下仍暫時不發芽。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မျိုးစေ့ငုတ်ခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "seed-fertilizer",
 "en": "seed fertilizer",
 "zh": "種肥",
@@ -66525,6 +70854,37 @@
 "sense": 0
 },
 {
+"id": "seedling-stage",
+"en": "seedling stage",
+"zh": "幼苗期",
+"zh_cn": "",
+"term": "အပင်ငယ်အဆင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင် သေးငယ်နေသေးတဲ့ အစောပိုင်းအဆင့်။",
+"def_en": "The early stage when a plant is still small and young.",
+"def_zh": "植物仍小而幼嫩的早期階段。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အပင်ငယ်အဆင့်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_225"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "seep",
 "en": "seep",
 "zh": "洩漏、滲、滲出",
@@ -66622,6 +70982,37 @@
 {
 "text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 135 · CC BY-NC-SA — ကိုယ်ပိုင်ပြဌာန်းခွင့်",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=135"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "self-pollination",
+"en": "self-pollination",
+"zh": "自花授粉",
+"zh_cn": "",
+"term": "ပင်ထီးဝတ်မှုံကူးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်တစ်ပင်တည်းက ဝတ်မှုံနဲ့ ဝတ်မှုံကူးခြင်း။",
+"def_en": "A flower pollinated by pollen from the same plant.",
+"def_zh": "花朵由同一株植物的花粉授粉。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပင်ထီးဝတ်မှုံကူးခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
 }
 ],
 "reviewed": false,
@@ -67693,6 +72084,37 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 8
+},
+{
+"id": "short-day-plant",
+"en": "short-day plant",
+"zh": "短日植物",
+"zh_cn": "",
+"term": "နေ့တာတိုပင်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နေ့တာ တိုလာမှ ပန်းပွင့်တဲ့ အပင်။",
+"def_en": "A plant that flowers when the days get short.",
+"def_zh": "日照變短時才開花的植物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — နေ့တာတိုပင်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_175"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "shorthand",
@@ -69649,6 +74071,39 @@
 "sense": 0
 },
 {
+"id": "social-media",
+"en": "social media",
+"zh": "社群媒體",
+"zh_cn": "",
+"term": "လူမှုကွန်ယက်",
+"others": [
+"လူမှုကွန်ရက်"
+],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တခြားသူတွေနဲ့ တင်စာ၊ စာ မျှဝေတဲ့ ဝက်ဘ်ဆိုက်နဲ့ အက်ပ်တွေ။",
+"def_en": "Websites and apps for sharing posts and messages with others.",
+"def_zh": "與他人分享貼文和訊息的網站和應用程式。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လူမှုကွန်ယက်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/sustainable_agriculture_with_biofertilizer"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "socialist",
 "en": "socialist",
 "zh": "",
@@ -69834,6 +74289,68 @@
 "sense": 0
 },
 {
+"id": "soil-fertility",
+"en": "soil fertility",
+"zh": "土壤肥力",
+"zh_cn": "",
+"term": "မြေဆီဩဇာ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေဆီလွှာ အပင်ကို ဘယ်လောက် အာဟာရပေးနိုင်သလဲ။",
+"def_en": "How well a soil can feed plants.",
+"def_zh": "土壤供給植物養分的能力。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေဆီဩဇာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_157"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "soil-moisture",
+"en": "soil moisture",
+"zh": "土壤水分",
+"zh_cn": "",
+"term": "မြေတွင်းအစိုဓာတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေထဲမှာ ရှိနေတဲ့ ရေ။",
+"def_en": "The water held in the soil.",
+"def_zh": "土壤中含有的水分。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေတွင်းအစိုဓာတ်",
+"url": "https://www.greenwaymyanmar.com/articles/weather/GreenWayagriweather"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "soil-organic-matter",
 "en": "soil organic matter",
 "zh": "土壤有機質",
@@ -69857,6 +74374,37 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေဆီလွှာ အော်ဂဲနစ်ပစ္စည်း",
 "url": "https://www.greenwaymyanmar.com/articles/soil/aelatninyokalmha-thinhanpintwe-mkhyawetthweseme-myesailwhaasodaaattaeintheinni"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "soil-ph",
+"en": "soil pH",
+"zh": "土壤酸鹼值",
+"zh_cn": "",
+"term": "မြေဆီလွှာချဉ်ငန်ဓာတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေဆီလွှာ ဘယ်လောက် ချဉ်သလဲ ငန်သလဲ။",
+"def_en": "How acid or alkaline a soil is.",
+"def_zh": "土壤偏酸或偏鹼的程度。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေဆီလွှာချဉ်ငန်ဓာတ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_233"
 }
 ],
 "reviewed": false,
@@ -69918,6 +74466,37 @@
 "refs": [
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေဆီလွှာဖွဲ့စည်းပုံ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_233"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "soil-temperature",
+"en": "soil temperature",
+"zh": "土壤溫度",
+"zh_cn": "",
+"term": "မြေဆီလွှာ အပူချိန်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေဆီလွှာ ဘယ်လောက် ပူသလဲ အေးသလဲ။",
+"def_en": "How warm or cold the soil is.",
+"def_zh": "土壤的冷熱程度。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေဆီလွှာ အပူချိန်",
 "url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_233"
 }
 ],
@@ -70040,6 +74619,37 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — နေရောင်ခြည်သုံး",
 "url": "https://www.bbc.com/burmese/articles/cx29mnlxvlvo"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "solar-energy",
+"en": "solar energy",
+"zh": "太陽能",
+"zh_cn": "",
+"term": "နေရောင်ခြည်စွမ်းအင်",
+"others": [],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နေရောင်ခြည်ကနေ ရတဲ့ စွမ်းအင်။",
+"def_en": "Energy from sunlight.",
+"def_zh": "來自陽光的能量。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — နေရောင်ခြည်စွမ်းအင်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_232"
 }
 ],
 "reviewed": false,
@@ -71022,6 +75632,37 @@
 "sense": 0
 },
 {
+"id": "sphagnum-moss",
+"en": "sphagnum moss",
+"zh": "水苔",
+"zh_cn": "",
+"term": "စပါဂနမ်ရေညှိခြောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သစ်ခွ၊ ပျိုးပင်တွေအတွက် ရေထိန်းဖို့ သုံးတဲ့ ရေညှိခြောက်။",
+"def_en": "A dried bog moss used to hold water for orchids and seedlings.",
+"def_zh": "乾燥的泥炭蘚，用來為蘭花和幼苗保水。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စပါဂနမ်ရေညှိခြောက်",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/sphagnum_moss"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "spherical",
 "en": "spherical",
 "zh": "球的、球體的、球形的",
@@ -71055,6 +75696,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "spices",
+"en": "spices",
+"zh": "香料",
+"zh_cn": "",
+"term": "ဟင်းခတ်အမွေးအကြိုင်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အစားအစာ အရသာထည့်ဖို့ သုံးတဲ့ အခြောက်ခံ အစေ့၊ အခေါက်၊ အမြစ်။",
+"def_en": "Dried seeds, bark or roots used to flavour food.",
+"def_zh": "用來調味的乾燥種子、樹皮或根。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဟင်းခတ်အမွေးအကြိုင်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_190"
 }
 ],
 "reviewed": false,
@@ -71304,6 +75976,37 @@
 "sense": 0
 },
 {
+"id": "sprinkler",
+"en": "sprinkler",
+"zh": "灑水器",
+"zh_cn": "",
+"term": "ရေပန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်ပေါ် ရေဖျန်းပေးတဲ့ ကိရိယာ။",
+"def_en": "A device that sprays water over plants.",
+"def_zh": "把水噴灑在植物上的裝置。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေပန်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_237"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "sprinkler-irrigation",
 "en": "sprinkler irrigation",
 "zh": "噴灌",
@@ -71405,6 +76108,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "staple-food",
+"en": "staple food",
+"zh": "主食",
+"zh_cn": "",
+"term": "အဓိကအစားအစာ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ထမင်းလို နေ့စဉ် စားတဲ့ အဓိက အစားအစာ။",
+"def_en": "The main food a people eats every day, such as rice.",
+"def_zh": "一個民族每天吃的主要食物，如米飯。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အဓိကအစားအစာ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_229"
 }
 ],
 "reviewed": false,
@@ -71810,6 +76544,37 @@
 {
 "text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 142 · CC BY-NC-SA — အရေးပေါ်အခြေအနေ",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=142"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "statistics",
+"en": "statistics",
+"zh": "統計學",
+"zh_cn": "",
+"term": "စာရင်းအင်းပညာ",
+"others": [],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကိန်းဂဏန်းတွေ စုဆောင်း ဆန်းစစ်တဲ့ ပညာ။",
+"def_en": "The science of collecting and analysing numbers.",
+"def_zh": "收集與分析數據的科學。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စာရင်းအင်းပညာ",
+"url": "https://www.greenwaymyanmar.com/articles/health/Cancer_base_Statistics"
 }
 ],
 "reviewed": false,
@@ -72539,6 +77304,39 @@
 "sense": 0
 },
 {
+"id": "sucrose",
+"en": "sucrose",
+"zh": "蔗糖",
+"zh_cn": "",
+"term": "ဆူးခရို့စ်",
+"others": [
+"ကြံသကြား"
+],
+"status": "open",
+"domains": [
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကြံ၊ ချဉ်ဥနီကနေ ရတဲ့ သာမန် သကြား။",
+"def_en": "Ordinary table sugar, from cane or beet.",
+"def_zh": "一般食用糖，來自甘蔗或甜菜。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဆူးခရို့စ်",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/molasses_EM"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "sufficiently",
 "en": "sufficiently",
 "zh": "",
@@ -72642,6 +77440,68 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "sugar-crop",
+"en": "sugar crop",
+"zh": "糖料作物",
+"zh_cn": "",
+"term": "သကြားထွက်သီးနှံ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကြံလို သကြားလုပ်ဖို့ စိုက်တဲ့ သီးနှံ။",
+"def_en": "A crop grown to make sugar, such as sugarcane.",
+"def_zh": "用來製糖的作物，如甘蔗。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သကြားထွက်သီးနှံ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_224"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "sugarcane",
+"en": "sugarcane",
+"zh": "甘蔗",
+"zh_cn": "",
+"term": "ကြံ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပင်စည်ထဲက သကြားအတွက် စိုက်တဲ့ မြက်ပင်ရှည်။",
+"def_en": "A tall grass grown for the sugar in its stem.",
+"def_zh": "為了莖中糖分而種的高大禾草。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကြံ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_229"
 }
 ],
 "reviewed": false,
@@ -73278,6 +78138,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "sushi",
+"en": "sushi",
+"zh": "壽司",
+"zh_cn": "",
+"term": "ဆူရှီ",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရှာလကာရည်ရောထမင်းပေါ် ငါးစိမ်း စသည် တင်တဲ့ ဂျပန်အစားအစာ။",
+"def_en": "Japanese food of vinegared rice with raw fish or other toppings.",
+"def_zh": "醋飯配生魚等配料的日本料理。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဆူရှီ",
+"url": "https://www.greenwaymyanmar.com/articles/health/edible_non_edible_fish_eg"
 }
 ],
 "reviewed": false,
@@ -74350,6 +79241,37 @@
 "sense": 0
 },
 {
+"id": "taproot",
+"en": "taproot",
+"zh": "主根",
+"zh_cn": "",
+"term": "ရေသောက်မြစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အောက်ကို တည့်တည့် စိုက်ဆင်းတဲ့ အဓိက အမြစ်။",
+"def_en": "A main root that grows straight down.",
+"def_zh": "往下直長的主要根。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေသောက်မြစ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_225"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "taro",
 "en": "taro",
 "zh": "芋頭",
@@ -74921,6 +79843,39 @@
 "sense": 0
 },
 {
+"id": "temperate-region",
+"en": "temperate region",
+"zh": "溫帶地區",
+"zh_cn": "",
+"term": "သမပိုင်းဒေသ",
+"others": [
+"သမပိုင်းနိုင်ငံ"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပူပိုင်းနဲ့ ဝင်ရိုးစွန်းကြား ရာသီလေးမျိုးရှိတဲ့ ဒေသ။",
+"def_en": "Areas between the tropics and the polar regions with four seasons.",
+"def_zh": "介於熱帶與極地之間、四季分明的地區。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သမပိုင်းဒေသ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/sunflower_success_cultivation"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "temperature",
 "en": "temperature",
 "zh": "溫度",
@@ -75311,6 +80266,37 @@
 "sense": 0
 },
 {
+"id": "textile-industry",
+"en": "textile industry",
+"zh": "紡織業",
+"zh_cn": "",
+"term": "အဝတ်အထည်လုပ်ငန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အထည်နဲ့ အဝတ်အစား ထုတ်တဲ့ လုပ်ငန်း။",
+"def_en": "The industry that makes cloth and clothing.",
+"def_zh": "製造布料和衣服的產業。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အဝတ်အထည်လုပ်ငန်း",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_224"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "texture-tactile-property",
 "en": "texture (tactile property)",
 "zh": "紋理、質地",
@@ -75455,6 +80441,37 @@
 "def_my": "အဝါရောင် ပန်း ပွင့်တဲ့ ပဲမျိုးနွယ် အပင်။",
 "def_en": "A bean-family plant with yellow flowers.",
 "def_zh": "開黃花的豆科植物（野決明）。",
+"sense": 0
+},
+{
+"id": "thiamine",
+"en": "thiamine",
+"zh": "硫胺素（維生素 B1）",
+"zh_cn": "",
+"term": "သိုင်ယာမင်း",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဗီတာမင် B1၊ အစာကို စွမ်းအင်အဖြစ် ပြောင်းဖို့ လိုတယ်။",
+"def_en": "Vitamin B1, needed to turn food into energy.",
+"def_zh": "維生素 B1，把食物轉成能量所需。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သိုင်ယာမင်း",
+"url": "https://www.greenwaymyanmar.com/articles/health/health_benefit_winged_pea"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -76002,6 +81019,37 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "tillage",
+"en": "tillage",
+"zh": "耕作",
+"zh_cn": "",
+"term": "ထွန်ရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ထွန်ယက် တူးဆွပြီး မြေပြင်ဆင်ခြင်း။",
+"def_en": "Preparing soil by ploughing and digging.",
+"def_zh": "以犁耕和翻土整地。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ထွန်ရေး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_178"
 }
 ],
 "reviewed": false,
@@ -76809,6 +81857,37 @@
 "def_my": "အပင်နဲ့ သက်ရှိ အတွက် နည်းနည်းလေးပဲ လိုပေမယ့် မရှိမဖြစ် လိုတဲ့ ဒြပ်စင်။",
 "def_en": "An element that occurs at very small quantities in the body but is nonetheless important for many biological processes.",
 "def_zh": "生物只需極少量但不可缺少的元素（微量元素）。",
+"sense": 0
+},
+{
+"id": "tractor",
+"en": "tractor",
+"zh": "拖拉機",
+"zh_cn": "",
+"term": "ထွန်စက်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ထွန်ယက်ကိရိယာ ဆွဲတဲ့ အားကောင်းတဲ့ လယ်ယာသုံးယာဉ်။",
+"def_en": "A powerful farm vehicle for pulling ploughs and machines.",
+"def_zh": "拉動犁和農機的強力農用車輛。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ထွန်စက်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_186"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -77688,6 +82767,37 @@
 "sense": 0
 },
 {
+"id": "tropics",
+"en": "tropics",
+"zh": "熱帶地區",
+"zh_cn": "",
+"term": "အပူပိုင်းဒေသ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အီကွေတာအနီးက ပူတဲ့ ဒေသ။",
+"def_en": "The warm regions near the equator.",
+"def_zh": "赤道附近的溫暖地區。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အပူပိုင်းဒေသ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_196"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "trumpet",
 "en": "trumpet",
 "zh": "木蝴蝶果",
@@ -77904,6 +83014,37 @@
 "def_my": "နွေဦးမှာ အရောင်စုံ ခွက်ပုံ ပန်း ပွင့်တဲ့ ဥ ပန်းပင်။",
 "def_en": "Any of numerous perennial bulbous herbs having linear or broadly lanceolate leaves and usually a single showy flower.",
 "def_zh": "春天開各色杯狀花的球根植物（鬱金香）。",
+"sense": 0
+},
+{
+"id": "tumour",
+"en": "tumour",
+"zh": "腫瘤",
+"zh_cn": "",
+"term": "အကျိတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်၊ ကိုယ်ခန္ဓာမှာ ပုံမှန်မဟုတ်တဲ့ အလုံးအကျိတ်။",
+"def_en": "An abnormal lump of tissue in a plant or body.",
+"def_zh": "植物或身體上的異常組織團塊。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အကျိတ်",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/control_methods_bacteria_disease"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -78785,6 +83926,37 @@
 "sense": 0
 },
 {
+"id": "upland-rice",
+"en": "upland rice",
+"zh": "陸稻（旱稻）",
+"zh_cn": "",
+"term": "တောင်ယာစပါး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေမလွှမ်းဘဲ တောင်စောင်း ခြောက်မြေမှာ စိုက်တဲ့ စပါး။",
+"def_en": "Rice grown on dry hillsides without flooded fields.",
+"def_zh": "在乾旱山坡上、不淹水種植的稻。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — တောင်ယာစပါး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/agro_forestry_part_three"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "upper-house",
 "en": "upper house",
 "zh": "上議院",
@@ -79286,6 +84458,68 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပင်ပိုင်းဆိုင်ရာကြီးထွားမှု",
 "url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_226"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "vegetative-phase",
+"en": "vegetative phase",
+"zh": "營養生長期",
+"zh_cn": "",
+"term": "ပင်ပိုင်းကြီးထွားသည့်ကာလ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပန်းမပွင့်ခင် အရွက်၊ ပင်စည် ကြီးထွားတဲ့ ကာလ။",
+"def_en": "The period when a plant grows leaves and stems before flowering.",
+"def_zh": "開花前長葉長莖的時期。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပင်ပိုင်းကြီးထွားသည့်ကာလ",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/agri_knowledge_july_2026"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "vegetative-propagation",
+"en": "vegetative propagation",
+"zh": "營養繁殖",
+"zh_cn": "",
+"term": "ပင်ပိုင်းဆိုင်ရာမျိုးပွားမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မျိုးစေ့မဟုတ်ဘဲ ကိုင်းဖြတ်၊ ဥ စတာတွေနဲ့ အပင်သစ် ပွားခြင်း။",
+"def_en": "Growing new plants from cuttings, bulbs or other parts instead of seed.",
+"def_zh": "用插條、球莖等而非種子繁殖新植株。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပင်ပိုင်းဆိုင်ရာမျိုးပွားမှု",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_124"
 }
 ],
 "reviewed": false,
@@ -79934,6 +85168,37 @@
 "sense": 0
 },
 {
+"id": "virus",
+"en": "virus",
+"zh": "病毒",
+"zh_cn": "",
+"term": "ဗိုင်းရပ်စ်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သက်ရှိဆဲလ်ထဲမှာသာ ပွားနိုင်ပြီး ရောဂါဖြစ်စေတဲ့ ပိုးအသေးလေး။",
+"def_en": "A tiny germ that can only grow inside living cells and causes disease.",
+"def_zh": "只能在活細胞內繁殖、會引起疾病的微小病原。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဗိုင်းရပ်စ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_167"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "visa",
 "en": "visa",
 "zh": "簽證",
@@ -79994,6 +85259,37 @@
 "def_my": "ပျစ်ပြီး စေးကပ်တဲ့ ပစ္စည်း။",
 "def_en": "A thick, sticky substance.",
 "def_zh": "濃稠黏膩的物質（黏稠物質）。",
+"sense": 0
+},
+{
+"id": "visibility",
+"en": "visibility",
+"zh": "能見度",
+"zh_cn": "",
+"term": "အဝေးမြင်စွမ်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြူဆိုင်းချိန် စသည်မှာ ဘယ်လောက် အဝေး မြင်နိုင်သလဲ။",
+"def_en": "How far you can see, for example in fog.",
+"def_zh": "在霧中等情況下能看多遠。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အဝေးမြင်စွမ်း",
+"url": "https://www.greenwaymyanmar.com/articles/weather/fog_weather"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -80429,6 +85725,37 @@
 "sense": 0
 },
 {
+"id": "warning-level",
+"en": "warning level",
+"zh": "警戒水位",
+"zh_cn": "",
+"term": "သတိပေးရေမှတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေကြီးနိုင်လို့ သတိပေးရတဲ့ မြစ်ရေအမြင့်။",
+"def_en": "The river height at which people are warned of flooding.",
+"def_zh": "發出洪水警告的河川水位。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သတိပေးရေမှတ်",
+"url": "https://www.greenwaymyanmar.com/articles/weather/weather_forecast_by_U_Win_Naing_sep_sixteen_2024"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "wasp",
 "en": "wasp",
 "zh": "黃蜂",
@@ -80675,6 +86002,37 @@
 "sense": 0
 },
 {
+"id": "water-management",
+"en": "water management",
+"zh": "水資源管理",
+"zh_cn": "",
+"term": "ရေစီမံခန့်ခွဲမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေသုံးစွဲမှုကို စီစဉ် ထိန်းချုပ်ခြင်း။",
+"def_en": "Planning and controlling how water is used.",
+"def_zh": "規劃和控制用水。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေစီမံခန့်ခွဲမှု",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_214"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "water-pump",
 "en": "water pump",
 "zh": "水泵",
@@ -80700,6 +86058,37 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေဖိအားပေးစက်",
 "url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_237"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "water-quality",
+"en": "water quality",
+"zh": "水質",
+"zh_cn": "",
+"term": "ရေအရည်အသွေး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေ ဘယ်လောက် သန့်ပြီး သုံးဖို့ သင့်တော်သလဲ။",
+"def_en": "How clean and suitable water is for use.",
+"def_zh": "水的乾淨程度與是否適合使用。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေအရည်အသွေး",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
 }
 ],
 "reviewed": false,
@@ -80740,6 +86129,37 @@
 "def_my": "အရိုး အခေါင်းပေါက် ရှိပြီး ရေထဲ ဒါမှမဟုတ် စိုစွတ်တဲ့ မြေမှာ ပေါက်တဲ့ ဟင်းရွက်။",
 "def_en": "A leafy vegetable with hollow stems that grows in wet places.",
 "def_zh": "莖中空、長在水邊或濕地的葉菜（空心菜）。",
+"sense": 0
+},
+{
+"id": "water-stress",
+"en": "water stress",
+"zh": "水分逆境",
+"zh_cn": "",
+"term": "ရေဖိစီးမှုဒဏ်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေနည်းလွန်း၊ များလွန်းလို့ အပင် ခံရတဲ့ ဒဏ်။",
+"def_en": "Harm to a plant from too little or too much water.",
+"def_zh": "水太少或太多對植物造成的傷害。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေဖိစီးမှုဒဏ်",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/plant_use_strategic_water_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -81244,6 +86664,68 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "weed",
+"en": "weed",
+"zh": "雜草",
+"zh_cn": "",
+"term": "ပေါင်းပင်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မလိုချင်တဲ့ နေရာမှာ ပေါက်နေတဲ့ အပင်။",
+"def_en": "A plant growing where it is not wanted.",
+"def_zh": "長在不該長的地方的植物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပေါင်းပင်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "weed-control",
+"en": "weed control",
+"zh": "雜草防治",
+"zh_cn": "",
+"term": "ပေါင်းပင်ထိန်းချုပ်မှု",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သီးနှံ မထိခိုက်အောင် ပေါင်းပင်တွေကို ထိန်းချုပ်ခြင်း။",
+"def_en": "Keeping weeds down so they do not harm crops.",
+"def_zh": "抑制雜草避免危害作物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပေါင်းပင်ထိန်းချုပ်မှု",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/rice_propagation_three"
 }
 ],
 "reviewed": false,
@@ -82584,6 +88066,37 @@
 "sense": 0
 },
 {
+"id": "wood-ash",
+"en": "wood ash",
+"zh": "草木灰",
+"zh_cn": "",
+"term": "သစ်သားပြာ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေထဲ ပိုတက်စီယမ် ဖြည့်ဖို့ သုံးတဲ့ သစ်သားမီးလောင်ပြာ။",
+"def_en": "Ash from burnt wood, used to add potassium to soil.",
+"def_zh": "燒木頭的灰，用來給土壤補鉀。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သစ်သားပြာ",
+"url": "https://www.greenwaymyanmar.com/articles/plantnutrients/pigeon_droppings_for_fertilizer"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "wood-vinegar",
 "en": "wood vinegar",
 "zh": "木醋液",
@@ -83479,6 +88992,37 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=yoga"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yoghurt",
+"en": "yoghurt",
+"zh": "優格",
+"zh_cn": "",
+"term": "ဒိန်ချဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အကျိုးပြုဘက်တီးရီးယားကြောင့် ပျစ်ပြီး ချဉ်လာတဲ့ နို့။",
+"def_en": "Milk thickened and soured by helpful bacteria.",
+"def_zh": "牛奶經益菌發酵變稠變酸的食品。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဒိန်ချဉ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_206"
 }
 ],
 "reviewed": false,
