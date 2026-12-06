@@ -33,7 +33,8 @@ DOM = {"agri": ["🌱", "စိုက်ပျိုးရေးနှင့် 
        "work": ["💼", "အလုပ်နှင့် စီးပွားရေး", "Work & business", "職場與商業"],
        "law": ["🏛️", "ဥပဒေနှင့် ရွှေ့ပြောင်းနေထိုင်ခြင်း", "Law & immigration", "法律與移民"],
        "health": ["🩺", "ကျန်းမာရေး", "Health", "健康與醫療"],
-       "daily": ["🏠", "နေ့စဉ်ဘဝ", "Daily life", "日常生活"]}
+       "daily": ["🏠", "နေ့စဉ်ဘဝ", "Daily life", "日常生活"],
+       "general": ["📖", "အထွေထွေ ဝေါဟာရ", "General words", "一般詞彙"]}
 ST = {"rec": "မြန်မာ အခေါ်အဝေါ် · Burmese term", "both": "နှစ်မျိုးလုံး သုံးနိုင် · Both in use",
       "open": "ဘာသာပြန် ရှာဆဲ · Rendering wanted"}
 WF = {"existing": "ရှိပြီးသား စကားလုံး · Existing word", "extension": "အဓိပ္ပာယ် ချဲ့ထွင်ခြင်း · Semantic extension",
