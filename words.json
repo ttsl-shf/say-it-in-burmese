@@ -407,7 +407,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အကောင့်",
+"url": "https://www.bbc.com/burmese/articles/cwvg28lndez6o"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -2619,6 +2624,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=amino+acid"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အမိုင်နိုအက်စစ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_241"
 }
 ],
 "wf": [
@@ -2655,6 +2664,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=ammonia"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အမ်မိုးနီးယား",
+"url": "https://www.greenwaymyanmar.com/articles/health/Beware_PM2.5_Air_Pollution"
 }
 ],
 "wf": [
@@ -3235,6 +3248,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=aphids"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပျပိုး",
+"url": "https://www.greenwaymyanmar.com/articles/ecosystem/Wulong_Karst_National_Geology_Park"
 }
 ],
 "wf": [],
@@ -3273,7 +3290,16 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အက်ပ်",
+"url": "https://www.bbc.com/burmese/articles/c67021y4d5pzo"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အက်ပလီကေးရှင်း",
+"url": "https://www.greenwaymyanmar.com/articles/international_news/Elnino_impact_cambodia"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -4128,7 +4154,16 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အာဆင်းနစ်",
+"url": "https://www.bbc.com/burmese/articles/ckd61jez1leno"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာ — အာဆင်းနစ်",
+"url": "https://www.rfa.org/burmese/news/2026/11/27/min-aung-hlaing-vietnam-trip-icj/"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -4341,7 +4376,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဉာဏ်ရည်တု",
+"url": "https://www.bbc.com/burmese/articles/c67021y4d5pzo"
+}
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -6983,12 +7023,23 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဇီဝမြေသြဇာ",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/agricultural_knowledge_december_2026"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဇီဝမြေဩဇာ",
+"url": "https://www.greenwaymyanmar.com/articles/plantnutrients/biofertilizer"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဇီဝမြေဩဇာ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -9603,7 +9654,16 @@
 "form": "ငွေ (money) + သုံး (spend) + စီမံချက် (plan)",
 "id": "budget",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဘတ်ဂျက်",
+"url": "https://www.bbc.com/burmese/articles/cwm2me329lp8o"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: VOA မြန်မာ — ဘတ်ဂျက်",
+"url": "https://burmese.voanews.com/a/continuing-the-reduction-of-the-federal-bureaucracy/8011617.html"
+}
+],
 "wf": [
 "compound"
 ],
@@ -10125,6 +10185,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=bus"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဘတ်စ်ကား",
+"url": "https://www.bbc.com/burmese/articles/cm4g1ngg70w0o"
 }
 ],
 "reviewed": false,
@@ -10518,6 +10582,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=calcium"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကယ်လစီယမ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_241"
 }
 ],
 "wf": [
@@ -10526,7 +10594,8 @@
 "others": [
 "ကယ်လဆီယမ်",
 "အရိုးဓာတ်",
-"ထုံးဓာတ်"
+"ထုံးဓာတ်",
+"ကယ်လ်ဆီယမ်"
 ],
 "note_my": "မြန်မာ မူလ အမည် မရှိတဲ့ ဒြပ်စင်တွေကို နိုင်ငံတကာ အသံထွက်အတိုင်း ထားပါတယ်။",
 "note_en": "Elements without a traditional Burmese name keep their international name.",
@@ -10976,6 +11045,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=cancer"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကင်ဆာ",
+"url": "https://www.greenwaymyanmar.com/articles/health/oral_cancer"
 }
 ],
 "reviewed": false,
@@ -11656,6 +11729,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=cartoon"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ကာတွန်း",
+"url": "https://www.bbc.com/burmese/articles/cm4g1ngg70w0o"
 }
 ],
 "reviewed": false,
@@ -11756,7 +11833,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပီလောပီနံ",
+"url": "https://www.greenwaymyanmar.com/articles/ecosystem/baboo_rat"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -12230,6 +12312,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=cell+wall"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဆဲလ်နံရံ",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/fruit_ripening_gas_ethylene"
 }
 ],
 "wf": [],
@@ -12452,7 +12538,16 @@
 "note_my": "တချို့က ဆင်တာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
 "note_en": "Sometimes written ဆင်တာ, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စင်တာ",
+"url": "https://www.greenwaymyanmar.com/articles/weather/superelnino2027"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာ — စင်တာ",
+"url": "https://www.rfa.org/burmese/news/2026/12/04/myanmar-women-income-loss-livelihood-crisis/"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -12783,7 +12878,16 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာ — ဓာတ်မြေသြဇာ",
+"url": "https://www.rfa.org/burmese/news/2026/12/03/onion-price-climb-up-due-to-wars/"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဓာတ်မြေသြဇာ",
+"url": "https://www.bbc.com/burmese/articles/cw14300v0kreo"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -13742,7 +13846,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဂန္ဓမာပန်း",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/Different_responses_chrysanthemum_depend_on_%20light_exposure"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -15810,7 +15919,12 @@
 "form": "",
 "note_zh": "已完全融入緬甸文，收錄是為了說明來源。",
 "id": "company",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: VOA မြန်မာ — ကုမ္ပဏီ",
+"url": "https://burmese.voanews.com/a/china-kyauk-phyu-projects-among-fighting-/8010558.html"
+}
+],
 "wf": [
 "borrowing"
 ],
@@ -16061,7 +16175,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေဆွေး",
+"url": "https://www.greenwaymyanmar.com/articles/plantnutrients/advantages_raw_cow_faeces"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -16231,6 +16350,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=computer"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ကွန်ပျူတာ",
+"url": "https://www.bbc.com/burmese/articles/c5j9mzez31jro"
 }
 ],
 "reviewed": false,
@@ -17776,7 +17899,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လှည့်စိုက်ခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/advantages_crop_rotation"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -18230,7 +18358,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာ — ဆိုင်ကယ်",
+"url": "https://www.rfa.org/burmese/news/2026/11/27/poor-lives-0f-crab-farmers-in-bogalay-township/"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -18795,7 +18928,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဒေတာ",
+"url": "https://www.greenwaymyanmar.com/articles/weather/weather_forecast_nov_18_2026"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -19225,6 +19363,14 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=democracy"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဒီမိုကရေစီ",
+"url": "https://www.bbc.com/burmese/articles/c6y4jp43y2wvo"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: VOA မြန်မာ — ဒီမိုကရေစီ",
+"url": "https://burmese.voanews.com/a/8006213.html"
 }
 ],
 "reviewed": false,
@@ -20030,6 +20176,14 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=director"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ညွှန်ကြားရေးမှူး",
+"url": "https://www.bbc.com/burmese/articles/c6x2w3pw2g9ko"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာ — ဒါရိုက်တာ",
+"url": "https://www.rfa.org/burmese/news/2026/12/04/china-min-zin-criminal-detention/"
 }
 ],
 "reviewed": false,
@@ -20317,7 +20471,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ပေါင်းခံ",
+"url": "https://www.bbc.com/burmese/articles/c3qjn4jnqe9eo"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -22155,6 +22314,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=electric+car"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — လျှပ်စစ်ကား",
+"url": "https://www.bbc.com/burmese/articles/c68x0j2rqpy4o"
 }
 ],
 "wf": [
@@ -22421,6 +22584,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=email"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အီးမေး",
+"url": "https://www.bbc.com/burmese/articles/c3ewv2zyqvl0o"
 }
 ],
 "reviewed": false,
@@ -22761,6 +22928,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=engineer"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: VOA မြန်မာ — အင်ဂျင်နီယာ",
+"url": "https://burmese.voanews.com/a/bridge-under-construction-collapse-and-kill-workers/8011596.html"
 }
 ],
 "reviewed": false,
@@ -22891,6 +23062,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=enzyme"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အင်ဇိုင်း",
+"url": "https://www.greenwaymyanmar.com/articles/plantnutrients/soybean-nutrients"
 }
 ],
 "wf": [
@@ -27787,7 +27962,16 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မှိုသတ်ဆေး",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/wet_rot_symptom"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — မှိုသတ်ဆေး",
+"url": "https://www.bbc.com/burmese/articles/cw4g17k13415o"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -27903,7 +28087,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဂိမ်း",
+"url": "https://www.bbc.com/burmese/articles/cw14300v0kreo"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -28302,6 +28491,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=gear"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဂီယာ",
+"url": "https://www.bbc.com/burmese/articles/c6x2w3pw2g9ko"
 }
 ],
 "reviewed": false,
@@ -29891,7 +30084,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေအောက်ရေ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_249"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -31530,7 +31728,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လက်ခံပင်",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/wet_rot_symptom"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -32189,7 +32392,16 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — လူဝင်မှုကြီးကြပ်ရေး",
+"url": "https://www.bbc.com/burmese/articles/cm3vq421e69eo"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာ — လူဝင်မှုကြီးကြပ်ရေး",
+"url": "https://www.rfa.org/burmese/news/2026/12/03/hrw-urges-malaysia-to-halt-forced-returns-to-myanmar/"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -32237,7 +32449,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကိုယ်ခံအားစနစ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_241"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -33347,6 +33564,14 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=internet"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အင်တာနက်",
+"url": "https://www.bbc.com/burmese/articles/c67021y4d5pzo"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အင်တာနက်",
+"url": "https://www.greenwaymyanmar.com/articles/modernagri/GIS_technology"
 }
 ],
 "reviewed": false,
@@ -34798,6 +35023,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ကျောက်ကပ်",
+"url": "https://www.bbc.com/burmese/articles/c54gner1vn7ro"
 }
 ],
 "reviewed": false,
@@ -35739,6 +35968,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အူမကြီး",
+"url": "https://www.bbc.com/burmese/articles/c54gner1vn7ro"
 }
 ],
 "reviewed": false,
@@ -36520,7 +36753,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စပါးလင်",
+"url": "https://www.greenwaymyanmar.com/articles/aquaculturemain/calico_clam_nature"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -36964,7 +37202,16 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — လိုင်စင်",
+"url": "https://www.bbc.com/burmese/articles/cqlyk1zm7pdro"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လိုင်စင်",
+"url": "https://www.greenwaymyanmar.com/articles/international_news/Japan_Is_Losing_Its_Most_Valuable_Crops%20"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -38825,6 +39072,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=lutein"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — လူတင်း",
+"url": "https://www.bbc.com/burmese/articles/cw4g17k13415o"
 }
 ],
 "wf": [
@@ -39480,7 +39731,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မန်ကိုဇက်",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/paddy_leaves_trimming_method"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -40710,6 +40966,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=microorganism"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အဏုဇီဝ",
+"url": "https://www.greenwaymyanmar.com/articles/plantnutrients/biofertilizer"
 }
 ],
 "wf": [],
@@ -41660,6 +41920,10 @@
 {
 "text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
 "url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မော်လီကျူး",
+"url": "https://www.greenwaymyanmar.com/articles/international_news/modified_bacteria_instead_fertilizer"
 }
 ],
 "wf": [],
@@ -42153,7 +42417,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပိုးဖလံ",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/mango_shoot_webber"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -42274,6 +42543,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=motorcar"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မော်တော်ကား",
+"url": "https://www.greenwaymyanmar.com/articles/health/Beware_PM2.5_Air_Pollution"
 }
 ],
 "reviewed": false,
@@ -43568,7 +43841,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သဘာဝရန်သူ",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/mango_shoot_webber"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -43970,6 +44248,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အာရုံကြော",
+"url": "https://www.bbc.com/burmese/articles/c54gner1vn7ro"
 }
 ],
 "reviewed": false,
@@ -45179,6 +45461,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=oats"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အုတ်ဂျုံ",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/advantages_crop_rotation"
 }
 ],
 "wf": [],
@@ -45744,7 +46030,16 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အွန်လိုင်း",
+"url": "https://www.bbc.com/burmese/articles/c67021y4d5pzo"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: VOA မြန်မာ — အွန်လိုင်း",
+"url": "https://burmese.voanews.com/a/myanmar-migrant-workers-water-festival-vacation-days-/8010579.html"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -46017,7 +46312,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အော်ဒါ",
+"url": "https://www.bbc.com/burmese/articles/cmn45232pg8go"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -46092,6 +46392,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=organic+fertilizer"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — သဘာဝမြေသြဇာ",
+"url": "https://www.bbc.com/burmese/articles/cw4g17k13415o"
 }
 ],
 "wf": [],
@@ -47662,7 +47966,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ပင်စင်",
+"url": "https://www.bbc.com/burmese/articles/c68x0j2rqpy4o"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -48033,7 +48342,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဖျက်ပိုး",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/mango_shoot_webber"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -48063,6 +48377,14 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=pesticide"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပိုးသတ်ဆေး",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/agricultural_knowledge_december_2026"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ပိုးသတ်ဆေး",
+"url": "https://www.bbc.com/burmese/articles/c3qjn4jnqe9eo"
 }
 ],
 "wf": [],
@@ -48127,7 +48449,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ချဉ်ငံဓာတ်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_249"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -48338,6 +48665,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=phosphorus"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဖော့စဖရတ်",
+"url": "https://www.greenwaymyanmar.com/articles/health/Sea_Grapes_nature"
 }
 ],
 "wf": [],
@@ -48345,7 +48676,8 @@
 "note_en": "",
 "sci": "",
 "others": [
-"ဖော့စဖရတ်"
+"ဖော့စဖရတ်",
+"ဖော့စဖောရပ်စ်"
 ],
 "reviewed": false,
 "added": "",
@@ -48972,6 +49304,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=pizza"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ပီဇာ",
+"url": "https://www.bbc.com/burmese/articles/cmeq4ydqdwwyo"
 }
 ],
 "reviewed": false,
@@ -49102,6 +49438,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=plant+hormone"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အပင်ဟော်မုန်း",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/fruit_ripening_gas_ethylene"
 }
 ],
 "wf": [],
@@ -49140,7 +49480,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ပလာဇာ",
+"url": "https://www.bbc.com/burmese/articles/c68x0j2rqpy4o"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -49736,7 +50081,16 @@
 "ပို့စ်",
 "ကပ်စာ"
 ],
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ပို့စ်",
+"url": "https://www.bbc.com/burmese/articles/c3ewv2zyqvl0o"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပို့စ်",
+"url": "https://www.greenwaymyanmar.com/articles/opportunity/aseinyaawinlanyae-website-athittaemha-etankyiyahinepyisaota-thitaapyikypyila"
+}
+],
 "sci": "",
 "note_zh": "post 是發布在社群媒體或部落格上的一則內容，和 ဆောင်းပါး（文章）不同。တင်စာ 接續大家已經在說的「post တင်တယ်」。",
 "note_en": "A post is a single item put up on social media or a blog, not the same as ဆောင်းပါး (article). တင်စာ builds on the everyday phrase 'post တင်တယ်'.",
@@ -49878,7 +50232,12 @@
 "form": "ဖားဥ (frog spawn) + မှို (fungus) + ရောဂါ (disease)",
 "note_zh": "緬甸文既有說法，優先採用。",
 "id": "powdery-mildew",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဖားဥမှိုရောဂါ",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/agricultural_knowledge_november_2026"
+}
+],
 "wf": [
 "existing"
 ],
@@ -50654,6 +51013,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=protein"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အသားဓာတ်",
+"url": "https://www.greenwaymyanmar.com/articles/plantnutrients/soybean-nutrients"
 }
 ],
 "wf": [],
@@ -52293,7 +52656,12 @@
 "form": "ရေခဲ (ice) + သေတ္တာ (box)",
 "note_zh": "構詞與中文「冰箱」相同：冰＋箱。",
 "id": "refrigerator",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေခဲသေတ္တာ",
+"url": "https://www.greenwaymyanmar.com/articles/health/Sea_Grapes_nature"
+}
+],
 "wf": [
 "compound",
 "calque"
@@ -52924,6 +53292,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=rhizobium"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရိုင်ဇိုဘီယမ်",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/agricultural_knowledge_december_2026"
 }
 ],
 "wf": [
@@ -52965,6 +53337,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=rhizome"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မြေအောက်ပင်စည်",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_250"
 }
 ],
 "wf": [],
@@ -53196,7 +53572,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဖွဲပြာ",
+"url": "https://www.greenwaymyanmar.com/articles/plantnutrients/differences_biochar_ash"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -53841,7 +54222,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အမြစ်ပုပ်ရောဂါ",
+"url": "https://www.greenwaymyanmar.com/articles/weather/weather_forecast_nov_18_2026"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -55458,7 +55844,12 @@
 "form": "လိမ်လည် (deceive) + မှု",
 "id": "scam",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — လိမ်လည်မှု",
+"url": "https://www.bbc.com/burmese/articles/cvglr1x60r03o"
+}
+],
 "wf": [
 "derivation"
 ],
@@ -56929,6 +57320,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=sesame+oil"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — နှမ်းဆီ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_241"
 }
 ],
 "wf": [],
@@ -57289,7 +57684,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရှော့ခ်",
+"url": "https://www.greenwaymyanmar.com/articles/weather/weather_forecast_oct_16_2026"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -58634,7 +59034,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပက်ကျိ",
+"url": "https://www.greenwaymyanmar.com/articles/plantnutrients/differences_biochar_ash"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -60464,6 +60869,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=spore"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စပိုး",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/wet_rot_symptom"
 }
 ],
 "wf": [
@@ -60846,7 +61255,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကစီဓာတ်",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/fruit_ripening_gas_ethylene"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -61204,6 +61618,10 @@
 {
 "text": "Chang, C. B. (2003). “High-interest loans”: the phonology of English loanword adaptation in Burmese (BA thesis, Harvard), p. 31",
 "url": "https://eprints.soas.ac.uk/19117"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာ — စတိုးဆိုင်",
+"url": "https://www.rfa.org/burmese/news/2026/12/04/myanmar-women-income-loss-livelihood-crisis/"
 }
 ],
 "reviewed": false,
@@ -62192,7 +62610,12 @@
 "note_my": "တချို့က စာဗေး လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
 "note_en": "Sometimes written စာဗေး, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာ — စစ်တမ်း",
+"url": "https://www.rfa.org/burmese/news/2026/12/04/myanmar-women-income-loss-livelihood-crisis/"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -63317,7 +63740,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — တက္ကစီ",
+"url": "https://www.bbc.com/burmese/articles/c68x0j2rqpy4o"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -63774,6 +64202,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=television"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ရုပ်မြင်သံကြား",
+"url": "https://www.bbc.com/burmese/articles/c67021y4d5pzo"
 }
 ],
 "wf": [
@@ -63863,6 +64295,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=tennis"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — တင်းနစ်",
+"url": "https://www.bbc.com/burmese/articles/cm4gnrxd6953o"
 }
 ],
 "reviewed": false,
@@ -64836,7 +65272,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဆေးရွက်ကြီး",
+"url": "https://www.greenwaymyanmar.com/articles/health/oral_cancer"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -66875,7 +67316,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ယူနီဖောင်း",
+"url": "https://www.bbc.com/burmese/articles/c67824v4dn42o"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -67101,6 +67547,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=urea"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ယူရီးယား",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/agricultural_knowledge_september_2026"
 }
 ],
 "wf": [
@@ -67793,6 +68243,10 @@
 {
 "text": "Chang, C. B. (2009). English loanword adaptation in Burmese. JSEALS 1, p. 81",
 "url": "https://eprints.soas.ac.uk/18993"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာ — ဗီဒီယို",
+"url": "https://www.rfa.org/burmese/news/2026/12/02/iimm-seeks-evidence-military-airstrikes/"
 }
 ],
 "reviewed": false,
@@ -68002,7 +68456,16 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဗီဇာ",
+"url": "https://www.bbc.com/burmese/articles/cqy0eln3z0n8o"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: VOA မြန်မာ — ဗီဇာ",
+"url": "https://burmese.voanews.com/a/myanmar-migrant-workers-water-festival-vacation-days-/8010579.html"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -68067,6 +68530,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=vitamin"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဗီတာမင်",
+"url": "https://www.greenwaymyanmar.com/articles/health/Sea_Grapes_nature"
 }
 ],
 "reviewed": false,
@@ -68178,6 +68645,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=volleyball"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဘော်လီဘော",
+"url": "https://www.bbc.com/burmese/articles/cwvg28lndez6o"
 }
 ],
 "reviewed": false,
@@ -68989,6 +69460,14 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=webpage"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ကွန်ရက်စာမျက်နှာ",
+"url": "https://www.bbc.com/burmese/articles/cqvg2lyzngkeo"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာ — ကွန်ရက်စာမျက်နှာ",
+"url": "https://www.rfa.org/burmese/news/2026/11/27/sinbaungwe-school-monastery-airstrike-kills/"
 }
 ],
 "wf": [
@@ -69613,7 +70092,12 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ယင်ဖြူ",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/agricultural_knowledge_december_2026"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
@@ -69687,7 +70171,12 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဝိုင်ဖိုင်",
+"url": "https://www.bbc.com/burmese/articles/cj9vp08wvk9o"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],

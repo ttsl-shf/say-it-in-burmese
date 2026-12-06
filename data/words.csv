@@ -193,7 +193,7 @@ big-cat,big cat,大貓,,ကြောင်,,rec,general,existing,,,,Any of sever
 big-sister,big sister,,,အမ,,rec,general,existing,,,,An older sister.,,,,,0,False,2026-12-06
 bike,bike,,,ဘိုက်ခ်,,open,transport,borrowing,,,စက်ဘီး ဒါမှမဟုတ် ဆိုင်ကယ်ကို အတိုခေါ်တာ။,Short for a bicycle or a motorcycle.,腳踏車或機車的簡稱。,,,,0,False,2026-12-06
 binoculars,binoculars,雙目望遠鏡、雙目鏡、雙眼望遠鏡,,မှန်ပြောင်း,,rec,general,existing,,,,An optical instrument designed for simultaneous use by both eyes.,,,,,0,False,2026-12-06
-bio-fertilizer,bio fertilizer,生物肥料,,ဇီဝမြေသြဇာ,,rec,agri,,,,,,,,,,0,False,
+bio-fertilizer,bio fertilizer,生物肥料,,ဇီဝမြေသြဇာ,ဇီဝမြေဩဇာ,rec,agri,,,,,,,,,,0,False,
 biofilm,biofilm,生物膜,,ဇီဝအမြှေးပါး,,rec,agri,,,,,,,,,,0,False,
 biological-control,biological control,生物防治,,ဇီဝနည်းဖြင့်နိုမ်နင်းခြင်း,,rec,agri,,,,,,,,,,0,False,
 bird-s-eye-chili,bird's eye chili,朝天椒,,မိုးထိုးငရုပ်,,rec,agri,,Capsicum annuum,,,,,,,,0,False,
@@ -297,7 +297,7 @@ buy,buy,買、獲得、購買,,ဝယ်,,rec,general,existing,,,,Obtain by purc
 cabbage,cabbage,高麗菜/甘藍,卷心菜、甘蓝,ဂေါ်ဖီထုပ်,မုန်လာထုပ်;ဂော်ဖီထုပ်,rec,agri,,Brassica oleracea var. capitata,,,,,,,,0,False,
 cabbage-white-caterpillar,cabbage white caterpillar,菜青蟲,,လိပ်ပြာဖြူပိုးလောင်းပေါက်ဖတ်,,rec,pest,,Pieris rapae,,,,,,,,0,False,
 cactus,cactus,,,ရှားစောင်း,,rec,agri,existing,,,,Any succulent plant of the family Cactaceae native chiefly to arid regions of the New World and usually having spines.,,,,,0,False,2026-12-06
-calcium,calcium,鈣,,ကယ်လစီယမ်,ကယ်လဆီယမ်;အရိုးဓာတ်;ထုံးဓာတ်,open,chem;agri;health,borrowing,,,,A white metallic element that burns with a brilliant light; the fifth most abundant element in the earth's crust; an important component of most plants and animals.,,မြန်မာ မူလ အမည် မရှိတဲ့ ဒြပ်စင်တွေကို နိုင်ငံတကာ အသံထွက်အတိုင်း ထားပါတယ်။,Elements without a traditional Burmese name keep their international name.,沒有傳統緬甸名稱的元素保留國際音譯。,0,False,
+calcium,calcium,鈣,,ကယ်လစီယမ်,ကယ်လဆီယမ်;အရိုးဓာတ်;ထုံးဓာတ်;ကယ်လ်ဆီယမ်,open,chem;agri;health,borrowing,,,,A white metallic element that burns with a brilliant light; the fifth most abundant element in the earth's crust; an important component of most plants and animals.,,မြန်မာ မူလ အမည် မရှိတဲ့ ဒြပ်စင်တွေကို နိုင်ငံတကာ အသံထွက်အတိုင်း ထားပါတယ်။,Elements without a traditional Burmese name keep their international name.,沒有傳統緬甸名稱的元素保留國際音譯。,0,False,
 calculate,calculate,,,တွက်,တွက်ချက်,rec,general,existing,,,,Make a mathematical calculation or computation.,,,,,0,False,2026-12-06
 calculation,calculation,,,တွက်ချက်ခြင်း,,rec,general,existing,,,,The procedure of calculating; determining something by mathematical or logical methods.,,,,,0,False,2026-12-06
 calendar-month,calendar month,月、月份,,လ,,rec,general,existing,,,,One of the twelve divisions of the calendar year.,,,,,0,False,2026-12-06
@@ -1379,7 +1379,7 @@ phloem,phloem,韌皮部,,သစ်မာတစ်ရှူး,,rec,agri,,,,,"(bo
 phone,phone,電話、手機,,ဖုန်း,တယ်လီဖုန်း;ဖုံး,open,daily;tech,borrowing,,,အဝေးက လူနဲ့ စကားပြောနိုင်တဲ့ ကိရိယာ။,A device for talking to someone far away.,可與遠方的人通話的電話。,မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။,Fully absorbed into Burmese; listed to record its origin.,已完全融入緬甸文，收錄是為了說明來源。,0,False,2026-12-06
 phospholipid,phospholipid,磷脂,,ဖော့စဖရပ်အက်ဆစ်အဆီ,,rec,chem,,,,,Any of various compounds composed of fatty acids and phosphoric acid and a nitrogenous base; an important constituent of membranes.,,,,,0,False,
 phosphorescence,phosphorescence,,,မီးစုန်း,,rec,general,existing,,,,A fluorescence that persists after the bombarding radiation has ceased.,,,,,0,False,2026-12-06
-phosphorus,phosphorus,磷,,ဖော့စဖရပ်,ဖော့စဖရတ်,open,chem,,,,,,,,,,0,False,
+phosphorus,phosphorus,磷,,ဖော့စဖရပ်,ဖော့စဖရတ်;ဖော့စဖောရပ်စ်,open,chem,,,,,,,,,,0,False,
 phosphorylation,phosphorylation,光合磷酸化,,အလင်းဖြင့်ဖော့စဖရပ်အက်ဆစ်ဖွဲ့စည်းခြင်း,,rec,agri,,,,,,,,,,0,False,
 photo,photo,照片,,ဓာတ်ပုံ,ဖိုတို,rec,daily,existing,,ဓာတ် (element) + ပုံ (picture),ကင်မရာနဲ့ ရိုက်ထားတဲ့ ဓာတ်ပုံ။,A representation of a person or scene in the form of a print or transparent slide; recorded by a camera on light-sensitive material.,用相機拍下的照片。,,,,0,False,2026-12-06
 photosynthesis,photosynthesis,光合作用,,အလင်းဖြင့်အစာဖွဲ့စည်းခြင်း,,rec,agri,,,,,Synthesis of compounds with the aid of radiant energy (especially in plants).,,,,,0,False,
