@@ -41,6 +41,8 @@ def main():
             if ZAWGYI.search(v): errs.append(f"{where}: {k} looks like Zawgyi, convert to Unicode")
             if INVISIBLE.search(v): errs.append(f"{where}: {k} has an invisible character")
         for v in [w.get("term", "")] + w.get("others", []):
+            if v and re.search(r"[,၊/;，]", v): errs.append(f"{where}: '{v}' holds several forms; put one form per item (term + others)")
+            if v and re.search(r"([\u102b-\u103e])\1", v): errs.append(f"{where}: '{v}' repeats a vowel or sign mark (typo?)")
             if v and "ဥ်" in v: errs.append(f"{where}: '{v}' uses ဥ် where ဉ် is usual (check spelling)")
         key = (w.get("en", "").lower(), tuple(sorted(w.get("domains", []))))
         if key in seen: errs.append(f"{where}: same English word and field as {seen[key]}; merge them or give different fields")
