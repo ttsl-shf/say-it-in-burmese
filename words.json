@@ -35078,9 +35078,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပြာ၊ ပန်းရောင်၊ အဖြူ ပန်းလုံးကြီးတွေ ပွင့်တဲ့ ချုံပင်။",
+"def_en": "A shrub with large round heads of blue, pink or white flowers.",
+"def_zh": "開藍、粉或白色大球形花的灌木（繡球花）。",
 "sense": 0
 },
 {
@@ -35181,9 +35181,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဖျက်ပိုး ဒါမှမဟုတ် ကပ်ပါးတွေ အစာစားပြီး နေထိုင်တဲ့ အပင်။",
+"def_en": "A plant that a pest or parasite lives and feeds on.",
+"def_zh": "害蟲或寄生生物取食和棲息的植物（寄主植物）。",
 "sense": 0
 },
 {
@@ -35326,9 +35326,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လေထဲမှာ ပါတဲ့ ရေငွေ့ ပမာဏ။",
+"def_en": "The amount of water vapour in the air.",
+"def_zh": "空氣中所含水氣的多少（濕度）。",
 "sense": 0
 },
 {
@@ -35363,9 +35363,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပင်နဲ့ တိရစ္ဆာန် အကြွင်းအကျန် အပြည့်အဝ ဆွေးပြီး ဖြစ်လာတဲ့ အညိုမဲ မြေ၊ မြေဆီ ကောင်းစေတယ်။",
+"def_en": "Dark, fully rotted plant and animal matter that makes soil rich.",
+"def_zh": "動植物殘體完全分解後形成的深色物質，使土壤肥沃（腐植質）。",
 "sense": 0
 },
 {
@@ -35593,9 +35593,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနံ့မွှေးတဲ့ ပန်းလေးတွေ အခိုင်လိုက် ပွင့်တဲ့ ဥ ပန်းပင်။",
+"def_en": "A bulb plant with spikes of fragrant flowers.",
+"def_zh": "由球根長出、開成串芳香小花的植物（風信子）。",
 "sense": 0
 },
 {
@@ -35911,9 +35911,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ရောဂါပိုးကို ကာကွယ် တိုက်ဖျက်တဲ့ ခန္ဓာကိုယ်ရဲ့ စနစ်။",
+"def_en": "The body's system for fighting germs and disease.",
+"def_zh": "身體抵抗病原和疾病的系統（免疫系統）。",
 "sense": 0
 },
 {
@@ -36112,7 +36112,7 @@
 {
 "id": "indian-leek",
 "en": "Indian leek",
-"zh": "",
+"zh": "韭菜根",
 "term": "ဂျူးမြစ်",
 "status": "rec",
 "domains": [
@@ -36130,9 +36130,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဂျူးပင်ရဲ့ အမြစ် ဒါမှမဟုတ် အောက်ပိုင်း၊ ဟင်းချက်စားတယ်။",
+"def_en": "The root or lower part of the garlic chive plant, eaten cooked.",
+"def_zh": "韭菜的根或下部，可煮食。",
 "sense": 0
 },
 {
@@ -36156,9 +36156,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခရမ်းမျိုးနွယ်ဝင် အသီးသေးလေး သီးတဲ့ ဆူးပါ အပင်၊ ဆေးဖက်ဝင်တယ်။",
+"def_en": "A spiny eggplant-family plant with small fruit, used in medicine.",
+"def_zh": "結小果、有刺、可入藥的茄科植物。",
 "sense": 0
 },
 {
@@ -36205,7 +36205,7 @@
 {
 "id": "indian-saffron",
 "en": "Indian saffron",
-"zh": "",
+"zh": "薑黃",
 "term": "နနွင်း",
 "status": "rec",
 "domains": [
@@ -36228,15 +36228,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဟင်းနဲ့ ဆေးမှာ သုံးတဲ့ အဝါရောင် အမြစ်ဥ။",
+"def_en": "A yellow root used in cooking and medicine (turmeric).",
+"def_zh": "用於料理和藥用的黃色根莖（薑黃）。",
 "sense": 0
 },
 {
 "id": "indian-trumpet-fruit",
 "en": "Indian trumpet fruit",
-"zh": "",
+"zh": "木蝴蝶果",
 "term": "ကြောင်လျာသီး",
 "status": "rec",
 "domains": [
@@ -36254,9 +36254,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကြောင်လျှာပင်ရဲ့ ရှည်ရှည် ပြားပြား အတောင့်၊ ဆေးဖက်ဝင်တယ်။",
+"def_en": "The long flat pod of the Indian trumpet tree, used in medicine.",
+"def_zh": "木蝴蝶的長扁形果莢，可入藥。",
 "sense": 0
 },
 {
@@ -36280,9 +36280,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဓားလို ရှည်ပြီး ပြားတဲ့ အတောင့် သီးတဲ့ ဆေးဖက်ဝင် သစ်ပင်။",
+"def_en": "A tree with long, sword-like pods, used in traditional medicine.",
+"def_zh": "結長劍狀果莢、可入藥的樹（木蝴蝶）。",
 "sense": 0
 },
 {
@@ -36428,9 +36428,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "တစ်ခုခု လုပ်ရာမှာ ပါဝင်တဲ့ ပစ္စည်း တစ်ခု။",
+"def_en": "One of the things something is made from.",
+"def_zh": "構成某物的其中一種材料（成分）。",
 "sense": 0
 },
 {
@@ -36532,9 +36532,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဓာတုဖြစ်စဉ် တစ်ခု စတင်ဖြစ်အောင် ထည့်တဲ့ ပစ္စည်း။",
+"def_en": "A substance added to start a chemical process.",
+"def_zh": "加入以啟動化學反應的物質（起始劑）。",
 "sense": 0
 },
 {
@@ -36988,9 +36988,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သီးနှံ နှစ်မျိုး ဒါမှမဟုတ် ပိုများတာကို တစ်မြေတည်းမှာ တစ်ပြိုင်တည်း စိုက်တာ။",
+"def_en": "Growing two or more crops together on the same land.",
+"def_zh": "在同一塊地同時種兩種以上作物（間作、套種）。",
 "sense": 0
 },
 {
@@ -37507,9 +37507,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဓားလို အရွက်နဲ့ အပြာ၊ ခရမ်း ပန်းလှလှ ပွင့်တဲ့ အပင်။",
+"def_en": "A plant with sword-shaped leaves and blue or purple flowers.",
+"def_zh": "葉如劍、開藍紫色美麗花朵的植物（鳶尾）。",
 "sense": 0
 },
 {
@@ -37574,9 +37574,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပဲပင် အမြစ်က ဘက်တီးရီးယားတွေမှာ ပါပြီး လေထဲက နိုက်ထရိုဂျင်ကို ဖမ်းယူရာမှာ အဓိက ပါဝင်တဲ့ ပရိုတိန်း။",
+"def_en": "A protein in nitrogen-fixing bacteria that captures nitrogen from the air.",
+"def_zh": "固氮菌中負責固定空氣中氮的蛋白質（鐵鉬蛋白）。",
 "sense": 0
 },
 {
@@ -37705,9 +37705,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခရမ်းပြာရောင် ပန်းတွေ အပြည့် ပွင့်တဲ့ သစ်ပင်။",
+"def_en": "A tree covered in purple-blue flowers.",
+"def_zh": "開滿藍紫色花的樹（藍花楹）。",
 "sense": 0
 },
 {
@@ -37851,9 +37851,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖြူ၊ အဝါ ပန်း နှစ်ရောင် ပွင့်ပြီး ဆေးဖက်ဝင်တဲ့ နွယ်ပင်။",
+"def_en": "A climbing plant with white and yellow flowers, used in medicine.",
+"def_zh": "花開白黃兩色、可入藥的攀緣植物（金銀花、忍冬）。",
 "sense": 0
 },
 {
@@ -37890,9 +37890,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖြူရောင် အနံ့မွှေးတဲ့ ပန်းလေးတွေ ပွင့်တဲ့ ချုံ ဒါမှမဟုတ် နွယ်ပင်။",
+"def_en": "A shrub or vine with small, sweet-smelling white flowers.",
+"def_zh": "開芳香小白花的灌木或藤本（茉莉）。",
 "sense": 0
 },
 {
@@ -38022,9 +38022,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "နေကြာနဲ့ မျိုးတူပြီး မြေအောက် ဥကို စားတဲ့ အပင်။",
+"def_en": "A sunflower relative with edible underground tubers.",
+"def_zh": "與向日葵同屬、吃地下塊莖的植物（菊芋、洋薑）。",
 "sense": 0
 },
 {
@@ -38460,9 +38460,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကြိုးနဲ့ ဂုန်နီအိတ် လုပ်တဲ့ အမျှင် ရတဲ့ အပင်။",
+"def_en": "A plant whose fibre is made into rope and sacks.",
+"def_zh": "纖維可做繩索和麻袋的植物（黃麻）。",
 "sense": 0
 },
 {
@@ -38514,9 +38514,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ အစိမ်းရင့်ပြီး အထဲက အသား အဝါ၊ ချိုတဲ့ ဂျပန် ဖရုံသီး။",
+"def_en": "A Japanese pumpkin with dark green skin and sweet yellow flesh.",
+"def_zh": "外皮深綠、果肉金黃香甜的日本南瓜（栗子南瓜）。",
 "sense": 0
 },
 {
@@ -38799,7 +38799,7 @@
 {
 "id": "king-of-bitters",
 "en": "king of bitters",
-"zh": "",
+"zh": "穿心蓮",
 "term": "ငရုတ်ခါးမျိုး",
 "status": "rec",
 "domains": [
@@ -38819,9 +38819,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရမ်း ခါးပြီး ဆေးဖက်ဝင်တဲ့ အပင်။",
+"def_en": "A very bitter plant used in traditional medicine.",
+"def_zh": "味極苦、可入藥的植物（穿心蓮）。",
 "sense": 0
 },
 {
@@ -38886,9 +38886,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "猕猴桃",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ အညိုရောင် အမွေးပါပြီး အထဲ အစိမ်းရောင် အချဉ်အချို အသီး။",
+"def_en": "A fruit with brown fuzzy skin and sweet-sour green flesh.",
+"def_zh": "外皮褐色有毛、果肉綠色酸甜的水果（奇異果）。",
 "sense": 0
 },
 {
@@ -38976,7 +38976,7 @@
 {
 "id": "knol-kohl",
 "en": "knol-kohl",
-"zh": "",
+"zh": "球莖甘藍（大頭菜）",
 "term": "နိုကိုဥ",
 "status": "rec",
 "domains": [
@@ -38994,15 +38994,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပင်စည် ဖောင်းကားနေတဲ့ အလုံးကို စားတဲ့ ဂေါ်ဖီ အမျိုးအစား။",
+"def_en": "A cabbage-family vegetable grown for its swollen round stem (kohlrabi).",
+"def_zh": "吃膨大圓球莖的甘藍類蔬菜（大頭菜、球莖甘藍）。",
 "sense": 0
 },
 {
 "id": "knotgrass",
 "en": "knotgrass",
-"zh": "",
+"zh": "萹蓄",
 "term": "ပုစွန်စာရွက်",
 "status": "rec",
 "domains": [
@@ -39025,9 +39025,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "မြေပြင်မှာ ဖြန့်ကြီးတဲ့ အဆစ်ပါ ပေါင်းပင်။",
 "def_en": "Low-growing weedy grass with spikelets along the leaf stems.",
-"def_zh": "",
+"def_zh": "匍匐生長、莖有節的雜草（萹蓄）。",
 "sense": 0
 },
 {
@@ -39051,9 +39051,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဂျယ်လီ၊ ခေါက်ဆွဲ လုပ်တဲ့ ကြီးမားတဲ့ ဥ ရှိတဲ့ အပင်။",
+"def_en": "A plant with a large corm used to make jelly and noodles.",
+"def_zh": "球莖巨大、可做蒟蒻凍和麵條的植物（蒟蒻）。",
 "sense": 0
 },
 {
@@ -39114,9 +39114,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အစားအစာနဲ့ ဆေးမှာ သုံးတဲ့ နွယ်ပင်ရဲ့ ကစီဓာတ် များတဲ့ အမြစ်။",
+"def_en": "The starchy root of a vine, used in food and medicine.",
+"def_zh": "攀緣植物富含澱粉的根，可食用和入藥（葛根）。",
 "sense": 0
 },
 {
@@ -39224,7 +39224,7 @@
 {
 "id": "lablab-bean",
 "en": "lablab bean, kidney bean",
-"zh": "",
+"zh": "扁豆",
 "term": "ပဲကြီး",
 "status": "rec",
 "domains": [
@@ -39247,9 +39247,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အတောင့် ပြားပြားကို ဟင်းချက်စားတဲ့ ပဲ။",
+"def_en": "A bean with flat pods that are cooked and eaten.",
+"def_zh": "豆莢扁平、可煮食的豆類（扁豆）。",
 "sense": 0
 },
 {
@@ -39278,9 +39278,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အဝါရောင် ပန်းတွေ တွဲလောင်း ပွင့်တဲ့ သစ်ပင်၊ အစိတ်အပိုင်း အားလုံး အဆိပ်ရှိတယ်။",
 "def_en": "Flowering shrubs or trees having bright yellow flowers; all parts of the plant are poisonous.",
-"def_zh": "",
+"def_zh": "垂掛黃花、全株有毒的樹（金鏈花）。",
 "sense": 0
 },
 {
@@ -39304,9 +39304,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သကြားကို နို့ချဉ်ဓာတ် ဖြစ်အောင် ပြောင်းပေးတဲ့ ဘက်တီးရီးယား၊ ဒိန်ချဉ်၊ အချဉ်တွေ လုပ်တယ်။",
+"def_en": "Bacteria that turn sugar into lactic acid, used to make yoghurt and pickles.",
+"def_zh": "把糖轉化成乳酸的細菌，用來做優格和醃菜（乳酸菌）。",
 "sense": 0
 },
 {
@@ -39372,9 +39372,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "တစ်သိန်း (၁၀၀,၀၀၀)။",
+"def_en": "One hundred thousand (100,000).",
+"def_zh": "十萬。",
 "sense": 0
 },
 {
@@ -39593,9 +39593,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဆောင်းရာသီမှာ အရွက် ကြွေတဲ့ ထင်းရှူး မျိုးနွယ် သစ်ပင်။",
+"def_en": "A conifer that drops its needles in winter.",
+"def_zh": "冬天會落葉的針葉樹（落葉松）。",
 "sense": 0
 },
 {
@@ -39726,9 +39726,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ရောဂါပိုး ဝင်ပြီး လက္ခဏာ မပေါ်သေးဘဲ ငုပ်နေတဲ့ အချိန်။",
+"def_en": "The time a disease is present but not yet showing signs.",
+"def_zh": "病原已侵入但尚未出現症狀的期間（潛伏）。",
 "sense": 0
 },
 {
@@ -39797,9 +39797,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခရမ်းရောင် ပန်းနဲ့ အနံ့မွှေးတဲ့ အပင်၊ အမွှေးဆီ လုပ်တယ်။",
+"def_en": "A plant with purple, fragrant flowers used for essential oil.",
+"def_zh": "開紫色芳香花、可製精油的植物（薰衣草）。",
 "sense": 0
 },
 {
@@ -40013,9 +40013,9 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "",
+"def_my": "အပင်ရဲ့ ပြားပြီး အစိမ်းရောင် အစိတ်အပိုင်း၊ အစာ ချက်ပေးတယ်။",
 "def_en": "The main organ of photosynthesis and transpiration in higher plants.",
-"def_zh": "",
+"def_zh": "植物扁平的綠色部分，負責製造養分（葉子）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -40176,9 +40176,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ရိုးရဲ့ အောက်ခြေမှာ ပင်စည်ကို ပတ်ထားတဲ့ အပိုင်း။",
+"def_en": "The lower part of a leaf that wraps around the stem.",
+"def_zh": "葉基部包住莖的部分（葉鞘）。",
 "sense": 0
 },
 {
@@ -40358,9 +40358,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် ရှည်ရှည် အစိမ်းနဲ့ အဖြူ အရိုးကို စားတဲ့ ကြက်သွန် အမျိုးအစား။",
+"def_en": "An onion-family plant whose long green leaves and white stem are eaten.",
+"def_zh": "吃綠色長葉和白色莖的蔥類（蔥、韭蔥）。",
 "sense": 0
 },
 {
@@ -40381,9 +40381,9 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "",
+"def_my": "အဝါရောင် အချဉ်သီး။",
 "def_en": "A small evergreen tree that originated in Asia but is widely cultivated for its fruit.",
-"def_zh": "",
+"def_zh": "黃色的酸味柑橘類水果（檸檬）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -40427,9 +40427,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သံပုရာ အနံ့ ရတဲ့ ပူစီနံ မျိုးနွယ် အပင်၊ လက်ဖက်ရည်လို ဖျော်သောက်တယ်။",
+"def_en": "A mint-family herb with a lemon scent, made into tea.",
+"def_zh": "帶檸檬香、可泡茶的薄荷科香草（香蜂草）。",
 "sense": 0
 },
 {
@@ -40453,15 +40453,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သံပုရာ အနံ့ ရတဲ့ အရွက် ရှိပြီး ခြင် ရှောင်ဆီ လုပ်တဲ့ ငှက်ခြောက်ပင်။",
+"def_en": "A eucalyptus with lemon-scented leaves used in insect repellents.",
+"def_zh": "葉帶檸檬香、可做驅蚊油的桉樹（檸檬桉）。",
 "sense": 0
 },
 {
 "id": "lemon-grass",
 "en": "lemon grass",
-"zh": "",
+"zh": "檸檬草、香茅",
 "term": "စပါးလင်",
 "status": "rec",
 "domains": [
@@ -40484,9 +40484,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သံပုရာ အနံ့ ရတဲ့ ဟင်းခတ် မြက်ပင်။",
+"def_en": "A lemon-scented grass used in cooking.",
+"def_zh": "帶檸檬香、用於調味的禾草（檸檬草、香茅）。",
 "sense": 0
 },
 {
@@ -40515,9 +40515,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သံပုရာ အနံ့ ရတဲ့ ဟင်းခတ် မြက်ပင်။",
+"def_en": "A lemon-scented grass used in cooking.",
+"def_zh": "帶檸檬香、用於調味的禾草（檸檬草、香茅）。",
 "sense": 0
 },
 {
@@ -40601,7 +40601,7 @@
 {
 "id": "lentil",
 "en": "lentil",
-"zh": "",
+"zh": "小扁豆",
 "term": "ပဲနီလေး",
 "status": "rec",
 "domains": [
@@ -40630,9 +40630,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဟင်းချက်စားတဲ့ ပြားပြား အစေ့ သေးလေး ပဲ။",
+"def_en": "A small flat bean cooked in soups and curries.",
+"def_zh": "小而扁、用於湯和咖哩的豆類（扁豆、小扁豆）。",
 "sense": 0
 },
 {
@@ -40782,9 +40782,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "生菜、莴苣",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အစိမ်း စားတဲ့ အရွက် နုနု ဟင်းရွက်။",
+"def_en": "A leafy vegetable with soft leaves, usually eaten raw.",
+"def_zh": "葉子柔嫩、多生吃的蔬菜（萵苣、生菜）。",
 "sense": 0
 },
 {
@@ -40998,15 +40998,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မှိုနဲ့ ရေညှိ အတူ နေပြီး ကျောက်၊ သစ်ကိုင်းပေါ်မှာ ကပ်ပေါက်တဲ့ သက်ရှိ။",
+"def_en": "A living thing made of a fungus and an alga together, growing on rocks and trees.",
+"def_zh": "由真菌和藻類共生、長在岩石和樹上的生物（地衣）。",
 "sense": 0
 },
 {
 "id": "licorice",
 "en": "licorice",
-"zh": "",
+"zh": "甘草",
 "term": "နွယ်ချို",
 "status": "rec",
 "domains": [
@@ -41024,9 +41024,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အချိုရသာ ရှိတဲ့ အမြစ်၊ ဆေးနဲ့ မုန့်မှာ သုံးတယ်။",
+"def_en": "A sweet root used in medicine and sweets.",
+"def_zh": "味甜、用於藥材和糖果的根（甘草）。",
 "sense": 0
 },
 {
@@ -41379,7 +41379,7 @@
 {
 "id": "lime-bean",
 "en": "lime bean",
-"zh": "",
+"zh": "皇帝豆",
 "term": "ပဲကြား",
 "status": "rec",
 "domains": [
@@ -41397,9 +41397,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အစေ့ ပြားပြား အကြီး ပဲ။",
+"def_en": "A bean with large flat seeds (lima bean).",
+"def_zh": "種子大而扁平的豆子（皇帝豆）。",
 "sense": 0
 },
 {
@@ -41423,9 +41423,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ထုံးနဲ့ ဆာလ်ဖာ ရောချက်ထားပြီး မှိုရောဂါ၊ ပိုးမွှား ကာကွယ်ဖို့ ဖျန်းတဲ့ ဆေး။",
+"def_en": "A mix of lime and sulfur sprayed against fungal disease and mites.",
+"def_zh": "石灰和硫磺熬製、噴灑防治真菌病和蟎類的藥劑（石灰硫磺合劑）。",
 "sense": 0
 },
 {
@@ -41449,9 +41449,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေအောက်ရေက ထုံးကျောက်ကို ပျော်ဝင်စေပြီး ဖြစ်လာတဲ့ ဂူ။",
+"def_en": "A cave formed when water dissolves limestone.",
+"def_zh": "地下水溶蝕石灰岩形成的洞穴（溶洞）。",
 "sense": 0
 },
 {
@@ -41854,7 +41854,7 @@
 {
 "id": "liquorice",
 "en": "liquorice",
-"zh": "",
+"zh": "甘草",
 "term": "နွယ်ချို",
 "status": "rec",
 "domains": [
@@ -41872,9 +41872,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အချိုရသာ ရှိတဲ့ အမြစ်၊ ဆေးနဲ့ မုန့်မှာ သုံးတယ်။",
+"def_en": "A sweet root used in medicine and sweets.",
+"def_zh": "味甜、用於藥材和糖果的根（甘草）。",
 "sense": 0
 },
 {
@@ -42337,9 +42337,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "နုစဉ် ဟင်းချက်စားပြီး ရင့်ရင် အမျှင်ကို ရေချိုး ဂေါ်ပြားလို သုံးတဲ့ ဘူးမျိုးနွယ် အသီး။",
+"def_en": "A gourd eaten young; when mature, its fibres are used as a bath sponge.",
+"def_zh": "嫩時當菜吃、老了纖維可當沐浴海綿的瓜（絲瓜）。",
 "sense": 0
 },
 {
@@ -42486,9 +42486,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဝါရောင် အချဉ်အချို အသီးလေး၊ အရွက်ကို ဆေးမှာ သုံးတယ်။",
+"def_en": "A small sweet-sour yellow fruit; its leaves are used in medicine.",
+"def_zh": "黃色酸甜小果，葉子可入藥（枇杷）。",
 "sense": 0
 },
 {
@@ -42528,9 +42528,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ရေထဲမှာ ပေါက်ပြီး ပန်းကြီး ပွင့်တဲ့ အပင်၊ ဗုဒ္ဓဘာသာမှာ မြတ်နိုးတယ်။",
+"def_en": "A water plant with large flowers, sacred in Buddhism.",
+"def_zh": "長在水中、開大花、佛教中神聖的植物（荷花、蓮花）。",
 "sense": 0
 },
 {
@@ -42563,9 +42563,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကြာပင်ရဲ့ အပေါက်ပါတဲ့ မြေအောက်ပင်စည်၊ ဟင်းချက်စားတယ်။",
+"def_en": "The holey underground stem of the lotus, cooked as a vegetable.",
+"def_zh": "荷的地下莖，有孔洞，可煮食（蓮藕）。",
 "sense": 0
 },
 {
@@ -43044,9 +43044,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ မာမာ အထဲမှာ ဆီများပြီး အရသာ ကောင်းတဲ့ အစေ့။",
+"def_en": "A rich, buttery nut in a very hard shell.",
+"def_zh": "外殼極硬、果仁油潤香濃的堅果（夏威夷豆）。",
 "sense": 0
 },
 {
@@ -43117,7 +43117,7 @@
 {
 "id": "madder",
 "en": "madder",
-"zh": "洋西",
+"zh": "茜草",
 "term": "ဆေးဆိုးပန်းရိုက်မှာသုံးသောပန်းတစ်မျိုး",
 "status": "rec",
 "domains": [
@@ -43135,9 +43135,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အမြစ်ကနေ အနီရောင် ဆိုးဆေး ရတဲ့ အပင်။",
+"def_en": "A plant whose roots give a red dye.",
+"def_zh": "根可提取紅色染料的植物（茜草）。",
 "sense": 0
 },
 {
@@ -43315,9 +43315,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနီညို သစ်သား ကောင်းကောင်း ရတဲ့ သစ်ပင်။",
+"def_en": "A tree with fine reddish-brown timber.",
+"def_zh": "可產優質紅褐色木材的樹（桃花心木）。",
 "sense": 0
 },
 {
@@ -43350,9 +43350,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖူးလိုက် အစေ့တွေကို စားတဲ့ ကောက်ပဲသီးနှံ။",
+"def_en": "A cereal crop whose kernels grow on cobs.",
+"def_zh": "籽粒長在穗軸上的穀物（玉米）。",
 "sense": 0
 },
 {
@@ -43487,9 +43487,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "နှင်းဆီ အနံ့ ရတဲ့ အသီး သီးတဲ့ သစ်ပင်။",
+"def_en": "A tree with rose-scented fruit (rose apple).",
+"def_zh": "果實帶玫瑰香的樹（蒲桃）。",
 "sense": 0
 },
 {
@@ -43787,9 +43787,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မှည့်ရင် အဝါ၊ အချို ဖြစ်တဲ့ အစေ့ ကြီးကြီး ပါတဲ့ အသီး။",
+"def_en": "A fruit that turns yellow and sweet when ripe, with one large seed.",
+"def_zh": "成熟後變黃變甜、有一顆大核的水果（芒果）。",
 "sense": 0
 },
 {
@@ -43853,9 +43853,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "နယူးဇီလန်မှာ ပေါက်ပြီး ပျားရည်နဲ့ ဆေးဆီ ထုတ်တဲ့ ချုံပင်။",
+"def_en": "A New Zealand shrub known for its honey and oil.",
+"def_zh": "紐西蘭原生、以蜂蜜和精油聞名的灌木（麥蘆卡）。",
 "sense": 0
 },
 {
@@ -44369,9 +44369,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဆဲလ် ဒါမှမဟုတ် ကိုယ်အင်္ဂါကို ဖုံးကာထားတဲ့ ပါးပါး အလွှာ။",
+"def_en": "A thin layer that covers or separates cells or body parts.",
+"def_zh": "包覆或分隔細胞、器官的薄層（膜）。",
 "sense": 0
 },
 {
@@ -44447,9 +44447,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ပူစီနံ အပင် မျိုးနွယ်။",
 "def_en": "Mint plants.",
-"def_zh": "",
+"def_zh": "薄荷屬植物。",
 "sense": 0
 },
 {
@@ -44581,9 +44581,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သက်ရှိ ခန္ဓာထဲမှာ အစာကို စွမ်းအင်နဲ့ ဒြပ်တွေအဖြစ် ပြောင်းတဲ့ ဖြစ်စဉ် အားလုံး။",
+"def_en": "All the processes in a living thing that turn food into energy and body material.",
+"def_zh": "生物體內把食物轉化為能量和身體物質的所有過程（新陳代謝）。",
 "sense": 0
 },
 {
@@ -44648,9 +44648,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပိုးကောင်တွေကို ရောဂါဖြစ်စေပြီး သတ်လို့ ဖျက်ပိုး ထိန်းဖို့ သုံးတဲ့ မှို။",
+"def_en": "A fungus that infects and kills insects, used to control pests.",
+"def_zh": "會感染並殺死昆蟲、用於防治害蟲的真菌（黑殭菌）。",
 "sense": 0
 },
 {
@@ -44824,9 +44824,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် ထူပြီး အနံ့ ပြင်းတဲ့ ဆေးဖက်ဝင် အပင်။",
+"def_en": "A herb with thick, strong-smelling leaves, used in medicine.",
+"def_zh": "葉片肥厚、氣味濃烈、可入藥的香草（左手香）。",
 "sense": 0
 },
 {
@@ -44850,9 +44850,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဝါရောင် ပန်းပွင့်ပြီး အရွက် အနံ့ ပြင်းတဲ့ ချုံပင်။",
+"def_en": "A shrub with yellow flowers and strongly scented leaves.",
+"def_zh": "開黃花、葉子氣味濃烈的灌木（芳香萬壽菊）。",
 "sense": 0
 },
 {
@@ -44876,9 +44876,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မျက်စိနဲ့ မမြင်ရတဲ့ ဘက်တီးရီးယား ဒါမှမဟုတ် မှို လို သေးငယ်တဲ့ သက်ရှိ။",
+"def_en": "A tiny living thing such as a bacterium or fungus.",
+"def_zh": "細菌或真菌等肉眼看不見的微小生物（菌）。",
 "sense": 0
 },
 {
@@ -44902,9 +44902,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အကျိုးပြု ပိုးမွှားတွေကို အစာ ကျွေးပြီး အရေအတွက် များလာအောင် မွေးတဲ့ နည်း။",
+"def_en": "Feeding helpful microbes so that they multiply before use.",
+"def_zh": "給有益微生物提供養分讓其增殖的方法（微生物活化法）。",
 "sense": 0
 },
 {
@@ -44930,9 +44930,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အကျိုးပြု ပိုးမွှား ပါတဲ့ မြေဩဇာ။",
+"def_en": "Fertiliser containing helpful microbes.",
+"def_zh": "含有有益微生物的肥料（菌肥）。",
 "sense": 0
 },
 {
@@ -44956,9 +44956,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေထဲ ထည့်ဖို့ အကျိုးပြု ပိုးမွှား မျိုးစေ့ ရောထားတဲ့ မြေဩဇာ။",
+"def_en": "Fertiliser mixed with helpful microbes to add to soil.",
+"def_zh": "接種了有益微生物的肥料（微生物菌肥）。",
 "sense": 0
 },
 {
@@ -44982,9 +44982,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အကျိုးပြု ပိုးမွှား ပါတဲ့ အရည်။",
+"def_en": "A liquid containing helpful microbes.",
+"def_zh": "含有有益微生物的液體（微生物菌水）。",
 "sense": 0
 },
 {
@@ -45110,9 +45110,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "မိုက်ခရိုစကုပ်နဲ့ပဲ မြင်ရတဲ့ သေးငယ်တဲ့ သက်ရှိ။",
 "def_en": "Any organism of microscopic size.",
-"def_zh": "",
+"def_zh": "只能用顯微鏡看到的微小生物（微生物）。",
 "sense": 0
 },
 {
@@ -45671,9 +45671,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "နွားနို့ကို ရေခန်းအောင် ခြောက်ထားတဲ့ အမှုန့်။",
 "def_en": "Dehydrated milk.",
-"def_zh": "",
+"def_zh": "牛奶乾燥製成的粉末（奶粉）。",
 "sense": 0
 },
 {
@@ -45697,9 +45697,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရောင် ဖျော့ဖျော့ ခရမ်းချဉ်သီး သေးလေး အမျိုးအစား။",
+"def_en": "A small, pale-coloured cherry tomato.",
+"def_zh": "顏色淡的小番茄品種（牛奶番茄）。",
 "sense": 0
 },
 {
@@ -45801,7 +45801,7 @@
 {
 "id": "mint",
 "en": "mint",
-"zh": "",
+"zh": "薄荷",
 "term": "ပူစီနံ",
 "status": "rec",
 "domains": [
@@ -45824,9 +45824,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အအေး အနံ့ ရတဲ့ အရွက် ရှိတဲ့ ဟင်းခတ် အပင်။",
+"def_en": "A herb with cool-tasting, fragrant leaves.",
+"def_zh": "葉子帶清涼香氣的香草（薄荷）。",
 "sense": 0
 },
 {
@@ -45932,9 +45932,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနားသတ် ကွဲနေတဲ့ အရွက် ရှိတဲ့ ဂျပန် ဟင်းရွက်။",
+"def_en": "A Japanese leafy green with jagged leaves.",
+"def_zh": "葉緣鋸齒狀的日本葉菜（京水菜）。",
 "sense": 0
 },
 {
@@ -46069,9 +46069,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဒြပ်တစ်ခုရဲ့ ဂုဏ်သတ္တိ ရှိနေတဲ့ အသေးဆုံး အစိတ်အပိုင်း။",
+"def_en": "The smallest unit of a substance that still has its properties.",
+"def_zh": "保有物質性質的最小單位（分子）。",
 "sense": 0
 },
 {
@@ -46097,9 +46097,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရမ်း မြန်မြန် ကြီးတဲ့ သစ်ပင်၊ သစ်သားနဲ့ အရိပ်အတွက် စိုက်တယ်။",
+"def_en": "A very fast-growing tree planted for timber and shade.",
+"def_zh": "生長極快、種來取木材和遮蔭的樹（摩鹿加合歡）。",
 "sense": 0
 },
 {
@@ -46491,9 +46491,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်၊ အတောင့် စားလို့ရပြီး အာဟာရ ပြည့်တဲ့ သစ်ပင်။",
+"def_en": "A tree whose nutritious leaves and pods are eaten.",
+"def_zh": "葉和豆莢可食、營養豐富的樹（辣木）。",
 "sense": 0
 },
 {
@@ -46595,9 +46595,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အပေါ်ဘက် အစိမ်း၊ အောက်ဘက် ခရမ်းရောင် ရှိတဲ့ အလှစိုက် အပင်။",
+"def_en": "An ornamental plant with leaves green on top and purple underneath.",
+"def_zh": "葉面綠、葉背紫的觀賞植物（紫背萬年青）。",
 "sense": 0
 },
 {
@@ -46628,9 +46628,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "စိုစွတ်တဲ့ နေရာမှာ ပေါက်တဲ့ သေးငယ်ပြီး အမြစ်မရှိ၊ ပန်းမပွင့်တဲ့ အစိမ်းရောင် အပင်။",
 "def_en": "Tiny leafy-stemmed flowerless plants.",
-"def_zh": "",
+"def_zh": "生長在潮濕處、無花無真根的小型綠色植物（青苔）。",
 "sense": 0
 },
 {
@@ -47062,9 +47062,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ကို ပိုးချည်ပိုး ကျွေးပြီး အသီးကို စားလို့ရတဲ့ သစ်ပင်။",
+"def_en": "A tree whose leaves feed silkworms and whose berries are eaten.",
+"def_zh": "葉子餵蠶、果實可食的樹（桑樹、桑葚）。",
 "sense": 0
 },
 {
@@ -47144,7 +47144,7 @@
 {
 "id": "mung-bean",
 "en": "mung bean",
-"zh": "",
+"zh": "綠豆",
 "term": "ပဲတီ",
 "status": "rec",
 "domains": [
@@ -47169,9 +47169,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ပဲပင်ပေါက် လုပ်တဲ့ အစိမ်းရောင် ပဲစေ့ သေးသေးလေး။",
 "def_en": "Erect bushy annual widely cultivated in warm regions of India and Indonesia and United States for forage and especially its edible seeds; chief source of bean sprouts used in Chinese cookery; sometimes placed in genus Phaseolus.",
-"def_zh": "",
+"def_zh": "小粒綠色豆子，也用來發豆芽（綠豆）。",
 "sense": 0
 },
 {
@@ -47241,15 +47241,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကြံရည်ကို သန့်စင်ခြင်း နည်းနည်းပဲ လုပ်ထားတဲ့ အညိုရင့် သကြား။",
+"def_en": "Dark brown sugar made from lightly refined cane juice.",
+"def_zh": "甘蔗汁少量精製而成的深褐色糖（黑糖）。",
 "sense": 0
 },
 {
 "id": "mushroom-agaric",
 "en": "mushroom (agaric)",
-"zh": "",
+"zh": "蘑菇",
 "zh_cn": "",
 "term": "မှို",
 "others": [],
@@ -47262,9 +47262,9 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "",
+"def_my": "ထီးပုံ ပေါက်တဲ့ မှို။",
 "def_en": "Mushrooms and related fleshy fungi (including toadstools, puffballs, morels, coral fungi, etc.).",
-"def_zh": "",
+"def_zh": "傘狀的菇類（蘑菇）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -47286,7 +47286,7 @@
 {
 "id": "mushroom-agaric-1",
 "en": "mushroom (agaric, 1)",
-"zh": "",
+"zh": "蘑菇",
 "zh_cn": "",
 "term": "မှို",
 "others": [],
@@ -47299,9 +47299,9 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "",
+"def_my": "ထီးပုံ ပေါက်တဲ့ မှို။",
 "def_en": "Common name for an edible agaric (contrasting with the inedible toadstool).",
-"def_zh": "",
+"def_zh": "傘狀的菇類（蘑菇）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -47336,9 +47336,9 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "",
+"def_my": "မှို မျိုးနွယ်ရဲ့ မျိုးပွားတဲ့ အပိုင်း၊ ထီးပုံ ပေါက်တတ်တယ်။",
 "def_en": "Any of various fleshy fungi of the subdivision Basidiomycota consisting of a cap at the end of a stem arising from an underground mycelium.",
-"def_zh": "",
+"def_zh": "真菌產生孢子的部分，常呈傘狀（菇、蘑菇）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -47419,9 +47419,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မှို စိုက်ဖို့ အစာ ထည့်ထားတဲ့ အိတ်။",
+"def_en": "A bag filled with growing material for raising mushrooms.",
+"def_zh": "裝有培養料、用來種菇的袋子（菌包）。",
 "sense": 0
 },
 {
@@ -47445,9 +47445,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနံ့မွှေးတဲ့ ပန်းပွင့်တဲ့ အပင်။",
+"def_en": "A plant with musk-scented flowers.",
+"def_zh": "開麝香味花的植物。",
 "sense": 0
 },
 {
@@ -47476,15 +47476,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အစပ်နည်းနည်း ပါတဲ့ အရွက် စိမ်းစိမ်းကို ဟင်းချက်၊ ချဉ်ဖောက် စားတဲ့ ဟင်းရွက်။",
+"def_en": "A leafy green with a peppery taste, cooked or pickled.",
+"def_zh": "葉帶辛辣味、可炒可醃的葉菜（芥菜）。",
 "sense": 0
 },
 {
 "id": "mustard-oil",
 "en": "mustard oil",
-"zh": "",
+"zh": "芥子油",
 "term": "မုန်ညင်းဆီ",
 "status": "rec",
 "domains": [
@@ -47511,15 +47511,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "မုန်ညှင်း အစေ့ကနေ ကြိတ်ယူတဲ့ အစပ်ပါ ဆီ။",
 "def_en": "Oil obtained from mustard seeds and used in making soap.",
-"def_zh": "",
+"def_zh": "由芥菜籽榨出、帶辛辣味的油（芥子油）。",
 "sense": 0
 },
 {
 "id": "mustard-seed",
 "en": "mustard seed",
-"zh": "",
+"zh": "芥菜籽",
 "term": "မုန်ညင်းစေ့",
 "status": "rec",
 "domains": [
@@ -47546,9 +47546,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ဟင်းထဲ ဆီသတ်တဲ့ အစပ်ပါ အစေ့ သေးလေး။",
 "def_en": "Black or white seeds ground to make mustard pastes or powders.",
-"def_zh": "",
+"def_zh": "辛辣的小種子，常爆香入咖哩（芥菜籽）。",
 "sense": 0
 },
 {
@@ -47651,9 +47651,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အမွှေးတိုင်နဲ့ ဆေးမှာ သုံးတဲ့ သစ်ပင်ကနေ ရတဲ့ အနံ့မွှေးတဲ့ အစေး။",
+"def_en": "A fragrant tree resin used in incense and medicine.",
+"def_zh": "取自樹木、用於焚香和藥用的芳香樹脂（沒藥）。",
 "sense": 0
 },
 {
@@ -47849,9 +47849,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပုစွန်ခွံကနေ ထုတ်ပြီး အလွန် သေးငယ်အောင် ကြိတ်ထားတဲ့ အမာခွံဒြပ် အမှုန့်။",
+"def_en": "Very fine chitin powder made from shrimp shells.",
+"def_zh": "由蝦殼製成的超細幾丁質粉末。",
 "sense": 0
 },
 {
@@ -47875,9 +47875,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပန်းဝါလေး ပွင့်ပြီး အစေ့ကနေ ဆီ ကြိတ်ယူတဲ့ ဟင်းရွက်။",
+"def_en": "A leafy plant with yellow flowers whose seeds give oil (rapeseed).",
+"def_zh": "開黃花、種子可榨油的葉菜（油菜）。",
 "sense": 0
 },
 {
@@ -47901,9 +47901,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်တွေ ရှည်ရှည် ထုပ်ထားတဲ့ အဖြူနု ဂေါ်ဖီ။",
+"def_en": "A pale cabbage with long leaves packed into a tall head.",
+"def_zh": "葉片長、包成直筒形的淡色白菜（大白菜）。",
 "sense": 0
 },
 {
@@ -47927,9 +47927,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖြူ ဒါမှမဟုတ် အဝါ ပန်း ပွင့်တဲ့ ဥ ပန်းပင်။",
+"def_en": "A bulb plant with white or yellow flowers.",
+"def_zh": "由球根長出、開白色或黃色花的植物（水仙）。",
 "sense": 0
 },
 {
@@ -47994,9 +47994,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် ကျဉ်းကျဉ်း ကန်စွန်း အမျိုးအစား။",
+"def_en": "A water spinach with narrow leaves.",
+"def_zh": "葉片窄長的空心菜（竹葉空心菜）。",
 "sense": 0
 },
 {
@@ -48020,9 +48020,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ကနေ ပိုးသတ်ဆီ ထုတ်တဲ့ ဩစတြေးလျ သစ်ပင်။",
+"def_en": "An Australian tree whose leaves give tea tree oil.",
+"def_zh": "葉子可提取茶樹精油的澳洲樹（澳洲茶樹）。",
 "sense": 0
 },
 {
@@ -48048,9 +48048,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဖျက်ပိုးကို ဖုံးပြီး အသက်ရှူ မရအောင် လုပ်တဲ့ သန့်စင်ထားတဲ့ ဖျန်းဆီ။",
+"def_en": "A refined spray oil that smothers small pests.",
+"def_zh": "精製的噴灑用油，可覆蓋悶死小型害蟲（窄域油）。",
 "sense": 0
 },
 {
@@ -48154,9 +48154,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပဲပုပ်စေ့ကို ပိုးမွှားနဲ့ ကစော်ဖောက်ထားတဲ့ ဂျပန် အစားအစာ၊ အစေး ပါတယ်။",
+"def_en": "A sticky Japanese food of fermented soybeans.",
+"def_zh": "大豆發酵而成、會牽絲的日本食物（納豆）。",
 "sense": 0
 },
 {
@@ -48185,9 +48185,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဖျက်ပိုးကို စားတဲ့ ဒါမှမဟုတ် ကပ်ပါးနေတဲ့ သက်ရှိ။",
+"def_en": "A living thing that eats or parasitises a pest.",
+"def_zh": "捕食或寄生於害蟲的生物（天敵）。",
 "sense": 0
 },
 {
@@ -48371,9 +48371,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "တမာစေ့ကနေ ရတဲ့ ဆီ၊ ပိုးရှောင်ဆေးအဖြစ် သုံးတယ်။",
+"def_en": "Oil from neem seeds, used as a natural insect repellent.",
+"def_zh": "由印楝種子榨出、用作天然驅蟲劑的油（苦楝油、印楝油）。",
 "sense": 0
 },
 {
@@ -48694,9 +48694,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်နဲ့ ပင်စည်က အမွေးတွေ ထိရင် ယားတဲ့ အပင်။",
+"def_en": "A plant whose hairs sting and itch when touched.",
+"def_zh": "葉莖上的毛碰到會刺痛發癢的植物（蕁麻）。",
 "sense": 0
 },
 {
@@ -49188,9 +49188,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖြူရောင် ပန်းပွင့်ပြီး အရွက်ကို ဟင်းနဲ့ ဆေးမှာ သုံးတဲ့ ချုံပင်။",
+"def_en": "A shrub with white flowers whose leaves are used in food and medicine.",
+"def_zh": "開白花、葉可入菜和藥用的灌木。",
 "sense": 0
 },
 {
@@ -49294,15 +49294,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပိုးလောင်းတွေကို ရောဂါဖြစ်စေပြီး သတ်လို့ ဖျက်ပိုး ထိန်းဖို့ သုံးတဲ့ မှို။",
+"def_en": "A fungus that infects and kills caterpillars, used to control pests.",
+"def_zh": "會感染並殺死鱗翅目幼蟲、用於防治害蟲的真菌（綠殭菌）。",
 "sense": 0
 },
 {
 "id": "noni",
 "en": "noni",
-"zh": "檄樹、黃木巴戟",
+"zh": "諾麗果、檄樹",
 "term": "ရဲယိုသီး",
 "status": "rec",
 "domains": [
@@ -49320,9 +49320,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနံ့ ပြင်းပြီး ဆေးဖက်ဝင်တဲ့ အသီး။",
+"def_en": "A strong-smelling fruit used in traditional medicine.",
+"def_zh": "氣味強烈、可入藥的水果（諾麗果）。",
 "sense": 0
 },
 {
@@ -49506,9 +49506,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဆေးဖက်ဝင်တဲ့ အနီရောင် အသီးလေး သီးတဲ့ ချုံပင်။",
+"def_en": "A shrub with small red berries, used in medicine.",
+"def_zh": "結小紅果、可入藥的灌木（接骨木）。",
 "sense": 0
 },
 {
@@ -49881,15 +49881,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပျိုးပင် ပျိုးထောင်ဖို့ အမိုးပါ နေရာ။",
+"def_en": "A covered place for raising seedlings.",
+"def_zh": "培育幼苗的有頂棚場所（苗棚）。",
 "sense": 0
 },
 {
 "id": "nutmeg",
 "en": "nutmeg",
-"zh": "",
+"zh": "肉豆蔻",
 "term": "ဇာတိပ္ဖိုလ်သီး",
 "status": "rec",
 "domains": [
@@ -49909,15 +49909,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မုန့်နဲ့ ဟင်းထဲ ကြိတ်ထည့်တဲ့ အနံ့မွှေးတဲ့ အစေ့။",
+"def_en": "A fragrant seed grated into food and sweets.",
+"def_zh": "磨碎加入料理和甜點的芳香種子（肉豆蔻）。",
 "sense": 0
 },
 {
 "id": "nutrient-soil",
 "en": "nutrient soil",
-"zh": "營養土",
+"zh": "營養土、培養土",
 "term": "မြေမဲ",
 "status": "rec",
 "domains": [
@@ -49935,9 +49935,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပင် စိုက်ဖို့ အာဟာရ ရောထားတဲ့ မြေ။",
+"def_en": "Soil mixed with nutrients for growing plants.",
+"def_zh": "混合養分、用於種植的土（培養土、營養土）。",
 "sense": 0
 },
 {
@@ -49973,9 +49973,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဝက်သစ်ချသီး သီးပြီး သစ်သား မာတဲ့ သစ်ပင်ကြီး။",
+"def_en": "A large tree with hard wood that bears acorns.",
+"def_zh": "木材堅硬、結橡實的大樹（橡樹）。",
 "sense": 0
 },
 {
@@ -50010,9 +50010,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အစားအစာနဲ့ တိရစ္ဆာန်အစာ လုပ်တဲ့ ကောက်ပဲသီးနှံ။",
+"def_en": "A cereal grain eaten as food and fed to animals.",
+"def_zh": "用作食物和飼料的穀物（燕麥）。",
 "sense": 0
 },
 {
@@ -50297,9 +50297,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အထဲမှာ အစေး ပါတဲ့ အစိမ်းရောင် ရှည်ရှည် ဟင်းသီး။",
+"def_en": "A long green vegetable pod with a slimy inside.",
+"def_zh": "細長、裡面有黏液的綠色蔬菜（秋葵）。",
 "sense": 0
 },
 {
@@ -50369,9 +50369,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "သံလွင်သီးကနေ ကြိတ်ယူတဲ့ ဆီ။",
 "def_en": "Oil from olives.",
-"def_zh": "",
+"def_zh": "由橄欖榨出的油（橄欖油）。",
 "sense": 0
 },
 {
@@ -50558,9 +50558,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အလွှာလိုက် ဥကို ဟင်းချက်စားတဲ့ အနံ့ပြင်းတဲ့ အပင်။",
+"def_en": "A strong-smelling plant whose layered bulb is eaten.",
+"def_zh": "吃層層包裹的鱗莖、氣味強烈的植物（洋蔥）。",
 "sense": 0
 },
 {
@@ -50624,9 +50624,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကပ်ပါးပိုးရဲ့ ဥတွေ ပါတဲ့ အခွံ ထူထူ အိတ်။",
+"def_en": "A thick-walled capsule holding the eggs or spores of a parasite.",
+"def_zh": "寄生蟲包含卵或孢子的厚壁囊（卵囊）。",
 "sense": 0
 },
 {
@@ -50645,9 +50645,9 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "",
+"def_my": "လိမ္မော်သီး၊ ဒါမှမဟုတ် အဲဒီ သစ်ပင်။",
 "def_en": "Any citrus tree bearing oranges.",
-"def_zh": "",
+"def_zh": "柑橘果實，或結此果的樹（柑橘、柳橙）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -50702,9 +50702,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖြူရောင် အနံ့မွှေးတဲ့ ပန်းလေးတွေ ပွင့်တဲ့ ချုံပင်။",
+"def_en": "A shrub with small fragrant white flowers.",
+"def_zh": "開芳香小白花的灌木（七里香）。",
 "sense": 0
 },
 {
@@ -50728,9 +50728,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လိမ္မော်ပင်ရဲ့ အဖြူရောင် အနံ့မွှေးတဲ့ ပန်း။",
+"def_en": "The fragrant white flower of the orange tree.",
+"def_zh": "柑橘樹開的芳香白花（橘子花）。",
 "sense": 0
 },
 {
@@ -50847,9 +50847,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ပုံသဏ္ဌာန် ထူးခြားပြီး လှပတဲ့ ပန်း ပွင့်တဲ့ အပင်။",
 "def_en": "Any of numerous plants of the orchid family usually having flowers of unusual shapes and beautiful colors.",
-"def_zh": "",
+"def_zh": "花形獨特美麗的植物（蘭花）。",
 "sense": 0
 },
 {
@@ -50913,9 +50913,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပီဇာ၊ ဟင်းထဲ ထည့်တဲ့ အနံ့မွှေးတဲ့ အရွက် ရှိတဲ့ ဟင်းခတ် အပင်။",
+"def_en": "A herb with fragrant leaves used in pizza and cooking.",
+"def_zh": "葉子芳香、用於披薩和料理的香草（奧勒岡、牛至）。",
 "sense": 0
 },
 {
@@ -50939,9 +50939,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဓာတုမြေဩဇာ၊ ဓာတုဆေး မသုံးဘဲ စိုက်ပျိုး ထုတ်လုပ်တဲ့။",
+"def_en": "Grown or made without synthetic fertilisers or chemicals.",
+"def_zh": "不使用化學肥料和農藥種植或生產的（有機）。",
 "sense": 0
 },
 {
@@ -50974,15 +50974,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အပင်၊ တိရစ္ဆာန် အကြွင်းအကျန်ကနေ လုပ်တဲ့ မြေဩဇာ။",
 "def_en": "A fertilizer that is derived from animal or vegetable matter.",
-"def_zh": "",
+"def_zh": "用動植物材料製成的肥料（有機肥料）。",
 "sense": 0
 },
 {
 "id": "organic-matter",
 "en": "organic matter",
-"zh": "有機物/ 有機質",
+"zh": "有機質、有機物",
 "term": "ဇီဝပစ္စည်း",
 "status": "rec",
 "domains": [
@@ -51005,9 +51005,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေထဲမှာ ရှိတဲ့ အပင်၊ တိရစ္ဆာန် အကြွင်းအကျန်တွေ။",
+"def_en": "Plant and animal remains in the soil.",
+"def_zh": "土壤中的動植物殘體（有機質）。",
 "sense": 0
 },
 {
@@ -51146,9 +51146,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ အဝါ၊ အထဲ အဖြူ၊ ချိုပြီး အနံ့မွှေးတဲ့ သခွားမွှေး။",
+"def_en": "A sweet, fragrant melon with yellow skin and white flesh.",
+"def_zh": "黃皮白肉、香甜的瓜（香瓜）。",
 "sense": 0
 },
 {
@@ -51216,9 +51216,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အဝါ၊ လိမ္မော်ရောင် ပန်းလေးတွေ ပွင့်ပြီး အနံ့ အရမ်း မွှေးတဲ့ ချုံပင်။",
 "def_en": "Widely distributed genus of evergreen shrubs or trees of southern United States and Middle East and China and Japan.",
-"def_zh": "",
+"def_zh": "開黃橙色小花、香氣濃郁的灌木（桂花）。",
 "sense": 0
 },
 {
@@ -51247,9 +51247,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ရေက အမြှေးပါးကို ဖြတ်ပြီး ပျော်ဝင်ဒြပ် နည်းတဲ့ဘက်ကနေ များတဲ့ဘက်ကို စိမ့်ဝင်တာ။",
 "def_en": "(biology, chemistry) diffusion of molecules through a semipermeable membrane from a place of higher concentration to a place of lower concentration until the concentration on both sides is equal.",
-"def_zh": "",
+"def_zh": "水分子穿過半透膜，由低濃度向高濃度移動（滲透）。",
 "sense": 0
 },
 {
@@ -51278,9 +51278,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "မုန့်ဖုတ်၊ အစားအစာ ကင်ဖို့ သုံးတဲ့ အပူ ပေးတဲ့ စက်။",
 "def_en": "Kitchen appliance used for baking or roasting.",
-"def_zh": "",
+"def_zh": "用來烘烤食物的電器（烤箱）。",
 "sense": 0
 },
 {
@@ -51335,9 +51335,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကမာခွံကို ကြိတ်ထားတဲ့ အမှုန့်၊ မြေထဲ ကယ်လ်ဆီယမ် ဖြည့်ဖို့ သုံးတယ်။",
+"def_en": "Ground oyster shells, used to add calcium to soil.",
+"def_zh": "牡蠣殼磨成的粉，用來為土壤補鈣（蚵殼粉）。",
 "sense": 0
 },
 {
@@ -51369,7 +51369,7 @@
 {
 "id": "paddy",
 "en": "paddy",
-"zh": "",
+"zh": "稻穀、稻田",
 "term": "စပါး",
 "status": "rec",
 "domains": [
@@ -51387,9 +51387,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ မချွတ်ရသေးတဲ့ စပါး၊ ဒါမှမဟုတ် စပါးစိုက်တဲ့ လယ်။",
+"def_en": "Rice still in its husk, or a rice field.",
+"def_zh": "尚未去殼的稻穀，或稻田。",
 "sense": 0
 },
 {
@@ -51627,7 +51627,7 @@
 {
 "id": "paprika",
 "en": "paprika",
-"zh": "",
+"zh": "紅椒粉",
 "term": "ငရုတ်သီးအရောင်မှုန့်",
 "status": "rec",
 "domains": [
@@ -51652,9 +51652,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အစပ် နည်းပြီး အရောင် အနီ ရအောင် ထည့်တဲ့ ငရုတ်သီး အမှုန့်။",
+"def_en": "A mild red pepper powder added for colour and flavour.",
+"def_zh": "辣味淡、用來增色調味的紅椒粉。",
 "sense": 0
 },
 {
@@ -51945,9 +51945,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြန်မြန် ပျံ့နှံ့ပြီး လူနဲ့ တိရစ္ဆာန်ကို အသားအရေ ယားစေတဲ့ ပေါင်းပင်။",
+"def_en": "A fast-spreading weed that can cause skin problems in people and animals.",
+"def_zh": "擴散快、會引起人畜皮膚過敏的雜草（銀膠菊）。",
 "sense": 0
 },
 {
@@ -52012,9 +52012,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အထဲမှာ အချဉ်အချို အစေ့ အရည်တွေ ပါတဲ့ အခွံ ခရမ်းရောင် ဒါမှမဟုတ် အဝါ အသီး။",
+"def_en": "A purple or yellow fruit full of sweet-sour seeds and juice.",
+"def_zh": "果皮紫或黃、內有酸甜籽和汁的水果（百香果）。",
 "sense": 0
 },
 {
@@ -52069,9 +52069,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ရေမွှေးနဲ့ အမွှေးဆီ လုပ်တဲ့ အနံ့ ပြင်းတဲ့ အရွက် ရှိတဲ့ အပင်။",
+"def_en": "A plant with strongly scented leaves used in perfume.",
+"def_zh": "葉子香味濃、用於香水和精油的植物（廣藿香）。",
 "sense": 0
 },
 {
@@ -52215,9 +52215,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အတောင့်ထဲမှာ အစိမ်းရောင် အလုံးလေးတွေ ပါတဲ့ ပဲ။",
+"def_en": "A plant with pods of small round green seeds.",
+"def_zh": "豆莢內有綠色小圓豆的豆類（豌豆）。",
 "sense": 0
 },
 {
@@ -52323,9 +52323,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖြူရောင် ပန်းရွက်နဲ့ အရွက် အစိမ်းရင့် ရှိတဲ့ အိမ်တွင်း အလှစိုက် အပင်။",
+"def_en": "An indoor plant with dark green leaves and a white flower bract.",
+"def_zh": "葉深綠、有白色佛焰苞的室內觀賞植物（白鶴芋）。",
 "sense": 0
 },
 {
@@ -52406,9 +52406,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "花生",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေအောက်မှာ အတောင့် သီးတဲ့ ပဲ၊ ဆီ ကြိတ်လို့လည်း ရတယ်။",
+"def_en": "A bean whose pods grow underground; also pressed for oil.",
+"def_zh": "豆莢長在地下、也可榨油的豆類（花生）。",
 "sense": 0
 },
 {
@@ -52441,9 +52441,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရည်များပြီး ချိုတဲ့ ဘူးပုံ ဒါမှမဟုတ် အလုံး အသီး။",
+"def_en": "A sweet, juicy fruit, round or bell-shaped.",
+"def_zh": "多汁香甜、圓形或葫蘆形的水果（梨子）。",
 "sense": 0
 },
 {
@@ -52472,9 +52472,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အသီးထဲမှာ ပါပြီး ယို၊ ဂျယ်လီ ခဲအောင် လုပ်ပေးတဲ့ ဒြပ်။",
 "def_en": "Any of various water-soluble colloidal carbohydrates that occur in ripe fruit and vegetables; used in making fruit jellies and jams.",
-"def_zh": "",
+"def_zh": "存在於水果中、能讓果醬和果凍凝固的物質（果膠）。",
 "sense": 0
 },
 {
@@ -52498,15 +52498,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ ချွတ်ပြီး ချဉ်ဖောက်ထားတဲ့ ငရုတ်သီး။",
+"def_en": "Chillies that are peeled and pickled.",
+"def_zh": "去皮後醃漬的辣椒（剝皮辣椒）。",
 "sense": 0
 },
 {
 "id": "penicillium",
 "en": "Penicillium",
-"zh": "",
+"zh": "青黴菌",
 "term": "စိမ်းပြာမှို",
 "status": "rec",
 "domains": [
@@ -52533,9 +52533,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အစိမ်းပြာရောင် မှို မျိုးနွယ်၊ ပင်နီစလင် ဆေး ထုတ်တဲ့ အမျိုးလည်း ပါတယ်။",
 "def_en": "Genus of fungi commonly growing as green or blue molds on decaying food; used in making cheese and as a source of penicillin.",
-"def_zh": "",
+"def_zh": "藍綠色的黴菌屬，其中有產生青黴素的種類（青黴菌）。",
 "sense": 0
 },
 {
@@ -52596,9 +52596,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနံ့ ပြင်းပြီး ပိုး ရှောင်စေတဲ့ ပူစီနံ အမျိုးအစား၊ စားရင် အဆိပ်ရှိတယ်။",
+"def_en": "A strong-smelling mint that repels insects; poisonous if eaten.",
+"def_zh": "氣味強烈、可驅蟲的薄荷，誤食有毒（普列薄荷）。",
 "sense": 0
 },
 {
@@ -52660,15 +52660,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အလွှာထပ် ပွင့်ချပ် များတဲ့ ပန်းကြီး။",
 "def_en": "Any of numerous plants widely cultivated for their showy single or double red or pink or white flowers.",
-"def_zh": "",
+"def_zh": "花瓣多層的大型花（芍藥、牡丹）。",
 "sense": 0
 },
 {
 "id": "pepper",
 "en": "pepper",
-"zh": "",
+"zh": "胡椒",
 "term": "ငရုတ်ကောင်း",
 "status": "rec",
 "domains": [
@@ -52691,9 +52691,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဟင်းခတ်ဖို့ ကြိတ်သုံးတဲ့ ငရုတ်ကောင်း အစေ့ ရတဲ့ နွယ်ပင်။",
+"def_en": "A climbing plant whose dried berries are ground as a spice.",
+"def_zh": "果實曬乾磨碎作香料的攀緣植物（胡椒）。",
 "sense": 0
 },
 {
@@ -52717,9 +52717,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အအေး အနံ့ ပြင်းတဲ့ ပူစီနံ အမျိုးအစား။",
+"def_en": "A mint with a strong cool flavour.",
+"def_zh": "清涼味特別強的薄荷（胡椒薄荷）。",
 "sense": 0
 },
 {
@@ -53094,9 +53094,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ဖျက်ပိုး၊ ပေါင်းပင်၊ ရောဂါ ကာကွယ် သတ်ဖို့ သုံးတဲ့ ဆေး။",
 "def_en": "A chemical used to kill pests (as rodents or insects).",
-"def_zh": "",
+"def_zh": "用來殺滅害蟲、雜草或病害的藥劑（農藥、殺蟲劑）。",
 "sense": 0
 },
 {
@@ -53162,9 +53162,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပစ္စည်းတစ်ခု ဘယ်လောက် ချဉ်သလဲ၊ ငံသလဲ ပြတဲ့ တိုင်းတာချက် (၀ ကနေ ၁၄)။",
+"def_en": "A measure of how acidic or alkaline something is (0 to 14).",
+"def_zh": "表示酸鹼程度的數值，0 到 14（酸鹼值）。",
 "sense": 0
 },
 {
@@ -53230,9 +53230,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အရွက်က ချက်ထားတဲ့ အစာကို အပင် တစ်ကိုယ်လုံး ပို့ပေးတဲ့ တစ်ရှူး။",
 "def_en": "(botany) tissue that conducts synthesized food substances (e.g., from leaves) to parts where needed; consists primarily of sieve tubes.",
-"def_zh": "",
+"def_zh": "把葉子製造的養分運送到全株的組織（韌皮部）。",
 "sense": 0
 },
 {
@@ -53407,9 +53407,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အလင်းစွမ်းအင်ကို သုံးပြီး ဆဲလ်ရဲ့ စွမ်းအင် ဒြပ် (ATP) ဖွဲ့စည်းတာ။",
+"def_en": "Using light energy to make the cell's energy carrier (ATP).",
+"def_zh": "利用光能合成細胞能量分子 ATP 的過程（光合磷酸化）。",
 "sense": 0
 },
 {
@@ -53481,9 +53481,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အပင်တွေ နေရောင်၊ ရေ၊ ကာဗွန်ဒိုင်အောက်ဆိုဒ်ကို သုံးပြီး အစာ ချက်တာ။",
 "def_en": "Synthesis of compounds with the aid of radiant energy (especially in plants).",
-"def_zh": "",
+"def_zh": "植物利用陽光、水和二氧化碳製造養分（光合作用）。",
 "sense": 0
 },
 {
@@ -53507,9 +53507,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အလင်းကို သုံးပြီး စွမ်းအင် ရတဲ့ ဘက်တီးရီးယား၊ မြေနဲ့ ရေ ကောင်းအောင် သုံးတယ်။",
+"def_en": "Bacteria that get energy from light, used to improve soil and water.",
+"def_zh": "利用光獲取能量的細菌，用來改善土壤和水質（光合菌）。",
 "sense": 0
 },
 {
@@ -53540,9 +53540,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သက်ရှိ ခန္ဓာထဲမှာ ဖြစ်ပျက်နေတဲ့ ဖြစ်စဉ်။",
+"def_en": "A process that goes on inside a living thing.",
+"def_zh": "生物體內進行的作用或過程（生理作用）。",
 "sense": 0
 },
 {
@@ -53685,7 +53685,7 @@
 {
 "id": "pigeon-pea",
 "en": "pigeon pea",
-"zh": "",
+"zh": "木豆",
 "term": "ပဲစင်းငုံ",
 "status": "rec",
 "domains": [
@@ -53712,9 +53712,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပဲခွဲ လုပ်တဲ့ အဝါရောင် ပဲ၊ ချုံပင် ပေါ်မှာ သီးတယ်။",
+"def_en": "A bean grown on a shrub, often split and cooked as dal.",
+"def_zh": "長在灌木上、常剖半煮成豆糊的豆類（木豆）。",
 "sense": 0
 },
 {
@@ -53786,9 +53786,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လိမ္မော်ရောင် ဒါမှမဟုတ် အပြာရောင် ပန်းလေးတွေ ပွင့်တဲ့ ပေါင်းပင်။",
+"def_en": "A small weed with orange or blue flowers.",
+"def_zh": "開橙色或藍色小花的雜草（琉璃繁縷）。",
 "sense": 0
 },
 {
@@ -53812,9 +53812,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပ်လို အရွက်နဲ့ ထင်းရှူးသီး ရှိတဲ့ အမြဲစိမ်း သစ်ပင်။",
+"def_en": "An evergreen tree with needle leaves and cones.",
+"def_zh": "葉如針、結毬果的常綠樹（松樹）。",
 "sense": 0
 },
 {
@@ -53849,9 +53849,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "菠萝",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ ကြမ်းပြီး အထဲ အဝါရောင် အချဉ်အချို အသီး။",
+"def_en": "A tropical fruit with rough skin and sweet-sour yellow flesh.",
+"def_zh": "外皮粗糙、果肉黃色酸甜的熱帶水果（鳳梨）。",
 "sense": 0
 },
 {
@@ -53887,7 +53887,7 @@
 {
 "id": "pink",
 "en": "pink",
-"zh": "右竹花",
+"zh": "石竹花",
 "term": "ဇော်မွားပန်း",
 "status": "rec",
 "domains": [
@@ -53905,9 +53905,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပွင့်ချပ် အနား ကွဲနေတဲ့ ပန်းရောင်၊ အနီ ပန်းလေးတွေ ပွင့်တဲ့ အပင်။",
+"def_en": "A plant with small pink or red flowers with frilly edges.",
+"def_zh": "開邊緣鋸齒狀粉紅或紅色小花的植物（石竹花）。",
 "sense": 0
 },
 {
@@ -54208,9 +54208,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သစ်ကိုင်း၊ မြက်၊ ကောက်ရိုး မီးရှို့ပြီး ရတဲ့ ပြာ၊ ပိုတက်ဆီယမ် ပါလို့ မြေဩဇာအဖြစ် သုံးတယ်။",
+"def_en": "Ash from burnt wood, grass or straw, used as a potassium-rich fertiliser.",
+"def_zh": "燒草木或稻草得到的灰，含鉀，可當肥料（草木灰）。",
 "sense": 0
 },
 {
@@ -54274,9 +54274,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အပင် ကြီးထွားမှု၊ ပန်းပွင့်မှု၊ အသီးမှည့်မှုကို ထိန်းတဲ့ ဒြပ်။",
 "def_en": "(botany) a plant product that acts like a hormone.",
-"def_zh": "",
+"def_zh": "調控植物生長、開花和果實成熟的物質（植物激素）。",
 "sense": 0
 },
 {
@@ -54454,9 +54454,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဆောင်းနှောင်းမှာ အဖြူ ဒါမှမဟုတ် ပန်းရောင် ပွင့်တဲ့ ဇီးပင် မျိုးနွယ် ပန်း။",
+"def_en": "The white or pink flower of the plum tree, blooming in late winter.",
+"def_zh": "冬末開白色或粉紅色的梅樹花（梅花）。",
 "sense": 0
 },
 {
@@ -54883,7 +54883,7 @@
 {
 "id": "poppy-seed",
 "en": "poppy seed",
-"zh": "",
+"zh": "罌粟籽",
 "term": "ဘိန်းစေ့",
 "status": "rec",
 "domains": [
@@ -54906,9 +54906,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "မုန့်ပေါ် ဖြူးတဲ့ ဘိန်းပင်ရဲ့ အစေ့ သေးလေး။",
 "def_en": "Small grey seed of a poppy flower; used whole or ground in baked items.",
-"def_zh": "",
+"def_zh": "撒在麵包和糕點上的細小罌粟籽。",
 "sense": 0
 },
 {
@@ -55079,9 +55079,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဝါ၊ လိမ္မော်ရောင် ပန်းပွင့်ပြီး အသားအရေ လိမ်းဆေးမှာ သုံးတဲ့ ပန်းပင်။",
+"def_en": "A plant with yellow-orange flowers used in skin creams.",
+"def_zh": "開黃橙色花、用於護膚品的植物（金盞花）。",
 "sense": 0
 },
 {
@@ -55143,9 +55143,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ခရမ်းရောင် ပုံဆောင်ခဲ၊ ရေထဲ ဖျော်ပြီး ပိုးသတ်ဖို့ သုံးတယ်။",
 "def_en": "A poisonous salt that forms dark purple crystals and is purple-red when dissolved in water; used as an oxidizing and bleaching agent and as a disinfectant and antiseptic.",
-"def_zh": "",
+"def_zh": "紫色晶體，溶於水中用來消毒（高錳酸鉀）。",
 "sense": 0
 },
 {
@@ -55174,9 +55174,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "马铃薯、土豆",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေအောက်မှာ ဥ သီးပြီး ကစီဓာတ် များတဲ့ အပင်။",
+"def_en": "A plant with starchy tubers that grow underground.",
+"def_zh": "地下結富含澱粉塊莖的植物（馬鈴薯）。",
 "sense": 0
 },
 {
@@ -55200,9 +55200,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပန်းအိုး၊ ပျိုးခွက်မှာ အပင် စိုက်ဖို့ ရောထားတဲ့ မြေ။",
+"def_en": "A soil mix for growing plants in pots.",
+"def_zh": "用於盆栽和育苗的混合土（培養土）。",
 "sense": 0
 },
 {
@@ -55271,9 +55271,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လယ်ထွန်ဖို့ အင်ဂျင်ပါ စက် သေးသေး။",
+"def_en": "A small engine-driven machine for ploughing.",
+"def_zh": "用引擎驅動的小型耕田機械（耕耘機）。",
 "sense": 0
 },
 {
@@ -55798,9 +55798,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ခန္ဓာကိုယ်၊ ဒါမှမဟုတ် မြေအတွက် ကောင်းတဲ့ သက်ရှိ ပိုးမွှား။",
 "def_en": "A beneficial bacterium found in the intestinal tract of healthy mammals; often considered to be a plant.",
-"def_zh": "",
+"def_zh": "對身體或土壤有益的活微生物（益生菌）。",
 "sense": 0
 },
 {
@@ -55829,9 +55829,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကုန်ကြမ်းကို ပြုပြင်ပြီး တန်ဖိုး မြှင့်ထားတဲ့ ထုတ်ကုန်။",
+"def_en": "A product made by processing raw produce to add value.",
+"def_zh": "原料經加工、提高價值的產品（加工品）。",
 "sense": 0
 },
 {
@@ -56096,9 +56096,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ခန္ဓာကိုယ် ကြီးထွား ပြုပြင်ဖို့ လိုတဲ့ အာဟာရ၊ အသား၊ ပဲ၊ ဥ မှာ များတယ်။",
 "def_en": "Any of a large group of nitrogenous organic compounds that are essential constituents of living cells; consist of polymers of amino acids; essential in the diet of animals for growth and for repair of tissues; can be obtained from meat and eggs and milk and legumes.",
-"def_zh": "",
+"def_zh": "身體生長和修復所需的營養素，肉、豆、蛋中含量多（蛋白質）。",
 "sense": 0
 },
 {
@@ -56277,9 +56277,9 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "",
+"def_my": "အသီးရဲ့ ပျော့ပြီး စားလို့ရတဲ့ အထဲက အသား။",
 "def_en": "A soft moist part of a fruit.",
-"def_zh": "",
+"def_zh": "水果內部柔軟可食的部分（果肉）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -56334,9 +56334,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ မာပြီး အထဲက အသား အဝါ၊ လိမ္မော်ရောင် ရှိတဲ့ ဖရုံသီး ကြီး။",
+"def_en": "A large hard-skinned squash with yellow-orange flesh.",
+"def_zh": "外皮硬、果肉黃橙色的大型瓜（南瓜）。",
 "sense": 0
 },
 {
@@ -56473,9 +56473,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် ခရမ်းရောင် ပင်စိမ်းမွှေး အမျိုးအစား။",
+"def_en": "A basil with purple leaves.",
+"def_zh": "葉子紫色的羅勒。",
 "sense": 0
 },
 {
@@ -56540,9 +56540,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေထဲက တွယ်ကောင်တွေကို သတ်လို့ ဖျက်ပိုး ထိန်းဖို့ သုံးတဲ့ မှို။",
+"def_en": "A fungus that attacks root-knot worms in soil, used as a biological control.",
+"def_zh": "能寄生土壤中線蟲、用於生物防治的真菌（淡紫擬青黴）。",
 "sense": 0
 },
 {
@@ -57215,9 +57215,9 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "",
+"def_my": "အခွံမှာ အမွေး အနီရောင် ပါပြီး အထဲ အဖြူရောင် အချို အသီး။",
 "def_en": "Malayan tree bearing spiny red fruit.",
-"def_zh": "",
+"def_zh": "外殼有紅毛、果肉白甜的水果（紅毛丹）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -57526,9 +57526,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ လိမ္မော်နီရောင်၊ အထဲ ချိုတဲ့ ဂျပန် ဖရုံသီး။",
+"def_en": "A Japanese squash with red-orange skin and sweet flesh.",
+"def_zh": "外皮橙紅、果肉香甜的日本南瓜（紅栗南瓜）。",
 "sense": 0
 },
 {
@@ -57552,9 +57552,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အနီရောင် ပွင့်ပွင့် ဆလတ်၊ တစ်ရွက်ချင်း ခူးစားလို့ရတယ်။",
+"def_en": "A loose-leaf lettuce with red leaves picked one by one.",
+"def_zh": "葉子紅色、可一片片採收的萵苣。",
 "sense": 0
 },
 {
@@ -57578,9 +57578,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အနီရောင် တွန့်တွန့် ဆလတ်။",
+"def_en": "A lettuce with frilly red leaves.",
+"def_zh": "葉子紅色皺摺的萵苣。",
 "sense": 0
 },
 {
@@ -57604,15 +57604,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနီရောင် ပန်း ဒါမှမဟုတ် အစေ့ ရှိတဲ့ ပဲမျိုးနွယ် နွယ်ပင်။",
+"def_en": "A climbing bean-family plant with red flowers or seeds.",
+"def_zh": "花或種子紅色的豆科攀緣植物。",
 "sense": 0
 },
 {
 "id": "red-sandalwood",
 "en": "red sandalwood",
-"zh": "紫檀",
+"zh": "紫檀（紅檀）",
 "term": "နံ့သာနီ",
 "status": "rec",
 "domains": [
@@ -57630,9 +57630,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနီရင့်ရောင် သစ်သား ရတဲ့ သစ်ပင်၊ ဆိုးဆေးနဲ့ ဆေးမှာ သုံးတယ်။",
+"def_en": "A tree with deep red wood used for dye and medicine.",
+"def_zh": "木材深紅色、可做染料和藥材的樹（紫檀）。",
 "sense": 0
 },
 {
@@ -57687,9 +57687,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အနီရောင် ပါပြီး အရိုး နုတဲ့ ဆလတ်။",
+"def_en": "A lettuce with reddish leaves and a tender stem.",
+"def_zh": "葉帶紅色、莖嫩的萵苣。",
 "sense": 0
 },
 {
@@ -58014,9 +58014,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လေထဲမှာ ရှိနိုင်တဲ့ အများဆုံး ရေငွေ့နဲ့ နှိုင်းယှဉ်ပြီး အခု ရှိတဲ့ ရေငွေ့ ရာခိုင်နှုန်း။",
+"def_en": "How much water vapour the air holds compared with the most it could hold, as a percentage.",
+"def_zh": "空氣中實際水氣量與飽和水氣量的百分比（相對濕度）。",
 "sense": 0
 },
 {
@@ -58117,9 +58117,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနံ့ကြောင့် ဖျက်ပိုးတွေ ရှောင်သွားစေတဲ့ အပင်။",
+"def_en": "A plant whose smell keeps pests away.",
+"def_zh": "氣味能讓害蟲避開的植物（忌避植物）。",
 "sense": 0
 },
 {
@@ -58152,9 +58152,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သက်ရှိ မျိုးပွားဖို့ သုံးတဲ့ ကိုယ်အင်္ဂါ၊ အပင်မှာ ပန်း။",
+"def_en": "A body part used to produce young; in plants, the flower.",
+"def_zh": "生物用來繁殖的器官，植物的是花（生殖器官）。",
 "sense": 0
 },
 {
@@ -58697,7 +58697,7 @@
 {
 "id": "rhizome",
 "en": "rhizome",
-"zh": "根莖類",
+"zh": "根莖",
 "term": "မြေအောက်ပင်စည်",
 "status": "rec",
 "domains": [
@@ -58730,9 +58730,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "မြေအောက်မှာ အလျားလိုက် ကြီးထွားတဲ့ ပင်စည်၊ ဂျင်း၊ နနွင်း လိုမျိုး။",
 "def_en": "A horizontal plant stem with shoots above and roots below serving as a reproductive structure.",
-"def_zh": "",
+"def_zh": "在地下橫向生長的莖，如薑、薑黃（根莖）。",
 "sense": 0
 },
 {
@@ -58810,7 +58810,7 @@
 {
 "id": "rice",
 "en": "rice",
-"zh": "",
+"zh": "米",
 "term": "ဆန်",
 "status": "rec",
 "domains": [
@@ -58833,15 +58833,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ ချွတ်ထားတဲ့ စပါးစေ့၊ ချက်စားတယ်။",
+"def_en": "Hulled grains of rice that are cooked and eaten.",
+"def_zh": "去殼的稻米，煮來吃（米）。",
 "sense": 0
 },
 {
 "id": "rice-bean",
 "en": "rice bean",
-"zh": "",
+"zh": "飯豆",
 "term": "ပဲရင်း",
 "status": "rec",
 "domains": [
@@ -58859,9 +58859,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အစေ့ သေးပြီး ရှည်ရှည် အဝါ၊ အနီ ပဲ။",
+"def_en": "A small, long bean in yellow or red.",
+"def_zh": "小而長、黃或紅色的豆子（飯豆）。",
 "sense": 0
 },
 {
@@ -58947,9 +58947,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဆန်ကို ကြိတ်တဲ့အခါ ထွက်တဲ့ အညိုရောင် အမှုန့် အပြင်လွှာ၊ မြေဩဇာ၊ တိရစ္ဆာန်အစာ လုပ်တယ်။",
+"def_en": "The brown outer layer removed when milling rice, used for fertiliser and feed.",
+"def_zh": "碾米時去掉的褐色外層粉末，可做肥料和飼料（米糠）。",
 "sense": 0
 },
 {
@@ -58973,9 +58973,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "စပါးစေ့ရဲ့ အပြင်ဘက် အခွံ မာမာ။",
+"def_en": "The hard outer shell of a rice grain.",
+"def_zh": "稻穀外層的硬殼（稻殼）。",
 "sense": 0
 },
 {
@@ -59004,9 +59004,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "စပါးခွံ မီးရှို့ပြီး ရတဲ့ ပြာ၊ မြေ ကောင်းအောင် သုံးတယ်။",
+"def_en": "Ash from burnt rice husks, used to improve soil.",
+"def_zh": "燒稻殼得到的灰，用來改良土壤（稻殼灰）。",
 "sense": 0
 },
 {
@@ -59051,9 +59051,9 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "",
+"def_my": "ကြက်ဆူပင် ပါဝင်တဲ့ အပင် မျိုးနွယ်။",
 "def_en": "A genus of herb having only one known species: castor-oil plant.",
-"def_zh": "",
+"def_zh": "蓖麻所屬的植物屬（蓖麻屬）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -59079,7 +59079,7 @@
 {
 "id": "ridge-gourd",
 "en": "ridge gourd",
-"zh": "",
+"zh": "稜角絲瓜",
 "term": "ခဝဲသီး",
 "status": "rec",
 "domains": [
@@ -59097,9 +59097,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံမှာ အရိုးကြောင်း ပါတဲ့ အစိမ်းရောင် ရှည်ရှည် ဟင်းသီး။",
+"def_en": "A long green gourd with ridges along its skin.",
+"def_zh": "外皮有稜的綠色長形瓜（稜角絲瓜）。",
 "sense": 0
 },
 {
@@ -59164,9 +59164,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သစ်ပင် ပတ်လည် အဝိုင်းလိုက် မြောင်း တူးပြီး မြေဩဇာ ထည့်တာ။",
+"def_en": "Digging a ring-shaped trench around a tree to add fertiliser.",
+"def_zh": "在樹周圍挖環狀溝施肥（環狀溝施肥）。",
 "sense": 0
 },
 {
@@ -59830,15 +59830,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနံ့မွှေးပြီး ဆူးပါတဲ့ ပန်းပင်။",
+"def_en": "A thorny plant with fragrant flowers.",
+"def_zh": "有刺、花香的植物（玫瑰）。",
 "sense": 0
 },
 {
 "id": "rose-apple",
 "en": "rose-apple",
-"zh": "",
+"zh": "蒲桃",
 "term": "ဇမ္ဗူ့သပြေသီး",
 "status": "rec",
 "domains": [
@@ -59856,15 +59856,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "နှင်းဆီ အနံ့ ရတဲ့ အသီး။",
+"def_en": "A fruit with a rose scent.",
+"def_zh": "帶玫瑰香的水果（蒲桃）。",
 "sense": 0
 },
 {
 "id": "roselle",
 "en": "roselle, sour green",
-"zh": "",
+"zh": "洛神葵",
 "term": "ချဉ်ပေါင်ရွက်",
 "status": "rec",
 "domains": [
@@ -59887,9 +59887,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အချဉ် ရှိတဲ့ အပင်၊ အရွက်ကို ဟင်းချက်ပြီး ပန်းကို အအေး ဖျော်တယ်။",
+"def_en": "A plant with sour leaves cooked as a vegetable; its flowers make a drink.",
+"def_zh": "葉子酸、可煮食，花萼可泡飲料的植物（洛神葵）。",
 "sense": 0
 },
 {
@@ -59915,9 +59915,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပ်လို အရွက် ရှိပြီး အနံ့ ပြင်းတဲ့ ဟင်းခတ် ချုံပင်။",
+"def_en": "A herb with needle-like leaves and a strong scent.",
+"def_zh": "葉如針、氣味濃的香草灌木（迷迭香）。",
 "sense": 0
 },
 {
@@ -59978,9 +59978,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အညိုနီ အရောင် ကောင်းပြီး မာတဲ့ သစ်သား ရတဲ့ သစ်ပင်။",
+"def_en": "A tree with hard, reddish-brown, valuable wood.",
+"def_zh": "木材堅硬、紅褐色、珍貴的樹（酸枝木）。",
 "sense": 0
 },
 {
@@ -60338,9 +60338,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အတောင့် ရှည်ရှည်ကို ဟင်းချက်စားတဲ့ နွယ်ပဲ။",
+"def_en": "A climbing bean whose long pods are cooked and eaten.",
+"def_zh": "豆莢長、可煮食的攀緣豆類。",
 "sense": 0
 },
 {
@@ -60616,9 +60616,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မုန့်နဲ့ အရက် လုပ်တဲ့ အအေးဒဏ် ခံနိုင်တဲ့ ကောက်ပဲသီးနှံ။",
+"def_en": "A hardy cereal grain used for bread and whisky.",
+"def_zh": "耐寒、用來做麵包和釀酒的穀物（黑麥、裸麥）。",
 "sense": 0
 },
 {
@@ -60642,9 +60642,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကြယ်ပုံ အတောင့်ထဲမှာ ဆီ များတဲ့ အစေ့ ရှိတဲ့ နွယ်ပင်။",
+"def_en": "A vine with star-shaped pods holding oil-rich seeds.",
+"def_zh": "結星形果莢、種子富含油脂的藤本（印加果）。",
 "sense": 0
 },
 {
@@ -60678,7 +60678,7 @@
 {
 "id": "safflower",
 "en": "safflower",
-"zh": "",
+"zh": "紅花",
 "term": "ဆူးပန်းရွက်",
 "status": "rec",
 "domains": [
@@ -60711,9 +60711,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အဝါ၊ လိမ္မော်ရောင် ပန်း ပွင့်ပြီး အစေ့ကနေ ဆီ ရတဲ့ အပင်။",
 "def_en": "Thistlelike Eurasian plant widely grown for its red or orange flower heads and seeds that yield a valuable oil.",
-"def_zh": "",
+"def_zh": "開黃橙色花、種子可榨油的植物（紅花）。",
 "sense": 0
 },
 {
@@ -60745,9 +60745,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "藏红花",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပန်းရဲ့ ဝတ်မှုန်တံ အနီရောင်ကို ခြောက်ပြီး ဟင်းခတ်၊ အရောင်တင်တဲ့ ဈေးကြီးတဲ့ အမွှေး။",
+"def_en": "A costly spice made from the dried red threads of a flower.",
+"def_zh": "由花的紅色柱頭曬乾製成的昂貴香料（番紅花）。",
 "sense": 0
 },
 {
@@ -60771,9 +60771,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဟင်းခတ်နဲ့ ဆေးမှာ သုံးတဲ့ မီးခိုးစိမ်း အရွက် ရှိတဲ့ အပင်။",
+"def_en": "A herb with grey-green leaves used in cooking and medicine.",
+"def_zh": "葉子灰綠色、用於料理和藥用的香草（鼠尾草）。",
 "sense": 0
 },
 {
@@ -60797,9 +60797,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ထန်းပင်လို အရွက် ရှိပြီး ဖြည်းဖြည်း ကြီးတဲ့ ရှေးဟောင်း အပင်၊ အဆိပ်ရှိတယ်။",
+"def_en": "A slow-growing, palm-like ancient plant; it is poisonous.",
+"def_zh": "形似棕櫚、生長緩慢的古老植物，有毒（蘇鐵）。",
 "sense": 0
 },
 {
@@ -60860,9 +60860,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သစ်သား မာပြီး ဗုဒ္ဓဘာသာနဲ့ ဆက်စပ်တဲ့ သစ်ပင်ကြီး။",
+"def_en": "A large hardwood tree linked with Buddhism.",
+"def_zh": "木材堅硬、與佛教有關的大樹（娑羅樹）。",
 "sense": 0
 },
 {
@@ -60891,9 +60891,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ပန်းကန် ဆေးတဲ့ အရည် ထိုင်ဝမ် အမှတ်တံဆိပ် တစ်ခု။",
 "def_en": "Food mixtures either arranged on a plate or tossed and served with a moist dressing; usually consisting of or including greens.",
-"def_zh": "",
+"def_zh": "台灣的洗碗精品牌（沙拉脫）。",
 "sense": 0
 },
 {
@@ -60940,7 +60940,7 @@
 {
 "id": "salad-garden-lettuce",
 "en": "salad ; garden lettuce",
-"zh": "",
+"zh": "生菜",
 "term": "ဆလပ်ရွက်",
 "status": "rec",
 "domains": [
@@ -60963,9 +60963,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အစိမ်း စားတဲ့ ဆလတ် ဟင်းရွက်။",
+"def_en": "Lettuce eaten raw in salads.",
+"def_zh": "生吃做沙拉的萵苣（生菜）。",
 "sense": 0
 },
 {
@@ -61178,9 +61178,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနံ့မွှေးတဲ့ သစ်သား ရတဲ့ သစ်ပင်၊ အမွှေးတိုင်နဲ့ အမွှေးဆီ လုပ်တယ်။",
+"def_en": "A tree with fragrant wood used for incense and oil.",
+"def_zh": "木材芳香、可做香和精油的樹（檀香）。",
 "sense": 0
 },
 {
@@ -61448,7 +61448,7 @@
 {
 "id": "sawdust",
 "en": "sawdust, wood shavings",
-"zh": "木屑 木削",
+"zh": "木屑、刨花",
 "term": "လွှစာမှုန့်",
 "status": "rec",
 "domains": [
@@ -61471,9 +61471,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သစ်သား လွှတိုက်တဲ့အခါ ထွက်တဲ့ အမှုန့်နဲ့ အစ၊ ဆွေးမြေဩဇာနဲ့ မှို စိုက်ရာမှာ သုံးတယ်။",
+"def_en": "Fine bits of wood from sawing, used in compost and mushroom growing.",
+"def_zh": "鋸木產生的碎屑，用於堆肥和種菇（木屑）。",
 "sense": 0
 },
 {
@@ -61709,9 +61709,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သစ်သား ကောင်းပြီး အဖြူရောင် ပန်း ပွင့်တဲ့ သစ်ပင်။",
+"def_en": "A timber tree with white flowers.",
+"def_zh": "開白花、木材優良的樹（西南木荷）。",
 "sense": 0
 },
 {
@@ -62290,7 +62290,7 @@
 {
 "id": "sea-weed",
 "en": "sea weed",
-"zh": "",
+"zh": "海藻",
 "term": "ကျောက်ပွင့်",
 "status": "rec",
 "domains": [
@@ -62308,9 +62308,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပင်လယ်ထဲမှာ ပေါက်တဲ့ ရေမှော်၊ စားလို့ရတဲ့ အမျိုးတွေ ရှိတယ်။",
+"def_en": "Plant-like algae that grow in the sea; some are eaten.",
+"def_zh": "長在海裡的藻類，有些可食（海藻）。",
 "sense": 0
 },
 {
@@ -62406,9 +62406,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပင်လယ်ရေမှော်ကို ခြောက်ပြီး ကြိတ်ထားတဲ့ အမှုန့်၊ မြေဩဇာအဖြစ် သုံးတယ်။",
+"def_en": "Dried, ground seaweed used as a fertiliser.",
+"def_zh": "海藻乾燥磨成的粉，可當肥料（海藻粉）。",
 "sense": 0
 },
 {
@@ -62525,9 +62525,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြက်နဲ့ ဆင်တူပြီး ပင်စည် တြိဂံပုံ ရှိတဲ့ အပင်။",
+"def_en": "A grass-like plant with three-sided stems.",
+"def_zh": "形似禾草、莖呈三角形的植物（薹草）。",
 "sense": 0
 },
 {
@@ -62589,9 +62589,9 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "",
+"def_my": "အပင် အသစ် ပေါက်လာနိုင်တဲ့ အစေ့။",
 "def_en": "A mature fertilized plant ovule consisting of an embryo and its food source and having a protective coat or testa.",
-"def_zh": "",
+"def_zh": "能長成新植株的部分（種子）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -62631,9 +62631,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မျိုးစေ့ ချတဲ့အခါ တစ်ခါတည်း ထည့်တဲ့ မြေဩဇာ။",
+"def_en": "Fertiliser applied at the same time as sowing seed.",
+"def_zh": "播種時一起施用的肥料（種肥）。",
 "sense": 0
 },
 {
@@ -62719,9 +62719,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အစေ့ ပေါက်လွယ်အောင် အခွံ မာမာကို ခြစ် ဒါမှမဟုတ် ဖောက်တာ။",
+"def_en": "Scratching or cracking a hard seed coat so it sprouts more easily.",
+"def_zh": "把堅硬種皮刮傷或敲裂，讓種子容易發芽（破殼育苗法）。",
 "sense": 0
 },
 {
@@ -62750,9 +62750,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပျိုးပင် ပျိုးဖို့ အိုး သေးသေး။",
+"def_en": "A small pot for raising seedlings.",
+"def_zh": "育苗用的小盆（苗盆）。",
 "sense": 0
 },
 {
@@ -62954,9 +62954,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ထိလိုက်ရင် အရွက်တွေ ချက်ချင်း ပိတ်သွားတဲ့ အပင်။",
+"def_en": "A plant whose leaves fold up when touched.",
+"def_zh": "一碰葉子就會合起來的植物（含羞草）。",
 "sense": 0
 },
 {
@@ -63094,7 +63094,7 @@
 {
 "id": "sesame",
 "en": "sesame",
-"zh": "",
+"zh": "芝麻",
 "term": "နှမ်း",
 "status": "rec",
 "domains": [
@@ -63112,9 +63112,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဆီ ကြိတ်ယူပြီး အစားအစာမှာ သုံးတဲ့ အစေ့ သေးလေး ရတဲ့ အပင်။",
+"def_en": "A plant whose small seeds are eaten and pressed for oil.",
+"def_zh": "種子細小、可食用和榨油的植物（芝麻）。",
 "sense": 0
 },
 {
@@ -63138,9 +63138,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "နှမ်းပင်ရဲ့ ပန်း။",
+"def_en": "The flower of the sesame plant.",
+"def_zh": "芝麻的花。",
 "sense": 0
 },
 {
@@ -63169,15 +63169,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "နှမ်းဆီ ကြိတ်ပြီး ကျန်တဲ့ အဖတ်၊ မြေဩဇာနဲ့ တိရစ္ဆာန်အစာ လုပ်တယ်။",
+"def_en": "What is left after pressing sesame oil, used as fertiliser and feed.",
+"def_zh": "榨芝麻油後剩下的渣，可做肥料和飼料（芝麻粕）。",
 "sense": 0
 },
 {
 "id": "sesame-oil",
 "en": "sesame oil",
-"zh": "",
+"zh": "麻油",
 "term": "နှမ်းဆီ",
 "status": "rec",
 "domains": [
@@ -63204,15 +63204,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "နှမ်းစေ့ကနေ ကြိတ်ယူတဲ့ ဆီ။",
 "def_en": "Oil obtained from sesame seeds.",
-"def_zh": "",
+"def_zh": "由芝麻榨出的油（麻油）。",
 "sense": 0
 },
 {
 "id": "sesame-seed",
 "en": "sesame seed",
-"zh": "",
+"zh": "芝麻粒",
 "term": "နှမ်းစေ့",
 "status": "rec",
 "domains": [
@@ -63239,15 +63239,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အစားအစာ၊ မုန့်မှာ သုံးတဲ့ နှမ်း အစေ့ သေးလေး။",
 "def_en": "Small oval seeds of the sesame plant.",
-"def_zh": "",
+"def_zh": "用於料理和點心的芝麻粒。",
 "sense": 0
 },
 {
 "id": "sesames",
 "en": "sesames, sesame",
-"zh": "",
+"zh": "芝麻",
 "term": "နှမ်း",
 "status": "rec",
 "domains": [
@@ -63265,15 +63265,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "နှမ်းပင် ဒါမှမဟုတ် အစေ့။",
+"def_en": "The sesame plant or its seeds.",
+"def_zh": "芝麻（植物或種子）。",
 "sense": 0
 },
 {
 "id": "sesbania-grandiflora",
 "en": "sesbania grandiflora",
-"zh": "",
+"zh": "大花田菁",
 "term": "ပေါက်ပန်းဖြူရွက်",
 "status": "rec",
 "domains": [
@@ -63296,9 +63296,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အဖြူ ဒါမှမဟုတ် အနီ ပန်းကြီး ပွင့်ပြီး ပန်းနဲ့ အရွက်ကို စားတဲ့ သစ်ပင်။",
 "def_en": "A softwood tree with lax racemes of usually red or pink flowers; tropical Australia and Asia; naturalized in southern Florida and West Indies.",
-"def_zh": "",
+"def_zh": "開大型白或紅花、花葉可食的樹（大花田菁）。",
 "sense": 0
 },
 {
@@ -63364,9 +63364,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရိုး အစိမ်းနုရောင်ရှိတဲ့ တရုတ် မုန်ညှင်း အမျိုးအစား။",
+"def_en": "A Chinese cabbage with pale green stalks.",
+"def_zh": "梗呈淡綠色的中國小白菜（青江菜）。",
 "sense": 0
 },
 {
@@ -63573,9 +63573,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဂျပန် အစားအစာမှာ သုံးတဲ့ အနံ့မွှေးတဲ့ အရွက် ရှိတဲ့ အပင်။",
+"def_en": "A herb with fragrant leaves used in Japanese food.",
+"def_zh": "葉子芳香、用於日本料理的香草（紫蘇）。",
 "sense": 0
 },
 {
@@ -64042,7 +64042,7 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "Grevillea robust",
+"sci": "Grevillea robusta",
 "others": [
 "ခါတော်မှီ"
 ],
@@ -64050,9 +64050,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဝါ၊ လိမ္မော်ရောင် ပန်းနဲ့ အရွက် နုနု ရှိတဲ့ သစ်ပင်ကြီး။",
+"def_en": "A tall tree with fern-like leaves and golden-orange flowers.",
+"def_zh": "葉如蕨、開金橙色花的高大樹木（銀樺）。",
 "sense": 0
 },
 {
@@ -64087,9 +64087,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သဲထက် သေးပြီး မြေစေးထက် ကြီးတဲ့ မြေမှုန့်၊ မြစ်က သယ်လာတယ်။",
+"def_en": "Fine soil, between sand and clay in size, carried by rivers.",
+"def_zh": "粒徑介於沙和黏土之間、由河流帶來的細土（泥沙、粉砂）。",
 "sense": 0
 },
 {
@@ -64232,9 +64232,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အောက်ဘက် ငွေရောင် ရှိပြီး ဆေးဖက်ဝင်တဲ့ အနံ့ပြင်းတဲ့ အပင်။",
+"def_en": "A strong-smelling medicinal plant with silvery leaves underneath.",
+"def_zh": "葉背銀白、氣味強烈、可入藥的植物（艾草）。",
 "sense": 0
 },
 {
@@ -64379,9 +64379,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေအောက်က ကျောက်တွေ ပျော်ပြီး မြေပြင် ကျွံကျသွားတဲ့ တွင်း။",
+"def_en": "A hole formed when the ground collapses into dissolved rock below.",
+"def_zh": "地下岩層溶蝕後地面塌陷形成的坑洞（天坑）。",
 "sense": 0
 },
 {
@@ -64699,9 +64699,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ထုံးကျောက်ကို ရေနဲ့ ရောပြီး ရတဲ့ အဖြူရောင် အမှုန့်၊ မြေ ချဉ်မှု လျှော့ဖို့ သုံးတယ်။",
 "def_en": "A caustic substance produced by heating limestone.",
-"def_zh": "",
+"def_zh": "生石灰加水製成的白色粉末，用來降低土壤酸度（熟石灰）。",
 "sense": 0
 },
 {
@@ -65434,7 +65434,7 @@
 {
 "id": "snake-gourd",
 "en": "snake gourd",
-"zh": "",
+"zh": "蛇瓜",
 "term": "ပဲလင်းမြွေသီး",
 "status": "rec",
 "domains": [
@@ -65459,9 +65459,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြွေလို ရှည်ရှည် ကွေးကွေး အစိမ်းရောင် ဟင်းသီး။",
+"def_en": "A long, curving green gourd that looks like a snake.",
+"def_zh": "細長彎曲如蛇的綠色瓜（蛇瓜）。",
 "sense": 0
 },
 {
@@ -65613,9 +65613,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ဆောင်းနှောင်းမှာ အဖြူရောင် ခေါင်းလောင်းပုံ ပန်းလေး ပွင့်တဲ့ အပင်။",
 "def_en": "Common anemone of eastern North America with solitary pink-tinged white flowers.",
-"def_zh": "",
+"def_zh": "冬末開白色小鐘形花的植物（雪花蓮）。",
 "sense": 0
 },
 {
@@ -65721,9 +65721,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခေါင်းလျှော်ဖို့ သုံးတဲ့ ကင်ပွန်းပင်ရဲ့ အရွက်။",
+"def_en": "Leaves of the soap pod plant, used for washing hair.",
+"def_zh": "可用來洗頭的皂莢類植物葉子。",
 "sense": 0
 },
 {
@@ -65747,9 +65747,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ရေနဲ့ ပွတ်ရင် အမြှုပ် ထွက်လို့ ခေါင်းလျှော်ရာမှာ သုံးတဲ့ အသီး။",
+"def_en": "A fruit that lathers in water and is used for washing hair.",
+"def_zh": "遇水搓揉會起泡、可洗頭的果實。",
 "sense": 0
 },
 {
@@ -65775,9 +65775,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အသီးကို ဆပ်ပြာ အစား သုံးလို့ရတဲ့ သစ်ပင်။",
+"def_en": "A tree whose fruit can be used as soap.",
+"def_zh": "果實可代替肥皂使用的樹（無患子）。",
 "sense": 0
 },
 {
@@ -65834,9 +65834,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် ထူထဲပြီး အစေး ပါတဲ့ ဆေးဖက်ဝင် ရှားစောင်း အမျိုးအစား။",
+"def_en": "A thick-leaved aloe whose sap is used in medicine.",
+"def_zh": "葉片肥厚、汁液可入藥的蘆薈。",
 "sense": 0
 },
 {
@@ -66059,7 +66059,7 @@
 {
 "id": "solanum-molongena",
 "en": "solanum molongena",
-"zh": "",
+"zh": "茄子",
 "term": "ခရမ်းကြွပ်သီး",
 "status": "rec",
 "domains": [
@@ -66077,9 +66077,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခရမ်းသီး အမျိုးအစား တစ်ခု။",
+"def_en": "A kind of eggplant.",
+"def_zh": "一種茄子。",
 "sense": 0
 },
 {
@@ -66108,9 +66108,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အနက်ရောင် အသီးလေး သီးတဲ့ ပေါင်းပင်၊ အရွက်ကို ချက်စားကြပြီး အစိမ်းသီး အဆိပ်ရှိတယ်။",
 "def_en": "Eurasian herb naturalized in America having white flowers and poisonous hairy foliage and bearing black berries that are sometimes poisonous but sometimes edible.",
-"def_zh": "",
+"def_zh": "結小黑果的雜草，葉可煮食，但未熟果有毒（龍葵）。",
 "sense": 0
 },
 {
@@ -66810,15 +66810,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပဲနို့၊ တို့ဟူး၊ ဆီ လုပ်တဲ့ ပဲ။",
+"def_en": "A bean used to make soy milk, tofu and oil.",
+"def_zh": "可做豆漿、豆腐和油的豆類（黃豆、大豆）。",
 "sense": 0
 },
 {
 "id": "soybean",
 "en": "soybean",
-"zh": "",
+"zh": "黃豆、大豆",
 "term": "ပဲကျပ်ပြင်",
 "status": "rec",
 "domains": [
@@ -66836,9 +66836,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပဲနို့၊ တို့ဟူး၊ ဆီ လုပ်တဲ့ ပဲ။",
+"def_en": "A bean used to make soy milk, tofu and oil.",
+"def_zh": "可做豆漿、豆腐和油的豆類（黃豆、大豆）。",
 "sense": 0
 },
 {
@@ -66867,9 +66867,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ပဲပုပ်ဆီ ကြိတ်ပြီး ကျန်တဲ့ အဖတ်၊ မြေဩဇာနဲ့ တိရစ္ဆာန်အစာ လုပ်တယ်။",
 "def_en": "Meal made from soybeans.",
-"def_zh": "",
+"def_zh": "大豆榨油後剩下的渣，可做肥料和飼料（大豆粕）。",
 "sense": 0
 },
 {
@@ -67041,9 +67041,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အအေး အနံ့ ပျော့ပျော့ ရှိတဲ့ ပူစီနံ အမျိုးအစား။",
+"def_en": "A mint with a mild cool flavour.",
+"def_zh": "清涼味較溫和的薄荷（綠薄荷）。",
 "sense": 0
 },
 {
@@ -67186,9 +67186,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် စိမ်းရင့် နုနုကို စားတဲ့ ဟင်းရွက်။",
+"def_en": "A leafy green vegetable with soft dark leaves.",
+"def_zh": "吃深綠嫩葉的蔬菜（菠菜）。",
 "sense": 0
 },
 {
@@ -67323,9 +67323,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဖျန်းဆေး အရွက်ပေါ် ပြန့်ပြီး ကပ်နေအောင် ရောထည့်တဲ့ ပစ္စည်း။",
+"def_en": "Something mixed into a spray so it spreads and sticks on leaves.",
+"def_zh": "加入噴劑中，讓藥液在葉面展開附著的物質（展著劑）。",
 "sense": 0
 },
 {
@@ -67633,7 +67633,7 @@
 {
 "id": "star-anise",
 "en": "star anise",
-"zh": "",
+"zh": "八角",
 "term": "နာနတ်ပွင့်",
 "status": "rec",
 "domains": [
@@ -67651,9 +67651,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကြယ်ပုံ ရှိပြီး အနံ့ ပြင်းတဲ့ ဟင်းခတ် အမွှေး။",
+"def_en": "A star-shaped spice with a strong sweet smell.",
+"def_zh": "星形、香氣濃郁的香料（八角）。",
 "sense": 0
 },
 {
@@ -67677,9 +67677,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လှီးလိုက်ရင် ကြယ်ပုံ ဖြစ်တဲ့ အဝါ၊ အစိမ်း အချဉ်အချို အသီး။",
+"def_en": "A sweet-sour fruit that is star-shaped when sliced.",
+"def_zh": "切開呈星形、酸甜的水果（楊桃）。",
 "sense": 0
 },
 {
@@ -67945,7 +67945,7 @@
 {
 "id": "stem-rot",
 "en": "stem rot",
-"zh": "樹莖腐爛",
+"zh": "莖腐病",
 "term": "ပင်စည်ပုပ်",
 "status": "rec",
 "domains": [
@@ -67968,9 +67968,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပင်စည် ပုပ်ပြီး အပင် ညှိုးသေတဲ့ ရောဂါ။",
+"def_en": "A disease that makes the stem rot and the plant wilt.",
+"def_zh": "使莖部腐爛、植株枯萎的病害（莖腐病）。",
 "sense": 0
 },
 {
@@ -68061,9 +68061,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ပေါ်မှာ လေနဲ့ ရေငွေ့ ဝင်ထွက်တဲ့ အပေါက် သေးလေး။",
+"def_en": "A tiny pore on a leaf through which air and water vapour pass.",
+"def_zh": "葉片上讓空氣和水氣進出的微小孔洞（氣孔）。",
 "sense": 0
 },
 {
@@ -68309,7 +68309,7 @@
 {
 "id": "string-bean",
 "en": "string bean, long bean",
-"zh": "",
+"zh": "長豆",
 "term": "ပဲတောင့်ရှည်",
 "status": "rec",
 "domains": [
@@ -68332,9 +68332,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အတောင့် ရှည်ရှည် ပဲ၊ အတောင့်ကို ဟင်းချက်စားတယ်။",
+"def_en": "A bean with long pods that are cooked as a vegetable.",
+"def_zh": "豆莢長、可煮食的豆類（長豆、菜豆）。",
 "sense": 0
 },
 {
@@ -68699,9 +68699,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မှိုရောဂါနဲ့ ပိုးမွှား ကာကွယ်ဖို့ ဖျန်းတဲ့ ဆာလ်ဖာ ပါတဲ့ အရည်။",
+"def_en": "A sulfur liquid sprayed against fungal disease and mites.",
+"def_zh": "噴灑防治真菌病和蟎類的含硫液劑（硫磺精）。",
 "sense": 0
 },
 {
@@ -68892,9 +68892,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "နေဘက် လှည့်ပြီး ပန်းကြီး အဝါ ပွင့်တဲ့ အပင်၊ အစေ့ကနေ ဆီ ရတယ်။",
+"def_en": "A tall plant with big yellow flowers; its seeds give oil.",
+"def_zh": "開大黃花、種子可榨油的高大植物（向日葵）。",
 "sense": 0
 },
 {
@@ -69371,7 +69371,7 @@
 "wf": [],
 "note_my": "",
 "note_en": "",
-"sci": "Ocimum basilicum L.",
+"sci": "Ocimum basilicum",
 "others": [
 "ပင်စိမ်းချို"
 ],
@@ -69379,9 +69379,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "罗勒",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဟင်းခတ်ဖို့ အနံ့မွှေးတဲ့ အရွက် ရှိတဲ့ ပင်စိမ်း။",
+"def_en": "Basil with fragrant leaves used in cooking.",
+"def_zh": "葉子芳香、用於料理的羅勒（九層塔、甜羅勒）。",
 "sense": 0
 },
 {
@@ -69410,9 +69410,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "红薯",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေအောက်မှာ ချိုတဲ့ ဥ သီးတဲ့ နွယ်ပင်။",
+"def_en": "A vine with sweet underground tubers.",
+"def_zh": "地下結甜味塊根的藤本植物（地瓜）。",
 "sense": 0
 },
 {
@@ -69462,9 +69462,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "နှင်းဆီ အနံ့ ရတဲ့ အရွက် ရှိပြီး အမွှေးဆီ ထုတ်တဲ့ အပင်။",
+"def_en": "A plant with rose-scented leaves used for essential oil.",
+"def_zh": "葉帶玫瑰香、可提煉精油的植物（玫瑰天竺葵）。",
 "sense": 0
 },
 {
@@ -69700,7 +69700,7 @@
 {
 "id": "sword-bean",
 "en": "sword bean",
-"zh": "",
+"zh": "刀豆",
 "term": "ပဲဒလက်",
 "status": "rec",
 "domains": [
@@ -69723,9 +69723,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ဓားလို ရှည်ပြီး ပြားတဲ့ အတောင့် သီးတဲ့ ပဲ။",
 "def_en": "Twining tropical Old World plant bearing long pods usually with red or brown beans; long cultivated in Orient for food.",
-"def_zh": "",
+"def_zh": "豆莢長扁如刀的豆類（刀豆）。",
 "sense": 0
 },
 {
@@ -69749,9 +69749,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သက်ရှိ နှစ်မျိုး အတူ နေပြီး အကျိုးပြုကြတာ။",
+"def_en": "Two kinds of living things living together, usually helping each other.",
+"def_zh": "兩種生物共同生活、通常互相得益（共生）。",
 "sense": 0
 },
 {
@@ -69814,9 +69814,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ရိုးရှင်းတဲ့ အစိတ်အပိုင်းတွေ ပေါင်းပြီး ရှုပ်ထွေးတဲ့ တစ်ခု ဖြစ်အောင် လုပ်တာ။",
+"def_en": "Combining simpler parts to make something more complex.",
+"def_zh": "由簡單成分組合成複雜物質（合成）。",
 "sense": 0
 },
 {
@@ -70204,7 +70204,7 @@
 {
 "id": "tamarind-leaf",
 "en": "tamarind leaf",
-"zh": "",
+"zh": "羅望子葉",
 "term": "မန်ကျည်းရွက်",
 "status": "rec",
 "domains": [
@@ -70227,15 +70227,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဟင်းချက် စားလို့ရတဲ့ အချဉ် အရသာ ရှိတဲ့ မန်ကျည်း အရွက်နုနု။",
+"def_en": "Young, sour tamarind leaves cooked in food.",
+"def_zh": "可入菜、帶酸味的羅望子嫩葉。",
 "sense": 0
 },
 {
 "id": "tamarind-pod",
 "en": "tamarind pod",
-"zh": "",
+"zh": "羅望子",
 "term": "မန်ကျည်းသီး",
 "status": "rec",
 "domains": [
@@ -70258,9 +70258,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အထဲမှာ အချဉ် အသား ပါတဲ့ မန်ကျည်း အတောင့်။",
+"def_en": "The tamarind pod, with sour pulp inside.",
+"def_zh": "內含酸味果肉的羅望子果莢。",
 "sense": 0
 },
 {
@@ -70350,7 +70350,7 @@
 {
 "id": "taro",
 "en": "taro",
-"zh": "",
+"zh": "芋頭",
 "term": "ပိန်းဥ",
 "status": "rec",
 "domains": [
@@ -70373,9 +70373,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကစီဓာတ် များပြီး ပြုတ်စားတဲ့ ဥ ရှိတဲ့ အပင်၊ အစိမ်း မစားရ။",
+"def_en": "A plant with a starchy corm that must be cooked before eating.",
+"def_zh": "球莖富含澱粉、須煮熟食用的植物（芋頭）。",
 "sense": 0
 },
 {
@@ -70568,9 +70568,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အစေ့ကနေ စားသုံးဆီ ကြိတ်ယူတဲ့ လက်ဖက်မျိုးနွယ် ချုံပင်။",
+"def_en": "A camellia shrub whose seeds are pressed for cooking oil.",
+"def_zh": "種子可榨食用油的山茶屬灌木（油茶）。",
 "sense": 0
 },
 {
@@ -70594,9 +70594,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လက်ဖက်မျိုးနွယ် အစေ့ကနေ ကြိတ်ယူတဲ့ စားသုံးဆီ။",
+"def_en": "Cooking oil pressed from camellia seeds.",
+"def_zh": "由油茶種子榨出的食用油（苦茶油）。",
 "sense": 0
 },
 {
@@ -70766,7 +70766,7 @@
 {
 "id": "teasel",
 "en": "teasel",
-"zh": "起容草",
+"zh": "起絨草",
 "term": "ဆပ်သဖူးပန်း",
 "status": "rec",
 "domains": [
@@ -70789,9 +70789,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ဆူးပါတဲ့ ပန်းခေါင်း ရှိပြီး အထည် ဖွ ဖို့ သုံးခဲ့တဲ့ အပင်။",
 "def_en": "Any of several herbs of the genus Dipsacus native to the Old World having flower heads surrounded by spiny bracts.",
-"def_zh": "",
+"def_zh": "花序多刺、昔日用來起絨的植物（起絨草）。",
 "sense": 0
 },
 {
@@ -71142,9 +71142,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "鸡枞菌",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "တောင်ပိုအိမ်နား ပေါက်ပြီး အရသာ ကောင်းတဲ့ မှို။",
+"def_en": "A tasty mushroom that grows from termite nests.",
+"def_zh": "長在白蟻巢上、味道鮮美的菇（雞肉絲菇）。",
 "sense": 0
 },
 {
@@ -71417,9 +71417,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဝါရောင် ပန်း ပွင့်တဲ့ ပဲမျိုးနွယ် အပင်။",
+"def_en": "A bean-family plant with yellow flowers.",
+"def_zh": "開黃花的豆科植物（野決明）。",
 "sense": 0
 },
 {
@@ -71614,7 +71614,7 @@
 {
 "id": "three-leaved-caper",
 "en": "three leaved caper",
-"zh": "",
+"zh": "魚木葉",
 "term": "ခံတက်ရွက်",
 "status": "rec",
 "domains": [
@@ -71632,9 +71632,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် သုံးရွက်စီ ပါပြီး ဆေးနဲ့ အစားအစာမှာ သုံးတဲ့ သစ်ပင်ရဲ့ အရွက်။",
+"def_en": "Leaves of a three-leaved tree used in food and medicine.",
+"def_zh": "三出葉、可入菜和藥用的樹葉（魚木葉）。",
 "sense": 0
 },
 {
@@ -71897,9 +71897,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် သေးသေးလေး ရှိပြီး အနံ့မွှေးတဲ့ ဟင်းခတ် အပင်။",
+"def_en": "A herb with tiny fragrant leaves used in cooking.",
+"def_zh": "葉子細小芳香、用於烹調的香草（百里香）。",
 "sense": 0
 },
 {
@@ -72119,9 +72119,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ကို ခြောက်ပြီး ဆေးလိပ် လုပ်တဲ့ အပင်။",
+"def_en": "A plant whose dried leaves are made into cigarettes.",
+"def_zh": "葉子曬乾可製成香菸的植物（菸草）。",
 "sense": 0
 },
 {
@@ -72255,9 +72255,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "番茄、西红柿",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အနီရောင် အရည်များတဲ့ အချဉ် ဟင်းသီး။",
+"def_en": "A juicy red fruit eaten as a vegetable.",
+"def_zh": "多汁的紅色果實，當蔬菜吃（番茄）。",
 "sense": 0
 },
 {
@@ -72476,9 +72476,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပင် ကြီးထွားနေစဉ် မြေပေါ်ကနေ ထပ်ထည့်တဲ့ မြေဩဇာ။",
+"def_en": "Extra fertiliser added to the soil surface while crops are growing.",
+"def_zh": "作物生長期間在土面追加施用的肥料（追肥）。",
 "sense": 0
 },
 {
@@ -72771,9 +72771,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အပင်နဲ့ သက်ရှိ အတွက် နည်းနည်းလေးပဲ လိုပေမယ့် မရှိမဖြစ် လိုတဲ့ ဒြပ်စင်။",
 "def_en": "An element that occurs at very small quantities in the body but is nonetheless important for many biological processes.",
-"def_zh": "",
+"def_zh": "生物只需極少量但不可缺少的元素（微量元素）。",
 "sense": 0
 },
 {
@@ -73419,9 +73419,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပင် အမြစ် ရောဂါဖြစ်စေတဲ့ မှိုတွေကို ဟန့်တားလို့ ဇီဝ ကာကွယ်ရေးမှာ သုံးတဲ့ မှို။",
+"def_en": "A fungus used to suppress root diseases caused by other fungi.",
+"def_zh": "能抑制其他病原真菌、用於生物防治的真菌（木黴菌）。",
 "sense": 0
 },
 {
@@ -73513,15 +73513,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ကြီးပြီး ဆောင်းဦးမှာ အနီရောင် ပြောင်းတဲ့ ကမ်းခြေ သစ်ပင်၊ အစေ့ စားလို့ရတယ်။",
+"def_en": "A seaside tree with big leaves that turn red; its nuts are edible.",
+"def_zh": "葉大、會轉紅、種仁可食的海岸樹木（欖仁樹）。",
 "sense": 0
 },
 {
 "id": "trumpet",
 "en": "trumpet",
-"zh": "",
+"zh": "木蝴蝶果",
 "term": "ကြောင်လျာသီး",
 "status": "rec",
 "domains": [
@@ -73539,9 +73539,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကြောင်လျှာပင်ရဲ့ ရှည်ရှည် ပြားပြား အတောင့်။",
+"def_en": "The long flat pod of the Indian trumpet tree.",
+"def_zh": "木蝴蝶的長扁果莢。",
 "sense": 0
 },
 {
@@ -73732,9 +73732,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "နွေဦးမှာ အရောင်စုံ ခွက်ပုံ ပန်း ပွင့်တဲ့ ဥ ပန်းပင်။",
 "def_en": "Any of numerous perennial bulbous herbs having linear or broadly lanceolate leaves and usually a single showy flower.",
-"def_zh": "",
+"def_zh": "春天開各色杯狀花的球根植物（鬱金香）。",
 "sense": 0
 },
 {
@@ -73874,15 +73874,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဟင်းနဲ့ ဆေးမှာ သုံးတဲ့ အဝါရောင် အမြစ်ဥ။",
+"def_en": "A yellow root used in cooking and medicine.",
+"def_zh": "用於料理和藥用的黃色根莖（薑黃）。",
 "sense": 0
 },
 {
 "id": "turmeric-powder",
 "en": "turmeric powder",
-"zh": "",
+"zh": "薑黃粉",
 "term": "နနွင်းမှုန့်",
 "status": "rec",
 "domains": [
@@ -73905,9 +73905,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "နနွင်းကို ခြောက်ပြီး ကြိတ်ထားတဲ့ အဝါရောင် အမှုန့်။",
+"def_en": "Dried, ground turmeric root.",
+"def_zh": "薑黃乾燥磨成的黃色粉末（薑黃粉）。",
 "sense": 0
 },
 {
@@ -73931,15 +73931,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဆွေးမြေဩဇာ ပုံကို လေဝင်အောင်၊ ညီညီ ဆွေးအောင် မွှေပေးတာ။",
+"def_en": "Mixing a compost heap so air gets in and it rots evenly.",
+"def_zh": "翻動堆肥，讓空氣進入、均勻腐熟（翻堆）。",
 "sense": 0
 },
 {
 "id": "turnip",
 "en": "turnip",
-"zh": "大頭菜",
+"zh": "蕪菁、大頭菜",
 "term": "ခါဗုဥ",
 "status": "rec",
 "domains": [
@@ -73969,9 +73969,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖြူ ဒါမှမဟုတ် ခရမ်းရောင် အလုံး အမြစ်ဥကို စားတဲ့ ဟင်းသီးဟင်းရွက်။",
+"def_en": "A vegetable with a round white or purple root.",
+"def_zh": "吃白色或紫色圓根的蔬菜（蕪菁）。",
 "sense": 0
 },
 {
@@ -74137,9 +74137,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေအောက်မှာ စီးတဲ့ မြစ်။",
+"def_en": "A river that flows underground.",
+"def_zh": "在地底下流動的河（暗河、地下河）。",
 "sense": 0
 },
 {
@@ -74811,9 +74811,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ပင်စည်နဲ့ အရွက်ထဲမှာ ရေနဲ့ အစာ သယ်ပေးတဲ့ ကြော အစုအဝေး။",
 "def_en": "A unit strand of the vascular system in stems and leaves of higher plants consisting essentially of xylem and phloem.",
-"def_zh": "",
+"def_zh": "莖葉中輸送水分和養分的管束（維管束）。",
 "sense": 0
 },
 {
@@ -74963,7 +74963,7 @@
 {
 "id": "velvet-bean",
 "en": "velvet bean",
-"zh": "",
+"zh": "刺毛黧豆",
 "term": "ပဲကတ္တီပါ",
 "status": "rec",
 "domains": [
@@ -74986,9 +74986,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အတောင့်မှာ ကတ္တီပါလို အမွေး ပါတဲ့ ပဲ၊ မြေဆီ ကောင်းအောင် စိုက်တယ်။",
 "def_en": "The annual woody vine of Asia having long clusters of purplish flowers and densely hairy pods; cultivated in southern United States for green manure and grazing.",
-"def_zh": "",
+"def_zh": "豆莢有絨毛、種來改良土壤的豆類（絨毛豆、刺毛黧豆）。",
 "sense": 0
 },
 {
@@ -75238,9 +75238,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အမြစ်ကနေ ရေကို အပေါ် ပို့ပေးတဲ့ ပြွန်လို ဆဲလ်တန်း။",
+"def_en": "A tube of cells that carries water up from the roots.",
+"def_zh": "從根部往上輸送水分的管狀細胞（導管）。",
 "sense": 0
 },
 {
@@ -75274,9 +75274,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အမြစ် အနံ့မွှေးပြီး မြေ ပြိုကျ မှုကို ကာကွယ်ဖို့ စိုက်တဲ့ မြက်။",
+"def_en": "A grass with fragrant roots, planted to stop soil erosion.",
+"def_zh": "根部芳香、種來防止水土流失的禾草（岩蘭草、香根草）。",
 "sense": 0
 },
 {
@@ -75582,9 +75582,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပျစ်ပြီး စေးကပ်တဲ့ ပစ္စည်း။",
+"def_en": "A thick, sticky substance.",
+"def_zh": "濃稠黏膩的物質（黏稠物質）。",
 "sense": 0
 },
 {
@@ -76120,9 +76120,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ရေထဲမှာ ပေါက်ပြီး ကြွပ်ရွ ချိုတဲ့ ဥ ရှိတဲ့ အပင်။",
+"def_en": "A water plant with a crisp, sweet corm.",
+"def_zh": "長在水中、球莖脆甜的植物（荸薺）。",
 "sense": 0
 },
 {
@@ -76155,9 +76155,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ရေထဲ ဒါမှမဟုတ် စိုစွတ်တဲ့ နေရာမှာ ပေါက်တဲ့ အရွက် စားတဲ့ ဟင်းရွက်။",
+"def_en": "A leafy vegetable that grows in or near water.",
+"def_zh": "長在水中或潮濕處、吃葉子的蔬菜。",
 "sense": 0
 },
 {
@@ -76204,7 +76204,7 @@
 {
 "id": "water-green",
 "en": "water green",
-"zh": "",
+"zh": "紅梗空心菜",
 "term": "ကန်စွန်းရိုးနီ",
 "status": "rec",
 "domains": [
@@ -76227,9 +76227,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရိုး အနီရောင် ကန်စွန်း အမျိုးအစား။",
+"def_en": "A water spinach with reddish stems.",
+"def_zh": "莖帶紅色的空心菜。",
 "sense": 0
 },
 {
@@ -76295,9 +76295,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရိုး အခေါင်းပေါက် ရှိပြီး ရေထဲ ဒါမှမဟုတ် စိုစွတ်တဲ့ မြေမှာ ပေါက်တဲ့ ဟင်းရွက်။",
+"def_en": "A leafy vegetable with hollow stems that grows in wet places.",
+"def_zh": "莖中空、長在水邊或濕地的葉菜（空心菜）。",
 "sense": 0
 },
 {
@@ -76452,9 +76452,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခေါင်းလောင်းပုံ အရည်များတဲ့ အနီ ဒါမှမဟုတ် ပန်းရောင် အသီး။",
+"def_en": "A juicy, bell-shaped red or pink fruit.",
+"def_zh": "鐘形、多汁、紅或粉紅色的水果（蓮霧）。",
 "sense": 0
 },
 {
@@ -76830,9 +76830,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "စိုက်ခင်းထဲက ပေါင်းပင်တွေကို ဖယ်ရှားတာ။",
+"def_en": "Removing weeds from where crops are growing.",
+"def_zh": "清除田間雜草（除草）。",
 "sense": 0
 },
 {
@@ -76910,7 +76910,7 @@
 {
 "id": "wheat",
 "en": "wheat",
-"zh": "",
+"zh": "小麥",
 "term": "ဂျုံ",
 "status": "rec",
 "domains": [
@@ -76933,9 +76933,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဂျုံမှုန့် လုပ်တဲ့ ကောက်ပဲသီးနှံ။",
+"def_en": "A cereal grain ground into flour.",
+"def_zh": "可磨成麵粉的穀物（小麥）。",
 "sense": 0
 },
 {
@@ -76959,9 +76959,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဂျုံ ကြိတ်တဲ့အခါ ထွက်တဲ့ အပြင်လွှာ အခွံ၊ မြေဩဇာ၊ တိရစ္ဆာန်အစာ လုပ်တယ်။",
+"def_en": "The outer layer removed when milling wheat, used in fertiliser and feed.",
+"def_zh": "磨小麥時去掉的外皮，可做肥料和飼料（麩皮）。",
 "sense": 0
 },
 {
@@ -77049,7 +77049,7 @@
 {
 "id": "white-bean",
 "en": "white bean, duffin bean",
-"zh": "",
+"zh": "白豆",
 "term": "ပဲဖြူကလေး",
 "status": "rec",
 "domains": [
@@ -77067,9 +77067,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖြူရောင် ပဲစေ့ ပြားပြား။",
+"def_en": "A flat white bean.",
+"def_zh": "扁平的白色豆子（白豆）。",
 "sense": 0
 },
 {
@@ -77093,9 +77093,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖြူရောင် အနံ့ အလွန် မွှေးတဲ့ ပန်း ပွင့်တဲ့ သစ်ပင်။",
+"def_en": "A tree with very fragrant white flowers.",
+"def_zh": "開香氣濃郁白花的樹（白玉蘭）。",
 "sense": 0
 },
 {
@@ -77119,9 +77119,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖြူရောင် ဂန္ဓမာ ပန်း၊ လက်ဖက်ရည် ဖျော်လည်း ရတယ်။",
+"def_en": "A white chrysanthemum, also made into tea.",
+"def_zh": "白色的菊花，也可泡茶（白菊）。",
 "sense": 0
 },
 {
@@ -77181,9 +77181,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် သေးသေး ရှိပြီး တိရစ္ဆာန် အစာနဲ့ ထင်း အတွက် စိုက်တဲ့ မြန်မြန် ကြီးတဲ့ သစ်ပင်။",
+"def_en": "A fast-growing tree with small leaves, planted for fodder and firewood.",
+"def_zh": "葉細小、生長快、種來做飼料和柴薪的樹（銀合歡）。",
 "sense": 0
 },
 {
@@ -77233,9 +77233,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သစ်ခွလို အဖြူရောင် ပန်း ပွင့်ပြီး ချိုးချိုးလို အရွက် နှစ်ခြမ်း ရှိတဲ့ ချုံပင်။",
+"def_en": "A shrub with white orchid-like flowers and two-lobed leaves.",
+"def_zh": "開白色似蘭花、葉呈兩裂的灌木（白花羊蹄甲）。",
 "sense": 0
 },
 {
@@ -77264,9 +77264,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ အစိမ်း၊ အထဲ အဖြူ ရှိတဲ့ ဖရုံ အမျိုးအစား၊ ဟင်းချက်စားတယ်။",
+"def_en": "A large green-skinned gourd with white flesh, cooked in soups.",
+"def_zh": "外皮綠、果肉白、可煮湯的大型瓜（冬瓜）。",
 "sense": 0
 },
 {
@@ -77604,7 +77604,7 @@
 {
 "id": "wild-snake-gourd",
 "en": "wild snake gourd, coecinia fruit",
-"zh": "",
+"zh": "紅瓜",
 "term": "ကင်းပုံသီး",
 "status": "rec",
 "domains": [
@@ -77622,9 +77622,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အစိမ်းရောင် အစင်းပါ အသီး သေးသေး ရှိတဲ့ နွယ်ပင်၊ အသီးနဲ့ အညွန့်ကို စားတယ်။",
+"def_en": "A vine with small striped green fruit; fruit and shoots are eaten.",
+"def_zh": "結綠色條紋小果、果和嫩梢可食的藤本（紅瓜）。",
 "sense": 0
 },
 {
@@ -78103,9 +78103,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ မာမာ အထဲမှာ အနံ့ ပြင်းပြီး အချဉ်အချို အသား ရှိတဲ့ အသီး။",
+"def_en": "A hard-shelled fruit with strong-smelling sweet-sour pulp.",
+"def_zh": "外殼堅硬、果肉酸甜氣味濃的水果（象橘）。",
 "sense": 0
 },
 {
@@ -78134,9 +78134,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "သစ်သား မီးသွေးဖုတ်ရင် ရတဲ့ အရည်၊ မြေဆီ ကောင်းအောင်၊ ဖျက်ပိုး ရှောင်အောင် သုံးတယ်။",
 "def_en": "A red-brown liquid formed in distillation of wood which contains acetic acid, methanol, acetone, wood oils, and tars.",
-"def_zh": "",
+"def_zh": "燒木炭時得到的液體，用於改良土壤和驅蟲（木醋液）。",
 "sense": 0
 },
 {
@@ -78361,9 +78361,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရမ်း ခါးပြီး ဆေးဖက်ဝင်တဲ့ ငွေရောင် အရွက် ရှိတဲ့ အပင်။",
+"def_en": "A very bitter medicinal plant with silvery leaves.",
+"def_zh": "葉子銀灰、味極苦、可入藥的植物（苦艾）。",
 "sense": 0
 },
 {
@@ -78576,9 +78576,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အမြစ်ကနေ ရေနဲ့ ဓာတ်သတ္တုကို အပင် တစ်ကိုယ်လုံး ပို့ပေးတဲ့ တစ်ရှူး။",
 "def_en": "The woody part of plants: the supporting and water-conducting tissue, consisting primarily of tracheids and vessels.",
-"def_zh": "",
+"def_zh": "從根部向全株輸送水分和礦物質的組織（木質部）。",
 "sense": 0
 },
 {
@@ -78597,9 +78597,9 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "",
+"def_my": "အမြစ်ကနေ ရေနဲ့ ဓာတ်သတ္တုကို အပင် တစ်ကိုယ်လုံး ပို့ပေးတဲ့ တစ်ရှူး။",
 "def_en": "The woody part of plants: the supporting and water-conducting tissue, consisting primarily of tracheids and vessels.",
-"def_zh": "",
+"def_zh": "從根部向全株輸送水分和礦物質的組織（木質部）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -78680,9 +78680,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဖြူ ဒါမှမဟုတ် အရောင်စုံ ပန်းလေးတွေ အပြားလိုက် ပွင့်ပြီး ဆေးဖက်ဝင်တဲ့ အပင်။",
+"def_en": "A medicinal plant with flat clusters of small white or coloured flowers.",
+"def_zh": "開成平頂花序小花、可入藥的植物（西洋蓍草）。",
 "sense": 0
 },
 {
@@ -78790,9 +78790,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မုန့် ဖောင်းအောင်၊ အရက် ဖြစ်အောင် သုံးတဲ့ မှို တစ်မျိုး။",
+"def_en": "A tiny fungus used to make bread rise and to make alcohol.",
+"def_zh": "用來發麵和釀酒的微小真菌（酵母菌）。",
 "sense": 0
 },
 {
@@ -78853,9 +78853,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဝါ၊ လိမ္မော်ရောင် အနံ့ အလွန် မွှေးတဲ့ ပန်း ပွင့်တဲ့ သစ်ပင်။",
+"def_en": "A tree with very fragrant yellow-orange flowers.",
+"def_zh": "開香氣濃郁黃橙色花的樹（黃玉蘭）。",
 "sense": 0
 },
 {
@@ -78912,9 +78912,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ အဝါရောင် ဇူကီနီ ဖရုံ။",
+"def_en": "A zucchini with yellow skin.",
+"def_zh": "外皮黃色的櫛瓜（黃櫛瓜）。",
 "sense": 0
 },
 {
@@ -78938,9 +78938,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပွင့်စ ခရမ်း၊ နောက် ပြာဖျော့၊ နောက်ဆုံး အဖြူ ပြောင်းတဲ့ အနံ့မွှေး ပန်း ပွင့်တဲ့ ချုံပင်။",
+"def_en": "A shrub with fragrant flowers that change from purple to pale blue to white.",
+"def_zh": "花由紫轉淡藍再轉白、香氣宜人的灌木（番茉莉）。",
 "sense": 0
 },
 {
