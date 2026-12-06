@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOM = {"agri": ("စိုက်ပျိုးရေးနှင့် အပင်", "Agriculture & plants"), "pest": ("ဖျက်ပိုးနှင့် အပင်ရောဂါ", "Pests & plant diseases"),
        "chem": ("ဓာတုနှင့် ဇီဝ", "Chemistry & biology"), "transport": ("ယာဉ်နှင့် လမ်းစည်းကမ်း", "Vehicles & roads"),
        "tech": ("နည်းပညာနှင့် ကွန်ရက်", "Technology & the web"), "work": ("အလုပ်နှင့် စီးပွားရေး", "Work & business"),
-       "law": ("ဥပဒေနှင့် ရွှေ့ပြောင်းနေထိုင်ခြင်း", "Law & immigration"), "health": ("ကျန်းမာရေး", "Health"), "daily": ("နေ့စဉ်ဘဝ", "Daily life"), "general": ("အထွေထွေ ဝေါဟာရ", "General words")}
+       "law": ("ဥပဒေနှင့် ရွှေ့ပြောင်းနေထိုင်ခြင်း", "Law & immigration"), "civic": ("နိုင်ငံရေးနှင့် လူ့အဖွဲ့အစည်း", "Politics & society"), "health": ("ကျန်းမာရေး", "Health"), "daily": ("နေ့စဉ်ဘဝ", "Daily life"), "general": ("အထွေထွေ ဝေါဟာရ", "General words")}
 e = lambda s: html.escape(str(s or ""))
 FONT = "file://" + os.path.join(ROOT, "assets", "fonts")
 

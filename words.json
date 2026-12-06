@@ -2793,6 +2793,39 @@
 "sense": 0
 },
 {
+"id": "amendment",
+"en": "amendment (law)",
+"zh": "修正案",
+"zh_cn": "",
+"term": "ပြင်ဆင်ချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"derivation"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥပဒေ ဒါမှမဟုတ် စာချုပ် တစ်ခုကို ပြောင်းလဲ ဖြည့်စွက်တဲ့ အချက်။",
+"def_en": "A change made to a law or document.",
+"def_zh": "對法律或文件所做的修改（修正案）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 14 · CC BY-NC-SA — ပြင်ဆင်ချက်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=14"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "american-black-bear",
 "en": "American black bear",
 "zh": "美洲黑熊",
@@ -2937,6 +2970,39 @@
 "def_my": "မြေဩဇာထဲမှာ အမိုးနီးယား ပုံစံနဲ့ ပါတဲ့ နိုက်ထရိုဂျင်၊ အပင် စုပ်ယူနိုင်တယ်။",
 "def_en": "Nitrogen in the ammonium form, which plants can take up.",
 "def_zh": "以銨的形式存在、植物可吸收的氮。",
+"sense": 0
+},
+{
+"id": "amnesty",
+"en": "amnesty",
+"zh": "特赦",
+"zh_cn": "",
+"term": "လွတ်ငြိမ်းချမ်းသာခွင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အစိုးရက အကျဉ်းသားတွေကို ပြစ်ဒဏ်က လွတ်ငြိမ်းခွင့် ပေးတာ။",
+"def_en": "An official pardon releasing people from punishment.",
+"def_zh": "政府赦免犯人的刑罰（特赦）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 14 · CC BY-NC-SA — လွတ်ငြိမ်းချမ်းသာခွင့်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=14"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -4819,7 +4885,8 @@
 ],
 "status": "rec",
 "domains": [
-"general"
+"general",
+"civic"
 ],
 "wf": [
 "existing"
@@ -4834,7 +4901,7 @@
 "note_zh": "",
 "refs": [
 {
-"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 15",
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 15 · CC BY-NC-SA",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=15"
 },
 {
@@ -5245,6 +5312,39 @@
 "note_en": "",
 "note_zh": "",
 "refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "autonomy",
+"en": "autonomy (self-rule)",
+"zh": "自治",
+"zh_cn": "",
+"term": "ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဒေသ ဒါမှမဟုတ် အဖွဲ့ တစ်ခုက ကိုယ့်ကိစ္စကို ကိုယ်တိုင် ဆုံးဖြတ် အုပ်ချုပ်ခွင့်။",
+"def_en": "The right of a region or group to govern its own affairs.",
+"def_zh": "地區或團體自行管理自身事務的權利（自治）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 16 · CC BY-NC-SA — ကိုယ်ပိုင် အုပ်ချုပ်ခွင့်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=16"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -5971,6 +6071,41 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ballot",
+"en": "ballot (paper)",
+"zh": "選票",
+"zh_cn": "",
+"term": "မဲစာရွက်",
+"others": [
+"မဲ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရွေးကောက်ပွဲမှာ ရွေးချယ်မှုကို မှတ်သားတဲ့ စာရွက်၊ ဒါမှမဟုတ် လျှို့ဝှက် မဲပေးခြင်း။",
+"def_en": "The paper used to cast a vote, or a secret vote.",
+"def_zh": "選舉時用來圈選的紙，或不記名投票（選票）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 16 · CC BY-NC-SA — လျှို့ဝှက်မဲပေးခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=16"
 }
 ],
 "reviewed": false,
@@ -7422,6 +7557,39 @@
 "note_en": "",
 "note_zh": "",
 "refs": [],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "bill-of-rights",
+"en": "bill of rights",
+"zh": "權利法案",
+"zh_cn": "",
+"term": "ပြည်သူ့အခြေခံအခွင့်အရေးများဥပဒေ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ပြည်သူတွေရဲ့ အခြေခံ အခွင့်အရေးတွေကို စာရင်းပြုပြီး ကာကွယ်ပေးတဲ့ ဥပဒေ။",
+"def_en": "A law that lists and protects people's basic rights.",
+"def_zh": "列出並保障人民基本權利的法律（權利法案）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 17 · CC BY-NC-SA — ပြည်သူ့အခြေခံအခွင့်အရေးများဥပဒေ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=17"
+}
+],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -9439,7 +9607,8 @@
 ],
 "status": "rec",
 "domains": [
-"general"
+"general",
+"civic"
 ],
 "wf": [
 "existing"
@@ -9454,7 +9623,7 @@
 "note_zh": "",
 "refs": [
 {
-"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 20",
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 20 · CC BY-NC-SA",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=20"
 },
 {
@@ -9468,6 +9637,39 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "boundary-delimitation",
+"en": "boundary delimitation (electoral)",
+"zh": "選區劃分",
+"zh_cn": "",
+"term": "မဲဆန္ဒနယ်ခွဲဝေသတ်မှတ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရွေးကောက်ပွဲအတွက် မဲဆန္ဒနယ် နယ်နိမိတ်တွေကို ပိုင်းခြား သတ်မှတ်တာ။",
+"def_en": "Drawing the boundaries of electoral districts.",
+"def_zh": "劃定選區界線（選區劃分）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 20 · CC BY-NC-SA — မဲဆန္ဒနယ်ခွဲဝေသတ်မှတ်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=20"
 }
 ],
 "reviewed": false,
@@ -11829,6 +12031,41 @@
 "sense": 0
 },
 {
+"id": "campaign-electoral",
+"en": "campaign (electoral)",
+"zh": "競選活動",
+"zh_cn": "",
+"term": "မဲဆွယ်ခြင်း",
+"others": [
+"မဲဆွယ်စည်းရုံးရေး"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရွေးကောက်ပွဲမှာ မဲရဖို့ ကိုယ်စားလှယ်လောင်း၊ ပါတီတွေ စည်းရုံး လှုပ်ရှားတာ။",
+"def_en": "Activities by candidates and parties to win votes.",
+"def_zh": "候選人和政黨為爭取選票所做的活動（競選）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 21 · CC BY-NC-SA — မဲဆွယ်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=21"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "camphor-oil",
 "en": "camphor oil",
 "zh": "樟腦油",
@@ -12242,6 +12479,39 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=cap"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "capacity-building",
+"en": "capacity building",
+"zh": "能力建設",
+"zh_cn": "",
+"term": "စွမ်းဆောင်ရည်မြှင့်တင်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူ ဒါမှမဟုတ် အဖွဲ့အစည်းရဲ့ အရည်အချင်း၊ ကျွမ်းကျင်မှုကို တိုးတက်အောင် လုပ်တာ။",
+"def_en": "Improving the skills and abilities of people or organisations.",
+"def_zh": "提升個人或組織的能力和技能（能力建設）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 22 · CC BY-NC-SA — စွမ်းဆောင်ရည်မြှင့်တင်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=22"
 }
 ],
 "reviewed": false,
@@ -15338,6 +15608,41 @@
 "sense": 0
 },
 {
+"id": "citizenship",
+"en": "citizenship",
+"zh": "公民身分、國籍",
+"zh_cn": "",
+"term": "နိုင်ငံသားဖြစ်ခြင်း",
+"others": [
+"နိုင်ငံသားဖြစ်မှု"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"derivation"
+],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံ တစ်ခုရဲ့ နိုင်ငံသား ဖြစ်ပြီး အခွင့်အရေးနဲ့ တာဝန်တွေ ရှိခြင်း။",
+"def_en": "Being a legal member of a country, with its rights and duties.",
+"def_zh": "作為某國合法成員、享有權利並負有義務的身分（公民身分）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 23 · CC BY-NC-SA — နိုင်ငံသားဖြစ်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=23"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "citronella",
 "en": "citronella",
 "zh": "香茅",
@@ -15491,6 +15796,109 @@
 "def_my": "လိမ္မော်ပင်မှာ အရည်စုပ်တဲ့ အဖြူရောင် ဖုံမှုန့်လို ပိုးစေးနှဲ။",
 "def_en": "A white, powdery-looking insect that sucks sap from citrus.",
 "def_zh": "在柑橘上吸汁、外表像白粉的粉介殼蟲。",
+"sense": 0
+},
+{
+"id": "civic-education",
+"en": "civic education",
+"zh": "公民教育",
+"zh_cn": "",
+"term": "ပြည်သူ့နီတိ",
+"others": [
+"နိုင်ငံသားပညာပေး"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံသားတွေရဲ့ အခွင့်အရေး၊ တာဝန်နဲ့ အစိုးရ လုပ်ငန်းတွေအကြောင်း သင်ကြားပေးတာ။",
+"def_en": "Teaching people about their rights and duties as citizens and how government works.",
+"def_zh": "教導公民權利、義務以及政府運作（公民教育）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 23 · CC BY-NC-SA — နိုင်ငံသားအခွင့်အရေးများအကြောင်း ပညာပေးခြင်း (ပြည်သူ့နီတိ)",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=23"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "civil-society",
+"en": "civil society",
+"zh": "公民社會",
+"zh_cn": "",
+"term": "အရပ်ဖက်လူ့အဖွဲ့အစည်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အစိုးရနဲ့ စီးပွားရေး လုပ်ငန်း မဟုတ်တဲ့ ပြည်သူတွေ စုဖွဲ့ထားတဲ့ အသင်းအဖွဲ့တွေ အားလုံး။",
+"def_en": "The groups people form outside government and business.",
+"def_zh": "政府和企業以外、由人民自發組成的各種團體（公民社會）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 25 · CC BY-NC-SA — အရပ်ဖက်လူ့အဖွဲ့အစည်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=25"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "civil-society-organization",
+"en": "civil society organization (CSO)",
+"zh": "公民社會組織",
+"zh_cn": "",
+"term": "အရပ်ဖက်အဖွဲ့အစည်း",
+"others": [
+"CSO"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အစိုးရ မဟုတ်ဘဲ ပြည်သူ့ အကျိုးအတွက် လုပ်ဆောင်တဲ့ အဖွဲ့အစည်း။",
+"def_en": "A non-government group working for the public good.",
+"def_zh": "非政府、為公共利益工作的組織（公民社會組織）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 25 · CC BY-NC-SA — အရပ်ဖက်အဖွဲ့အစည်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=25"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -16199,6 +16607,41 @@
 "sense": 0
 },
 {
+"id": "coalition",
+"en": "coalition",
+"zh": "聯盟、聯合政府",
+"zh_cn": "",
+"term": "ညွန့်ပေါင်း",
+"others": [
+"ညွန့်ပေါင်းအစိုးရ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ပါတီ ဒါမှမဟုတ် အဖွဲ့ နှစ်ခုထက် ပိုတာတွေ ပူးပေါင်းတာ၊ ဥပမာ ညွန့်ပေါင်းအစိုးရ။",
+"def_en": "An alliance of parties or groups, such as a coalition government.",
+"def_zh": "兩個以上政黨或團體的聯合，例如聯合政府。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 26 · CC BY-NC-SA — ညွန့်ပေါင်းအစိုးရ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=26"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "cock",
 "en": "cock",
 "zh": "",
@@ -16422,6 +16865,41 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "code-of-conduct",
+"en": "code of conduct",
+"zh": "行為準則",
+"zh_cn": "",
+"term": "ကျင့်ဝတ်",
+"others": [
+"လိုက်နာရမည့်ကျင့်ဝတ်"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "လုပ်ငန်း တစ်ခုမှာ ပါဝင်သူတွေ လိုက်နာရမယ့် စည်းကမ်းနဲ့ အပြုအမူ။",
+"def_en": "Rules of behaviour that people in a role must follow.",
+"def_zh": "從事某項活動的人必須遵守的行為規範（行為準則）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 26 · CC BY-NC-SA — လိုက်နာရမည့်ကျင့်ဝတ်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=26"
 }
 ],
 "reviewed": false,
@@ -17180,6 +17658,39 @@
 "sense": 0
 },
 {
+"id": "commission",
+"en": "commission (body)",
+"zh": "委員會",
+"zh_cn": "",
+"term": "ကော်မရှင်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "အထူး တာဝန် တစ်ခုအတွက် ဖွဲ့ထားတဲ့ အဖွဲ့။",
+"def_en": "A group set up for a particular task.",
+"def_zh": "為特定任務設立的機構（委員會）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 28 · CC BY-NC-SA — ကော်မရှင်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=28"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "commit",
 "en": "commit",
 "zh": "",
@@ -17367,6 +17878,41 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ကွန်မြူနစ်",
 "url": "https://www.bbc.com/burmese/articles/c6x2v3x37n2eo"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "community",
+"en": "community",
+"zh": "社群、社區",
+"zh_cn": "",
+"term": "အသိုက်အဝန်း",
+"others": [
+"ရပ်ရွာ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "နေရာ၊ ဘာသာ၊ စိတ်ဝင်စားမှု တူတဲ့ လူတွေ စုစည်းနေထိုင်တဲ့ အုပ်စု။",
+"def_en": "A group of people who share a place, background or interest.",
+"def_zh": "共享地方、背景或興趣的一群人（社區、社群）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 28 · CC BY-NC-SA — အသိုက်အဝန်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=28"
 }
 ],
 "reviewed": false,
@@ -17905,6 +18451,39 @@
 "sense": 0
 },
 {
+"id": "confederation",
+"en": "confederation",
+"zh": "邦聯",
+"zh_cn": "",
+"term": "ကွန်ဖက်ဒရေးရှင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "လွတ်လပ်တဲ့ နိုင်ငံ ဒါမှမဟုတ် ပြည်နယ်တွေ အချို့ ကိစ္စမှာ ပူးပေါင်းထားတဲ့ အဖွဲ့ချုပ်။",
+"def_en": "A union of largely independent states that work together on some matters.",
+"def_zh": "大致獨立的國家或邦在部分事務上合作的聯合體（邦聯）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 30 · CC BY-NC-SA — ကွန်ဖက်ဒရေးရှင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=30"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "conference",
 "en": "conference",
 "zh": "",
@@ -17981,6 +18560,74 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "conflict-of-interest",
+"en": "conflict of interest",
+"zh": "利益衝突",
+"zh_cn": "",
+"term": "အကျိုးစီးပွားပဋိပက္ခ",
+"others": [
+"အကျိုးစီးပွား ဝိရောဓိ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ့် အကျိုးစီးပွားက တာဝန်ကို ဘက်မလိုက်ဘဲ ထမ်းဆောင်ဖို့ အနှောင့်အယှက် ဖြစ်နိုင်တဲ့ အခြေအနေ။",
+"def_en": "A situation where personal interests could affect someone's fairness in their duties.",
+"def_zh": "個人利益可能影響其公正執行職務的情況（利益衝突）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 31 · CC BY-NC-SA — အကျိုးစီးပွား ဝိရောဓိ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=31"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "conflict-resolution",
+"en": "conflict resolution",
+"zh": "衝突解決",
+"zh_cn": "",
+"term": "ပဋိပက္ခဖြေရှင်းခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အငြင်းပွားမှု၊ ပဋိပက္ခကို ငြိမ်းချမ်းစွာ ဖြေရှင်းတာ။",
+"def_en": "Settling disputes or conflicts peacefully.",
+"def_zh": "以和平方式解決爭端或衝突。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 32 · CC BY-NC-SA — ပဋိပက္ခဖြေရှင်းခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=32"
 }
 ],
 "reviewed": false,
@@ -18171,6 +18818,41 @@
 "sense": 0
 },
 {
+"id": "consensus",
+"en": "consensus",
+"zh": "共識",
+"zh_cn": "",
+"term": "သဘောတူညီမှု",
+"others": [
+"သဘောတူမျှမှု"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"derivation"
+],
+"sci": "",
+"form": "",
+"def_my": "အဖွဲ့ထဲက လူအားလုံး ဒါမှမဟုတ် အများစု သဘောတူကြတာ။",
+"def_en": "General agreement among a group.",
+"def_zh": "群體中大家普遍同意（共識）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 32 · CC BY-NC-SA — သဘောတူမျှမှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=32"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "constellation",
 "en": "constellation",
 "zh": "星座、星群",
@@ -18204,6 +18886,109 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "constitution",
+"en": "constitution",
+"zh": "憲法",
+"zh_cn": "",
+"term": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ",
+"others": [
+"ဖွဲ့စည်းပုံ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံ တစ်ခုရဲ့ အုပ်ချုပ်ပုံနဲ့ ပြည်သူ့ အခွင့်အရေးတွေကို သတ်မှတ်တဲ့ အမြင့်ဆုံး ဥပဒေ။",
+"def_en": "A country's highest law, setting out how it is governed and people's rights.",
+"def_zh": "規定國家體制和人民權利的最高法律（憲法）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 34 · CC BY-NC-SA — ဖွဲ့စည်းပုံအခြေခံဥပဒေ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=34"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "constitutional-amendment",
+"en": "constitutional amendment",
+"zh": "修憲",
+"zh_cn": "",
+"term": "ဖွဲ့စည်းပုံအခြေခံဥပဒေပြင်ဆင်ချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဖွဲ့စည်းပုံ အခြေခံဥပဒေကို ပြောင်းလဲ ပြင်ဆင်တာ။",
+"def_en": "A change made to a constitution.",
+"def_zh": "對憲法所做的修改（憲法修正案）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 35 · CC BY-NC-SA — ဖွဲ့စည်းပုံအခြေခံဥပဒေ ပြင်ဆင်ချက်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=35"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "constitutional-court",
+"en": "constitutional court",
+"zh": "憲法法院",
+"zh_cn": "",
+"term": "ဖွဲ့စည်းပုံအခြေခံဥပဒေခုံရုံး",
+"others": [
+"ဖွဲ့စည်းပုံအခြေခံဥပဒေတရားရုံး"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥပဒေ၊ အစိုးရ လုပ်ရပ်တွေ ဖွဲ့စည်းပုံနဲ့ ညီ မညီ ဆုံးဖြတ်တဲ့ တရားရုံး။",
+"def_en": "A court that decides whether laws and government actions fit the constitution.",
+"def_zh": "判斷法律和政府行為是否合憲的法院（憲法法院）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 37 · CC BY-NC-SA — ဖွဲ့စည်းပုံအခြေခံဥပဒေတရားရုံး (သို့)ခုံရုံး",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=37"
 }
 ],
 "reviewed": false,
@@ -18796,6 +19581,41 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 2
+},
+{
+"id": "corruption",
+"en": "corruption",
+"zh": "貪腐",
+"zh_cn": "",
+"term": "အဂတိလိုက်စားမှု",
+"others": [
+"အဂတိလိုက်စားခြင်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"derivation"
+],
+"sci": "",
+"form": "",
+"def_my": "ရာထူး အာဏာကို ကိုယ်ကျိုးအတွက် အလွဲသုံးတာ၊ ဥပမာ လာဘ်ယူတာ။",
+"def_en": "Misusing power for personal gain, such as taking bribes.",
+"def_zh": "濫用職權謀取私利，例如收賄（貪腐）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 43 · CC BY-NC-SA — အဂတိလိုက်စားခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=43"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "en": "cost of ownership",
@@ -19509,6 +20329,41 @@
 "sense": 0
 },
 {
+"id": "crimes-against-humanity",
+"en": "crimes against humanity",
+"zh": "危害人類罪",
+"zh_cn": "",
+"term": "လူသားမျိုးနွယ်အပေါ် ကျူးလွန်သော ရာဇဝတ်မှု",
+"others": [
+"လူသားအားလုံးကိုစော်ကားထိခိုက်စေသော ရာဇဝတ်မှုများ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရပ်သားတွေကို ကျယ်ကျယ်ပြန့်ပြန့်၊ စနစ်တကျ တိုက်ခိုက်တဲ့ အလွန် ပြင်းထန်တဲ့ ရာဇဝတ်မှု။",
+"def_en": "Very serious crimes committed as part of a widespread or systematic attack on civilians.",
+"def_zh": "針對平民的大規模或有系統攻擊所犯下的嚴重罪行（危害人類罪）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 44 · CC BY-NC-SA — လူသားအားလုံးကိုစော်ကားထိခိုက်စေသော ရာဇ၀တ်မှုများ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=44"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "crimson",
 "en": "crimson",
 "zh": "",
@@ -19980,6 +20835,41 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "customary-law",
+"en": "customary law",
+"zh": "習慣法",
+"zh_cn": "",
+"term": "ဓလေ့ထုံးတမ်းဥပဒေ",
+"others": [
+"ကျင့်ထုံးဥပဒေ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရေးထားတဲ့ ဥပဒေ မဟုတ်ဘဲ လူမှုအသိုင်းအဝိုင်းရဲ့ ရိုးရာ ဓလေ့ကနေ လာတဲ့ စည်းမျဉ်း။",
+"def_en": "Rules that come from a community's long-standing customs rather than written law.",
+"def_zh": "源自社群傳統習俗而非成文法的規範（習慣法）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 46 · CC BY-NC-SA — ကျင့်ထုံးဥပဒေ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=46"
 }
 ],
 "reviewed": false,
@@ -20996,6 +21886,39 @@
 "sense": 0
 },
 {
+"id": "decentralization",
+"en": "decentralization",
+"zh": "分權",
+"zh_cn": "",
+"term": "ဗဟိုချုပ်ကိုင်မှုလျှော့ချခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗဟိုအစိုးရရဲ့ အာဏာနဲ့ တာဝန်တချို့ကို ဒေသ အဆင့်တွေကို ခွဲပေးတာ။",
+"def_en": "Passing some powers and duties from central government to local levels.",
+"def_zh": "把中央政府的部分權力和職責交給地方（分權）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 47 · CC BY-NC-SA — ဗဟိုချုပ်ကိုင်မှုလျှော့ချခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=47"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "deck",
 "en": "deck",
 "zh": "使增色、使生色、修飾",
@@ -21228,7 +22151,8 @@
 "others": [],
 "status": "open",
 "domains": [
-"law"
+"law",
+"civic"
 ],
 "wf": [
 "borrowing"
@@ -21253,6 +22177,41 @@
 {
 "text": "အသုံးပြုပုံ · Usage: VOA မြန်မာ — ဒီမိုကရေစီ",
 "url": "https://burmese.voanews.com/a/8006213.html"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "democratic-transition",
+"en": "democratic transition",
+"zh": "民主轉型",
+"zh_cn": "",
+"term": "ဒီမိုကရေစီအသွင်ကူးပြောင်းရေး",
+"others": [
+"ဒီမိုကရေစီအသွင်ကူးပြောင်းခြင်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အာဏာရှင် စနစ်ကနေ ဒီမိုကရေစီ စနစ်ကို ပြောင်းလဲတဲ့ ကာလ။",
+"def_en": "The move from authoritarian rule to democracy.",
+"def_zh": "從威權統治走向民主的過程（民主轉型）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 50 · CC BY-NC-SA — ဒီမိုကရေစီအသွင်ကူးပြောင်းခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=50"
 }
 ],
 "reviewed": false,
@@ -21728,6 +22687,41 @@
 "sense": 0
 },
 {
+"id": "development-assistance",
+"en": "development assistance",
+"zh": "發展援助",
+"zh_cn": "",
+"term": "ဖွံ့ဖြိုးရေးအကူအညီ",
+"others": [
+"ဖွံ့ဖြိုးမှုအကူအညီ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆင်းရဲတဲ့ နိုင်ငံတွေ ဖွံ့ဖြိုးအောင် ပေးတဲ့ ငွေ၊ နည်းပညာ အကူအညီ။",
+"def_en": "Money and expertise given to help poorer countries develop.",
+"def_zh": "為幫助較貧窮國家發展所提供的資金和技術（發展援助）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 50 · CC BY-NC-SA — ဖွံ့ဖြိုးမှုအကူအညီ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=50"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "devil",
 "en": "devil",
 "zh": "",
@@ -21760,6 +22754,39 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "devolution",
+"en": "devolution",
+"zh": "權力下放",
+"zh_cn": "",
+"term": "အာဏာခွဲဝေပေးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗဟိုအစိုးရက ဒေသ အစိုးရတွေကို အာဏာ လွှဲပေးတာ။",
+"def_en": "Central government handing powers to regional governments.",
+"def_zh": "中央政府把權力移交給地方政府（權力下放）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 51 · CC BY-NC-SA — အာဏာခွဲဝေပေးခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=51"
 }
 ],
 "reviewed": false,
@@ -21842,6 +22869,42 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "dialogue",
+"en": "dialogue (political)",
+"zh": "對話",
+"zh_cn": "",
+"term": "တွေ့ဆုံဆွေးနွေးမှု",
+"others": [
+"ဆွေးနွေးပွဲ",
+"ဒိုင်ယာလော့"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အမြင် မတူသူတွေ နားလည်မှု ရအောင် တွေ့ဆုံ ဆွေးနွေးတာ။",
+"def_en": "Talks between people with different views to reach understanding.",
+"def_zh": "立場不同的人為達成理解而進行的會談（對話）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 51 · CC BY-NC-SA — ဒိုင်ယာလော့",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=51"
 }
 ],
 "reviewed": false,
@@ -22154,6 +23217,39 @@
 "sense": 0
 },
 {
+"id": "direct-democracy",
+"en": "direct democracy",
+"zh": "直接民主",
+"zh_cn": "",
+"term": "တိုက်ရိုက်ဒီမိုကရေစီ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ပြည်သူတွေ ကိုယ်တိုင် မဲပေးပြီး ဥပဒေ၊ မူဝါဒကို တိုက်ရိုက် ဆုံးဖြတ်တဲ့ စနစ်။",
+"def_en": "A system where citizens vote directly on laws and policies.",
+"def_zh": "人民直接投票決定法律和政策的制度（直接民主）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 52 · CC BY-NC-SA — တိုက်ရိုက်ဒီမိုကရေစီ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=52"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "direct-seeding",
 "en": "direct seeding",
 "zh": "直播（直接播種）",
@@ -22380,6 +23476,72 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "discriminate",
+"en": "discriminate",
+"zh": "歧視",
+"zh_cn": "",
+"term": "ခွဲခြားဆက်ဆံ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူမျိုး၊ ဘာသာ၊ ကျား မ စတာကြောင့် လူကို မတရား ကွဲပြားစွာ ဆက်ဆံတာ။",
+"def_en": "To treat people unfairly because of race, religion, gender and so on.",
+"def_zh": "因種族、宗教、性別等因素不公平地對待他人（歧視）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 54 · CC BY-NC-SA — ခွဲခြားဆက်ဆံသည်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=54"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "disenfranchisement",
+"en": "disenfranchisement",
+"zh": "剝奪選舉權",
+"zh_cn": "",
+"term": "မဲပေးခွင့်မဲ့စေခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူ ဒါမှမဟုတ် အုပ်စု တစ်ခုရဲ့ မဲပေးခွင့်ကို ဖယ်ရှားတာ။",
+"def_en": "Taking away a person's or group's right to vote.",
+"def_zh": "剝奪個人或群體的投票權。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 54 · CC BY-NC-SA — မဲပေးခွင့်မဲ့စေခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=54"
 }
 ],
 "reviewed": false,
@@ -24623,7 +25785,8 @@
 "others": [],
 "status": "rec",
 "domains": [
-"general"
+"general",
+"civic"
 ],
 "wf": [
 "existing"
@@ -24648,6 +25811,206 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "election-observer",
+"en": "election observer",
+"zh": "選舉觀察員",
+"zh_cn": "",
+"term": "ရွေးကောက်ပွဲလေ့လာအကဲခတ်သူ",
+"others": [
+"လေ့လာအကဲခတ်သူ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရွေးကောက်ပွဲ လွတ်လပ် တရားမျှတမှု ရှိ မရှိ စောင့်ကြည့် အကဲဖြတ်သူ။",
+"def_en": "A person who watches whether an election is free and fair.",
+"def_zh": "監督選舉是否自由公正的人（選舉觀察員）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 107 · CC BY-NC-SA — လေ့လာအကဲခတ်သူများ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=107"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "electoral-commission",
+"en": "electoral commission",
+"zh": "選舉委員會",
+"zh_cn": "",
+"term": "ရွေးကောက်ပွဲကော်မရှင်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရွေးကောက်ပွဲကို စီစဉ် ကျင်းပ ကြီးကြပ်တဲ့ အဖွဲ့။",
+"def_en": "The body that organises and oversees elections.",
+"def_zh": "籌辦和監督選舉的機構（選舉委員會）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 59 · CC BY-NC-SA — ရွေးကောက်ပွဲကော်မရှင်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=59"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "electoral-dispute",
+"en": "electoral dispute",
+"zh": "選舉爭議",
+"zh_cn": "",
+"term": "ရွေးကောက်ပွဲအငြင်းပွားမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရွေးကောက်ပွဲ ရလဒ် ဒါမှမဟုတ် လုပ်ငန်းစဉ်နဲ့ ပတ်သက်ပြီး ငြင်းခုံမှု။",
+"def_en": "A disagreement about an election's process or results.",
+"def_zh": "對選舉過程或結果的爭議。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 61 · CC BY-NC-SA — ရွေးကောက်ပွဲအငြင်းပွားမှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=61"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "electoral-district",
+"en": "electoral district, constituency",
+"zh": "選區",
+"zh_cn": "",
+"term": "မဲဆန္ဒနယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ်စားလှယ် ရွေးချယ်ဖို့ ပိုင်းခြားထားတဲ့ နယ်မြေ။",
+"def_en": "An area whose voters elect a representative.",
+"def_zh": "選出代表的地理區域（選區）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 62 · CC BY-NC-SA — မဲဆန္ဒနယ်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=62"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "electoral-reform",
+"en": "electoral reform",
+"zh": "選舉改革",
+"zh_cn": "",
+"term": "ရွေးကောက်ပွဲပြုပြင်ပြောင်းလဲရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရွေးကောက်ပွဲ စနစ်၊ ဥပဒေ ဒါမှမဟုတ် လုပ်ထုံးကို ပြင်ဆင် ပြောင်းလဲတာ။",
+"def_en": "Changing the rules or system of elections.",
+"def_zh": "修改選舉制度、法律或程序（選舉改革）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 69 · CC BY-NC-SA — ရွေးကောက်ပွဲပြုပြင်ပြောင်းလဲမှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=69"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "electoral-register",
+"en": "electoral register, voter list",
+"zh": "選舉人名冊",
+"zh_cn": "",
+"term": "မဲဆန္ဒရှင်စာရင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "မဲပေးခွင့် ရှိသူတွေရဲ့ စာရင်း။",
+"def_en": "The list of people entitled to vote.",
+"def_zh": "有投票權者的名單（選舉人名冊）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 69 · CC BY-NC-SA — ရွေးကောက်ပွဲမဲဆန္ဒရှင်စာရင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=69"
 }
 ],
 "reviewed": false,
@@ -27524,6 +28887,77 @@
 "sense": 0
 },
 {
+"id": "federal-government",
+"en": "federal government",
+"zh": "聯邦政府",
+"zh_cn": "",
+"term": "ဖက်ဒရယ်အစိုးရ",
+"others": [
+"ပြည်ထောင်စုအစိုးရ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဖက်ဒရယ် စနစ် ကျင့်သုံးတဲ့ နိုင်ငံရဲ့ ဗဟို အစိုးရ။",
+"def_en": "The central government of a federal country.",
+"def_zh": "聯邦制國家的中央政府。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 71 · CC BY-NC-SA — ပြည်ထောင်စုအစိုးရ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=71"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "federalism",
+"en": "federalism",
+"zh": "聯邦制",
+"zh_cn": "",
+"term": "ဖက်ဒရယ်စနစ်",
+"others": [
+"ဖက်ဒရယ်ဝါဒ",
+"ပြည်ထောင်စုဝါဒ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗဟိုအစိုးရနဲ့ ပြည်နယ် အစိုးရတွေ အာဏာ ခွဲဝေ ကျင့်သုံးတဲ့ စနစ်။",
+"def_en": "A system where power is shared between central and state governments.",
+"def_zh": "中央政府與州或邦政府分享權力的制度（聯邦制）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 72 · CC BY-NC-SA — ပြည်ထောင်စုဝါဒ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=72"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "feed",
 "en": "feed",
 "zh": "",
@@ -28469,6 +29903,42 @@
 "def_my": "ကိုက်ရင် မီးလောင်သလို ပူစပ်တဲ့ ပုရွက်ဆိတ် နီ။",
 "def_en": "A red ant whose sting burns like fire.",
 "def_zh": "被咬會像火燒般刺痛的紅火蟻。",
+"sense": 0
+},
+{
+"id": "first-past-the-post",
+"en": "first past the post",
+"zh": "領先者當選制",
+"zh_cn": "",
+"term": "မဲများသူအနိုင်ရစနစ်",
+"others": [
+"မဲများသူနိုင်စနစ်",
+"မဲများသူအကုန်ယူစနစ်"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "မဲဆန္ဒနယ် တစ်ခုမှာ မဲ အများဆုံး ရသူ အနိုင်ရတဲ့ ရွေးကောက်ပွဲ စနစ်။",
+"def_en": "An electoral system where the candidate with the most votes in a district wins.",
+"def_zh": "選區內得票最多者當選的選舉制度（領先者當選制）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 73 · CC BY-NC-SA — မဲများသူနိုင်စနစ်/မဲများသူအကုန်ယူစနစ်/မဲများသူအနိုင်ယူစနစ်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=73"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -30341,6 +31811,142 @@
 "sense": 0
 },
 {
+"id": "free-and-fair-elections",
+"en": "free and fair elections",
+"zh": "自由公正選舉",
+"zh_cn": "",
+"term": "လွတ်လပ်ပြီး တရားမျှတသော ရွေးကောက်ပွဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ခြိမ်းခြောက်မှု မရှိဘဲ လူတိုင်း လွတ်လပ်စွာ မဲပေးနိုင်ပြီး ရေတွက်မှု မှန်ကန်တဲ့ ရွေးကောက်ပွဲ။",
+"def_en": "Elections where everyone can vote freely and the count is honest.",
+"def_zh": "人人可自由投票、計票誠實的選舉（自由公正選舉）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 74 · CC BY-NC-SA — လွတ်လပ်ပြီးတရားမျှတသောရွေးကောက်ပွဲ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=74"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "freedom-of-expression",
+"en": "freedom of expression",
+"zh": "表達自由",
+"zh_cn": "",
+"term": "လွတ်လပ်စွာထုတ်ဖော်ခွင့်",
+"others": [
+"လွတ်လပ်စွာ ထုတ်ဖော်ပြောဆိုခွင့်"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ့် အမြင်ကို ပြောဆို၊ ရေးသား၊ အနုပညာ စတာတွေနဲ့ လွတ်လပ်စွာ ဖော်ပြခွင့်။",
+"def_en": "The right to share your views freely in speech, writing, art and other ways.",
+"def_zh": "以言語、文字、藝術等方式自由表達意見的權利（表達自由）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 76 · CC BY-NC-SA — လွတ်လပ်စွာထုတ်ဖော်ခွင့်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=76"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "freedom-of-religion",
+"en": "freedom of religion",
+"zh": "宗教自由",
+"zh_cn": "",
+"term": "လွတ်လပ်စွာကိုးကွယ်ခွင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ် ယုံကြည်တဲ့ ဘာသာကို လွတ်လပ်စွာ ကိုးကွယ်ခွင့် (ဒါမှမဟုတ် မကိုးကွယ်ခွင့်)။",
+"def_en": "The right to follow any religion, or none, freely.",
+"def_zh": "自由信仰或不信仰宗教的權利（宗教自由）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 76 · CC BY-NC-SA — လွတ်လပ်စွာကိုးကွယ်ခွင့်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=76"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "freedom-of-speech",
+"en": "freedom of speech",
+"zh": "言論自由",
+"zh_cn": "",
+"term": "လွတ်လပ်စွာပြောဆိုခွင့်",
+"others": [
+"လွတ်လပ်စွာထုတ်ဖော်ပြောဆိုဝေဖန်ခွင့်"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ့် အမြင်ကို ပြစ်ဒဏ် မကြောက်ရဘဲ ပြောဆို ဝေဖန်ခွင့်။",
+"def_en": "The right to say what you think without fear of punishment.",
+"def_zh": "不必害怕受罰而說出自己想法的權利（言論自由）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 77 · CC BY-NC-SA — လွတ်လပ်စွာထုတ်ဖော်ပြောဆိုဝေဖန်ခွင့်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=77"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "freeze-change-state",
 "en": "freeze (change state)",
 "zh": "使結冰、凍結",
@@ -30805,6 +32411,39 @@
 "def_my": "တစ်ခုခုက လုပ်ဆောင်ပေးတဲ့ အလုပ် ဒါမှမဟုတ် အသုံးဝင်ပုံ။",
 "def_en": "What something does or is used for.",
 "def_zh": "某物所起的作用或用途（功能）。",
+"sense": 0
+},
+{
+"id": "fundamental-rights",
+"en": "fundamental rights",
+"zh": "基本權利",
+"zh_cn": "",
+"term": "အခြေခံအခွင့်အရေးများ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူတိုင်း ရထိုက်ပြီး ဥပဒေက ကာကွယ်ပေးတဲ့ အခြေခံ အခွင့်အရေးတွေ။",
+"def_en": "The basic rights everyone should have, protected by law.",
+"def_zh": "每個人都應享有、受法律保障的基本權利。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 77 · CC BY-NC-SA — အခြေခံအခွင့်အရေးများ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=77"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -31443,6 +33082,74 @@
 "sense": 0
 },
 {
+"id": "gender-social",
+"en": "gender (social)",
+"zh": "社會性別",
+"zh_cn": "",
+"term": "ကျားမရေးရာ",
+"others": [
+"ကျားမလူမှုရေးရာ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ယောက်ျား၊ မိန်းမ အပေါ် လူ့အဖွဲ့အစည်းက သတ်မှတ်ထားတဲ့ အခန်းကဏ္ဍ၊ အပြုအမူနဲ့ မျှော်လင့်ချက်။",
+"def_en": "The roles and expectations society attaches to being a man or a woman.",
+"def_zh": "社會對男性和女性所賦予的角色和期待（社會性別）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 78 · CC BY-NC-SA — ကျား၊မလူမှုရေးရာ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=78"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "gender-equality",
+"en": "gender equality",
+"zh": "性別平等",
+"zh_cn": "",
+"term": "ကျားမ တန်းတူညီမျှမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ယောက်ျား၊ မိန်းမ အားလုံး အခွင့်အရေး၊ အခွင့်အလမ်း တန်းတူ ရှိခြင်း။",
+"def_en": "Everyone having equal rights and opportunities regardless of gender.",
+"def_zh": "不分性別，人人享有平等的權利和機會（性別平等）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 79 · CC BY-NC-SA — ကျား၊မ တန်းတူညီမျှမှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=79"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "gene",
 "en": "gene",
 "zh": "基因",
@@ -31468,6 +33175,39 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဗီဇ",
 "url": "https://www.greenwaymyanmar.com/articles/ecosystem/god_gift_vulture"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "general-election",
+"en": "general election",
+"zh": "大選",
+"zh_cn": "",
+"term": "အထွေထွေရွေးကောက်ပွဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်နိုင်ငံလုံးမှာ လွှတ်တော် ကိုယ်စားလှယ်တွေကို တစ်ပြိုင်နက် ရွေးချယ်တဲ့ ရွေးကောက်ပွဲ။",
+"def_en": "An election in which the whole country chooses its parliament.",
+"def_zh": "全國同時選出國會議員的選舉（大選）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 81 · CC BY-NC-SA — အထွေထွေရွေးကောက်ပွဲ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=81"
 }
 ],
 "reviewed": false,
@@ -31703,6 +33443,39 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အညောက်ပေါက်ခြင်း",
 "url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_230"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "gerrymandering",
+"en": "gerrymandering",
+"zh": "傑利蠑螈（不公正劃分選區）",
+"zh_cn": "",
+"term": "မဲဆန္ဒနယ်ကို မသမာစွာ ပိုင်းခြားခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပါတီ တစ်ခု အသာစီး ရအောင် မဲဆန္ဒနယ် နယ်နိမိတ်ကို ရည်ရွယ်ချက်ရှိရှိ ဆွဲတာ။",
+"def_en": "Drawing electoral boundaries to favour one party.",
+"def_zh": "為使某政黨得利而刻意劃分選區（傑利蠑螈）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 81 · CC BY-NC-SA — မဲဆန္ဒနယ်အားမသမာရည်ရွယ်ချက်ဖြင့် ရေးဆွဲသတ်မှတ်မှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=81"
 }
 ],
 "reviewed": false,
@@ -32111,6 +33884,39 @@
 "sense": 0
 },
 {
+"id": "glass-ceiling",
+"en": "glass ceiling",
+"zh": "玻璃天花板",
+"zh_cn": "",
+"term": "မမြင်ရသောအတားအဆီး",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "",
+"def_my": "အမျိုးသမီး ဒါမှမဟုတ် လူနည်းစုတွေကို ရာထူး အမြင့် မရောက်အောင် တားထားတဲ့ မမြင်ရတဲ့ အတားအဆီး။",
+"def_en": "An invisible barrier that stops women or minorities reaching top positions.",
+"def_zh": "阻止女性或少數群體升上高位的無形障礙（玻璃天花板）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 81 · CC BY-NC-SA — မမြင်နိုင်သောအတားအဆီးများ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=81"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "glucose",
 "en": "glucose",
 "zh": "葡萄糖",
@@ -32489,6 +34295,39 @@
 "sense": 0
 },
 {
+"id": "good-governance",
+"en": "good governance",
+"zh": "善治",
+"zh_cn": "",
+"term": "ကောင်းမွန်သောအုပ်ချုပ်ရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပွင့်လင်းမြင်သာပြီး တာဝန်ခံမှု ရှိ၊ ဥပဒေကို လိုက်နာတဲ့ အုပ်ချုပ်မှု။",
+"def_en": "Government that is open, accountable and follows the law.",
+"def_zh": "公開透明、負責任、依法行事的治理（善治）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 82 · CC BY-NC-SA — ကောင်းမွန်သောအုပ်ချုပ်ရေး",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=82"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "gooseberry",
 "en": "gooseberry",
 "zh": "醋栗",
@@ -32523,7 +34362,8 @@
 "others": [],
 "status": "rec",
 "domains": [
-"general"
+"general",
+"civic"
 ],
 "wf": [
 "existing"
@@ -32538,7 +34378,7 @@
 "note_zh": "",
 "refs": [
 {
-"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 82",
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 82 · CC BY-NC-SA",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=82"
 },
 {
@@ -35306,6 +37146,74 @@
 "sense": 0
 },
 {
+"id": "human-rights",
+"en": "human rights",
+"zh": "人權",
+"zh_cn": "",
+"term": "လူ့အခွင့်အရေး",
+"others": [
+"လူ့အခွင့်အရေးများ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူသား တိုင်း မွေးကတည်းက ရပိုင်ခွင့် ရှိတဲ့ အခြေခံ အခွင့်အရေးနဲ့ လွတ်လပ်ခွင့်တွေ။",
+"def_en": "The basic rights and freedoms every person has from birth.",
+"def_zh": "每個人與生俱來的基本權利和自由（人權）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 84 · CC BY-NC-SA — လူ့အခွင့်အရေးများ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=84"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "human-rights-violation",
+"en": "human rights violation",
+"zh": "侵犯人權",
+"zh_cn": "",
+"term": "လူ့အခွင့်အရေးချိုးဖောက်မှု",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူ့အခွင့်အရေးကို ထိခိုက် ချိုးဖောက်တဲ့ လုပ်ရပ်။",
+"def_en": "An act that breaks someone's human rights.",
+"def_zh": "侵害他人人權的行為（侵犯人權）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 84 · CC BY-NC-SA — လူ့အခွင့်အရေးချိုးဖောက်မှုများ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=84"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "humidity",
 "en": "humidity",
 "zh": "濕度",
@@ -35917,6 +37825,76 @@
 "sense": 0
 },
 {
+"id": "impartiality",
+"en": "impartiality",
+"zh": "公正、不偏袒",
+"zh_cn": "",
+"term": "ဘက်မလိုက်ခြင်း",
+"others": [
+"ဘက်မလိုက်မှု"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘယ်ဘက်ကိုမှ မလိုက်ဘဲ တရားမျှတစွာ ဆက်ဆံ ဆုံးဖြတ်ခြင်း။",
+"def_en": "Treating all sides fairly without taking sides.",
+"def_zh": "不偏袒任何一方、公平對待（公正）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 87 · CC BY-NC-SA — ဘက်မလိုက်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=87"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "impeachment",
+"en": "impeachment",
+"zh": "彈劾",
+"zh_cn": "",
+"term": "စွပ်စွဲပြစ်တင်ခြင်း",
+"others": [
+"စွဲချက်တင်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "သမ္မတ ဒါမှမဟုတ် အရာရှိကြီးကို ပြစ်မှုအတွက် လွှတ်တော်က စွပ်စွဲပြီး ရာထူးကနေ ဖယ်ရှားနိုင်တဲ့ လုပ်ငန်းစဉ်။",
+"def_en": "A process by which parliament charges a president or senior official and may remove them.",
+"def_zh": "國會對總統或高級官員提出指控並可能使其去職的程序（彈劾）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 87 · CC BY-NC-SA — စွဲချက်တင်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=87"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "implant",
 "en": "implant",
 "zh": "",
@@ -36283,6 +38261,41 @@
 "def_my": "ဓားလို ရှည်ပြီး ပြားတဲ့ အတောင့် သီးတဲ့ ဆေးဖက်ဝင် သစ်ပင်။",
 "def_en": "A tree with long, sword-like pods, used in traditional medicine.",
 "def_zh": "結長劍狀果莢、可入藥的樹（木蝴蝶）。",
+"sense": 0
+},
+{
+"id": "indigenous-people",
+"en": "indigenous people",
+"zh": "原住民",
+"zh_cn": "",
+"term": "ဌာနေတိုင်းရင်းသား",
+"others": [
+"ဒေသခံတိုင်းရင်းသား"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဒေသ တစ်ခုမှာ မူလကတည်းက နေထိုင်လာတဲ့ လူမျိုးစု။",
+"def_en": "The first peoples living in a place.",
+"def_zh": "最早居住在某地的族群（原住民）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 88 · CC BY-NC-SA — ဒေသခံတိုင်းရင်းသားများ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=88"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -40364,6 +42377,76 @@
 "sense": 0
 },
 {
+"id": "legislature",
+"en": "legislature",
+"zh": "立法機關",
+"zh_cn": "",
+"term": "ဥပဒေပြုအဖွဲ့",
+"others": [
+"လွှတ်တော်"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥပဒေ ပြဋ္ဌာန်းတဲ့ အဖွဲ့၊ များသောအားဖြင့် လွှတ်တော်။",
+"def_en": "The body that makes laws, usually parliament.",
+"def_zh": "制定法律的機關，通常是國會（立法機關）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 92 · CC BY-NC-SA — ဥပဒေပြုအဖွဲ့(လွှတ်တော်)",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=92"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "legitimacy",
+"en": "legitimacy",
+"zh": "正當性",
+"zh_cn": "",
+"term": "တရားဝင်မှု",
+"others": [
+"တရားဝင်ဖြစ်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"derivation"
+],
+"sci": "",
+"form": "",
+"def_my": "အစိုးရ ဒါမှမဟုတ် အာဏာကို ပြည်သူက မှန်ကန် တရားဝင်တယ်လို့ လက်ခံခြင်း။",
+"def_en": "People accepting a government or authority as rightful.",
+"def_zh": "政府或權力被人民接受為合理合法（正當性）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 93 · CC BY-NC-SA — တရားဝင်ဖြစ်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=93"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "lemon",
 "en": "lemon",
 "zh": "檸檬",
@@ -42126,6 +44209,39 @@
 "sense": 0
 },
 {
+"id": "local-government",
+"en": "local government",
+"zh": "地方政府",
+"zh_cn": "",
+"term": "ဒေသန္တရအစိုးရ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "မြို့၊ ခရိုင် စတဲ့ ဒေသ အဆင့်မှာ အုပ်ချုပ်တဲ့ အစိုးရ။",
+"def_en": "Government at the level of a city, district or region.",
+"def_zh": "在城市、縣市等地方層級施政的政府（地方政府）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 95 · CC BY-NC-SA — ဒေသန္တရအစိုးရ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=95"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "logic-common-sense",
 "en": "logic (common sense)",
 "zh": "",
@@ -42757,6 +44873,39 @@
 "sense": 0
 },
 {
+"id": "lower-house",
+"en": "lower house",
+"zh": "下議院",
+"zh_cn": "",
+"term": "အောက်လွှတ်တော်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လွှတ်တော် နှစ်ရပ် ရှိတဲ့ နိုင်ငံမှာ လူဦးရေ အလိုက် ရွေးတဲ့ လွှတ်တော်၊ မြန်မာမှာ ပြည်သူ့လွှတ်တော်။",
+"def_en": "In a two-chamber parliament, the house usually elected by population.",
+"def_zh": "兩院制國會中通常按人口選出的議院（下議院）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 95 · CC BY-NC-SA — အောက်လွှတ်တော်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=95"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "lukewarm",
 "en": "lukewarm",
 "zh": "",
@@ -43353,6 +45502,72 @@
 "def_my": "အဖူးလိုက် အစေ့တွေကို စားတဲ့ ကောက်ပဲသီးနှံ။",
 "def_en": "A cereal crop whose kernels grow on cobs.",
 "def_zh": "籽粒長在穗軸上的穀物（玉米）。",
+"sense": 0
+},
+{
+"id": "majority",
+"en": "majority",
+"zh": "多數",
+"zh_cn": "",
+"term": "အများစု",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်ဝက်ထက် ပိုတဲ့ အရေအတွက်။",
+"def_en": "More than half.",
+"def_zh": "超過一半的數量（多數）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 96 · CC BY-NC-SA — အများစုဖြစ်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=96"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "majority-rule",
+"en": "majority rule",
+"zh": "多數決",
+"zh_cn": "",
+"term": "အများစုဆန္ဒဖြင့်အုပ်ချုပ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အများစု ဆန္ဒအတိုင်း ဆုံးဖြတ်တဲ့ နည်း။",
+"def_en": "Deciding by what most people want.",
+"def_zh": "依多數人意願作決定（多數決）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 97 · CC BY-NC-SA — အများစုဆန္ဒဖြင့်အုပ်ချုပ်သောစနစ်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=97"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -44024,6 +46239,39 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အမှားလက်ခံနိုင်မှုနှုန်း",
 "url": "https://www.bbc.com/burmese/articles/cmvg69vp7zy0o"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "marginalized-groups",
+"en": "marginalized groups",
+"zh": "邊緣群體",
+"zh_cn": "",
+"term": "ဘေးဖယ်ခံအုပ်စုများ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူ့အဖွဲ့အစည်းမှာ အခွင့်အလမ်း နည်းပြီး ဘေးဖယ်ခံရတဲ့ အုပ်စုတွေ။",
+"def_en": "Groups pushed to the edges of society with fewer chances.",
+"def_zh": "在社會中被排擠、機會較少的群體（邊緣群體）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 99 · CC BY-NC-SA — ဘေးဖယ်ခံအုပ်စုများ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=99"
 }
 ],
 "reviewed": false,
@@ -45799,6 +48047,39 @@
 "sense": 0
 },
 {
+"id": "minority-rights",
+"en": "minority rights",
+"zh": "少數群體權利",
+"zh_cn": "",
+"term": "လူနည်းစုအခွင့်အရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူမျိုး၊ ဘာသာ၊ ဘာသာစကား လူနည်းစုတွေရဲ့ အခွင့်အရေး။",
+"def_en": "The rights of ethnic, religious or language minorities.",
+"def_zh": "民族、宗教或語言少數群體的權利。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 99 · CC BY-NC-SA — လူနည်းစုအခွင့်အရေး",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=99"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "mint",
 "en": "mint",
 "zh": "薄荷",
@@ -45912,6 +48193,39 @@
 "sense": 0
 },
 {
+"id": "mixed-electoral-system",
+"en": "mixed electoral system",
+"zh": "混合選舉制度",
+"zh_cn": "",
+"term": "ရောစပ်ရွေးကောက်ပွဲစနစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "မဲများသူနိုင် စနစ်နဲ့ အချိုးကျ စနစ် နှစ်မျိုးကို ပေါင်းသုံးတဲ့ ရွေးကောက်ပွဲ စနစ်။",
+"def_en": "An electoral system that combines majority and proportional methods.",
+"def_zh": "結合多數制和比例代表制的選舉制度。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 99 · CC BY-NC-SA — ရောစပ်ရွေးကောက်ပွဲစနစ်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=99"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "mizuna",
 "en": "mizuna",
 "zh": "京水菜",
@@ -45935,6 +48249,39 @@
 "def_my": "အနားသတ် ကွဲနေတဲ့ အရွက် ရှိတဲ့ ဂျပန် ဟင်းရွက်။",
 "def_en": "A Japanese leafy green with jagged leaves.",
 "def_zh": "葉緣鋸齒狀的日本葉菜（京水菜）。",
+"sense": 0
+},
+{
+"id": "mock-election",
+"en": "mock election",
+"zh": "模擬選舉",
+"zh_cn": "",
+"term": "အစမ်းရွေးကောက်ပွဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လေ့ကျင့်ဖို့ ဒါမှမဟုတ် သင်ကြားဖို့ ကျင်းပတဲ့ အစမ်း ရွေးကောက်ပွဲ။",
+"def_en": "A practice election held for training or teaching.",
+"def_zh": "為練習或教學舉辦的模擬選舉。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 101 · CC BY-NC-SA — အစမ်းရွေးကောက်ပွဲ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=101"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -47142,6 +49489,140 @@
 "sense": 0
 },
 {
+"id": "multiculturalism",
+"en": "multiculturalism",
+"zh": "多元文化主義",
+"zh_cn": "",
+"term": "ယဉ်ကျေးမှုစုံ",
+"others": [
+"ဗဟုယဉ်ကျေးမှု"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ယဉ်ကျေးမှု မတူတဲ့ လူတွေ တစ်နိုင်ငံတည်းမှာ အတူ လေးစားစွာ နေထိုင်ခြင်း၊ ဒါမှမဟုတ် ဒီလို အမြင်။",
+"def_en": "Different cultures living together with respect in one society, or the view that supports this.",
+"def_zh": "不同文化在同一社會中相互尊重共存，或支持此理念的主張（多元文化主義）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 101 · CC BY-NC-SA — ဗဟုယဥ်ကျေးမှု/ယဥ်ကျေးမှုစုံ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=101"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "multiethnic",
+"en": "multiethnic",
+"zh": "多民族",
+"zh_cn": "",
+"term": "လူမျိုးစုံ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူမျိုး အမျိုးမျိုး ပါဝင်တဲ့။",
+"def_en": "Made up of many ethnic groups.",
+"def_zh": "由多個民族組成的。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 102 · CC BY-NC-SA — လူမျိုးစုံ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=102"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "multilingual",
+"en": "multilingual",
+"zh": "多語",
+"zh_cn": "",
+"term": "ဘာသာစကားစုံ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘာသာစကား အမျိုးမျိုး သုံးတဲ့၊ ဒါမှမဟုတ် ပြောတတ်တဲ့။",
+"def_en": "Using or speaking several languages.",
+"def_zh": "使用或會說多種語言的。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 102 · CC BY-NC-SA — ဘာသာစကားစုံ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=102"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "multiparty-democracy",
+"en": "multiparty democracy",
+"zh": "多黨民主",
+"zh_cn": "",
+"term": "ပါတီစုံဒီမိုကရေစီ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ပါတီ အများအပြား ယှဉ်ပြိုင်ခွင့် ရှိတဲ့ ဒီမိုကရေစီ စနစ်။",
+"def_en": "A democracy in which many parties can compete.",
+"def_zh": "多個政黨可以競爭的民主制度。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 103 · CC BY-NC-SA — ပါတီစုံဒီမိုကရေစီ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=103"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "mung-bean",
 "en": "mung bean",
 "zh": "綠豆",
@@ -48101,7 +50582,8 @@
 ],
 "status": "rec",
 "domains": [
-"general"
+"general",
+"civic"
 ],
 "wf": [
 "existing"
@@ -48116,7 +50598,7 @@
 "note_zh": "",
 "refs": [
 {
-"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 105",
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 105 · CC BY-NC-SA",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=105"
 },
 {
@@ -48188,6 +50670,72 @@
 "def_my": "ဖျက်ပိုးကို စားတဲ့ ဒါမှမဟုတ် ကပ်ပါးနေတဲ့ သက်ရှိ။",
 "def_en": "A living thing that eats or parasitises a pest.",
 "def_zh": "捕食或寄生於害蟲的生物（天敵）。",
+"sense": 0
+},
+{
+"id": "natural-resources",
+"en": "natural resources",
+"zh": "天然資源",
+"zh_cn": "",
+"term": "သဘာဝသယံဇာတ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "သစ်တော၊ ရေ၊ သတ္တု၊ ရေနံ စတဲ့ သဘာဝကနေ ရတဲ့ အသုံးဝင် ပစ္စည်းတွေ။",
+"def_en": "Useful materials from nature, such as forests, water, minerals and oil.",
+"def_zh": "來自自然的有用資源，例如森林、水、礦產和石油（天然資源）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 106 · CC BY-NC-SA — သဘာဝသယံဇာတများ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=106"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "naturalized-citizen",
+"en": "naturalized citizen",
+"zh": "歸化公民",
+"zh_cn": "",
+"term": "နိုင်ငံသားပြုခွင့်ရသူ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အခြားနိုင်ငံမှာ မွေးပြီး လျှောက်ထားကာ နိုင်ငံသား ဖြစ်လာသူ။",
+"def_en": "A person born elsewhere who has become a citizen by applying.",
+"def_zh": "在他國出生、經申請成為公民的人（歸化公民）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 106 · CC BY-NC-SA — နိုင်ငံသားပြုခွင့်ရပြီးသူ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=106"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -50168,6 +52716,39 @@
 "sense": 0
 },
 {
+"id": "official-results",
+"en": "official results",
+"zh": "正式結果",
+"zh_cn": "",
+"term": "တရားဝင်ရလဒ်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရွေးကောက်ပွဲ ကော်မရှင်က တရားဝင် ကြေညာတဲ့ ရလဒ်။",
+"def_en": "Results formally announced by the election authority.",
+"def_zh": "選舉機關正式公布的結果。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 108 · CC BY-NC-SA — တရားဝင်ရလဒ်များ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=108"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ogre",
 "en": "ogre",
 "zh": "",
@@ -50627,6 +53208,72 @@
 "def_my": "ကပ်ပါးပိုးရဲ့ ဥတွေ ပါတဲ့ အခွံ ထူထူ အိတ်။",
 "def_en": "A thick-walled capsule holding the eggs or spores of a parasite.",
 "def_zh": "寄生蟲包含卵或孢子的厚壁囊（卵囊）。",
+"sense": 0
+},
+{
+"id": "opinion-poll",
+"en": "opinion poll",
+"zh": "民意調查",
+"zh_cn": "",
+"term": "သဘောထားစစ်တမ်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူတွေရဲ့ အမြင်ကို သိရဖို့ မေးခွန်းမေးပြီး ကောက်ယူတဲ့ စစ်တမ်း။",
+"def_en": "A survey asking people their views.",
+"def_zh": "詢問民眾意見的調查（民調）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 108 · CC BY-NC-SA — သဘောထားစစ်တမ်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=108"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "opposition",
+"en": "opposition (political)",
+"zh": "反對派、在野黨",
+"zh_cn": "",
+"term": "အတိုက်အခံ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အစိုးရ မဖွဲ့ထားဘဲ အစိုးရကို စစ်ဆေး ဝေဖန်တဲ့ ပါတီ ဒါမှမဟုတ် အုပ်စု။",
+"def_en": "Parties or groups not in government that check and criticise it.",
+"def_zh": "不在政府中、負責監督批評政府的政黨或團體（在野黨、反對派）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 109 · CC BY-NC-SA — အတိုက်အခံ/အတိုက်အခံပြုခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=109"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -51773,6 +54420,76 @@
 "sense": 2
 },
 {
+"id": "parliament",
+"en": "parliament",
+"zh": "國會、議會",
+"zh_cn": "",
+"term": "လွှတ်တော်",
+"others": [
+"ပါလီမန်"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥပဒေ ပြဋ္ဌာန်းပြီး အစိုးရကို စောင့်ကြည့်တဲ့ ရွေးကောက်ခံ ကိုယ်စားလှယ်တွေရဲ့ အဖွဲ့။",
+"def_en": "The elected body that makes laws and oversees government.",
+"def_zh": "由民選代表組成、制定法律並監督政府的機關（國會）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 111 · CC BY-NC-SA — ပါလီမန် (ဝါ)လွှတ်တော်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=111"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "parliamentary-system",
+"en": "parliamentary system",
+"zh": "議會制",
+"zh_cn": "",
+"term": "ပါလီမန်စနစ်",
+"others": [
+"လွှတ်တော်စနစ်"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လွှတ်တော်ထဲက အများစု ပါတီက အစိုးရ ဖွဲ့တဲ့ စနစ်။",
+"def_en": "A system in which the government is formed by the majority in parliament.",
+"def_zh": "由國會多數黨組成政府的制度（議會制）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 112 · CC BY-NC-SA — ပါလီမန်(ဝါ)လွှတ်တော်စနစ်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=112"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "part-concept",
 "en": "part (concept)",
 "zh": "",
@@ -51959,7 +54676,8 @@
 "others": [],
 "status": "rec",
 "domains": [
-"general"
+"general",
+"civic"
 ],
 "wf": [
 "existing"
@@ -52326,6 +55044,105 @@
 "def_my": "အဖြူရောင် ပန်းရွက်နဲ့ အရွက် အစိမ်းရင့် ရှိတဲ့ အိမ်တွင်း အလှစိုက် အပင်။",
 "def_en": "An indoor plant with dark green leaves and a white flower bract.",
 "def_zh": "葉深綠、有白色佛焰苞的室內觀賞植物（白鶴芋）。",
+"sense": 0
+},
+{
+"id": "peace-process",
+"en": "peace process",
+"zh": "和平進程",
+"zh_cn": "",
+"term": "ငြိမ်းချမ်းရေးလုပ်ငန်းစဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "စစ်ပွဲ၊ ပဋိပက္ခ ရပ်စဲပြီး ငြိမ်းချမ်းရေး ရအောင် ဆွေးနွေး လုပ်ဆောင်တဲ့ လုပ်ငန်းစဉ်။",
+"def_en": "Talks and steps to end a war or conflict and build peace.",
+"def_zh": "結束戰爭或衝突、建立和平的協商過程（和平進程）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 114 · CC BY-NC-SA — ငြိမ်းချမ်းရေးလုပ်ငန်းစဥ်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=114"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "peacebuilding",
+"en": "peacebuilding",
+"zh": "和平建設",
+"zh_cn": "",
+"term": "ငြိမ်းချမ်းရေးတည်ဆောက်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ပဋိပက္ခ ပြီးနောက် ငြိမ်းချမ်းရေး ခိုင်မြဲအောင် တည်ဆောက်တာ။",
+"def_en": "Work to make peace last after a conflict.",
+"def_zh": "衝突後為使和平持久所做的努力（和平建設）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 114 · CC BY-NC-SA — ငြိမ်းချမ်းရေးတည်ဆောက်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=114"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "peacekeeping",
+"en": "peacekeeping",
+"zh": "維和",
+"zh_cn": "",
+"term": "ငြိမ်းချမ်းရေးထိန်းသိမ်းမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ပဋိပက္ခ ဒေသမှာ ငြိမ်းချမ်းရေး ထိန်းသိမ်းဖို့ နိုင်ငံတကာ တပ်ဖွဲ့ စေလွှတ်တာ။",
+"def_en": "Sending international forces to keep peace in a conflict area.",
+"def_zh": "派遣國際部隊在衝突地區維持和平（維和）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 115 · CC BY-NC-SA — ငြိမ်းချမ်းရေးထိန်းသိမ်းမှုလုပ်ငန်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=115"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -54501,6 +57318,39 @@
 "sense": 0
 },
 {
+"id": "pluralism",
+"en": "pluralism",
+"zh": "多元主義",
+"zh_cn": "",
+"term": "ဗဟုဝါဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အမြင်၊ ယဉ်ကျေးမှု၊ အုပ်စု အမျိုးမျိုး အတူ ရှိနိုင်တယ်လို့ လက်ခံတဲ့ အမြင်။",
+"def_en": "The view that many different groups and opinions can exist together.",
+"def_zh": "接受多種群體和意見共存的理念（多元主義）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 115 · CC BY-NC-SA — ဗဟုဝါဒ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=115"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "poem",
 "en": "poem",
 "zh": "詩、詩歌",
@@ -54691,6 +57541,72 @@
 "sense": 0
 },
 {
+"id": "political-accountability",
+"en": "political accountability",
+"zh": "政治問責",
+"zh_cn": "",
+"term": "နိုင်ငံရေးတာဝန်ခံမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံရေး ခေါင်းဆောင်တွေက ကိုယ့် ဆုံးဖြတ်ချက်အတွက် ပြည်သူကို ဖြေရှင်း တာဝန်ယူရခြင်း။",
+"def_en": "Politicians having to answer to the public for their decisions.",
+"def_zh": "政治人物須為其決定向人民負責（政治問責）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 117 · CC BY-NC-SA — နိုင်ငံရေးအရတာဝန်ခံမှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=117"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "political-culture",
+"en": "political culture",
+"zh": "政治文化",
+"zh_cn": "",
+"term": "နိုင်ငံရေးယဉ်ကျေးမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူ့အဖွဲ့အစည်း တစ်ခုရဲ့ နိုင်ငံရေးအပေါ် ယုံကြည်ချက်နဲ့ အလေ့အထ။",
+"def_en": "A society's shared beliefs and habits about politics.",
+"def_zh": "社會對政治的共同信念和習慣（政治文化）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 118 · CC BY-NC-SA — နိုင်ငံရေးယဥ်ကျေးမှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=118"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "political-orientation",
 "en": "political orientation",
 "zh": "思想體系、思想意識、意識形態",
@@ -54724,6 +57640,72 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "political-participation",
+"en": "political participation",
+"zh": "政治參與",
+"zh_cn": "",
+"term": "နိုင်ငံရေးတွင်ပါဝင်မှု",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မဲပေးတာ၊ ဆွေးနွေးတာ စတာတွေနဲ့ နိုင်ငံရေးမှာ ပါဝင်တာ။",
+"def_en": "Taking part in politics, for example by voting or joining debates.",
+"def_zh": "透過投票、討論等方式參與政治（政治參與）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 119 · CC BY-NC-SA — နိုင်ငံရေးတွင်ပါ၀င်ဆင်နွဲမှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=119"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "political-rights",
+"en": "political rights",
+"zh": "政治權利",
+"zh_cn": "",
+"term": "နိုင်ငံရေးအခွင့်အရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "မဲပေးခွင့်၊ ရွေးကောက်ခံခွင့် စတဲ့ နိုင်ငံရေးမှာ ပါဝင်ခွင့်တွေ။",
+"def_en": "Rights to take part in politics, such as voting and standing for office.",
+"def_zh": "參與政治的權利，例如投票權和被選舉權（政治權利）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 119 · CC BY-NC-SA — နိုင်ငံရေးအခွင့်အရေးများ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=119"
 }
 ],
 "reviewed": false,
@@ -54806,6 +57788,74 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "polling-booth",
+"en": "polling booth",
+"zh": "圈票處",
+"zh_cn": "",
+"term": "ဆန္ဒပြုခန်း",
+"others": [
+"မဲပေးခန်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "မဲရုံထဲမှာ တစ်ယောက်တည်း လျှို့ဝှက်စွာ မဲပေးတဲ့ အခန်းငယ်။",
+"def_en": "The small private space in a polling station where you mark your ballot.",
+"def_zh": "投票所內讓選民私下圈票的隔間（圈票處）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 120 · CC BY-NC-SA — ဆန္ဒပြုခန်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=120"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "polling-station",
+"en": "polling station",
+"zh": "投票所",
+"zh_cn": "",
+"term": "မဲရုံ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရွေးကောက်ပွဲ နေ့မှာ မဲပေးတဲ့ နေရာ။",
+"def_en": "The place where people vote on election day.",
+"def_zh": "選舉日投票的地點（投票所）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 121 · CC BY-NC-SA — မဲရုံ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=121"
 }
 ],
 "reviewed": false,
@@ -55281,6 +58331,41 @@
 "sense": 0
 },
 {
+"id": "power-sharing",
+"en": "power-sharing",
+"zh": "權力分享",
+"zh_cn": "",
+"term": "အာဏာခွဲဝေမှု",
+"others": [
+"အာဏာခွဲဝေခြင်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အုပ်စု အမျိုးမျိုး အစိုးရ အာဏာကို မျှဝေ ကျင့်သုံးတာ။",
+"def_en": "Different groups sharing government power.",
+"def_zh": "不同群體共同分享政府權力（權力分享）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 123 · CC BY-NC-SA — အာဏာခွဲဝေခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=123"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "prairie",
 "en": "prairie",
 "zh": "",
@@ -55341,6 +58426,39 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မျိုးစေ့မပေါက်မီ အသုံးပြုသည့် ပေါင်းသတ်ဆေး",
 "url": "https://www.greenwaymyanmar.com/articles/agriknowledge/agricultural_knowledge_december_2026"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "preamble",
+"en": "preamble",
+"zh": "序言",
+"zh_cn": "",
+"term": "နိဒါန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥပဒေ၊ ဖွဲ့စည်းပုံ စတာတွေရဲ့ အစမှာ ရည်ရွယ်ချက်ကို ဖော်ပြတဲ့ အပိုင်း။",
+"def_en": "The opening part of a law or constitution that states its purpose.",
+"def_zh": "法律或憲法開頭說明宗旨的部分（序言）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 124 · CC BY-NC-SA — နိဒါန်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=124"
 }
 ],
 "reviewed": false,
@@ -55991,6 +59109,41 @@
 "sense": 0
 },
 {
+"id": "proportional-representation",
+"en": "proportional representation",
+"zh": "比例代表制",
+"zh_cn": "",
+"term": "အချိုးကျကိုယ်စားပြုစနစ်",
+"others": [
+"အချိုးကျကိုယ်စားလှယ်ရွေးကောက်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ပါတီ တစ်ခု ရတဲ့ မဲ ရာခိုင်နှုန်း အလိုက် လွှတ်တော် နေရာ ခွဲပေးတဲ့ စနစ်။",
+"def_en": "A system that gives parties seats in proportion to their share of the vote.",
+"def_zh": "依各政黨得票比例分配議席的制度（比例代表制）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 125 · CC BY-NC-SA — အချိုးကျကိုယ်စားလှယ်ရွေးကောက်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=125"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "prosecute",
 "en": "prosecute",
 "zh": "從事、從事於、實行",
@@ -56199,6 +59352,39 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "provision-law",
+"en": "provision (law)",
+"zh": "條款、規定",
+"zh_cn": "",
+"term": "ပြဋ္ဌာန်းချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"derivation"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥပဒေ ဒါမှမဟုတ် စာချုပ်ထဲက သတ်မှတ်ချက် တစ်ခု။",
+"def_en": "A clause or rule in a law or agreement.",
+"def_zh": "法律或協議中的一項規定（條款）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 127 · CC BY-NC-SA — ပြဋ္ဌာန်းချက်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=127"
 }
 ],
 "reviewed": false,
@@ -56769,6 +59955,76 @@
 "sense": 0
 },
 {
+"id": "quorum",
+"en": "quorum",
+"zh": "法定人數",
+"zh_cn": "",
+"term": "အနည်းဆုံးလိုအပ်သည့်ဦးရေ",
+"others": [
+"အထမြောက်ဦးရေ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အစည်းအဝေး တရားဝင် ဆုံးဖြတ်နိုင်ဖို့ တက်ရောက်ရမယ့် အနည်းဆုံး လူဦးရေ။",
+"def_en": "The smallest number of members needed for a meeting to make valid decisions.",
+"def_zh": "會議能作出有效決定所需的最低出席人數（法定人數）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 127 · CC BY-NC-SA — အနည်းဆုံးလိုအပ်သည့်ဦးရေ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=127"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quota",
+"en": "quota",
+"zh": "配額",
+"zh_cn": "",
+"term": "ခွဲတမ်း",
+"others": [
+"ကိုတာ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အုပ်စု တစ်ခုအတွက် သတ်မှတ်ပေးထားတဲ့ အရေအတွက် ဒါမှမဟုတ် အချိုး။",
+"def_en": "A fixed number or share set aside for a group.",
+"def_zh": "為某群體保留的固定數量或比例（配額）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 128 · CC BY-NC-SA — ခွဲတမ်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=128"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "race",
 "en": "race",
 "zh": "人種、種族",
@@ -56777,7 +60033,8 @@
 "others": [],
 "status": "rec",
 "domains": [
-"general"
+"general",
+"civic"
 ],
 "wf": [
 "existing"
@@ -56792,7 +60049,7 @@
 "note_zh": "",
 "refs": [
 {
-"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 128",
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 128 · CC BY-NC-SA",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=128"
 },
 {
@@ -57323,6 +60580,39 @@
 "sense": 0
 },
 {
+"id": "ratification",
+"en": "ratification",
+"zh": "批准",
+"zh_cn": "",
+"term": "အတည်ပြုခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"derivation"
+],
+"sci": "",
+"form": "",
+"def_my": "စာချုပ်၊ ဥပဒေ ဒါမှမဟုတ် ဖွဲ့စည်းပုံကို တရားဝင် အတည်ပြုတာ။",
+"def_en": "Formally approving a treaty, law or constitution.",
+"def_zh": "正式批准條約、法律或憲法（批准）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 128 · CC BY-NC-SA — ဥပဒေတစ်ခုကိုအတည်ပြုခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=128"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "re-entry-permit",
 "en": "re-entry permit",
 "zh": "再入境許可",
@@ -57428,6 +60718,74 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "reconciliation",
+"en": "reconciliation",
+"zh": "和解",
+"zh_cn": "",
+"term": "ပြန်လည်သင့်မြတ်ရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ပဋိပက္ခ ပြီးနောက် ဘက်တွေ ပြန်လည် နားလည်မှု ယူပြီး သင့်မြတ်အောင် လုပ်တာ။",
+"def_en": "Bringing former opponents back to understanding and peace after conflict.",
+"def_zh": "衝突後使對立雙方重新互相理解、恢復和睦（和解）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 130 · CC BY-NC-SA — ရင်ကြားစေ့ရေး (သို့)ပြန်လည်သင့်မြတ်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=130"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "recount",
+"en": "recount (votes)",
+"zh": "重新計票",
+"zh_cn": "",
+"term": "မဲပြန်လည်ရေတွက်ခြင်း",
+"others": [
+"မဲများထပ်မံရေတွက်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရလဒ် သေချာစေဖို့ မဲတွေကို ထပ်မံ ရေတွက်တာ။",
+"def_en": "Counting the votes again to check the result.",
+"def_zh": "為確認結果而再次計算選票（重新計票）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 130 · CC BY-NC-SA — မဲများထပ်မံရေတွက်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=130"
 }
 ],
 "reviewed": false,
@@ -57773,6 +61131,41 @@
 "sense": 0
 },
 {
+"id": "referendum",
+"en": "referendum",
+"zh": "公民投票（公投）",
+"zh_cn": "",
+"term": "ဆန္ဒခံယူပွဲ",
+"others": [
+"ပြည်လုံးကျွတ်ဆန္ဒခံယူပွဲ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အရေးကြီးတဲ့ ကိစ္စ တစ်ခုကို ပြည်သူတွေ တိုက်ရိုက် မဲပေး ဆုံးဖြတ်တဲ့ ပွဲ။",
+"def_en": "A vote in which the public decides an important question directly.",
+"def_zh": "由人民直接投票決定重大議題（公民投票）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 130 · CC BY-NC-SA — ပြည်လုံးကျွတ်ဆန္ဒခံယူပွဲ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=130"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "referral-link",
 "en": "referral link",
 "zh": "推薦連結",
@@ -57953,6 +61346,39 @@
 "sense": 0
 },
 {
+"id": "refugee",
+"en": "refugee",
+"zh": "難民",
+"zh_cn": "",
+"term": "ဒုက္ခသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "စစ်ပွဲ၊ ညှဉ်းပန်းမှုကြောင့် ကိုယ့်နိုင်ငံကနေ ထွက်ပြေးရသူ။",
+"def_en": "A person forced to flee their country because of war or persecution.",
+"def_zh": "因戰爭或迫害而被迫逃離本國的人（難民）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 130 · CC BY-NC-SA — ဒုက္ဒသည်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=130"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "region",
 "en": "region",
 "zh": "區域",
@@ -57961,7 +61387,8 @@
 "others": [],
 "status": "rec",
 "domains": [
-"general"
+"general",
+"civic"
 ],
 "wf": [
 "existing"
@@ -57976,7 +61403,7 @@
 "note_zh": "",
 "refs": [
 {
-"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 131",
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 131 · CC BY-NC-SA",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=131"
 },
 {
@@ -57990,6 +61417,39 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "registration",
+"en": "registration",
+"zh": "登記、註冊",
+"zh_cn": "",
+"term": "မှတ်ပုံတင်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "စာရင်း တရားဝင် သွင်းတာ၊ ဥပမာ မဲဆန္ဒရှင် စာရင်းသွင်းတာ။",
+"def_en": "Officially entering a name or details on a list, such as registering to vote.",
+"def_zh": "正式登記姓名或資料，例如選民登記（登記）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 131 · CC BY-NC-SA — မှတ်ပုံတင်ခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=131"
 }
 ],
 "reviewed": false,
@@ -58021,6 +61481,41 @@
 "def_my": "လေထဲမှာ ရှိနိုင်တဲ့ အများဆုံး ရေငွေ့နဲ့ နှိုင်းယှဉ်ပြီး အခု ရှိတဲ့ ရေငွေ့ ရာခိုင်နှုန်း။",
 "def_en": "How much water vapour the air holds compared with the most it could hold, as a percentage.",
 "def_zh": "空氣中實際水氣量與飽和水氣量的百分比（相對濕度）。",
+"sense": 0
+},
+{
+"id": "religion",
+"en": "religion",
+"zh": "宗教",
+"zh_cn": "",
+"term": "ဘာသာတရား",
+"others": [
+"ဘာသာ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘုရား၊ တရား၊ ယုံကြည်မှုနဲ့ ကိုးကွယ်မှု စနစ်။",
+"def_en": "A system of faith and worship.",
+"def_zh": "信仰與崇拜的體系（宗教）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 131 · CC BY-NC-SA — ဘာသာတရား",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=131"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {
@@ -58127,6 +61622,74 @@
 "sense": 0
 },
 {
+"id": "representation",
+"en": "representation (political)",
+"zh": "代表、代表性",
+"zh_cn": "",
+"term": "ကိုယ်စားပြုမှု",
+"others": [
+"ကိုယ်စားပြုခြင်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"derivation"
+],
+"sci": "",
+"form": "",
+"def_my": "လူ ဒါမှမဟုတ် အုပ်စု တစ်ခုရဲ့ ကိုယ်စား ပြောဆို ဆုံးဖြတ်ခြင်း။",
+"def_en": "Speaking and acting on behalf of a person or group.",
+"def_zh": "代表某人或某群體發言和決定（代表）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 131 · CC BY-NC-SA — ကိုယ်စားပြုခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=131"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "representative-democracy",
+"en": "representative democracy",
+"zh": "代議民主",
+"zh_cn": "",
+"term": "ကိုယ်စားပြုဒီမိုကရေစီ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ပြည်သူတွေ ရွေးချယ်ထားတဲ့ ကိုယ်စားလှယ်တွေက ဆုံးဖြတ်တဲ့ ဒီမိုကရေစီ။",
+"def_en": "Democracy in which elected representatives make decisions for the people.",
+"def_zh": "由人民選出的代表替人民作決定的民主制度（代議民主）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 131 · CC BY-NC-SA — ကိုယ်စားပြုဒီမိုကရေစီ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=131"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "reproductive-organ",
 "en": "reproductive organ",
 "zh": "生殖器官",
@@ -58226,6 +61789,39 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "republic",
+"en": "republic",
+"zh": "共和國",
+"zh_cn": "",
+"term": "သမ္မတနိုင်ငံ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘုရင် မရှိဘဲ ရွေးကောက်ခံ ခေါင်းဆောင်က ဦးဆောင်တဲ့ နိုင်ငံ။",
+"def_en": "A country without a monarch, led by elected leaders.",
+"def_zh": "沒有君主、由選出的領袖領導的國家（共和國）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 132 · CC BY-NC-SA — သမ္မတနိုင်ငံ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=132"
 }
 ],
 "reviewed": false,
@@ -58430,6 +62026,74 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "resident",
+"en": "resident",
+"zh": "居民",
+"zh_cn": "",
+"term": "နေထိုင်သူ",
+"others": [
+"အခြေချနေထိုင်သူ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "နေရာ ဒါမှမဟုတ် နိုင်ငံ တစ်ခုမှာ အမြဲ ဒါမှမဟုတ် ကြာကြာ နေထိုင်သူ။",
+"def_en": "A person who lives in a place or country long-term.",
+"def_zh": "長期或永久居住在某地或某國的人（居民）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 133 · CC BY-NC-SA — အခြေချနေထိုင်သူများ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=133"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "resolution",
+"en": "resolution (decision)",
+"zh": "決議",
+"zh_cn": "",
+"term": "ဆုံးဖြတ်ချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"derivation"
+],
+"sci": "",
+"form": "",
+"def_my": "အစည်းအဝေး ဒါမှမဟုတ် အဖွဲ့က တရားဝင် ချမှတ်တဲ့ ဆုံးဖြတ်ချက်။",
+"def_en": "A formal decision made by a meeting or body.",
+"def_zh": "會議或機構正式作出的決定（決議）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 133 · CC BY-NC-SA — ဆုံးဖြတ်ချက်/ဖြေရှင်းချက်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=133"
 }
 ],
 "reviewed": false,
@@ -60242,6 +63906,74 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "rule-of-law",
+"en": "rule of law",
+"zh": "法治",
+"zh_cn": "",
+"term": "တရားဥပဒေစိုးမိုးရေး",
+"others": [
+"တရားဥပဒေစိုးမိုးခြင်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အစိုးရ အပါအဝင် လူတိုင်း ဥပဒေ အောက်မှာ တန်းတူ ရှိခြင်း။",
+"def_en": "Everyone, including the government, being equally subject to the law.",
+"def_zh": "包括政府在內，人人平等受法律約束（法治）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 134 · CC BY-NC-SA — တရားဥပဒေစိုးမိုးခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=134"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ruling-party",
+"en": "ruling party",
+"zh": "執政黨",
+"zh_cn": "",
+"term": "အာဏာရပါတီ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အစိုးရ ဖွဲ့ပြီး အာဏာ ရယူထားတဲ့ ပါတီ။",
+"def_en": "The party that forms the government.",
+"def_zh": "組成政府、掌握政權的政黨（執政黨）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 134 · CC BY-NC-SA — အာဏာရပါတီ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=134"
 }
 ],
 "reviewed": false,
@@ -62498,6 +66230,39 @@
 "sense": 0
 },
 {
+"id": "secularism",
+"en": "secularism",
+"zh": "世俗主義",
+"zh_cn": "",
+"term": "ဘာသာရေးမနွယ်သောဝါဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အစိုးရနဲ့ ဘာသာရေးကို ခွဲခြားထားတဲ့ အမြင်။",
+"def_en": "The idea that government and religion should be kept separate.",
+"def_zh": "主張政府與宗教分離的理念（世俗主義）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 135 · CC BY-NC-SA — ဘာသာရေးမနွယ်သောဝါဒ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=135"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "sedge",
 "en": "sedge",
 "zh": "薹草",
@@ -62832,6 +66597,39 @@
 "sense": 0
 },
 {
+"id": "self-determination",
+"en": "self-determination",
+"zh": "自決權",
+"zh_cn": "",
+"term": "ကိုယ်ပိုင်ပြဋ္ဌာန်းခွင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လူမျိုး တစ်မျိုးက ကိုယ့် နိုင်ငံရေး အနာဂတ်ကို ကိုယ်တိုင် ဆုံးဖြတ်ခွင့်။",
+"def_en": "The right of a people to decide their own political future.",
+"def_zh": "一個民族自行決定其政治前途的權利（自決權）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 135 · CC BY-NC-SA — ကိုယ်ပိုင်ပြဌာန်းခွင့်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=135"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "semi-looper",
 "en": "semi-looper",
 "zh": "擬尺蠖",
@@ -62987,6 +66785,39 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အာရုံခံကိရိယာ",
 "url": "https://www.greenwaymyanmar.com/articles/international_news/Crop_Waste_into_Electricity_india_young_man"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "separation-of-powers",
+"en": "separation of powers",
+"zh": "權力分立",
+"zh_cn": "",
+"term": "အာဏာခွဲဝေပိုင်းခြားခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥပဒေပြု၊ အုပ်ချုပ်ရေး၊ တရားစီရင်ရေး အာဏာ သုံးရပ်ကို ခွဲထားပြီး အပြန်အလှန် ထိန်းကျောင်းတာ။",
+"def_en": "Dividing power between the legislature, executive and courts so each checks the others.",
+"def_zh": "把立法、行政、司法三權分開並互相制衡（權力分立）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 137 · CC BY-NC-SA — အာဏာခွဲေ၀ပိုင်းခြားကန့်သတ်ထားခြင်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=137"
 }
 ],
 "reviewed": false,
@@ -65785,6 +69616,39 @@
 "sense": 0
 },
 {
+"id": "social-contract",
+"en": "social contract",
+"zh": "社會契約",
+"zh_cn": "",
+"term": "လူမှုပဋိညာဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ပြည်သူနဲ့ အစိုးရကြား အခွင့်အရေးနဲ့ တာဝန် အပြန်အလှန် သဘောတူညီမှု ဆိုတဲ့ အယူအဆ။",
+"def_en": "The idea of an agreement between people and government on rights and duties.",
+"def_zh": "人民與政府之間就權利與義務達成協議的概念（社會契約）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 139 · CC BY-NC-SA — လူမှုပဋိညာဥ်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=139"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "socialist",
 "en": "socialist",
 "zh": "",
@@ -65810,6 +69674,39 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဆိုရှယ်လစ်",
 "url": "https://www.bbc.com/burmese/articles/cwp93m03nkdko"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "society",
+"en": "society",
+"zh": "社會",
+"zh_cn": "",
+"term": "လူ့အဖွဲ့အစည်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အတူတကွ နေထိုင်ပြီး စည်းမျဉ်း၊ ယဉ်ကျေးမှု မျှဝေတဲ့ လူအစုအဝေး။",
+"def_en": "People living together and sharing rules and culture.",
+"def_zh": "共同生活、共享規範和文化的人群（社會）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 139 · CC BY-NC-SA — လူ့အဖွဲ့အစည်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=139"
 }
 ],
 "reviewed": false,
@@ -66738,6 +70635,39 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အနောက်တောင်မုတ်သုံလေ",
 "url": "https://www.greenwaymyanmar.com/articles/weather/weather_forecast_by_U_Win_Naing_july_24_2026"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "sovereignty",
+"en": "sovereignty",
+"zh": "主權",
+"zh_cn": "",
+"term": "အချုပ်အခြာအာဏာ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံ တစ်ခုက ကိုယ့်ကိစ္စကို ပြင်ပ စွက်ဖက်မှု မရှိဘဲ ဆုံးဖြတ်နိုင်တဲ့ အမြင့်ဆုံး အာဏာ။",
+"def_en": "A country's highest power to govern itself without outside interference.",
+"def_zh": "國家不受外力干涉、自主決定事務的最高權力（主權）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 140 · CC BY-NC-SA — အချုပ်အခြာအာဏာ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=140"
 }
 ],
 "reviewed": false,
@@ -67726,7 +71656,8 @@
 "others": [],
 "status": "rec",
 "domains": [
-"general"
+"general",
+"civic"
 ],
 "wf": [
 "existing"
@@ -67741,7 +71672,7 @@
 "note_zh": "",
 "refs": [
 {
-"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 141",
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 141 · CC BY-NC-SA",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=141"
 },
 {
@@ -67816,7 +71747,8 @@
 ],
 "status": "rec",
 "domains": [
-"general"
+"general",
+"civic"
 ],
 "wf": [
 "existing"
@@ -67831,7 +71763,7 @@
 "note_zh": "",
 "refs": [
 {
-"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 141",
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 141 · CC BY-NC-SA",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=141"
 },
 {
@@ -67851,6 +71783,39 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 4
+},
+{
+"id": "state-of-emergency",
+"en": "state of emergency",
+"zh": "緊急狀態",
+"zh_cn": "",
+"term": "အရေးပေါ်အခြေအနေ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အန္တရာယ် ကြီးမားချိန်မှာ အစိုးရက အထူး အာဏာ သုံးဖို့ ကြေညာတဲ့ အခြေအနေ။",
+"def_en": "A situation declared in a crisis, giving the government special powers.",
+"def_zh": "危機時宣布、讓政府行使特別權力的狀態（緊急狀態）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 142 · CC BY-NC-SA — အရေးပေါ်အခြေအနေ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=142"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
 },
 {
 "id": "steep",
@@ -68603,6 +72568,39 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "suffrage",
+"en": "suffrage",
+"zh": "選舉權",
+"zh_cn": "",
+"term": "မဲပေးခွင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ရွေးကောက်ပွဲမှာ မဲပေးခွင့်။",
+"def_en": "The right to vote in elections.",
+"def_zh": "在選舉中投票的權利（選舉權）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 143 · CC BY-NC-SA — မဲပေးခွင့်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=143"
 }
 ],
 "reviewed": false,
@@ -71183,6 +75181,39 @@
 "sense": 0
 },
 {
+"id": "territory",
+"en": "territory",
+"zh": "領土、領地",
+"zh_cn": "",
+"term": "နယ်မြေ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံ ဒါမှမဟုတ် အဖွဲ့ တစ်ခု ပိုင်ဆိုင် အုပ်ချုပ်တဲ့ မြေ။",
+"def_en": "Land that a country or group owns and controls.",
+"def_zh": "國家或團體擁有並管轄的土地（領土）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 144 · CC BY-NC-SA — နယ်မြေ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=144"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "test-exam",
 "en": "test (exam)",
 "zh": "",
@@ -72941,6 +76972,107 @@
 "sense": 0
 },
 {
+"id": "transition-political",
+"en": "transition (political)",
+"zh": "轉型",
+"zh_cn": "",
+"term": "အသွင်ကူးပြောင်းမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "စနစ် တစ်ခုကနေ နောက်တစ်ခုကို ပြောင်းလဲတဲ့ ကာလ။",
+"def_en": "The period of change from one system to another.",
+"def_zh": "從一種體制轉變為另一種體制的過程（轉型）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 145 · CC BY-NC-SA — အသွင်ကူးပြောင်းမှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=145"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "transitional-government",
+"en": "transitional government",
+"zh": "過渡政府",
+"zh_cn": "",
+"term": "ကြားဖြတ်အစိုးရ",
+"others": [
+"အသွင်ကူးပြောင်းရေးအစိုးရ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အစိုးရ အဟောင်းနဲ့ အသစ်ကြား ယာယီ အုပ်ချုပ်တဲ့ အစိုးရ။",
+"def_en": "A temporary government between an old and a new system.",
+"def_zh": "新舊體制之間臨時執政的政府（過渡政府）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 146 · CC BY-NC-SA — အသွင်ကူးပြောင်းကာလအစိုးရ/ကြားဖြတ်အစိုးရ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=146"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "transitional-justice",
+"en": "transitional justice",
+"zh": "轉型正義",
+"zh_cn": "",
+"term": "အသွင်ကူးပြောင်းရေးကာလ တရားမျှတမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အာဏာရှင်၊ ပဋိပက္ခ ကာလက ချိုးဖောက်မှုတွေကို အမှန်တရား ဖော်ထုတ်၊ တရားမျှတအောင် ဖြေရှင်းတာ။",
+"def_en": "Dealing with past abuses after dictatorship or conflict through truth and justice.",
+"def_zh": "在獨裁或衝突結束後，透過追究真相與正義處理過去的侵害（轉型正義）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 146 · CC BY-NC-SA — အကူးအပြောင်းဆိုင်ရာတရားမျှတမှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=146"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "translate",
 "en": "translate",
 "zh": "口譯、翻譯、轉譯",
@@ -73048,6 +77180,39 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "transparency",
+"en": "transparency",
+"zh": "透明度",
+"zh_cn": "",
+"term": "ပွင့်လင်းမြင်သာမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆုံးဖြတ်ချက်နဲ့ သတင်းအချက်အလက်တွေကို ပြည်သူ သိမြင်နိုင်အောင် ဖွင့်ထားခြင်း။",
+"def_en": "Being open so the public can see decisions and information.",
+"def_zh": "公開決策和資訊，讓民眾看得到（透明）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 146 · CC BY-NC-SA — ပွင့်လင်းမြင်သာမှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=146"
 }
 ],
 "reviewed": false,
@@ -74121,6 +78286,41 @@
 "sense": 0
 },
 {
+"id": "unconstitutional",
+"en": "unconstitutional",
+"zh": "違憲",
+"zh_cn": "",
+"term": "ဖွဲ့စည်းပုံအခြေခံဥပဒေနှင့် ဆန့်ကျင်သော",
+"others": [
+"ဖွဲ့စည်းပုံဥပဒေနှင့်သွေဖည်သော"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဖွဲ့စည်းပုံ အခြေခံဥပဒေနဲ့ မညီတဲ့။",
+"def_en": "Not in line with the constitution.",
+"def_zh": "與憲法不符的（違憲）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 147 · CC BY-NC-SA — ဖွဲ့စည်းပုံဥပဒေနှင့်သွေဖည်သော",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=147"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "underground-river",
 "en": "underground river",
 "zh": "暗河",
@@ -74264,7 +78464,8 @@
 ],
 "status": "rec",
 "domains": [
-"general"
+"general",
+"civic"
 ],
 "wf": [
 "existing"
@@ -74279,7 +78480,7 @@
 "note_zh": "",
 "refs": [
 {
-"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 147",
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 147 · CC BY-NC-SA",
 "url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=147"
 },
 {
@@ -74340,6 +78541,39 @@
 "sense": 7
 },
 {
+"id": "unitary-state",
+"en": "unitary state",
+"zh": "單一制國家",
+"zh_cn": "",
+"term": "တစ်ပြည်ထောင်နိုင်ငံ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အာဏာ အများစုကို ဗဟိုအစိုးရက ကိုင်ထားတဲ့ နိုင်ငံ။",
+"def_en": "A country where most power is held by the central government.",
+"def_zh": "大部分權力集中在中央政府的國家（單一制國家）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 147 · CC BY-NC-SA — တစ်ပြည်ထောင်နိုင်ငံ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=147"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "united-states",
 "en": "United States",
 "zh": "",
@@ -74380,6 +78614,41 @@
 "sense": 0
 },
 {
+"id": "udhr",
+"en": "Universal Declaration of Human Rights",
+"zh": "世界人權宣言",
+"zh_cn": "",
+"term": "ကမ္ဘာ့လူ့အခွင့်အရေးကြေညာစာတမ်း",
+"others": [
+"ကုလသမဂ္ဂလူ့အခွင့်အရေးကြေညာစာတမ်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "၁၉၄၈ ခုနှစ်မှာ ကုလသမဂ္ဂက ချမှတ်ခဲ့တဲ့ လူတိုင်းရဲ့ အခြေခံ အခွင့်အရေး စာတမ်း။",
+"def_en": "The 1948 United Nations document setting out everyone's basic rights.",
+"def_zh": "聯合國於 1948 年通過、列出人人應享基本權利的文件（世界人權宣言）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 148 · CC BY-NC-SA — ကုလသမ္မဂ္ဂလူ့အခွင့်အရေးကြေငြာစာတမ်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=148"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "universal-jurisdiction",
 "en": "universal jurisdiction",
 "zh": "普遍管轄權",
@@ -74403,6 +78672,39 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — နိုင်ငံတကာ တရားစီရင်ပိုင်ခွင့်",
 "url": "https://www.bbc.com/burmese/articles/c3n04prq1rlyo"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "universal-suffrage",
+"en": "universal suffrage",
+"zh": "普選權",
+"zh_cn": "",
+"term": "အကြွင်းမဲ့မဲပေးခွင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အရွယ်ရောက်သူ တိုင်း ခွဲခြားမှု မရှိဘဲ မဲပေးခွင့် ရှိခြင်း။",
+"def_en": "The right of all adults to vote without discrimination.",
+"def_zh": "所有成年人不受歧視都享有投票權（普選權）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 150 · CC BY-NC-SA — အကြွင်းမဲ့မဲပေးခွင့်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=150"
 }
 ],
 "reviewed": false,
@@ -74475,6 +78777,39 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မပြည့်ဝသောအဆီ",
 "url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_241"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upper-house",
+"en": "upper house",
+"zh": "上議院",
+"zh_cn": "",
+"term": "အထက်လွှတ်တော်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "လွှတ်တော် နှစ်ရပ် ရှိတဲ့ နိုင်ငံမှာ ဒုတိယ လွှတ်တော်၊ မြန်မာမှာ အမျိုးသားလွှတ်တော်။",
+"def_en": "The second chamber of a two-chamber parliament.",
+"def_zh": "兩院制國會中的第二院（上議院）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 150 · CC BY-NC-SA — အထက်လွှတ်တော်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=150"
 }
 ],
 "reviewed": false,
@@ -74661,6 +78996,41 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သားအိမ်",
 "url": "https://www.greenwaymyanmar.com/articles/animalhealth/causes_piglet_death"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "valid-vote",
+"en": "valid vote",
+"zh": "有效票",
+"zh_cn": "",
+"term": "ခိုင်လုံသောမဲ",
+"others": [
+"ခိုင်လုံမဲ"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "စည်းမျဉ်းနဲ့ ကိုက်ညီလို့ ရေတွက်ခံရတဲ့ မဲ။",
+"def_en": "A vote that follows the rules and is counted.",
+"def_zh": "符合規定而被計入的選票（有效票）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 151 · CC BY-NC-SA — ခိုင်လုံသောဆန္ဒမဲ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=151"
 }
 ],
 "reviewed": false,
@@ -75284,6 +79654,41 @@
 "sense": 0
 },
 {
+"id": "veto",
+"en": "veto",
+"zh": "否決權",
+"zh_cn": "",
+"term": "ဗီတိုအာဏာ",
+"others": [
+"ဗီတို"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆုံးဖြတ်ချက် တစ်ခုကို ပယ်ချနိုင်တဲ့ အာဏာ။",
+"def_en": "The power to block a decision.",
+"def_zh": "否決某項決定的權力（否決權）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 151 · CC BY-NC-SA — ဗီတိုအာဏာ",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=151"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "en": "vibe coding",
 "zh": "氛圍程式設計（vibe coding）",
 "term": "",
@@ -75776,6 +80181,39 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "voter-education",
+"en": "voter education",
+"zh": "選民教育",
+"zh_cn": "",
+"term": "မဲဆန္ဒရှင်ပညာပေး",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "မဲဘယ်လို ပေးရမလဲ၊ ဘာကြောင့် အရေးကြီးလဲ ဆိုတာ မဲဆန္ဒရှင်တွေကို သင်ပေးတာ။",
+"def_en": "Teaching voters how and why to vote.",
+"def_zh": "教導選民如何投票及投票的重要性（選民教育）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 152 · CC BY-NC-SA — မဲဆန္ဒရှင်ပညာပေးလုပ်ငန်း",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=152"
 }
 ],
 "reviewed": false,
@@ -78046,6 +82484,39 @@
 "sense": 0
 },
 {
+"id": "womens-rights",
+"en": "women's rights",
+"zh": "婦女權利",
+"zh_cn": "",
+"term": "အမျိုးသမီးအခွင့်အရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "အမျိုးသမီးတွေ ယောက်ျားတွေနဲ့ တန်းတူ ရထိုက်တဲ့ အခွင့်အရေးတွေ။",
+"def_en": "The rights women should have equally with men.",
+"def_zh": "婦女應與男性平等享有的權利（婦女權利）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 153 · CC BY-NC-SA — အမျိုးသမီးအခွင့်အရေး",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=153"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "wood",
 "en": "wood",
 "zh": "木、木頭、木料",
@@ -78548,6 +83019,41 @@
 "def_my": "ပျူရင်း ဒြပ်တွေကို ချေဖျက်ပေးတဲ့ ကစော်ဒြပ်။",
 "def_en": "An enzyme that breaks down purines.",
 "def_zh": "分解嘌呤類物質的酵素。",
+"sense": 0
+},
+{
+"id": "xenophobia",
+"en": "xenophobia",
+"zh": "仇外心理",
+"zh_cn": "",
+"term": "လူမျိုးခြားမုန်းတီးမှု",
+"others": [
+"နိုင်ငံခြားသားမုန်းတီးကြောက်ရွံ့မှု"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံခြားသား ဒါမှမဟုတ် လူစိမ်းကို မုန်းတီး ကြောက်ရွံ့တဲ့ စိတ်။",
+"def_en": "Fear or hatred of foreigners or strangers.",
+"def_zh": "對外國人或陌生人的恐懼或仇恨（仇外心理）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 155 · CC BY-NC-SA — နိုင်ငံခြားသား (ဝါ)လူစိမ်းကို မုန်းတီးကြောက်ရွံ့မှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=155"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
 "sense": 0
 },
 {

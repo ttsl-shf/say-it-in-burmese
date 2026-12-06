@@ -8,7 +8,7 @@ import csv, json, re, sys, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATUS = {"rec", "both", "open"}
-DOMAINS = {"agri", "pest", "chem", "transport", "tech", "work", "law", "health", "daily", "general"}
+DOMAINS = {"agri", "pest", "chem", "transport", "tech", "work", "law", "civic", "health", "daily", "general"}
 WF = {"existing", "extension", "compound", "derivation", "calque", "pali", "borrowing", "phrase"}
 FIELDS = ["id", "en", "zh", "zh_cn", "term", "others", "status", "domains", "wf", "sci", "form",
           "def_my", "def_en", "def_zh", "note_my", "note_en", "note_zh", "refs", "reviewed", "added", "examples", "sense"]

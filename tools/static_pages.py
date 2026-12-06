@@ -32,6 +32,7 @@ DOM = {"agri": ["🌱", "စိုက်ပျိုးရေးနှင့် 
        "tech": ["💻", "နည်းပညာနှင့် ကွန်ရက်", "Technology & the web", "科技與網路"],
        "work": ["💼", "အလုပ်နှင့် စီးပွားရေး", "Work & business", "職場與商業"],
        "law": ["🏛️", "ဥပဒေနှင့် ရွှေ့ပြောင်းနေထိုင်ခြင်း", "Law & immigration", "法律與移民"],
+       "civic": ["🗳️", "နိုင်ငံရေးနှင့် လူ့အဖွဲ့အစည်း", "Politics & society", "政治與社會"],
        "health": ["🩺", "ကျန်းမာရေး", "Health", "健康與醫療"],
        "daily": ["🏠", "နေ့စဉ်ဘဝ", "Daily life", "日常生活"],
        "general": ["📖", "အထွေထွေ ဝေါဟာရ", "General words", "一般詞彙"]}
@@ -252,7 +253,7 @@ def index_tags(W):
     data = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "@id": BASE + "#site", "name": SITE, "alternateName": [SITE_EN, SITE_ZH, "Say it in Burmese"], "url": BASE, "inLanguage": ["my", "en", "zh-Hant"], "publisher": AUTHOR},
         {"@type": "Dataset", "name": f"{SITE} · {SITE_EN}", "alternateName": "Say it in Burmese",
-         "description": f"{MISSION['en']} An open collection of {len(W)} Burmese (Myanmar language) terms for English loanwords and modern concepts, with other forms in use, word formation, Chinese equivalents and scientific names, in fields such as agriculture, plant pests and diseases, chemistry, vehicles, technology, work, law and health.",
+         "description": f"{MISSION['en']} An open collection of {len(W)} Burmese (Myanmar language) terms for English loanwords and modern concepts, with other forms in use, word formation, Chinese equivalents and scientific names, in fields such as agriculture, plant pests and diseases, chemistry, vehicles, technology, work, law, politics and health.",
          "url": BASE, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
          "creator": AUTHOR, "inLanguage": ["my", "en", "zh-Hant"],
          "keywords": ["Burmese", "Myanmar language", "loanwords", "terminology", "glossary", "မြန်မာ ဝေါဟာရ", "緬甸文"],
