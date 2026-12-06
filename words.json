@@ -532,9 +532,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ရှာလကာရည်ကို ချဉ်စေတဲ့ အချဉ်ဒြပ်။",
 "def_en": "A colorless pungent liquid widely used in manufacturing plastics and pharmaceuticals.",
-"def_zh": "",
+"def_zh": "讓醋有酸味的酸。",
 "sense": 0
 },
 {
@@ -819,9 +819,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အပင် ဒါမှမဟုတ် ဓာတ်ပြုမှုကို ပိုတက်ကြွအောင် လှုံ့ဆော်ပေးတဲ့ ဆေး။",
 "def_en": "(biology) any agency bringing about activation; a molecule that increases the activity of an enzyme or a protein that increases the production of a gene product in DNA transcription.",
-"def_zh": "",
+"def_zh": "啟動或加快某個過程（如植物生長）的物質。",
 "sense": 0
 },
 {
@@ -2489,9 +2489,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အရည် ဒါမှမဟုတ် မြေ ဘယ်လောက် ငံသလဲ ဆိုတဲ့ အတိုင်းအတာ၊ pH ၇ ထက် များတယ်။",
 "def_en": "PH values above 7.",
-"def_zh": "",
+"def_zh": "液體或土壤偏鹼的程度，pH 值大於 7。",
 "sense": 0
 },
 {
@@ -2803,9 +2803,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အသားဓာတ် (protein) ကို ဖွဲ့စည်းတဲ့ အခြေခံ ဒြပ်။",
 "def_en": "Organic compounds containing an amino group and a carboxylic acid group.",
-"def_zh": "",
+"def_zh": "組成蛋白質的基本單位。",
 "sense": 0
 },
 {
@@ -2843,9 +2843,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဆီးနံ့လို စူးစူးရှရှ အနံ့ရှိတဲ့ ဓာတ်ငွေ့၊ မြေဩဇာ လုပ်ရာမှာ သုံးတယ်။",
+"def_en": "A gas with a sharp smell like urine, used to make fertiliser.",
+"def_zh": "有刺鼻尿味的氣體，用來製造肥料。",
 "sense": 0
 },
 {
@@ -2869,9 +2869,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေဩဇာထဲမှာ အမိုးနီးယား ပုံစံနဲ့ ပါတဲ့ နိုက်ထရိုဂျင်၊ အပင် စုပ်ယူနိုင်တယ်။",
+"def_en": "Nitrogen in the ammonium form, which plants can take up.",
+"def_zh": "以銨的形式存在、植物可吸收的氮。",
 "sense": 0
 },
 {
@@ -3001,7 +3001,7 @@
 {
 "id": "angular-leaf-spot",
 "en": "angular leaf spot",
-"zh": "",
+"zh": "角斑病",
 "term": "ဒေါင်းမြီးကွက်ရောဂါ",
 "status": "rec",
 "domains": [
@@ -3021,9 +3021,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ကြောတွေကြားမှာ ထောင့်ပါတဲ့ အကွက်တွေ ပေါ်လာတဲ့ ရောဂါ၊ သခွားမျိုးမှာ အဖြစ်များတယ်။",
+"def_en": "A disease that makes angular spots between leaf veins, common on cucumbers.",
+"def_zh": "葉脈之間出現多角形病斑的病害，瓜類常見（角斑病）。",
 "sense": 0
 },
 {
@@ -3270,9 +3270,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အသီး၊ အရွက်ပေါ်မှာ အမည်းရောင် ချိုင့်ကွက်တွေ ဖြစ်စေတဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease that makes dark sunken spots on fruit and leaves (anthracnose).",
+"def_zh": "使果實和葉片出現黑色凹陷病斑的真菌病害（炭疽病）。",
 "sense": 0
 },
 {
@@ -3305,9 +3305,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဘက်တီးရီးယားကို သတ်တဲ့ ဒါမှမဟုတ် ကြီးထွားမှု တားဆီးတဲ့ ဆေး။",
+"def_en": "A medicine that kills bacteria or stops them growing.",
+"def_zh": "殺死細菌或抑制細菌生長的藥。",
 "sense": 0
 },
 {
@@ -4228,9 +4228,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အုပ်လိုက် ရွှေ့ပြောင်းပြီး ကောက်ပဲသီးနှံ အရွက်တွေကို စားတဲ့ ပိုးလောင်း။",
+"def_en": "Caterpillars that move in large groups eating the leaves of crops.",
+"def_zh": "成群移動、啃食作物葉片的夜蛾幼蟲。",
 "sense": 0
 },
 {
@@ -4332,9 +4332,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အဆိပ်ပြင်းတဲ့ ဓာတုဒြပ်စင်။",
+"def_en": "A highly poisonous chemical element.",
+"def_zh": "毒性很強的化學元素（砷）。",
 "sense": 0
 },
 {
@@ -4802,9 +4802,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကမ္ဘာ့ အကြီးဆုံး ပိုးဖလံတွေထဲက တစ်မျိုး၊ တောင်ပံထိပ်က မြွေခေါင်းနဲ့ တူတယ်။",
+"def_en": "One of the world's largest moths; its wing tips look like snake heads.",
+"def_zh": "世界最大的蛾類之一，翅尖像蛇頭。",
 "sense": 0
 },
 {
@@ -5443,15 +5443,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "စပါးရွက်ကို အစွန်းကနေ ဖြူဖြူ ခြောက်သွားစေတဲ့ ဘက်တီးရီးယား ရောဂါ။",
+"def_en": "A bacterial disease that dries rice leaves from the edges.",
+"def_zh": "使稻葉從葉緣開始變白枯乾的細菌病害。",
 "sense": 0
 },
 {
 "id": "bacterial-leaf-spot",
 "en": "bacterial leaf spot",
-"zh": "",
+"zh": "細菌性斑點病",
 "term": "ဘက်တီးရီးယားရွက်ပြောက်ရောဂါ",
 "status": "rec",
 "domains": [
@@ -5472,9 +5472,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဘက်တီးရီးယားကြောင့် အရွက်ပေါ်မှာ ရေစိုသလို အကွက်တွေ ပေါ်လာတဲ့ ရောဂါ။",
+"def_en": "A bacterial disease that makes water-soaked spots on leaves.",
+"def_zh": "細菌引起、葉片出現水浸狀斑點的病害。",
 "sense": 0
 },
 {
@@ -5498,9 +5498,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဘက်တီးရီးယားက ရေပို့ကြောကို ပိတ်လို့ အပင် စိမ်းလျက်နဲ့ ညိုးသွားတဲ့ ရောဂါ။",
+"def_en": "Bacteria block the water vessels so the plant wilts while still green.",
+"def_zh": "細菌堵塞輸水管道，使植物在仍綠時就萎凋（青枯病）。",
 "sense": 0
 },
 {
@@ -6536,9 +6536,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အမျိုးမျိုးကို စားတဲ့ ပိုးဖလံ ပိုးလောင်း။",
+"def_en": "A moth caterpillar that eats the leaves of many crops.",
+"def_zh": "啃食多種作物葉片的夜蛾幼蟲（甜菜夜蛾）。",
 "sense": 0
 },
 {
@@ -6562,9 +6562,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ရှေ့တောင်ပံ မာပြီး အဖုံးလို ဖြစ်နေတဲ့ ပိုးကောင်။",
+"def_en": "An insect with hard front wings that cover its back.",
+"def_zh": "前翅堅硬、像外殼蓋住身體的昆蟲（甲蟲）。",
 "sense": 0
 },
 {
@@ -7629,15 +7629,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အသီး ဒါမှမဟုတ် ဥ အလယ်က မည်းပုပ်သွားတဲ့ ရောဂါ။",
+"def_en": "A disorder where the centre of a fruit or tuber turns black.",
+"def_zh": "果實或塊莖中心變黑腐壞的病害（黑心病）。",
 "sense": 0
 },
 {
 "id": "black-leg",
 "en": "black leg",
-"zh": "",
+"zh": "黑脛病",
 "term": "ရိုးမဲ",
 "status": "rec",
 "domains": [
@@ -7657,9 +7657,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပင်ခြေ အောက်ပိုင်း မည်းပြီး ပုပ်သွားတဲ့ ရောဂါ။",
+"def_en": "A disease that blackens and rots the base of the stem.",
+"def_zh": "使莖基部變黑腐爛的病害（黑脛病）。",
 "sense": 0
 },
 {
@@ -7735,9 +7735,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ပေါ်မှာ အမည်းရောင် အကွက်တွေ ပေါ်ပြီး ကြွေကျစေတဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease that makes black spots on leaves, which then fall.",
+"def_zh": "葉片出現黑色病斑並落葉的真菌病害。",
 "sense": 0
 },
 {
@@ -7983,9 +7983,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခရမ်းချဉ်သီး စတာတွေရဲ့ အောက်ခြေ မည်းပုပ်သွားတာ၊ ထုံးဓာတ် မလုံလောက်လို့ ဖြစ်တယ်။",
+"def_en": "The bottom of a fruit such as tomato turns black, caused by lack of calcium.",
+"def_zh": "番茄等果實底部變黑腐爛，因缺鈣引起（臍腐病）。",
 "sense": 0
 },
 {
@@ -8841,9 +8841,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ဆပ်ပြာ၊ ပိုးသတ်ဆေး စတာတွေမှာ သုံးတဲ့ ဘိုရွန် ပါဝင်တဲ့ အဖြူရောင် ဓာတ်ဆား။",
 "def_en": "An ore of boron consisting of hydrated sodium borate; used as a flux or cleansing agent.",
-"def_zh": "",
+"def_zh": "含硼的白色鹽類，用於清潔劑、殺蟲劑等。",
 "sense": 0
 },
 {
@@ -8998,9 +8998,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပွင့်၊ အသီးပေါ်မှာ မီးခိုးရောင် မှို ဖုံးပြီး ပုပ်စေတဲ့ ရောဂါ။",
+"def_en": "A grey mould that covers and rots flowers and fruit.",
+"def_zh": "在花果上長出灰色黴層並使其腐爛的病害（灰黴病）。",
 "sense": 0
 },
 {
@@ -9239,9 +9239,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "တခြား ပိုးလောင်းထဲမှာ ဥချပြီး ဖျက်ပိုးကို ထိန်းပေးတဲ့ နကျယ်ကောင် သေးသေးလေး။",
+"def_en": "A small wasp that lays eggs inside caterpillars and helps control pests.",
+"def_zh": "把卵產在其他幼蟲體內、幫助控制害蟲的小型寄生蜂。",
 "sense": 0
 },
 {
@@ -9817,9 +9817,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "စပါးပင်ခြေမှာ အရည်စုပ်ပြီး ခြောက်သွေ့စေတဲ့ ဖြုတ်ညို။",
+"def_en": "A small brown insect that sucks sap at the base of rice plants and dries them.",
+"def_zh": "在稻株基部吸汁使稻株枯死的褐色小蟲（褐飛蝨）。",
 "sense": 0
 },
 {
@@ -9845,9 +9845,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ပေါ်မှာ အညိုရောင် အကွက်တွေ ဖြစ်စေတဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease that makes brown spots on leaves.",
+"def_zh": "葉片出現褐色病斑的真菌病害。",
 "sense": 0
 },
 {
@@ -11021,9 +11021,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဂေါ်ဖီရွက်ကို စားတဲ့ လိပ်ပြာဖြူရဲ့ ပိုးလောင်း အစိမ်း။",
+"def_en": "The green caterpillar of the white butterfly that eats cabbage leaves.",
+"def_zh": "啃食甘藍葉片的紋白蝶綠色幼蟲（菜青蟲）。",
 "sense": 0
 },
 {
@@ -11106,9 +11106,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အရိုး၊ သွားနဲ့ အပင် ဆဲလ်နံရံ ခိုင်မာဖို့ လိုတဲ့ ထုံးဓာတ်။",
 "def_en": "A white metallic element that burns with a brilliant light; the fifth most abundant element in the earth's crust; an important component of most plants and animals.",
-"def_zh": "",
+"def_zh": "使骨骼、牙齒和植物細胞壁堅固所需的元素（鈣）。",
 "sense": 0
 },
 {
@@ -12002,9 +12002,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ဆန်၊ ဂျုံ၊ သကြား စတာတွေမှာ ပါပြီး ကိုယ်ကို စွမ်းအင် ပေးတဲ့ အာဟာရ။",
 "def_en": "An essential structural component of living cells and source of energy for animals; includes simple sugars with small molecules as well as macromolecular substances; are classified according to the number of monosaccharide groups they contain.",
-"def_zh": "",
+"def_zh": "米、麥、糖中提供能量的營養素（碳水化合物）。",
 "sense": 0
 },
 {
@@ -12646,9 +12646,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လိပ်ပြာ ဒါမှမဟုတ် ပိုးဖလံရဲ့ ပိုးလောင်း။",
+"def_en": "The larva of a butterfly or moth.",
+"def_zh": "蝴蝶或蛾的幼蟲。",
 "sense": 0
 },
 {
@@ -14327,9 +14327,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပုစွန်၊ ဂဏန်း အခွံကနေ ထုတ်ယူတဲ့ ဒြပ်၊ အပင် ကာကွယ်ဖို့ သုံးတယ်။",
+"def_en": "A substance made from shrimp and crab shells, used to protect plants.",
+"def_zh": "從蝦蟹殼提取的物質，可用來保護植物（殼聚糖）。",
 "sense": 0
 },
 {
@@ -14359,9 +14359,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပင်ကို အစိမ်းရောင် ဖြစ်စေပြီး နေရောင်ကနေ အစာ ချက်ပေးတဲ့ ဒြပ်။",
+"def_en": "The green substance in plants that uses sunlight to make food.",
+"def_zh": "讓植物呈綠色、利用陽光製造養分的色素（葉綠素）。",
 "sense": 0
 },
 {
@@ -14551,9 +14551,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပူပြင်းချိန် သစ်ပင်ပေါ်မှာ အသံကျယ်ကျယ် မြည်တဲ့ ပိုးကောင်။",
+"def_en": "An insect that makes a loud buzzing sound in trees in hot weather.",
+"def_zh": "天熱時在樹上大聲鳴叫的蟬。",
 "sense": 0
 },
 {
@@ -14798,9 +14798,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လိမ္မော်ပင် ပင်ခြေ အခေါက် ပုပ်ပြီး အစေး ထွက်တဲ့ ရောဂါ။",
+"def_en": "A disease that rots the bark at the base of citrus trees, with oozing gum.",
+"def_zh": "使柑橘樹幹基部樹皮腐爛並流膠的病害。",
 "sense": 0
 },
 {
@@ -14824,9 +14824,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လိမ္မော်ရွက် ဝါပြီး အသီး သေးကာ ပင်လုံး ညိုးသွားတဲ့ ဘက်တီးရီးယား ရောဂါ၊ ဖြုတ်က ကူးစက်တယ်။",
+"def_en": "A bacterial disease spread by psyllids; leaves yellow, fruit stays small and trees decline.",
+"def_zh": "由木蝨傳播的細菌病害，葉黃、果小、樹勢衰退（黃龍病）。",
 "sense": 0
 },
 {
@@ -14850,9 +14850,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လိမ္မော်ပင် ပင်စည်ကို ထွင်းစားတဲ့ ဂျိုရှည် ပိုးတောင်မာ။",
+"def_en": "A long-horned beetle whose larvae bore into citrus trunks.",
+"def_zh": "幼蟲蛀食柑橘樹幹的天牛。",
 "sense": 0
 },
 {
@@ -14876,9 +14876,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လိမ္မော်ပင်မှာ အရည်စုပ်တဲ့ အဖြူရောင် ဖုံမှုန့်လို ပိုးစေးနှဲ။",
+"def_en": "A white, powdery-looking insect that sucks sap from citrus.",
+"def_zh": "在柑橘上吸汁、外表像白粉的粉介殼蟲。",
 "sense": 0
 },
 {
@@ -15162,9 +15162,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပက်လက်လန်ရင် ခုန်ပြီး တောက်ခနဲ အသံ မြည်တဲ့ ပိုးတောင်မာ၊ ပိုးလောင်းက အမြစ်ကို စားတယ်။",
+"def_en": "A beetle that flips up with a click; its larvae eat roots.",
+"def_zh": "翻身時會彈跳發出聲響的甲蟲，幼蟲啃食根部（叩頭蟲）。",
 "sense": 0
 },
 {
@@ -15700,9 +15700,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အုန်းရွက်နုကို စားတဲ့ ရင်နီ ပိုးတောင်မာ။",
+"def_en": "A red-chested beetle that eats young coconut leaves.",
+"def_zh": "啃食椰子嫩葉的紅胸葉蟲。",
 "sense": 0
 },
 {
@@ -15768,9 +15768,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ကစော်ဒြပ် (enzyme) အလုပ်လုပ်နိုင်ဖို့ ကူညီပေးရတဲ့ ဒြပ်။",
 "def_en": "A substance (as a coenzyme) that must join with another to produce a given result.",
-"def_zh": "",
+"def_zh": "酵素發揮作用所需的輔助物質（輔因子）。",
 "sense": 0
 },
 {
@@ -15833,9 +15833,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကော်ဖီသီးထဲ ထိုးဝင်ပြီး အစေ့ကို စားတဲ့ ပိုးတောင်မာ သေးသေးလေး။",
+"def_en": "A tiny beetle that bores into coffee berries and eats the beans.",
+"def_zh": "鑽入咖啡果實、啃食咖啡豆的小甲蟲。",
 "sense": 0
 },
 {
@@ -15859,9 +15859,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကော်ဖီပင်မှာ ကပ်ပြီး အရည်စုပ်တဲ့ အခွံမာ ပိုးစေးနှဲ။",
+"def_en": "A hard-shelled scale insect that sucks sap from coffee plants.",
+"def_zh": "附著在咖啡樹上吸汁的硬介殼蟲。",
 "sense": 0
 },
 {
@@ -15885,9 +15885,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကော်ဖီပင် ပင်စည်နဲ့ အကိုင်းထဲ ထွင်းစားတဲ့ ပိုးဖလံ ပိုးလောင်း။",
+"def_en": "A moth larva that bores into coffee stems and branches.",
+"def_zh": "蛀食咖啡樹幹和枝條的蛾類幼蟲。",
 "sense": 0
 },
 {
@@ -16070,7 +16070,7 @@
 {
 "id": "collar-rot",
 "en": "collar rot",
-"zh": "",
+"zh": "頸腐病",
 "term": "ပင်ခြေပုပ်ရောဂါ",
 "status": "rec",
 "domains": [
@@ -16088,9 +16088,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေမျက်နှာပြင်နားက ပင်ခြေ ပုပ်သွားတဲ့ ရောဂါ။",
+"def_en": "A disease that rots the stem near the soil surface.",
+"def_zh": "使靠近地面處的莖基部腐爛的病害（頸腐病）。",
 "sense": 0
 },
 {
@@ -16234,9 +16234,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အမှုန်သေးသေးလေးတွေ အရည်ထဲမှာ မအိုင်ဘဲ ပျံ့နေတဲ့ ရောစပ်ပစ္စည်း၊ ဥပမာ နို့။",
 "def_en": "A mixture with properties between those of a solution and fine suspension.",
-"def_zh": "",
+"def_zh": "微小顆粒均勻分散在液體中的混合物，例如牛奶（膠體）。",
 "sense": 0
 },
 {
@@ -17686,9 +17686,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လျှပ်စစ်ကြိုးနဲ့ အပင်ရောဂါဆေးမှာ သုံးတဲ့ အနီရောင် သတ္တု။",
+"def_en": "A reddish metal used in wires and in plant disease sprays.",
+"def_zh": "紅色金屬，用於電線和植物病害藥劑（銅）。",
 "sense": 0
 },
 {
@@ -17717,9 +17717,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "မှိုရောဂါ ကာကွယ်ဖို့ သုံးတဲ့ အပြာရောင် ကြေးနီ ဓာတ်ဆား။",
 "def_en": "A copper salt made by the action of sulfuric acid on copper oxide.",
-"def_zh": "",
+"def_zh": "用來防治真菌病害的藍色銅鹽（硫酸銅）。",
 "sense": 0
 },
 {
@@ -17872,9 +17872,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပြောင်းပင် ပင်စည်နဲ့ ဖူးထဲ ထိုးဝင်စားတဲ့ ပိုးလောင်း။",
+"def_en": "A caterpillar that bores into corn stalks and ears.",
+"def_zh": "鑽入玉米莖和穗中啃食的螟蟲。",
 "sense": 0
 },
 {
@@ -17898,9 +17898,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပြောင်းဖူး ထိပ်က အစေ့တွေကို စားတဲ့ ပိုးလောင်း။",
+"def_en": "A caterpillar that eats the kernels at the tip of corn ears.",
+"def_zh": "啃食玉米穗頂端籽粒的幼蟲。",
 "sense": 0
 },
 {
@@ -18090,9 +18090,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ချည်မျှင်လို အဖြူရောင် ဥအိတ် ပါတဲ့ ပိုးစေးနှဲ။",
+"def_en": "A scale insect with a white, cotton-like egg sac.",
+"def_zh": "帶有白色棉絮狀卵囊的介殼蟲（吹綿介殼蟲）。",
 "sense": 0
 },
 {
@@ -20925,9 +20925,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဂေါ်ဖီမျိုး အရွက်ကို စားတဲ့ ပိုးဖလံ သေးသေးလေးနဲ့ သူ့ ပိုးလောင်း။",
+"def_en": "A small moth whose caterpillars eat cabbage-family leaves.",
+"def_zh": "幼蟲啃食十字花科葉片的小型蛾類（小菜蛾）。",
 "sense": 0
 },
 {
@@ -21025,9 +21025,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အကိုင်းဖျားကနေ နောက်ပြန် ခြောက်သွေ့ သေသွားတာ။",
+"def_en": "Shoots and branches dying back from the tips.",
+"def_zh": "枝梢從頂端往回枯死的現象（乾枯病）。",
 "sense": 0
 },
 {
@@ -22208,9 +22208,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အောက်ဘက်မှာ မီးခိုးရောင် မှို ပေါက်ပြီး အပေါ်ဘက်မှာ အဝါကွက် ဖြစ်တဲ့ ရောဂါ။",
+"def_en": "A disease with grey mould under leaves and yellow patches on top.",
+"def_zh": "葉背長灰色黴、葉面出現黃斑的病害（露菌病）。",
 "sense": 0
 },
 {
@@ -22730,9 +22730,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ဟောင်းပေါ်မှာ အညိုရောင် အကွင်းလိုက် အကွက် ဖြစ်တဲ့ မှိုရောဂါ၊ ခရမ်းချဉ်၊ အာလူးမှာ ဖြစ်တယ်။",
+"def_en": "A fungal disease with brown ringed spots on older leaves of tomato and potato.",
+"def_zh": "番茄、馬鈴薯老葉出現同心輪紋褐斑的真菌病害（早疫病）。",
 "sense": 0
 },
 {
@@ -24268,9 +24268,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ကိုယ်ခန္ဓာ ဒါမှမဟုတ် အပင်ထဲက ဓာတ်ပြုမှုတွေကို မြန်အောင် လုပ်ပေးတဲ့ အသားဓာတ် ဒြပ်။",
 "def_en": "Any of several complex proteins that are produced by cells and act as catalysts in specific biochemical reactions.",
-"def_zh": "",
+"def_zh": "在生物體內加速化學反應的蛋白質（酵素）。",
 "sense": 0
 },
 {
@@ -24795,9 +24795,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အရက်ထဲမှာ ပါတဲ့ အရက်ပျံ၊ ပိုးသတ်ဖို့ ဒါမှမဟုတ် လောင်စာအဖြစ်လည်း သုံးတယ်။",
 "def_en": "The intoxicating agent in fermented and distilled liquors; used pure or denatured as a solvent or in medicines and colognes and cleaning solutions and rocket fuel; proposed as a renewable clean-burning additive to gasoline.",
-"def_zh": "",
+"def_zh": "酒中的酒精，也用來消毒和當燃料（乙醇）。",
 "sense": 0
 },
 {
@@ -26559,9 +26559,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပင်ရဲ့ အစာချက်လုပ်ငန်းမှာ အီလက်ထရွန် သယ်ပေးတဲ့ သံပါတဲ့ အသားဓာတ်။",
+"def_en": "An iron-containing protein that carries electrons in photosynthesis.",
+"def_zh": "在光合作用中傳遞電子、含鐵的蛋白質。",
 "sense": 0
 },
 {
@@ -26590,9 +26590,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ကိုယ်ခန္ဓာထဲမှာ သံဓာတ်ကို သိုလှောင်ထားတဲ့ အသားဓာတ်။",
 "def_en": "A protein containing 20% iron that is found in the intestines and liver and spleen; it is one of the chief forms in which iron is stored in the body.",
-"def_zh": "",
+"def_zh": "在體內儲存鐵的蛋白質（鐵蛋白）。",
 "sense": 0
 },
 {
@@ -27140,9 +27140,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကိုက်ရင် မီးလောင်သလို ပူစပ်တဲ့ ပုရွက်ဆိတ် နီ။",
+"def_en": "A red ant whose sting burns like fire.",
+"def_zh": "被咬會像火燒般刺痛的紅火蟻。",
 "sense": 0
 },
 {
@@ -27655,9 +27655,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "တိရစ္ဆာန်နဲ့ လူကို ကိုက်ပြီး သွေးစုပ်တဲ့ ခုန်တတ်တဲ့ ပိုးကောင်လေး။",
+"def_en": "A small jumping insect that bites animals and people to suck blood.",
+"def_zh": "會跳、吸食動物和人血液的跳蚤。",
 "sense": 0
 },
 {
@@ -27681,9 +27681,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခုန်တတ်ပြီး အရွက်မှာ အပေါက်သေးသေးလေးတွေ ဖောက်စားတဲ့ ပိုးတောင်မာ။",
+"def_en": "A small jumping beetle that eats tiny holes in leaves.",
+"def_zh": "會跳、在葉片上咬出小孔的甲蟲（跳甲）。",
 "sense": 0
 },
 {
@@ -31197,9 +31197,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လိမ္မော်ရွက်ပေါ်မှာ အဆီလို ပြောင်တဲ့ အညိုမည်း အကွက်ဖြစ်တဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease of citrus with greasy-looking dark spots on leaves.",
+"def_zh": "柑橘葉片出現油膩狀黑褐斑的真菌病害（油斑病）。",
 "sense": 0
 },
 {
@@ -31330,9 +31330,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်နဲ့ အကိုင်းမှာ ကပ်ပြီး အရည်စုပ်တဲ့ အစိမ်းရောင် ပိုးစေးနှဲ။",
+"def_en": "A green scale insect that sucks sap on leaves and twigs.",
+"def_zh": "附著在葉片和枝條上吸汁的綠色介殼蟲。",
 "sense": 0
 },
 {
@@ -31384,9 +31384,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကိုင်ရင် အနံ့ဆိုး ထွက်ပြီး အသီးတွေကို စုပ်တဲ့ ကြမ်းပိုး အစိမ်း။",
+"def_en": "A green bug that smells bad when touched and sucks juice from pods and fruit.",
+"def_zh": "碰觸會發出臭味、吸食豆莢和果實汁液的綠色椿象。",
 "sense": 0
 },
 {
@@ -31802,9 +31802,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဖရဲ၊ သခွား စတာတွေရဲ့ ပင်စည်ကနေ အစေး ထွက်ပြီး ခြောက်သွားတဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease of melons and cucumbers with gummy ooze on stems.",
+"def_zh": "瓜類莖部流出膠狀物並枯萎的真菌病害（蔓枯病）。",
 "sense": 0
 },
 {
@@ -32510,9 +32510,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "သွေးနီဥထဲမှာ ရှိပြီး အောက်ဆီဂျင်ကို သယ်ဆောင်ပေးတဲ့ ဒြပ်။",
 "def_en": "A hemoprotein composed of globin and heme that gives red blood cells their characteristic color; function primarily to transport oxygen from the lungs to the body tissues.",
-"def_zh": "",
+"def_zh": "紅血球中負責運送氧氣的物質（血紅素）。",
 "sense": 0
 },
 {
@@ -34654,9 +34654,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကြေးနီ ပါဝင်ပြီး မှိုရောဂါကို ကာကွယ်တဲ့ သက်မဲ့ ဓာတုဆေး။",
+"def_en": "A non-carbon copper chemical used to prevent fungal disease.",
+"def_zh": "含銅、用來預防真菌病害的無機藥劑。",
 "sense": 0
 },
 {
@@ -35561,9 +35561,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လျှပ်စစ်ဓာတ် အပေါင်း ဒါမှမဟုတ် အနုတ် ပါနေတဲ့ ဒြပ်လုံး ဒါမှမဟုတ် အက်တမ်။",
+"def_en": "An atom or molecule with a positive or negative electric charge.",
+"def_zh": "帶正電或負電的原子或分子（離子）。",
 "sense": 0
 },
 {
@@ -36568,9 +36568,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေဩဇာထဲက ပိုတက်ဆီယမ် ပမာဏကို ဖော်ပြတဲ့ ပုံစံ။",
+"def_en": "The form used to state how much potassium a fertiliser contains.",
+"def_zh": "肥料標示鉀含量時使用的形式（氧化鉀）。",
 "sense": 0
 },
 {
@@ -37259,9 +37259,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပိုတက်ဆီယမ် ပါဝင်တဲ့ အဖြူရောင် ဓာတ်ဆား၊ ဆပ်ပြာ၊ မှန် လုပ်ရာမှာ သုံးတယ်။",
+"def_en": "A white potassium salt used in soap and glass making.",
+"def_zh": "含鉀的白色鹽類，用於製造肥皂和玻璃（碳酸鉀）。",
 "sense": 0
 },
 {
@@ -37375,9 +37375,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကျောပေါ်မှာ အစက်ပါပြီး ဖြုတ်တွေကို စားပေးတဲ့ အကျိုးပြု ပိုးတောင်မာ။",
+"def_en": "A small spotted beetle that eats aphids and helps gardeners.",
+"def_zh": "背上有斑點、捕食蚜蟲的益蟲（瓢蟲）。",
 "sense": 0
 },
 {
@@ -37697,9 +37697,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဥက ပေါက်ပြီး အရွယ်မရောက်သေးတဲ့ ပိုးကောင် အဆင့်။",
+"def_en": "The young form of an insect after it hatches from the egg.",
+"def_zh": "昆蟲從卵孵化後、尚未成熟的階段（幼蟲）。",
 "sense": 0
 },
 {
@@ -37725,9 +37725,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်နဲ့ ဥကို အမြန် မည်းပုပ်စေတဲ့ ရောဂါ၊ အာလူး၊ ခရမ်းချဉ်မှာ ဖြစ်တယ်။",
+"def_en": "A fast-spreading disease that blackens and rots potato and tomato leaves and tubers.",
+"def_zh": "使馬鈴薯、番茄葉片和塊莖迅速變黑腐爛的病害（晚疫病）。",
 "sense": 0
 },
 {
@@ -38084,9 +38084,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ကို စားတဲ့ ပိုးတောင်မာ သေးသေးလေး။",
+"def_en": "A small beetle that eats leaves.",
+"def_zh": "啃食葉片的小型甲蟲（葉蟲）。",
 "sense": 0
 },
 {
@@ -38110,9 +38110,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အကွက်လိုက် ခြောက်ပြီး ညိုသွားတဲ့ ရောဂါ။",
+"def_en": "A disease that makes large parts of leaves brown and dry.",
+"def_zh": "使葉片大片褐變枯乾的病害（葉枯病）。",
 "sense": 0
 },
 {
@@ -38139,9 +38139,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အလွှာကြားမှာ ထွင်းစားပြီး ကွေ့ကောက် လမ်းကြောင်းတွေ ချန်ထားတဲ့ ယင်ကောင် ပိုးလောင်း။",
+"def_en": "A fly larva that tunnels inside leaves, leaving wavy trails.",
+"def_zh": "在葉片內部鑽食、留下彎曲痕跡的蠅類幼蟲（斑潛蠅）。",
 "sense": 0
 },
 {
@@ -38225,9 +38225,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ပေါ်မှာ အကွက် ပေါ်စေတဲ့ ရောဂါ အမျိုးမျိုး။",
+"def_en": "Diseases that cause spots on leaves.",
+"def_zh": "使葉片出現病斑的各種病害（葉斑病）。",
 "sense": 0
 },
 {
@@ -39917,9 +39917,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "လိုင်ချီးသီးနဲ့ အပွင့်ကို ညိုပုပ်ပြီး အဖြူမှို ဖုံးစေတဲ့ ရောဂါ။",
+"def_en": "A disease that rots lychee fruit and flowers, covering them with white mould.",
+"def_zh": "使荔枝果實和花腐爛並長白黴的病害（荔枝露疫病）。",
 "sense": 0
 },
 {
@@ -40874,9 +40874,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အသီးအရွက်တွေမှာ ပါပြီး အဝါရောင် ဖြစ်စေတဲ့ ဒြပ်၊ မျက်စိအတွက် ကောင်းတယ်။",
 "def_en": "Yellow carotenoid pigments in plants and animal fats and egg yolks.",
-"def_zh": "",
+"def_zh": "植物中的黃色色素，有益眼睛（葉黃素）。",
 "sense": 0
 },
 {
@@ -41560,9 +41560,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မှိုရောဂါ ကာကွယ်ဖို့ ဖျန်းတဲ့ ဓာတုဆေး တစ်မျိုး။",
+"def_en": "A chemical sprayed to protect crops from fungal disease.",
+"def_zh": "噴灑用來防治真菌病害的殺菌劑。",
 "sense": 0
 },
 {
@@ -42315,9 +42315,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပူရှိန်းရွက်ကနေ ရတဲ့ အေးစိမ့်စိမ့် ဖြစ်စေတဲ့ ဒြပ်။",
+"def_en": "A substance from mint that gives a cool feeling.",
+"def_zh": "從薄荷提取、帶清涼感的物質。",
 "sense": 0
 },
 {
@@ -42525,9 +42525,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အဆိပ်ပြင်းတဲ့ အရက်ပျံ အမျိုးအစား၊ မသောက်ရ။",
 "def_en": "A light volatile flammable poisonous liquid alcohol; used as an antifreeze and solvent and fuel and as a denaturant for ethyl alcohol.",
-"def_zh": "",
+"def_zh": "有劇毒、不能飲用的酒精（甲醇）。",
 "sense": 0
 },
 {
@@ -43534,9 +43534,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခြေ အများကြီးပါပြီး ဆွေးမြေ့နေတဲ့ အရွက်ကို စားတဲ့ ပိုးကောင်ရှည်။",
+"def_en": "A long creature with many legs that eats rotting plant matter.",
+"def_zh": "有很多腳、吃腐爛植物的長條狀節肢動物（千足蟲）。",
 "sense": 0
 },
 {
@@ -44434,9 +44434,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ညဘက် ပျံတတ်ပြီး လိပ်ပြာနဲ့ ဆင်တူတဲ့ ပိုးကောင်။",
+"def_en": "An insect like a butterfly that usually flies at night.",
+"def_zh": "外形像蝴蝶、多在夜間活動的蛾。",
 "sense": 0
 },
 {
@@ -46171,9 +46171,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေထဲက အမြစ်ကို ဖျက်တဲ့ သံကောင်လုံးကို သတ်တဲ့ ဆေး။",
+"def_en": "A chemical that kills nematodes that damage roots.",
+"def_zh": "殺死危害根部線蟲的藥劑（殺線蟲劑）。",
 "sense": 0
 },
 {
@@ -46197,9 +46197,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေထဲမှာ နေပြီး အမြစ်ကို ဖျက်တတ်တဲ့ အလွန်သေးတဲ့ သံကောင်။",
+"def_en": "A tiny worm, often in soil, some of which damage roots.",
+"def_zh": "多生活在土中、有些會危害根部的微小線狀蟲（線蟲）。",
 "sense": 0
 },
 {
@@ -46703,9 +46703,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပင်ထဲမှာ နိုက်ထရိတ်ကို အသုံးပြုနိုင်တဲ့ ပုံစံ ပြောင်းပေးတဲ့ ကစော်ဒြပ်။",
+"def_en": "An enzyme in plants that converts nitrate into a usable form.",
+"def_zh": "在植物體內把硝酸鹽轉成可利用形式的酵素。",
 "sense": 0
 },
 {
@@ -46729,9 +46729,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေထဲက အမိုးနီးယားကို အပင် စုပ်ယူနိုင်တဲ့ နိုက်ထရိတ် ပြောင်းပေးတဲ့ ဘက်တီးရီးယား။",
+"def_en": "Soil bacteria that turn ammonia into nitrate that plants can use.",
+"def_zh": "把土壤中的氨轉成植物可吸收硝酸鹽的細菌。",
 "sense": 0
 },
 {
@@ -46822,9 +46822,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "လေထဲက နိုက်ထရိုဂျင်ကို အပင် သုံးနိုင်အောင် ပြောင်းပေးတဲ့ ကစော်ဒြပ်။",
 "def_en": "An enzyme of nitrogen-fixing microorganisms that catalyzes the conversion of nitrogen to ammonia.",
-"def_zh": "",
+"def_zh": "把空氣中的氮轉成植物可用形式的酵素。",
 "sense": 0
 },
 {
@@ -47462,9 +47462,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "DNA နဲ့ RNA ကို ဖွဲ့စည်းတဲ့ အခြေခံ ယူနစ်။",
 "def_en": "A phosphoric ester of a nucleoside; the basic structural unit of nucleic acids (DNA or RNA).",
-"def_zh": "",
+"def_zh": "組成 DNA 和 RNA 的基本單位。",
 "sense": 0
 },
 {
@@ -48764,9 +48764,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အသီးထဲမှာ ဥချပြီး ပိုးလောင်းက အသီးကို ပုပ်စေတဲ့ ယင်ကောင်။",
+"def_en": "A fly that lays eggs in fruit; its maggots make the fruit rot.",
+"def_zh": "在果實內產卵、幼蟲使果實腐爛的果實蠅。",
 "sense": 0
 },
 {
@@ -48953,9 +48953,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "အောက်ဆီဂျင်နဲ့ ဓာတ်ပြုမှုကို မြန်စေတဲ့ ကစော်ဒြပ်။",
 "def_en": "Any of the enzymes that catalyze biological oxidation.",
-"def_zh": "",
+"def_zh": "加速與氧反應的酵素。",
 "sense": 0
 },
 {
@@ -49005,9 +49005,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေဩဇာထဲက ဖော့စဖရပ် ပမာဏကို ဖော်ပြတဲ့ ပုံစံ။",
+"def_en": "The form used to state how much phosphorus a fertiliser contains.",
+"def_zh": "肥料標示磷含量時使用的形式。",
 "sense": 0
 },
 {
@@ -49775,9 +49775,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပင် ဒါမှမဟုတ် တိရစ္ဆာန်ကို ရောဂါ ဖြစ်စေတဲ့ ဘက်တီးရီးယား၊ မှို၊ ဗိုင်းရပ်စ် စတာ။",
+"def_en": "A bacterium, fungus, virus or other organism that causes disease.",
+"def_zh": "引起動植物疾病的細菌、真菌、病毒等（病原體）。",
 "sense": 0
 },
 {
@@ -49984,9 +49984,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မက်မွန်သီးကို အညိုရောင် ပုပ်စေပြီး မှိုမှုန့် ဖုံးတဲ့ ရောဂါ။",
+"def_en": "A disease that rots peaches brown and covers them with fungal spores.",
+"def_zh": "使桃子褐色腐爛並長出孢子粉的病害（褐腐病）。",
 "sense": 0
 },
 {
@@ -50010,9 +50010,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မက်မွန်ရွက်ကို ထူထဲ၊ ကောက်ကွေး၊ အနီရောင် ဖြစ်စေတဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease that makes peach leaves thick, curled and red.",
+"def_zh": "使桃葉變厚、捲曲、發紅的真菌病害（縮葉病）。",
 "sense": 0
 },
 {
@@ -50671,9 +50671,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သီးနှံ၊ အပင် ဒါမှမဟုတ် အိမ်ကို ဖျက်ဆီးတဲ့ ပိုးကောင်။",
+"def_en": "An insect that damages crops, plants or homes.",
+"def_zh": "危害作物、植物或房屋的昆蟲（害蟲）。",
 "sense": 0
 },
 {
@@ -50922,9 +50922,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ဆဲလ် အမြှေးကို ဖွဲ့စည်းတဲ့ ဖော့စဖရပ် ပါတဲ့ အဆီ။",
 "def_en": "Any of various compounds composed of fatty acids and phosphoric acid and a nitrogenous base; an important constituent of membranes.",
-"def_zh": "",
+"def_zh": "構成細胞膜、含磷的脂質。",
 "sense": 0
 },
 {
@@ -50997,9 +50997,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အမြစ် ကြီးထွားမှုနဲ့ အပွင့်၊ အသီးအတွက် လိုအပ်တဲ့ ဒြပ်စင်။",
+"def_en": "An element plants need for roots, flowers and fruit.",
+"def_zh": "植物根、花、果生長所需的元素（磷）。",
 "sense": 0
 },
 {
@@ -51182,7 +51182,7 @@
 {
 "id": "phytophthora-leaf-sport",
 "en": "Phytophthora leaf spot",
-"zh": "",
+"zh": "疫病（葉斑）",
 "term": "ပင်ခြေပုပ်ဒေါင်းမြီးကွက်ရောဂါ",
 "status": "rec",
 "domains": [
@@ -51200,9 +51200,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "Phytophthora မှိုကြောင့် အရွက်ပေါ်မှာ ရေစိုသလို အညိုကွက် ဖြစ်တဲ့ ရောဂါ။",
+"def_en": "Water-soaked brown leaf spots caused by Phytophthora.",
+"def_zh": "由疫黴菌引起、葉片出現水浸狀褐斑的病害。",
 "sense": 0
 },
 {
@@ -52689,9 +52689,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ပေါ်မှာ အဖြူရောင် မှုန့်လို မှို ဖုံးတဲ့ ရောဂါ။",
+"def_en": "A disease that covers leaves with a white powdery mould.",
+"def_zh": "葉片表面覆蓋白色粉狀黴層的病害（白粉病）。",
 "sense": 0
 },
 {
@@ -53690,9 +53690,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်နုမှာ အရည်စုပ်ပြီး ရောဂါ ကူးစက်တတ်တဲ့ ပိုးကောင် သေးသေးလေး။",
+"def_en": "A tiny sap-sucking insect that can spread plant diseases.",
+"def_zh": "吸食嫩葉汁液、會傳播病害的小昆蟲（木蝨）。",
 "sense": 0
 },
 {
@@ -54115,9 +54115,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "စိုထိုင်းတဲ့ မြေမှာ ပျိုးပင်နဲ့ အမြစ်ကို ပုပ်စေတဲ့ မှိုလို သက်ရှိ။",
+"def_en": "A mould-like organism that rots seedlings and roots in wet soil.",
+"def_zh": "在潮濕土壤中使幼苗和根腐爛的類真菌生物（腐黴菌）。",
 "sense": 0
 },
 {
@@ -55047,9 +55047,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အောက်ဘက်မှာ ပင့်ကူအိမ် ယက်ပြီး အရည်စုပ်တဲ့ အနီရောင် ပိုးမွှား။",
+"def_en": "A tiny red mite that spins webs under leaves and sucks sap.",
+"def_zh": "在葉背結網吸汁的紅色小蟎（紅蜘蛛）。",
 "sense": 0
 },
 {
@@ -55957,9 +55957,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခေါင်းပေါ်မှာ ဂျိုပါပြီး အုန်းပင် ညွန့်ကို ဖျက်တဲ့ ပိုးတောင်မာကြီး။",
+"def_en": "A large horned beetle that damages coconut palm shoots.",
+"def_zh": "頭上有角、危害椰子樹心的大型甲蟲（獨角仙）。",
 "sense": 0
 },
 {
@@ -55999,9 +55999,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ပဲပင် အမြစ်ဖုထဲမှာ နေပြီး လေထဲက နိုက်ထရိုဂျင်ကို ဖမ်းပေးတဲ့ ဘက်တီးရီးယား။",
 "def_en": "The type genus of Rhizobiaceae; usually occur in the root nodules of legumes; can fix atmospheric oxygen.",
-"def_zh": "",
+"def_zh": "住在豆科植物根瘤中、固定空氣中氮的細菌。",
 "sense": 0
 },
 {
@@ -56226,9 +56226,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "စပါးရွက်နဲ့ စပါးနှံ လည်ပင်းကို ပုပ်ကျိုးစေတဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease that damages rice leaves and makes the panicle neck rot and break.",
+"def_zh": "使稻葉受害、穗頸腐爛折斷的真菌病害（稻熱病）。",
 "sense": 0
 },
 {
@@ -56252,9 +56252,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "စပါးဂုတ်ကျိုးရောဂါ ဖြစ်စေတဲ့ မှို။",
+"def_en": "The fungus that causes rice blast.",
+"def_zh": "引起稻熱病的真菌。",
 "sense": 0
 },
 {
@@ -56361,9 +56361,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပိုးလောင်းက ရေထဲမှာ စပါးအမြစ်ကို စားတဲ့ နှာမောင်းပိုး။",
+"def_en": "A weevil whose larvae eat rice roots under water.",
+"def_zh": "幼蟲在水中啃食稻根的象鼻蟲。",
 "sense": 0
 },
 {
@@ -57018,9 +57018,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အမြစ် ပုပ်သွားလို့ အပင် ညိုးပြီး သေတဲ့ ရောဂါ။",
+"def_en": "A disease in which roots rot so the plant wilts and dies.",
+"def_zh": "根部腐爛導致植株萎凋死亡的病害（根腐病）。",
 "sense": 0
 },
 {
@@ -57044,9 +57044,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေထဲမှာ အပင်အမြစ်ကို စားတဲ့ ပိုးလောင်း။",
+"def_en": "A grub in the soil that eats plant roots.",
+"def_zh": "在土中啃食植物根部的幼蟲。",
 "sense": 0
 },
 {
@@ -57076,9 +57076,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အမြစ်မှာ အဖုအထစ်တွေ ဖြစ်စေတဲ့ သံကောင်လုံး။",
+"def_en": "A nematode that causes knots and swellings on roots.",
+"def_zh": "使根部長出瘤狀腫塊的線蟲（根瘤線蟲）。",
 "sense": 0
 },
 {
@@ -57750,9 +57750,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ပေါ်မှာ သံချေးရောင် အမှုန့်ကွက်တွေ ပေါ်တဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease with rust-coloured powdery spots on leaves.",
+"def_zh": "葉片出現鐵鏽色粉狀斑點的真菌病害（鏽病）。",
 "sense": 0
 },
 {
@@ -58668,9 +58668,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပင်မှာ ကပ်ပြီး အခွံအောက်ကနေ အရည်စုပ်တဲ့ ပိုးကောင် သေးသေးလေး။",
+"def_en": "A small insect that sticks to plants and sucks sap under a shell.",
+"def_zh": "附著在植物上、在殼下吸汁的小昆蟲（介殼蟲）。",
 "sense": 0
 },
 {
@@ -58767,9 +58767,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခပ်လုံးလုံး ပိုးတောင်မာ၊ ပိုးလောင်းက မြေထဲမှာ အမြစ်ကို စားတယ်။",
+"def_en": "A round beetle whose grubs eat roots in the soil.",
+"def_zh": "身體圓胖的甲蟲，幼蟲在土中啃食根部（金龜子）。",
 "sense": 0
 },
 {
@@ -59179,15 +59179,15 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မှိုဖြူ ဖုံးပြီး အမည်းရောင် အလုံးလေးတွေ ပေါ်ကာ အပင် ပြိုကျတဲ့ ရောဂါ။",
+"def_en": "A disease with white mould and black pellets that makes plants collapse.",
+"def_zh": "長白黴和黑色菌核、使植株倒伏的病害（菌核病）。",
 "sense": 0
 },
 {
 "id": "sclerotium-wilt",
 "en": "Sclerotium wilt",
-"zh": "",
+"zh": "白絹病",
 "term": "ပင်ရင်းပုပ်ရောဂါ",
 "status": "rec",
 "domains": [
@@ -59205,9 +59205,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပင်ခြေမှာ အဖြူရောင် မှိုချည်မျှင်နဲ့ အလုံးလေးတွေ ပေါ်ပြီး ညိုးသွားတဲ့ ရောဂါ။",
+"def_en": "A disease with white threads and small balls at the stem base that makes plants wilt.",
+"def_zh": "莖基部長白色菌絲和小菌核、使植株萎凋的病害（白絹病）。",
 "sense": 0
 },
 {
@@ -59923,9 +59923,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခန္ဓာကိုယ်ကို ကွေးပြီး ထွာသလို သွားတဲ့ ပိုးလောင်း အစိမ်း။",
+"def_en": "A green caterpillar that moves by looping its body.",
+"def_zh": "身體拱起、像丈量般前進的綠色幼蟲（擬尺蠖）。",
 "sense": 0
 },
 {
@@ -60127,9 +60127,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ပေါ်မှာ အလယ်က အမည်းစက်ပါတဲ့ အဝိုင်းကွက်တွေ ဖြစ်တဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease with round leaf spots that have dark dots in the centre.",
+"def_zh": "葉片出現中心有黑點的圓形病斑的真菌病害（斑枯病）。",
 "sense": 0
 },
 {
@@ -60485,9 +60485,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "စပါးရွက်ဖုံးမှာ မြွေရေခွံလို အကွက်တွေ ဖြစ်ပြီး ခြောက်သွားတဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease making snake-skin-like patches on rice leaf sheaths.",
+"def_zh": "稻葉鞘出現雲紋狀病斑並枯乾的真菌病害（紋枯病）。",
 "sense": 0
 },
 {
@@ -60752,9 +60752,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အညွန့်နဲ့ အရွက်ကို လိပ်ပြီး အထဲမှာ စားတဲ့ ပိုးဖလံ ပိုးလောင်း။",
+"def_en": "A moth caterpillar that rolls shoots and leaves and feeds inside.",
+"def_zh": "把嫩梢和葉片捲起、在裡面啃食的蛾類幼蟲。",
 "sense": 0
 },
 {
@@ -62045,9 +62045,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အခွံ မပါဘဲ အစေးနဲ့ တွားသွားပြီး အရွက်ကို စားတဲ့ ခရု။",
+"def_en": "A snail without a shell that eats leaves.",
+"def_zh": "沒有殼、會分泌黏液、啃食葉片的蛞蝓。",
 "sense": 0
 },
 {
@@ -62071,9 +62071,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပိုးလောင်းက ပက်ကျိလို ဖြစ်ပြီး ထိရင် ယားယံ နာကျင်စေတဲ့ ပိုးဖလံ။",
+"def_en": "A moth whose slug-like caterpillars sting when touched.",
+"def_zh": "幼蟲形似蛞蝓、碰觸會刺痛的蛾（刺蛾）。",
 "sense": 0
 },
 {
@@ -62787,9 +62787,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဘက်တီးရီးယားကြောင့် အသီး၊ ဥ၊ အရွက် ပျော့ပြီး အနံ့ဆိုးနဲ့ ပုပ်သွားတဲ့ ရောဂါ။",
+"def_en": "A bacterial disease that makes fruit, tubers and leaves soft, smelly and rotten.",
+"def_zh": "細菌使果實、塊莖、葉片軟爛發臭的病害（軟腐病）。",
 "sense": 0
 },
 {
@@ -63153,9 +63153,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပိုးကောင်တွေ ထုတ်တဲ့ သကြားရည်ပေါ်မှာ ပေါက်ပြီး အရွက်ကို မည်းစေတဲ့ မှို။",
+"def_en": "Black mould that grows on the sweet sticky honeydew left by insects.",
+"def_zh": "長在昆蟲蜜露上、使葉片變黑的黴（煤煙病）。",
 "sense": 0
 },
 {
@@ -63337,9 +63337,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အုန်းပင်၊ ထန်းပင် ညွန့်ကို ထွင်းစားတဲ့ နှာမောင်းပိုးကြီး။",
+"def_en": "A large weevil whose grubs bore into the crown of palms.",
+"def_zh": "幼蟲蛀食棕櫚樹心的大型象鼻蟲。",
 "sense": 0
 },
 {
@@ -63382,7 +63382,7 @@
 {
 "id": "southern-blight",
 "en": "southern blight",
-"zh": "",
+"zh": "白絹病",
 "term": "မှိုဖြူ ပင်ခြေပုတ်ရောဂါ",
 "status": "rec",
 "domains": [
@@ -63400,9 +63400,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပင်ခြေမှာ အဖြူရောင် မှိုနဲ့ ဆီးစေ့လို အလုံးလေးတွေ ပေါ်ပြီး ပုပ်သွားတဲ့ ရောဂါ။",
+"def_en": "A disease that rots the stem base with white mould and small seed-like balls.",
+"def_zh": "莖基部長白黴和小菌核並腐爛的病害（白絹病）。",
 "sense": 0
 },
 {
@@ -63804,9 +63804,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်ကို အရည်စုပ်ပြီး ပင့်ကူအိမ်လို ချည်မျှင် ယက်တဲ့ ပိုးမွှား သေးသေးလေး။",
+"def_en": "A tiny mite that sucks leaves and spins fine webs.",
+"def_zh": "吸食葉片汁液並結細網的小蟎（葉蟎）。",
 "sense": 0
 },
 {
@@ -63946,9 +63946,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "မှို စတာတွေ မျိုးပွားဖို့ ထုတ်တဲ့ အလွန် သေးငယ်တဲ့ မျိုးစေ့လို အမှုန်။",
 "def_en": "A small usually single-celled asexual reproductive body produced by many nonflowering plants and fungi and some bacteria and protozoans and that are capable of developing into a new individual without sexual fusion.",
-"def_zh": "",
+"def_zh": "真菌和部分植物用來繁殖的微小細胞（孢子）。",
 "sense": 0
 },
 {
@@ -64359,9 +64359,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ဆန်၊ အာလူး စတာတွေမှာ ပါတဲ့ ကစီဓာတ်၊ အပင်က စွမ်းအင် သိုလှောင်ထားတဲ့ ပုံစံ။",
+"def_en": "The form in which plants store energy, found in rice and potatoes.",
+"def_zh": "植物儲存能量的形式，存在於米和馬鈴薯中（澱粉）。",
 "sense": 0
 },
 {
@@ -64557,9 +64557,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပိုးလောင်းတွေထဲ ဝင်ပြီး သတ်ပေးလို့ ဖျက်ပိုး ထိန်းဖို့ သုံးတဲ့ သံကောင်လုံး။",
+"def_en": "A nematode that enters and kills insect larvae, used to control pests.",
+"def_zh": "侵入並殺死昆蟲幼蟲、用於防治害蟲的線蟲（蟲生線蟲）。",
 "sense": 0
 },
 {
@@ -64583,9 +64583,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပင်စည်ထဲ ထိုးဝင်စားလို့ အညွန့် ခြောက်စေတဲ့ ပိုးလောင်း။",
+"def_en": "A caterpillar that bores into stems so the shoot dies.",
+"def_zh": "鑽入莖內啃食、使心葉枯死的幼蟲（螟蟲）。",
 "sense": 0
 },
 {
@@ -65265,9 +65265,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မှိုရောဂါ ကာကွယ်ဖို့နဲ့ မြေဩဇာမှာ သုံးတဲ့ အဝါရောင် ဒြပ်စင်။",
+"def_en": "A yellow element used in fertilisers and against fungal disease.",
+"def_zh": "黃色元素，用於肥料和防治真菌病害（硫）。",
 "sense": 0
 },
 {
@@ -65987,9 +65987,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ကန်စွန်းဥထဲ ထိုးဝင်စားပြီး ခါးစေတဲ့ နှာမောင်းပိုး။",
+"def_en": "A weevil that bores into sweet potatoes and makes them bitter.",
+"def_zh": "鑽入甘藷使其變苦的蟻象。",
 "sense": 0
 },
 {
@@ -67577,9 +67577,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သစ်သားကို စားတဲ့ ခြ။",
+"def_en": "An insect that eats wood.",
+"def_zh": "啃食木材的白蟻。",
 "sense": 0
 },
 {
@@ -68119,9 +68119,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပွင့်နဲ့ အရွက်နုကို ခြစ်စုပ်တဲ့ အလွန် သေးသေးလေး ပိုး။",
+"def_en": "A tiny thin insect that scrapes and sucks flowers and young leaves.",
+"def_zh": "刮吸花和嫩葉的微小細長昆蟲（薊馬）。",
 "sense": 0
 },
 {
@@ -68588,9 +68588,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ညဘက် ထွက်ပြီး အရွက် အမျိုးမျိုးကို စားတဲ့ ပိုးဖလံ ပိုးလောင်း။",
+"def_en": "A moth caterpillar that feeds at night on the leaves of many crops.",
+"def_zh": "夜間出沒、啃食多種作物葉片的夜蛾幼蟲（斜紋夜蛾）。",
 "sense": 0
 },
 {
@@ -70934,9 +70934,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
+"def_my": "ဆီးထဲမှာ ပါပြီး နိုက်ထရိုဂျင် မြေဩဇာအဖြစ် အများဆုံး သုံးတဲ့ ဒြပ်။",
 "def_en": "The chief solid component of mammalian urine; synthesized from ammonia and carbon dioxide and used as fertilizer and in animal feed and in plastics.",
-"def_zh": "",
+"def_zh": "存在於尿液中、最常用的氮肥（尿素）。",
 "sense": 0
 },
 {
@@ -72320,9 +72320,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ခါးသေးပြီး တုပ်တတ်တဲ့ ပိုးကောင်။",
+"def_en": "A thin-waisted insect that can sting.",
+"def_zh": "腰細、會螫人的黃蜂。",
 "sense": 0
 },
 {
@@ -73366,9 +73366,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "မြေထဲမှာ နေပြီး အမြစ်ကို စားတဲ့ ကွေးကွေး ပိုးလောင်းဖြူ။",
+"def_en": "A curled white grub in the soil that eats roots.",
+"def_zh": "在土中啃食根部、身體彎曲的白色幼蟲（雞母蟲）。",
 "sense": 0
 },
 {
@@ -73418,9 +73418,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက်တွေ ဖြူဖတ်ဖြူရော် ဖြစ်သွားတဲ့ ရောဂါ။",
+"def_en": "A disease that makes leaves turn white.",
+"def_zh": "使葉片變白的病害。",
 "sense": 0
 },
 {
@@ -73537,9 +73537,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အောက်ဘက်မှာ အဖြူရောင် အဖုလေးတွေ ပေါ်တဲ့ ရောဂါ။",
+"def_en": "A disease with white blisters on the underside of leaves.",
+"def_zh": "葉背出現白色疱狀突起的病害（白鏽病）。",
 "sense": 0
 },
 {
@@ -73568,9 +73568,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အရွက် အောက်ဘက်မှာ စုနေပြီး အရည်စုပ်တဲ့ အဖြူရောင် ပိုးကောင်လေး။",
+"def_en": "A tiny white insect that gathers under leaves and sucks sap.",
+"def_zh": "聚集在葉背吸汁的白色小昆蟲（粉蝨）。",
 "sense": 0
 },
 {
@@ -73897,9 +73897,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ရေပို့ကြော ပိတ်လို့ အပင် ညိုးပြီး သေသွားတဲ့ မှိုရောဂါ။",
+"def_en": "A fungal disease that blocks water vessels so plants wilt and die.",
+"def_zh": "真菌堵塞輸水管道使植株萎凋死亡的病害（枯萎病）。",
 "sense": 0
 },
 {
@@ -74693,7 +74693,7 @@
 {
 "id": "xanthine-dehydrogenase-xdh",
 "en": "xanthine dehydrogenase; XDH",
-"zh": "黃嘌吟脫氫酶",
+"zh": "黃嘌呤脫氫酶",
 "term": "ပျူရင်းဝါဟိုက်ဒရိုဂျင်မဲ့ကစော်ဒြပ်",
 "status": "rec",
 "domains": [
@@ -74711,9 +74711,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "ပျူရင်း ဒြပ်တွေကို ချေဖျက်ပေးတဲ့ ကစော်ဒြပ်။",
+"def_en": "An enzyme that breaks down purines.",
+"def_zh": "分解嘌呤類物質的酵素。",
 "sense": 0
 },
 {
@@ -75265,9 +75265,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "အပင်ကြီးထွားဖို့ အနည်းငယ် လိုအပ်တဲ့ သတ္တု ဒြပ်စင်။",
+"def_en": "A metal element plants need in small amounts to grow.",
+"def_zh": "植物生長需要少量的金屬元素（鋅）。",
 "sense": 0
 },
 {
@@ -75291,9 +75291,9 @@
 "added": "",
 "examples": [],
 "zh_cn": "",
-"def_my": "",
-"def_en": "",
-"def_zh": "",
+"def_my": "သွပ် ပါဝင်ပြီး မှိုရောဂါ ကာကွယ်ဖို့ ဖျန်းတဲ့ ဓာတုဆေး။",
+"def_en": "A zinc-based chemical sprayed against fungal disease.",
+"def_zh": "含鋅、噴灑用來防治真菌病害的殺菌劑。",
 "sense": 0
 }
 ]
