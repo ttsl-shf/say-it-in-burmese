@@ -11,7 +11,7 @@ account-bank,account (bank),帳戶,账户,ဘဏ်စာရင်း,ငွေ�
 account,account (online),帳戶,,အကောင့်,,open,daily;tech,borrowing,,,,,,,,,1,False,2026-12-06
 accountancy,accountancy,會計工作、會計職業,,စာရင်းကိုင်ပညာ,,rec,general,existing,,,,The occupation of maintaining and auditing records and preparing financial reports for a business.,,,,,0,False,2026-12-06
 acculturation,acculturation,,,ယဉ်ကျေးမှု,,rec,general,existing,,,,All the knowledge and values shared by a society.,,,,,0,False,2026-12-06
-acetic-acid,acetic acid,醋酸,,ရှလကာအချဉ်ဒြပ်,အက်ဆီးတစ်အက်စစ်,rec,chem,,,,,,,,,,0,False,
+acetic-acid,acetic acid,醋酸,,ရှလကာအချဉ်ဒြပ်,အက်ဆီးတစ်အက်စစ်,rec,chem,,,,,A colorless pungent liquid widely used in manufacturing plastics and pharmaceuticals.,,,,,0,False,
 ache,ache,想念、渴望,,လွမ်း,ဆာ;တသ,rec,general,existing,,,,Have a desire for something or someone who is not present.,,,,,0,False,2026-12-06
 acidity,acidity,酸性,,အချဉ်ဓာတ်,အက်စစ်ဓာတ်,rec,chem,,,,အရည် ဒါမှမဟုတ် မြေ ဘယ်လောက် ချဉ်သလဲ ဆိုတဲ့ အတိုင်းအတာ၊ pH နဲ့ တိုင်းပါတယ်။,"How acidic a liquid or soil is, measured as pH.",液體或土壤偏酸的程度，以 pH 值表示。,,,,0,False,
 acquaintance,acquaintance,朋友、熟人、相識的人,,အသိ,အသိအကျွမ်း;သူငယ်ချင်း;အသိမိတ်ဆွေ,rec,general,existing,,,,A person with whom you are acquainted.,,,,,0,False,2026-12-06
@@ -19,7 +19,7 @@ acronym,acronym,,,အတိုကောက်,,rec,general,existing,,,,A word fo
 act,act,行動,,ပြု,,rec,general,existing,,,,"Perform an action, or work out or perform (an action).",,,,,0,False,2026-12-06
 actinobacteria,Actinobacteria,放線菌,,အန်တီနိုမှို,,rec,agri,,,,,,,,,,0,False,
 action-film,action (film),,,အက်ရှင်,,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
-activator,activator,活化劑,,တက်ကြွဆေး,ကြီးပြင်းဆေး,rec,chem,,,,,,,,,,0,False,
+activator,activator,活化劑,,တက်ကြွဆေး,ကြီးပြင်းဆေး,rec,chem,,,,,(biology) any agency bringing about activation; a molecule that increases the activity of an enzyme or a protein that increases the production of a gene product in DNA transcription.,,,,,0,False,
 activator-solution,activator solution,活化液,,တက်ကြွရည်,,rec,agri,,,,,,,,,,0,False,
 actor,actor,演員、演奏者、藝人,,မင်းသား,ဇာတ်ဆောင်;ဇါတ်သမား,rec,general,existing,,,,A theatrical performer.,,,,,0,False,2026-12-06
 actress,actress,女演員,,"မင်းသမီး, မင်းသမီးချော, ဇါတ်သူမ",မင်းသမီးချော;ဇါတ်သူမ,rec,general,existing,,,,A female actor.,,,,,0,False,2026-12-06
@@ -36,7 +36,7 @@ adult-person,adult (person),大人、成人、成年人,,လူကြီး,အ�
 advice,advice,勸告、建議、忠告,,အကြံ,အကြံဉာဏ်,rec,general,existing,,,,A proposal for an appropriate course of action.,,,,,0,False,2026-12-06
 adzuki-bean,adzuki bean,紅豆,,ပဲနီစေ့,,rec,agri,,Vigna angularis,,,,,,,,0,False,
 aerated-fermentation,aerated fermentation,曝氣發酵,,ဓာတ်ငွေ့ကစော်ဖောက်နည်း,,rec,agri,,,,,,,,,,0,False,
-aeroplane,aeroplane,飛機,,လေယာဉ်ပျံ,လေယာဉ်,rec,transport;daily,compound;pali,,"လေ (air) + ယာဉ် (Pali yāna, vehicle) + ပျံ (fly)",,,,မြန်မာ စကားလုံးနဲ့ ပါဠိ ဝေါဟာရရင်း ပေါင်းဖွဲ့ထားပါတယ်။,Burmese words combined with a Pali root.,緬甸文詞與巴利語詞根合成。,0,True,
+aeroplane,aeroplane,飛機,,လေယာဉ်ပျံ,လေယာဉ်,rec,transport;daily,compound;pali,,"လေ (air) + ယာဉ် (Pali yāna, vehicle) + ပျံ (fly)",,An aircraft that has a fixed wing and is powered by propellers or jets.,,မြန်မာ စကားလုံးနဲ့ ပါဠိ ဝေါဟာရရင်း ပေါင်းဖွဲ့ထားပါတယ်။,Burmese words combined with a Pali root.,緬甸文詞與巴利語詞根合成。,0,True,
 affiliated,affiliated,,,စပ်,,rec,general,existing,,,,Being joined in close association.,,,,,0,False,2026-12-06
 affix,affix,使附於,,တပ်,,rec,general,existing,,,,Attach to.,,,,,0,False,2026-12-06
 afraid,afraid,害怕的、怕、恐懼的,,ကြောက်,ကြောက်လန့်,rec,general,existing,,,,Filled with fear or apprehension.,,,,,0,False,2026-12-06
@@ -58,7 +58,7 @@ airport,airport,機場、飛機場,,လေဆိပ်,,rec,general,existing,,,,
 alarm-clock,alarm clock,鬧鐘,,နှိုးစက်,နှိုးသံ,rec,general,existing,,,,A clock that wakes a sleeper at some preset time.,,,,,0,False,2026-12-06
 algebra,algebra,代數、代數學,,အက္ခရာသင်္ချာ,,rec,general,existing,,,,The mathematics of generalized arithmetical operations.,,,,,0,False,2026-12-06
 alike,alike,同樣的、相似的、相像的,,တူ,ဆင်;ဆင်တူ,rec,general,existing,,,,Having the same or similar characteristics.,,,,,0,False,2026-12-06
-alkalinity,alkalinity,鹼性,,အငံဓာတ်,,rec,chem,,,,,,,,,,0,False,
+alkalinity,alkalinity,鹼性,,အငံဓာတ်,,rec,chem,,,,,PH values above 7.,,,,,0,False,
 allowance,allowance,津貼、零花錢,,စရိတ်,ထောက်ပံ့ကြေး,rec,general,existing,,,,An amount allowed or granted (as during a given period).,,,,,0,False,2026-12-06
 ally,ally,盟友,,မဟာမိတ်,,rec,general,existing,,,,An associate who provides cooperation or assistance.,,,,,0,False,2026-12-06
 alms-giving,alms-giving,救濟、施捨、賑濟,,အလှူ,,rec,general,existing,,,,Making voluntary contributions to aid the poor.,,,,,0,False,2026-12-06
@@ -66,11 +66,11 @@ alphabet,alphabet,字母、字母表,,ခရာ,,rec,general,existing,,,,A chara
 alter,alter,修改,,ပြင်,,rec,general,existing,,,,Make an alteration to.,,,,,0,False,2026-12-06
 ambarella,ambarella,菴摩羅果,,ဇီးဖြူ,,rec,agri,,Spondias dulcis,,,,,,,,0,False,
 american-black-bear,American black bear,美洲黑熊,,အမေရိကန် ဝက်ဝံနက်,,rec,general,existing,,,,Brown to black North American bear; smaller and less ferocious than the brown bear.,,,,,0,False,2026-12-06
-amino-acid,amino acid,胺基酸 / 氨基酸,,အသားဓာတ်အချဉ်ဒြပ်,အမိုင်နိုအက်စစ်,rec,chem,compound;calque,,အသားဓာတ် (protein) + အချဉ်ဒြပ် (acid),,,,အမိုင်နိုအက်စစ်တွေဟာ အသားဓာတ်ကို ဖွဲ့စည်းတဲ့ အခြေခံ အစိတ်အပိုင်း ဖြစ်လို့ အသားဓာတ် + အချဉ်ဒြပ် လို့ ဖွဲ့ထားပါတယ်။,Protein + acid: amino acids are the building blocks of protein.,蛋白質＋酸：胺基酸是組成蛋白質的單位。,0,True,
+amino-acid,amino acid,胺基酸 / 氨基酸,,အသားဓာတ်အချဉ်ဒြပ်,အမိုင်နိုအက်စစ်,rec,chem,compound;calque,,အသားဓာတ် (protein) + အချဉ်ဒြပ် (acid),,Organic compounds containing an amino group and a carboxylic acid group.,,အမိုင်နိုအက်စစ်တွေဟာ အသားဓာတ်ကို ဖွဲ့စည်းတဲ့ အခြေခံ အစိတ်အပိုင်း ဖြစ်လို့ အသားဓာတ် + အချဉ်ဒြပ် လို့ ဖွဲ့ထားပါတယ်။,Protein + acid: amino acids are the building blocks of protein.,蛋白質＋酸：胺基酸是組成蛋白質的單位。,0,True,
 ammonia,ammonia,氨,,ဆီးနံ့ဓာတ်ငွေ့,အမ်မိုးနီးယား;အမိုးနီးယားဓာတ်ငွေ့,rec,chem,compound,,ဆီးနံ့ (urine smell) + ဓာတ်ငွေ့ (gas),,,,ဆီးနံ့ + ဓာတ်ငွေ့ ဖြစ်ပြီး urea (ဆီးဒြပ်) နဲ့ တစ်မျိုးတည်း ဖွဲ့ထားပါတယ်။,Urine smell + gas; same family as urea (ဆီးဒြပ်).,尿味＋氣體，與 urea（ဆီးဒြပ်）同一系列。,0,True,
 ammonium-nitrogen,ammonium nitrogen,銨態氮,,အမိုးနီးယားနိုက်ထရိုဂျင်,,open,chem,,,,,,,,,,0,False,
 amomum-corynostachym,amomum corynostachym,,,ဂုံမင်း,,rec,agri,,,,,,,,,,0,False,
-anabolism,anabolism,合成代謝 同化作用,,ပူးပေါင်းအားပြောင်းခြင်း,,rec,agri,,,,,,,,,,0,False,
+anabolism,anabolism,合成代謝 同化作用,,ပူးပေါင်းအားပြောင်းခြင်း,,rec,agri,,,,,"The synthesis in living organisms of more complex substances (e.g., living tissue) from simpler ones together with the storage of energy.",,,,,0,False,
 anaerobic-fermentation,anaerobic fermentation,厭氧醱酵,,အောက်ဆီဂျင်မဲ့ကစော်ဖောက်နည်း,,rec,agri,,,,,,,,,,0,False,
 anchor,anchor,錨、錨泊索具、錨泊裝置,,ကျောက်ဆူး,,rec,general,existing,,,,A mechanical device that prevents a vessel from moving.,,,,,0,False,2026-12-06
 angular-leaf-spot,angular leaf spot,,,ဒေါင်းမြီးကွက်ရောဂါ,ဒင်္ဂါးကွက်ရောဂါ,rec,pest,,,,,,,,,,0,False,
@@ -118,7 +118,7 @@ ashoka-tree,Ashoka tree,阿育王,,လုမ္ဗိနီအင်ကြင်
 asia,Asia,亞洲,,အာရှတိုက်,,rec,general,existing,,,,The largest continent with 60% of the earth's population; it is joined to Europe on the west to form Eurasia; it is the site of some of the world's earliest civilizations.,,,,,0,False,2026-12-06
 asparagus,asparagus,蘆筍,,ကညွတ်ပင်,ကညွတ်,rec,agri,,Asparagus officinalis,,,,,,,,0,False,
 assemble,assemble,拼湊、收集、組合,,ထောင်,ဆင်,rec,general,existing,,,,Create by putting components or members together.,,,,,0,False,2026-12-06
-association,association,協會,,အဖွဲ့,,rec,general,existing,,,,A formal organization of people or groups of people.,,,,,0,False,2026-12-06
+association,association,協會,,အဖွဲ့,အသင်း;အစည်းအရုံး,rec,general,existing,,,,A formal organization of people or groups of people.,,,,,0,False,2026-12-06
 assume,assume,呈現,,ပြု,,rec,general,existing,,,,"Take on a certain form, attribute, or aspect.",,,,,0,False,2026-12-06
 atlas-moth,atlas moth,皇蛾,,မြွေခေါင်း ပိုးဖလံ,,rec,pest,,Attacus atlas,,,,,,,,0,False,
 attach,attach,,,တပ်,,rec,general,existing,,,,Cause to be attached.,,,,,0,False,2026-12-06
@@ -128,7 +128,7 @@ auricle,auricle,,,နားရွက်,,rec,health,existing,,,,The externally v
 australia,Australia,澳洲,,ဩစတြေးလျ,,rec,general,existing,,,,The smallest continent; between the South Pacific and the Indian Ocean.,,,,,0,False,2026-12-06
 austria,Austria,奧地利,,ဩစတြီးယားနိုင်ငံ,,rec,general,existing,,,,A mountainous republic in central Europe; under the Habsburgs (1278-1918) Austria maintained control of the Holy Roman Empire and was a leader in European politics until the 19th century.,,,,,0,False,2026-12-06
 automatic,automatic,,,အော်တိုမက်တစ်,,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
-auxin,auxin,生長素,,ကြီးထွားဒြပ်,,rec,agri,,,,,,,,,,0,False,
+auxin,auxin,生長素,,ကြီးထွားဒြပ်,,rec,agri,,,,,A plant hormone that promotes root formation and bud growth.,,,,,0,False,
 avocado,avocado,酪梨,牛油果,ထောပတ်,ထောပတ်သီး,rec,agri,,Persea americana,,,,,,,,0,False,
 avoid,avoid,免除、迴避、躲開,,တိမ်း,တိမ်းရှောင်;ရှောင်တိမ်း,rec,general,existing,,,,Stay clear from; keep away from; keep out of the way of someone or something.,,,,,0,False,2026-12-06
 azalea,"azalea, rhododendron",杜鵑,,တောင်ဇလပ်ပန်း,,rec,agri,,Rhododendron,,,,,,,,0,False,
@@ -144,11 +144,11 @@ bacterial-wilt,bacterial wilt,青枯病,,စိမ်းညိုးရောဂ
 bael,bael,木橘,,ဥသျှစ်သီး,,rec,agri,,Aegle marmelos,,,,,,,,0,False,
 baht,baht,泰銖、銖,,ဘတ်,,rec,general,existing,,,,The basic unit of money in Thailand.,,,,,0,False,2026-12-06
 bait,bait,引誘物、誘入圈套的物、誘惑物,,ငါးစာ,စာ,rec,general,existing,,,,Something used to lure fish or other animals into danger so they can be trapped or killed.,,,,,0,False,2026-12-06
-baking-soda,baking soda,小蘇打,,မုန့်ဖုတ်ဆိုဒါ,,rec,agri,,,,,,,,,,0,False,
+baking-soda,baking soda,小蘇打,,မုန့်ဖုတ်ဆိုဒါ,,rec,agri,,,,,A white soluble compound (NaHCO3) used in effervescent drinks and in baking powders and as an antacid.,,,,,0,False,
 bald,bald,,,ဆံပင်မရှိဘူး,,rec,general,existing,,,,Lacking hair on all or most of the scalp.,,,,,0,False,2026-12-06
 ball-football,ball (football),,,ဘော,ဘောလ်,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
 ball-shaped,ball-shaped,,,လုံး,,rec,general,existing,,,,Having the shape of a sphere or ball; ; ; - Zane Grey.,,,,,0,False,2026-12-06
-balsam-of-peru,balsam of Peru,秘魯香脂,,ဒန်းပန်း,,rec,agri,,,,,,,,,,0,False,
+balsam-of-peru,balsam of Peru,秘魯香脂,,ဒန်းပန်း,,rec,agri,,,,,Dark brown syrupy balsam from the Peruvian balsam tree used especially in dressing wounds and treating certain skin diseases.,,,,,0,False,
 bamboo-vinegar,bamboo vinegar,竹醋液,,ဝါးချဉ်ရည်,,rec,agri,,,,,,,,,,0,False,
 bangkok,Bangkok,,,ဘန်ကောက်မြို့,,rec,general,existing,,,,The capital and largest city and chief port of Thailand; a leading city in southeastern Asia; noted for Buddhist architecture.,,,,,0,False,2026-12-06
 bank,bank,銀行,,ဘဏ်,,open,daily,borrowing,,,,,,မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။,Fully absorbed into Burmese; listed to record its origin.,已完全融入緬甸文，收錄是為了說明來源。,0,False,2026-12-06
@@ -164,12 +164,12 @@ bath-salt,bath salt,浴鹽,,ဆားခါး,,rec,agri,,,,,,,,,,0,False,
 battery,battery,,,ဓာတ်ခဲ,ဘက်ထရီ,rec,tech,,,,,,,,,,0,False,2026-12-06
 bay-laurel,bay laurel,月桂,,ကရဝေးပင်,,rec,agri,,Laurus nobilis,,,,,,,,0,False,
 bay-laurel-leaf,bay laurel leaf,,,ကရဝေးရွက်,,rec,agri,,,,,,,,,,0,False,
-bay-leaf,bay leaf,,,ကရဝေး,,rec,agri,,,,,,,,,,0,False,
+bay-leaf,bay leaf,,,ကရဝေး,,rec,agri,,,,,Dried leaf of the bay laurel.,,,,,0,False,
 beach,beach,海灘,,ကမ်းခြေ,,rec,general,existing,,,,An area of sand sloping down to the water of a sea or lake.,,,,,0,False,2026-12-06
 beam,beam,光束、光線、射線,,ခြည်,အလင်းတန်း,rec,general,existing,,,,A column of light (as from a beacon).,,,,,0,False,2026-12-06
 bean-calabash,bean ; calabash,,,ပဲသီး,,rec,agri,,,,,,,,,,0,False,
-bean-curd,bean curd,,,ပဲပြား,,rec,agri,,,,,,,,,,0,False,
-bean-sprouts,bean sprouts,,,ပဲပင်ပေါက်,,rec,agri,,,,,,,,,,0,False,
+bean-curd,bean curd,,,ပဲပြား,,rec,agri,,,,,Cheeselike food made of curdled soybean milk.,,,,,0,False,
+bean-sprouts,bean sprouts,,,ပဲပင်ပေါက်,,rec,agri,,,,,Any of various sprouted beans: especially mung beans or lentils or edible soybeans.,,,,,0,False,
 beauveria-bassiana,Beauveria bassiana,白殭菌,,ဖုတ်မှိုဖြူ,,rec,agri,,,,,,,,,,0,False,
 bed-making,bed making (raised beds),做畦,,ဘောင်လုပ်,,rec,agri,,,,,,,,,,0,False,
 beet-armyworm,beet armyworm,甜菜夜蛾(管仔蟲),,ဥနီရွက်စားပိုး,,rec,pest,,Spodoptera exigua,,,,,,,,0,False,
@@ -233,15 +233,15 @@ book-publication,book (publication),書、書籍,,စာအုပ်,,rec,genera
 book-section,book (section),,,စာအုပ်,,rec,general,existing,,,,A major division of a long written composition.,,,,,10,False,2026-12-06
 bookkeeper,bookkeeper,,,စာရင်းကိုင်,,rec,general,existing,,,,Someone who records the transactions of a business.,,,,,0,False,2026-12-06
 borage,borage,琉璃苣,,ခရေပန်းနှင့်ဆင်သောပန်းတစ်မျိုး,,rec,agri,,Borago officinalis,,,,,,,,0,False,
-borax,borax,硼砂,,လက်ချား,,rec,chem,,,,,,,,,,0,False,
-bordeaux-mixture,Bordeaux mixture,波爾多液,,ဘော်ဒိုဆေးရည်,,rec,agri,,,,,,,,,,0,False,
+borax,borax,硼砂,,လက်ချား,,rec,chem,,,,,An ore of boron consisting of hydrated sodium borate; used as a flux or cleansing agent.,,,,,0,False,
+bordeaux-mixture,Bordeaux mixture,波爾多液,,ဘော်ဒိုဆေးရည်,,rec,agri,,,,,Antifungal agent consisting of a solution of copper sulphate and quicklime.,,,,,0,False,
 border,border,,,စပ်,,rec,general,existing,,,,Lie adjacent to another or share a boundary.,,,,,0,False,2026-12-06
 boston-ivy,Boston ivy,地錦/爬山虎,,တိုက်ကပ်နွယ်ပင်,,rec,agri,,Parthenocissus tricuspidata,,,,,,,,0,False,
 botany,botany,,,ရုက္ခဗေဒ,,rec,general,existing,,,,The branch of biology that studies plants.,,,,,0,False,2026-12-06
 botrytis-cinerea,botrytis cinerea,灰黴病,,မီးခိုးမှိုပုပ်ရောဂါ,,rec,pest,,,,,,,,,,0,False,
 bottle-gourd,bottle gourd,瓠瓜,,ဘူးသီး,,rec,agri,,Lagenaria siceraria,,,,,,,,0,False,
 bougainvillea,bougainvillea,九重葛,,စက္ကူပန်း,,rec,agri,,Bougainvillea,,,,,,,,0,False,
-boundary,boundary,分界線、界限、範圍,,နယ်စပ်,နယ်နိမိတ်,rec,general,existing,,,,A line determining the limits of an area.,,,,,0,False,2026-12-06
+boundary,boundary,分界線、界限、範圍,,နယ်စပ်,နယ်နိမိတ်;နိုင်ငံရေး နယ်နိမိတ်,rec,general,existing,,,,A line determining the limits of an area.,,,,,0,False,2026-12-06
 bountiful,bountiful,,,များ,,rec,general,existing,,,,Producing in abundance.,,,,,0,False,2026-12-06
 bountifully,bountifully,,,စို့စို့ပို့ပို့,,rec,general,existing,,,,In a bountiful manner.,,,,,0,False,2026-12-06
 bow,bow,船頭、船首,,ဦး,,rec,general,existing,,,,Front part of a vessel or aircraft.,,,,,0,False,2026-12-06
@@ -263,7 +263,7 @@ brother,brother,親兄弟、兄弟、哥哥,,အကို,ညီ,rec,general,exi
 brown-bear,brown bear,棕熊、羆,,ဝက်ဝံညို,,rec,general,existing,,,,Large ferocious bear of Eurasia.,,,,,0,False,2026-12-06
 brown-planthopper,brown planthopper,褐飛蝨,,စပါးဖြုတ်ညို,,rec,pest,,,,,,,,,,0,False,
 brown-spot,brown spot,核斑病,,ရွက်ညိုပြောက်ရောဂါ,ရွက်ညိုပြောက်,rec,pest,,,,,,,,,,0,False,
-brown-sugar,brown sugar,紅糖,,ကြံသကာ,,rec,agri,,,,,,,,,,0,False,
+brown-sugar,brown sugar,紅糖,,ကြံသကာ,,rec,agri,,,,,Unrefined or only partly refined sugar.,,,,,0,False,
 brunei,Brunei,,,ဘရူနိုင်းနိုင်ငံ,,rec,general,existing,,,,A sultanate in northwestern Borneo; became independent of Great Britain in 1984.,,,,,0,False,2026-12-06
 bt,Bt (Bacillus thuringiensis),蘇力菌,苏云金杆菌,စူးလိမှို,,rec,agri,,Bacillus thuringiensis,,,,,,,,0,False,
 bucket,bucket,吊桶、桶、水桶,,ပုံး,,rec,general,existing,,,,A roughly cylindrical vessel that is open at the top.,,,,,0,False,2026-12-06
@@ -296,16 +296,16 @@ buy,buy,買、獲得、購買,,ဝယ်,,rec,general,existing,,,,Obtain by purc
 cabbage,cabbage,高麗菜/甘藍,卷心菜、甘蓝,ဂေါ်ဖီထုပ်,မုန်လာထုပ်;ဂော်ဖီထုပ်,rec,agri,,Brassica oleracea var. capitata,,,,,,,,0,False,
 cabbage-white-caterpillar,cabbage white caterpillar,菜青蟲,,လိပ်ပြာဖြူပိုးလောင်းပေါက်ဖတ်,,rec,pest,,Pieris rapae,,,,,,,,0,False,
 cactus,cactus,,,ရှားစောင်း,,rec,agri,existing,,,,Any succulent plant of the family Cactaceae native chiefly to arid regions of the New World and usually having spines.,,,,,0,False,2026-12-06
-calcium,calcium,鈣,,ကယ်လစီယမ်,ကယ်လဆီယမ်;အရိုးဓာတ်;ထုံးဓာတ်,open,chem;agri;health,borrowing,,,,,,မြန်မာ မူလ အမည် မရှိတဲ့ ဒြပ်စင်တွေကို နိုင်ငံတကာ အသံထွက်အတိုင်း ထားပါတယ်။,Elements without a traditional Burmese name keep their international name.,沒有傳統緬甸名稱的元素保留國際音譯。,0,False,
+calcium,calcium,鈣,,ကယ်လစီယမ်,ကယ်လဆီယမ်;အရိုးဓာတ်;ထုံးဓာတ်,open,chem;agri;health,borrowing,,,,A white metallic element that burns with a brilliant light; the fifth most abundant element in the earth's crust; an important component of most plants and animals.,,မြန်မာ မူလ အမည် မရှိတဲ့ ဒြပ်စင်တွေကို နိုင်ငံတကာ အသံထွက်အတိုင်း ထားပါတယ်။,Elements without a traditional Burmese name keep their international name.,沒有傳統緬甸名稱的元素保留國際音譯。,0,False,
 calculate,calculate,,,တွက်,တွက်ချက်,rec,general,existing,,,,Make a mathematical calculation or computation.,,,,,0,False,2026-12-06
 calculation,calculation,,,တွက်ချက်ခြင်း,,rec,general,existing,,,,The procedure of calculating; determining something by mathematical or logical methods.,,,,,0,False,2026-12-06
 calendar-month,calendar month,月、月份,,လ,,rec,general,existing,,,,One of the twelve divisions of the calendar year.,,,,,0,False,2026-12-06
 call-on-the-carpet,call on the carpet,,,မြည်,မြည်တွန်တောက်တီး,rec,general,existing,,,,Censure severely or angrily.,,,,,0,False,2026-12-06
 cambium,cambium,形成層,,အစာကြော,,rec,agri,,,,,,,,,,0,False,
 cambodia,Cambodia,,,ကမ္ဘောဒီးယားနိုင်ငံ,ကမ္ဗောဒီးယား;ကမ္ဘောဒီးယား,rec,general,existing,,,,A nation in southeastern Asia; was part of Indochina under French rule until 1946.,,,,,0,False,2026-12-06
-camellia,camellia,茶花,,တရုတ်ဖယောင်းပန်း,,rec,agri,,,,,,,,,,0,False,
+camellia,camellia,茶花,,တရုတ်ဖယောင်းပန်း,,rec,agri,,,,,Any of several shrubs or small evergreen trees having solitary white or pink or reddish flowers.,,,,,0,False,
 camellia-seed,camellia seed,苦茶籽,,豐本效速,,rec,agri,,,,,,,,,,0,False,
-camphor-oil,camphor oil,樟腦油,,ပရုတ်ဆီ,,rec,agri,,,,,,,,,,0,False,
+camphor-oil,camphor oil,樟腦油,,ပရုတ်ဆီ,,rec,agri,,,,,Oil distilled from camphor resin.,,,,,0,False,
 camphor-tree,camphor tree,(香)樟樹,,နလင်ကျော်,,rec,agri,,Cinnamomum camphora,,,,,,,,0,False,
 canal,canal,溝渠、運河,,တူးမြောင်း,,rec,general,existing,,,,Long and narrow strip of water made for boats or for irrigation.,,,,,0,False,2026-12-06
 cancel,cancel,,,ပယ်ဖျက်,ကင်ဆယ်,rec,work,,,,,,,,,,0,False,2026-12-06
@@ -320,9 +320,9 @@ cap-hat,cap (hat),,,ကက်,ကက်ပ်,open,daily,borrowing,,,,,,,,,0,Fal
 capital,capital,首都,,မြို့တော်,,rec,general,existing,,,,A seat of government.,,,,,0,False,2026-12-06
 car,car,,,ကား,,open,transport,borrowing,,,,,,,,,0,False,2026-12-06
 car-malt-grass,car malt grass,貓穗草,,ကြောင်ဆေးပင်,,rec,agri,,,,,,,,,,0,False,
-caraway-seed,caraway seed,,,ကရဝေးစေ့,,rec,agri,,,,,,,,,,0,False,
-carbine,carbine,,,ကာဘိုင်,,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
-carbohydrate,carbohydrate,碳水化合物,,ကစီ,ကာဘိုဟိုက်ဒရိတ်;ကာဗွန်နှင့်ရေဒြပ်ပေါင်း,rec,chem;health,existing,,,,,,,,,0,False,
+caraway-seed,caraway seed,,,ကရဝေးစေ့,,rec,agri,,,,,Aromatic seeds of the caraway plant; used widely as seasoning.,,,,,0,False,
+carbine,carbine,,,ကာဘိုင်,,open,daily,borrowing,,,,Light automatic rifle.,,,,,0,False,2026-12-06
+carbohydrate,carbohydrate,碳水化合物,,ကစီ,ကာဘိုဟိုက်ဒရိတ်;ကာဗွန်နှင့်ရေဒြပ်ပေါင်း,rec,chem;health,existing,,,,An essential structural component of living cells and source of energy for animals; includes simple sugars with small molecules as well as macromolecular substances; are classified according to the number of monosaccharide groups they contain.,,,,,0,False,
 card,card,卡,,ကဒ်,ကတ်,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
 cardamom-seed,cardamom seed,,,ဖာလာစေ့,,rec,agri,,,,,,,,,,0,False,
 careen,careen,,,တိမ်း,,rec,general,existing,,,,Move sideways or in an unsteady way.,,,,,0,False,2026-12-06
@@ -336,7 +336,7 @@ cassava,cassava,木薯,,ပီလောပီနံ,,rec,agri,,Manihot esculenta
 castor-bean,castor bean,蓖麻,,ကြက်ဆူ,,rec,agri,,Ricinus communis,,,,,,,,0,False,
 castor-oil-plant,castor-oil plant,大麻子、老麻子、草麻,,ကြက်ဆူ,ကြက်ဆူပင်,rec,agri,existing,,,,Large shrub of tropical Africa and Asia having large palmate leaves and spiny capsules containing seeds that are the source of castor oil and ricin; widely naturalized throughout the tropics.,,,,,0,False,2026-12-06
 cat,cat,貓,,ကြောင်,,rec,general,existing,,,,Feline mammal usually having thick soft fur and no ability to roar: domestic cats; wildcats.,,,,,0,False,2026-12-06
-catabolism,catabolism,分解代謝,,ခွဲထုတ်အားပြောင်းခြင်း,,rec,agri,,,,,,,,,,0,False,
+catabolism,catabolism,分解代謝,,ခွဲထုတ်အားပြောင်းခြင်း,,rec,agri,,,,,Breakdown in living organisms of more complex substances into simpler ones together with release of energy.,,,,,0,False,
 catalogue,catalogue,,,ကက်တလော့,,open,work,borrowing,,,,,,,,,0,False,2026-12-06
 caterpillar,caterpillar,毛毛蟲,,ပေါက်ဖတ်,ခူယားပိုး;ခူကောင်,rec,pest,,,,,,,,,,0,False,
 catnip,catnip,貓薄荷,,ကြောင်ပူစီနံ,,rec,agri,,Nepeta cataria,,,,,,,,0,False,
@@ -344,9 +344,9 @@ cattle,cattle,牛,,နွား,,rec,general,existing,,,,Domesticated bovine ani
 cauliflower,cauliflower,花椰菜,菜花,ပန်းဂေါ်ဖီ,ပန်းမုန်လာ;မုန်လာပန်း;ပန်းဂော်ဖီ;ဂေါ်ဖီပန်း,rec,agri,,Brassica oleracea var. botrytis,,,,,,,,0,False,
 celery,celery,芹菜,,တရုတ်နံနံပင်,တရုတ်နံနံ;တရုတ်နံနံကြီး,rec,agri,,Apium graveolens,,,,,,,,0,False,
 cell,cell,牢房,,အချုပ်ခန်း,,rec,general,existing,,,,A room where a prisoner is kept.,,,,,0,False,2026-12-06
-cell-division,cell division,細胞分裂,,ဆဲလ်ကွဲခြင်း,,rec,agri,,,,,,,,,,0,False,
+cell-division,cell division,細胞分裂,,ဆဲလ်ကွဲခြင်း,,rec,agri,,,,,The process in reproduction and growth by which a cell divides to form daughter cells.,,,,,0,False,
 cell-phone,cell phone,,,ဆဲလ်ဖုန်း,,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
-cell-wall,cell wall,細胞壁,,ဆဲလ်နံရံ,,rec,agri,,,,,,,,,,0,False,
+cell-wall,cell wall,細胞壁,,ဆဲလ်နံရံ,,rec,agri,,,,,A rigid layer of polysaccharides enclosing the membrane of plant and prokaryotic cells; maintains the shape of the cell and serves as a protective barrier.,,,,,0,False,
 celtuce,"celtuce, stem lettuce",萵筍,,ဆလတ်ရိုး,မူစွန်း / မှိုစွန်း,rec,agri,,Lactuca sativa var. augustana,,,,,,,,0,False,
 cemetery,cemetery,公墓、墓地,,သုသာန်,,rec,general,existing,,,,A tract of land used for burials.,,,,,0,False,2026-12-06
 center-adjective,center (adjective),,,မဇ္ဇိမ,,rec,general,existing,,,,Equally distant from the extremes.,,,,,22,False,2026-12-06
@@ -355,7 +355,7 @@ centigrade,centigrade,,,စင်တီဂရိတ်,,rec,general,existing,,,,
 centre,centre,,,စင်တာ,,open,daily,borrowing,,,,,,တချို့က ဆင်တာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ဆင်တာ, which does not match the pronunciation.",,0,False,2026-12-06
 century,century,,,စင်ကျူရီ,,open,daily,borrowing,,,,,,တချို့က ဆင်ကျူရီ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ဆင်ကျူရီ, which does not match the pronunciation.",,0,False,2026-12-06
 ceylon-ironwood,Ceylon ironwood,鐵力木,,ကန့်‌ကော်,,rec,agri,,Mesua ferrea,,,,,,,,0,False,
-chamomile,chamomile,洋甘菊,,ချာမိုမိုင်း,,open,agri,,,,,,,,,,0,False,
+chamomile,chamomile,洋甘菊,,ချာမိုမိုင်း,,open,agri,,,,,Eurasian plant with apple-scented foliage and white-rayed flowers and feathery leaves used medicinally; in some classification systems placed in genus Anthemis.,,,,,0,False,
 change-verb,change (verb),變、變化、改變,,ပြင်,,rec,general,existing,,,,"Become different in some particular way, without permanently losing one's or its former characteristics or essence.",,,,,13,False,2026-12-06
 change-verb-11,"change (verb, 11)",修改、引起變化、改變,,ပြင်,,rec,general,existing,,,,Cause to change; make different; cause a transformation.,,,,,11,False,2026-12-06
 channel,channel,深水航道,,ရေလက်ကြား,မြစ်ကြော;ရေကြောင်း,rec,general,existing,,,,A deep and relatively narrow body of water (as in a river or a harbor or a strait linking two larger bodies) that allows the best passage for vessels.,,,,,0,False,2026-12-06
@@ -363,7 +363,7 @@ chapped,chapped,,,ပပ်,,rec,general,existing,,,,Used of skin roughened as a
 chayote,chayote,佛手瓜,,ဂေါ်ရခါး,ဂော်ရခါးသီး;ဂေါ်ရခါးသီး,rec,agri,,Sechium edule,,,,,,,,0,False,
 checked,checked,,,ကျား,,rec,general,existing,,,,Patterned with alternating squares of color.,,,,,0,False,2026-12-06
 chemical-fertilizer,chemical fertilizer,化肥,,ဓာတ်မြေသြဇာ,,rec,agri,,,,,,,,,,0,False,
-chemical-reaction,chemical reaction,化學反應,,ဓာတ်ပြုခြင်း,,rec,agri,,,,,,,,,,0,False,
+chemical-reaction,chemical reaction,化學反應,,ဓာတ်ပြုခြင်း,,rec,agri,,,,,(chemistry) a process in which one or more substances are changed into others.,,,,,0,False,
 cherry,cherry,櫻桃,,ချယ်ရီသီး,,rec,agri,,Prunus,,,,,,,,0,False,
 cherry-blossom,cherry blossom,櫻花,,ချယ်ရီပန်း,,rec,agri,,Prunus subgen. Cerasus,,,,,,,,0,False,
 chestnut,chestnut,栗子,,သစ်အယ်သီး,သစ်ချသီး,rec,agri,,Castanea,,,,,,,,0,False,
@@ -371,7 +371,7 @@ chick,chick,,,ကြက်ကလေး,,rec,general,existing,,,,Young bird espec
 chick-pea,chick pea,,,ကုလားပဲ,,rec,agri,,,,,,,,,,0,False,
 child-offspring,child (offspring),兒子或女兒、後代、孩子,,ကလေး,,rec,general,existing,,,,A human offspring (son or daughter) of any age.,,,,,2,False,2026-12-06
 child-person,child (person),,,ကလေး,,rec,general,existing,,,,An immature childish person.,,,,,3,False,2026-12-06
-chilli,chilli,,,ငရုတ်သီး,,rec,agri,,,,,,,,,,0,False,
+chilli,chilli,,,ငရုတ်သီး,,rec,agri,,,,,Very hot and finely tapering pepper of special pungency.,,,,,0,False,
 chilly,"chilly, chilli",,,ငရုတ်သီး,,rec,agri,,,,,,,,,,0,False,
 chin,chin,下巴、下巴頦、下顎,,မေးစေ့,,rec,health,existing,,,,The protruding part of the lower jaw.,,,,,0,False,2026-12-06
 china,China,,,တရုတ်နိုင်ငံ,တရုတ်;တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ,rec,general,existing,,,,A communist nation that covers a vast territory in eastern Asia; the most populous country in the world.,,,,,0,False,2026-12-06
@@ -391,7 +391,7 @@ chinese-yam,Chinese yam,山藥,,မျောက်ဥ,,rec,agri,,Dioscorea polys
 chitin-solution,chitin solution,甲殼素（液體）,,အမာခွံဒြပ်ရည်,ခိုင်တင်;ကြာခယ်စု,rec,agri,,,,,,,,,,0,False,
 chitosan,chitosan,殼聚糖,,အမာခွံသကြားဒြပ်,ခိုက်တိုစန်;ခယ်ကျွိထန်,rec,chem,calque,,အမာခွံ (hard shell) + သကြား (sugar) + ဒြပ် (substance),,,,တရုတ် 殼聚糖 (အခွံ + သကြား) ကို ကိုးကားပြီး chitin (အမာခွံဒြပ်) နဲ့ ဆက်စပ်အောင် ဖွဲ့ထားပါတယ်။,"After Chinese 殼聚糖 'shell + sugar', following chitin (အမာခွံဒြပ်).",仿中文「殼聚糖」：殼＋糖＋素，接續 chitin（အမာခွံဒြပ်）。,0,True,
 chlorophyll,chlorophyll,葉綠素,,ရွက်စိမ်းဒြပ်,ကလိုရိုဖီးလ်;အရွက်စိမ်းဒြပ်,rec,chem;agri,calque,,ရွက် (leaf) + စိမ်း (green) + ဒြပ် (substance),,,,အင်္ဂလိပ် chloro- (စိမ်း) + -phyll (အရွက်) က ဂရိ စကားလုံး ဖြစ်ပါတယ်။ ရွက်စိမ်းဒြပ် က တစ်ပိုင်းချင်း ဘာသာပြန်ထားတာ ဖြစ်ပြီး တရုတ် 葉綠素 လည်း ဒီနည်းအတိုင်း ဖွဲ့ထားပါတယ်။,"chloro- (green) + -phyll (leaf) is Greek. ရွက်စိမ်းဒြပ် translates it part by part, as Chinese 葉綠素 does.",英文 chloro-(綠) + -phyll(葉) 是希臘語，緬甸文 ရွက်+စိမ်း 正好逐字仿譯，和中文「葉綠素」同一條路。,0,True,
-chloroplast,chloroplast,葉綠體,,အရွက်စိမ်းတုံး,,rec,agri,,,,,,,,,,0,False,
+chloroplast,chloroplast,葉綠體,,အရွက်စိမ်းတုံး,,rec,agri,,,,,Plastid containing chlorophyll and other pigments; in plants that carry out photosynthesis.,,,,,0,False,
 choy-sum,choy sum,菜心,,တာချီလန်,,rec,agri,,,,,,,,,,0,False,
 christmas,Christmas,聖誕節,,ခရစ္စမတ်,,rec,general,existing,,,,"A Christian holiday celebrating the birth of Christ; a quarter day in England, Wales, and Ireland.",,,,,0,False,2026-12-06
 chrysanthenum,chrysanthemum,菊花,,ဂန္ဓမာပန်း,,rec,agri,,,,,,,,,,0,False,
@@ -422,7 +422,7 @@ clot-change-state,clot (change state),,,ခဲ,,rec,general,existing,,,,Change f
 clot-change,clot (change),,,ခဲ,,rec,general,existing,,,,Cause to change from a liquid to a solid or thickened state.,,,,,3,False,2026-12-06
 cloudy,cloudy,,,နောက်,,rec,general,existing,,,,(of liquids) clouded as with sediment.,,,,,0,False,2026-12-06
 clove,clove,,,လေးညှင်းပွင့်,လေးညှင်း,rec,agri,,,,,,,,,,0,False,
-cluster-bean,cluster bean,,,ပဲပုဇွန်,,rec,agri,,,,,,,,,,0,False,
+cluster-bean,cluster bean,,,ပဲပုဇွန်,,rec,agri,,,,,Drought-tolerant herb grown for forage and for its seed which yield a gum used as a thickening agent or sizing material.,,,,,0,False,
 clutch,clutch,離合器,,ကလပ်,,open,transport,borrowing,,,,,,,,,0,False,
 cock,cock,,,ကြက်ဖ,,rec,general,existing,,,,Adult male chicken.,,,,,0,False,2026-12-06
 cocoa,cocoa,,,ကိုကိုး,ကိုးကိုး,rec,agri,,,,,,,,,,0,False,
@@ -431,7 +431,7 @@ coconut-fibre,"coconut fibre, coir",椰絲,,အုန်းဆံ,,rec,agri,,,,,
 coconut-flower,coconut flower,椰子花,,အုန်းပန်း,,rec,agri,,,,,,,,,,0,False,
 coconut-leaf-beetle,coconut leaf beetle,紅胸葉蟲,,ရင်နီရွက်ပိုး,,rec,pest,,,,,,,,,,0,False,
 coconut-milk,coconut milk,,,အုန်းနို့,,rec,general,existing,,,,White liquid obtained from compressing fresh coconut meat.,,,,,0,False,2026-12-06
-cofactor,cofactor,輔酶,,ကစော်ကူဒြပ်,,rec,chem,,,,,,,,,,0,False,
+cofactor,cofactor,輔酶,,ကစော်ကူဒြပ်,,rec,chem,,,,,A substance (as a coenzyme) that must join with another to produce a given result.,,,,,0,False,
 coffee,coffee,,,ကော်ဖီ,ကာဖီ,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
 coffee-berry-borer,coffee berry borer (CBB),咖啡果小蠹,,ကော်ဖီသီးလုံးဖောက်ပိုး,,rec,pest,,Hypothenemus hampei,,,,,,,,0,False,
 coffee-hard-scale,coffee hard scale,咖啡硬介殼蟲,,ကော်ဖီအမာခွံပိုးစေးနှဲ,,rec,pest,,,,,,,,,,0,False,
@@ -443,7 +443,7 @@ collar-rot,collar rot,,,ပင်ခြေပုပ်ရောဂါ,,rec,pest,
 colleague,colleague,一起工作的人、同事、同僚,,လုပ်ဖေါ်လုပ်ဖက်,,rec,general,existing,,,,An associate that one works with.,,,,,0,False,2026-12-06
 collect,collect,,,စုစည်း,,rec,general,existing,,,,Get or bring together.,,,,,0,False,2026-12-06
 college,college,,,ကောလိပ်,,open,work,borrowing,,,,,,,,,0,False,2026-12-06
-colloid,colloid,膠質,,ကော်ပစ္စည်း,,rec,chem,,,,,,,,,,0,False,
+colloid,colloid,膠質,,ကော်ပစ္စည်း,,rec,chem,,,,,A mixture with properties between those of a solution and fine suspension.,,,,,0,False,
 colombia,Colombia,,,ကိုလံဘီယာနိုင်ငံ,,rec,general,existing,,,,A republic in northwestern South America with a coastline on the Pacific Ocean and the Caribbean Sea; achieved independence from Spain in 1821 under the leadership of Simon Bolivar; Spanish is the official language.,,,,,0,False,2026-12-06
 colon,colon,結腸,,အူမကြီး,,rec,health,existing,,,,The part of the large intestine between the cecum and the rectum; it extracts moisture from food residues before they are excreted.,,,,,0,False,2026-12-06
 color,color,,,အရောင်,,rec,general,existing,,,,A visual attribute of things that results from the light they emit or transmit or reflect.,,,,,0,False,2026-12-06
@@ -481,11 +481,11 @@ construct,construct,,,တည်,,rec,general,existing,,,,Make by combining mater
 contend,contend,奮鬥、戰、戰鬥,,ရန်ဖြစ်,,rec,general,existing,,,,Be engaged in a fight; carry on a fight.,,,,,0,False,2026-12-06
 continent,continent,,,တိုက်,,rec,general,existing,,,,One of the large landmasses of the earth.,,,,,0,False,2026-12-06
 copper,copper,銅,,ကြေးနီ,,rec,chem,,,,,,,,,,0,False,
-copper-sulfate,copper sulfate,硫酸銅,,ဒုတ္ထာ,,rec,chem,,,,,,,,,,0,False,
+copper-sulfate,copper sulfate,硫酸銅,,ဒုတ္ထာ,,rec,chem,,,,,A copper salt made by the action of sulfuric acid on copper oxide.,,,,,0,False,
 cord,cord,索、繩、繩子,,ကြိုး,,rec,general,existing,,,,A line made of twisted fibers or threads.,,,,,0,False,2026-12-06
 coriander-leaf,"coriander leaf, fresh coriander green",,,နံနံပင်,,rec,agri,,,,,,,,,,0,False,
-coriander-plant,coriander plant,香菜,,နံနံပင်,,rec,agri,,,,,,,,,,0,False,
-coriander-seed,coriander seed,,,နံနံစေ့,,rec,agri,,,,,,,,,,0,False,
+coriander-plant,coriander plant,香菜,,နံနံပင်,,rec,agri,,,,,Old World herb with aromatic leaves and seed resembling parsley.,,,,,0,False,
+coriander-seed,coriander seed,,,နံနံစေ့,,rec,agri,,,,,Dried coriander seeds used whole or ground.,,,,,0,False,
 corn-borer,corn borer,玉米螟蟲,,ပြောင်းစေ့ထိုးပိုး,,rec,pest,,,,,,,,,,0,False,
 corn-earworm,corn earworm,玉米穗蟲(青蟲),,ပြောင်းရွက်စားပိုး,,rec,pest,,Helicoverpa zea,,,,,,,,0,False,
 cornflower,cornflower,矢車菊,,ဘိသိက်ပန်း,,rec,agri,,Centaurea cyanus,,,,,,,,0,False,
@@ -516,7 +516,7 @@ croton,croton,變葉木,,ရွက်လှ,,rec,agri,,Codiaeum variegatum,,,,,,
 cry,cry,哭、哭泣、悲嘆,,ငို,,rec,general,existing,,,,"Shed tears because of sadness, rage, or pain.",,,,,0,False,2026-12-06
 cucumber,cucumber,黃瓜,,သခွားသီး,,rec,agri,,Cucumis sativus,,,,,,,,0,False,
 cumin,cumin,,,ဇီယာ,ဇီရာ,rec,agri,,,,,,,,,,0,False,
-cumin-seed-sweet-cumin,cumin seed,,,ဇီယာစေ့,,rec,agri,,,,,,,,,,0,False,
+cumin-seed-sweet-cumin,cumin seed,,,ဇီယာစေ့,,rec,agri,,,,,Aromatic seeds of the cumin herb of the carrot family.,,,,,0,False,
 cup,cup,杯、杯子,,ခွက်,,rec,general,existing,,,,A small open container usually used for drinking; usually has a handle.,,,,,0,False,2026-12-06
 currency,currency,貨幣,,ငွေစက္ကူ,,rec,general,existing,,,,The metal or paper medium of exchange that is presently used.,,,,,0,False,2026-12-06
 curry-leaf,curry leaf,,,ပျဉ်းတော်သိမ်ရွက်,,rec,agri,,,,,,,,,,0,False,
@@ -529,13 +529,13 @@ cycle-motorcycle,cycle (motorcycle),,,ဆိုင်ကယ်,,open,transport,b
 cyclone-atmosphere,cyclone (atmosphere),暴風、颶風,,လေမုန်တိုင်း,,rec,general,existing,,,,(meteorology) rapid inward circulation of air masses about a low pressure center; circling counterclockwise in the northern hemisphere and clockwise in the southern.,,,,,1,False,2026-12-06
 cyclone-windstorm,cyclone (windstorm),,,လေမုန်တိုင်း,,rec,general,existing,,,,A violent rotating windstorm.,,,,,2,False,2026-12-06
 cypress,cypress (Chamaecyparis),扁柏,,ကျောက်ခက်,,rec,agri,,Chamaecyparis,,,,,,,,0,False,
-cytochrome,cytochrome,細胞色素,,ဆဲလ်အရောင်ဒြပ်,,rec,agri,,,,,,,,,,0,False,
-dahlia,dahlia,大力花,,ဒေလီယာပန်း,ဒေလီယာ,rec,agri,,,,,,,,,,0,False,
+cytochrome,cytochrome,細胞色素,,ဆဲလ်အရောင်ဒြပ်,,rec,agri,,,,,(biochemistry) a class of hemoprotein whose principal biological function is electron transfer (especially in cellular respiration).,,,,,0,False,
+dahlia,dahlia,大力花,,ဒေလီယာပန်း,ဒေလီယာ,rec,agri,,,,,Any of several plants of or developed from the species Dahlia pinnata having tuberous roots and showy rayed variously colored flower heads; native to the mountains of Mexico and Central America and Colombia.,,,,,0,False,
 daikon-radish,daikon radish,白蘿蔔,,မုန်လာဥ,,rec,agri,,Raphanus sativus var. longipinnatus,,,,,,,,0,False,
-daisy,daisy,雛菊,,ဒေစီပန်း,,rec,agri,,,,,,,,,,0,False,
+daisy,daisy,雛菊,,ဒေစီပန်း,,rec,agri,,,,,Any of numerous composite plants having flower heads with well-developed ray flowers usually arranged in a single whorl.,,,,,0,False,
 dance,dance,,,က,,rec,general,existing,,,,Move in a graceful and rhythmical way.,,,,,0,False,2026-12-06
 dancing,dancing,舞蹈、跳舞,,အက,,rec,general,existing,,,,Taking a series of rhythmical steps (and movements) in time to music.,,,,,0,False,2026-12-06
-dandelion,dandelion,蒲公英,,ဒုဓလီပန်း,ဒုဓလီ,rec,agri,,,,,,,,,,0,False,
+dandelion,dandelion,蒲公英,,ဒုဓလီပန်း,ဒုဓလီ,rec,agri,,,,,Any of several herbs of the genus Taraxacum having long tap roots and deeply notched leaves and bright yellow flowers followed by fluffy seed balls.,,,,,0,False,
 danger,danger,危險、威脅,,ဘေး,,rec,general,existing,,,,The condition of being susceptible to harm or injury.,,,,,0,False,2026-12-06
 dark-illumination,dark (illumination),夜色、暗、陰暗,,အမှောင်,,rec,general,existing,,,,Absence of light or illumination.,,,,,1,False,2026-12-06
 dark-unenlightenment,dark (unenlightenment),,,အမှောင်,,rec,general,existing,,,,An unenlightened state.,,,,,5,False,2026-12-06
@@ -567,7 +567,7 @@ dew,dew,露、露水,,နှင်း,,rec,general,existing,,,,Water that has co
 dialect,dialect,一群人使用的特定的詞彙、土語、方言,,အသံဝဲ,,rec,general,existing,,,,The usage or vocabulary that is characteristic of a specific group of people.,,,,,0,False,2026-12-06
 diameter,diameter,直徑,,အချင်း,,rec,agri,,,,,,,,,,0,False,
 diamondback-moth,diamondback moth,小菜蛾(吊絲蟲),,စိန်ကွက်ဖလံ,,rec,pest,,Plutella xylostella,,,,,,,,0,False,
-diatomaceous-earth,diatomaceous earth,矽藻土,硅藻土,ဒိုင်ယာတွန်ရေညှိမြေ,ပုရွက်ဆိတ်ဆေး,rec,agri,,,,,,,,,,0,False,
+diatomaceous-earth,diatomaceous earth,矽藻土,硅藻土,ဒိုင်ယာတွန်ရေညှိမြေ,ပုရွက်ဆိတ်ဆေး,rec,agri,,,,,A light soil consisting of siliceous diatom remains and often used as a filtering material.,,,,,0,False,
 die,die,去世、死亡、死去,,သေ,,rec,general,existing,,,,Pass from physical life and lose all bodily attributes and functions necessary to sustain life.,,,,,0,False,2026-12-06
 dieback,dieback,乾枯病,,ခြောက်ညိုးရောဂါ,,rec,pest,,,,,,,,,,0,False,
 dig-hollow,dig (hollow),,,တူး,,rec,general,existing,,,,Create by digging.,,,,,7,False,2026-12-06
@@ -631,7 +631,7 @@ egg,egg,卵、蛋、蛋類,,ဥ,,rec,general,existing,,,,Oval reproductive body 
 eggplant,"eggplant, aubergine",茄子,,ခရမ်းသီး,ခရမ်းကြွပ်သီး,rec,agri,,Solanum melongena,,,,,,,,0,False,
 elder,elder,西洋接骨木,,ပုလဲပန်း,အယ်ဒါပင်,rec,agri,,Sambucus nigra,,,,,,,,0,False,
 election,election,選舉,,ရွေးကောက်ပွဲ,,rec,general,existing,,,,A vote to select the winner of a position or political office.,,,,,0,False,2026-12-06
-electric-car,electric car,電動車,电动汽车,လျှပ်စစ်ကား,အီးဗွီ (EV),rec,transport,calque,,လျှပ်စစ် (electricity) + ကား (car),,,,,,,0,True,
+electric-car,electric car,電動車,电动汽车,လျှပ်စစ်ကား,အီးဗွီ (EV),rec,transport,calque,,လျှပ်စစ် (electricity) + ကား (car),,A car that is powered by electricity.,,,,,0,True,
 electric-fan,electric fan,風箱、鼓風機,,ပန်ကာ,,rec,general,existing,,,,A fan run by an electric motor.,,,,,0,False,2026-12-06
 electronics,electronics,電子學,,အီလက်ထရွန်နစ်,အီလက်ထရွန်နစ်ပညာ,rec,general,existing,,,,The branch of physics that deals with the emission and effects of electrons and with the use of electronic devices.,,,,,0,False,2026-12-06
 electroplate,electroplate,,,ငွေရည်စိမ်,,rec,general,existing,,,,Coat with metal by electrolysis.,,,,,0,False,2026-12-06
@@ -651,7 +651,7 @@ engineer,engineer,,,အင်ဂျင်နီယာ,,open,work,borrowing,,,,,,
 ensign,ensign,軍艦旗,,အလံ,,rec,general,existing,,,,Colors flown by a ship to show its nationality.,,,,,0,False,2026-12-06
 envelope,envelope,信封,,စာအိတ်,,rec,general,existing,,,,"A flat (usually rectangular) container for a letter, thin package, etc..",,,,,0,False,2026-12-06
 environmental-protection,environmental protection,環保,,သဘာ၀ပတ်၀န်းကျင်ကာကွယ်ရေး,,rec,agri,,,,,,,,,,0,False,
-enzyme,enzyme,酵素、酶,,ကစော်ဒြပ်,အင်ဇိုင်း,rec,chem,compound,,ကစော် + ဒြပ် (substance),,,,,,,0,False,
+enzyme,enzyme,酵素、酶,,ကစော်ဒြပ်,အင်ဇိုင်း,rec,chem,compound,,ကစော် + ဒြပ် (substance),,Any of several complex proteins that are produced by cells and act as catalysts in specific biochemical reactions.,,,,,0,False,
 eon,eon,萬古、無數的年代、極長時期,,ကမ္ဘာ,ကပ်,rec,general,existing,,,,An immeasurably long period of time.,,,,,0,False,2026-12-06
 epoch,epoch,時期、紀元,,ကပ်,အဏုယုဂ်,rec,general,existing,,,,A unit of geological time that is a subdivision of a period and is itself divided into ages.,,,,,0,False,2026-12-06
 era-geological-time,era (geological time),紀元,,ခေတ်,,rec,general,existing,,,,A major division of geological time; an era is usually divided into two or more periods.,,,,,2,False,2026-12-06
@@ -660,15 +660,15 @@ erase,erase,,,ဖျက်,,rec,general,existing,,,,Remove by or as if by rubbin
 eraser,eraser,擦子、橡皮、橡皮擦,,ခဲဖျက်,,rec,general,existing,,,,An implement used to erase something.,,,,,0,False,2026-12-06
 erode,erode,,,စား,,rec,general,existing,,,,Remove soil or rock.,,,,,0,False,2026-12-06
 erroneous,erroneous,,,မှား,,rec,general,existing,,,,Containing or characterized by error.,,,,,0,False,2026-12-06
-eruca-sativa,Eruca sativa,芝麻菜,,အာရူးဂူလာရွက်,,rec,agri,,,,,,,,,,0,False,
+eruca-sativa,Eruca sativa,芝麻菜,,အာရူးဂူလာရွက်,,rec,agri,,,,,Erect European annual often grown as a salad crop to be harvested when young and tender.,,,,,0,False,
 eruditeness,eruditeness,,,ပညာ,,rec,general,existing,,,,Profound scholarly knowledge.,,,,,0,False,2026-12-06
 essential-oil-distiller,essential oil distiller,精油提煉機,,စပါးလင်‌ပေါင်းအိုး,,rec,agri,,,,,,,,,,0,False,
 establish,establish,創辦、創立、建立,,ထောင်,,rec,general,existing,,,,Set up or found.,,,,,0,False,2026-12-06
 estonia,Estonia,,,အက်စတိုးနီးယားနိုင်ငံ,,rec,general,existing,,,,A republic in northeastern Europe on the Baltic Sea.,,,,,0,False,2026-12-06
-ethanol,ethanol,乙醇,,အရက်ပျံ,အီသနော,rec,chem,existing,,,,,,မြန်မာလို ရှိပြီးသား စကားလုံး ဖြစ်လို့ ဦးစားပေး သုံးထားပါတယ်။,"An existing Burmese word, used first.",緬甸文已有的詞，依原則 1 優先採用。,0,True,
+ethanol,ethanol,乙醇,,အရက်ပျံ,အီသနော,rec,chem,existing,,,,The intoxicating agent in fermented and distilled liquors; used pure or denatured as a solvent or in medicines and colognes and cleaning solutions and rocket fuel; proposed as a renewable clean-burning additive to gasoline.,,မြန်မာလို ရှိပြီးသား စကားလုံး ဖြစ်လို့ ဦးစားပေး သုံးထားပါတယ်။,"An existing Burmese word, used first.",緬甸文已有的詞，依原則 1 優先採用。,0,True,
 etymon,etymon,,,ရင်းမြစ်,,rec,general,existing,,,,A simple form inferred as the common basis from which related words in several languages can be derived by linguistic processes.,,,,,0,False,2026-12-06
 eucalyptus,eucalyptus,桉樹、尤加利樹,,ငှက်ခြောက်ပင်,ယူကလစ်တပ်ပင်;ယူကလစ်ပင်,rec,agri,,Eucalyptus,,,,,,,,0,False,
-euro,euro,,,ယူရို,,open,work,borrowing,,,,,,,,,0,False,2026-12-06
+euro,euro,,,ယူရို,,open,work,borrowing,,,,"The basic monetary unit of most members of the European Union (introduced in 1999); in 2002 twelve European nations (Germany, France, Belgium, Luxembourg, the Netherlands, Italy, Spain, Portugal, Ireland, Greece, Austria, Finland) adopted the euro as their basic unit of money and abandoned their traditional currencies.",,,,,0,False,2026-12-06
 euro-monetary-unit,euro (monetary unit),歐、歐元,,ယူရိုငွေ,,rec,general,existing,,,,"The basic monetary unit of most members of the European Union (introduced in 1999); in 2002 twelve European nations (Germany, France, Belgium, Luxembourg, the Netherlands, Italy, Spain, Portugal, Ireland, Greece, Austria, Finland) adopted the euro as their basic unit of money and abandoned their traditional currencies.",,,,,1,False,2026-12-06
 europe,Europe,,,ဥရောပ,,rec,general,existing,,,,The nations of the European continent collectively.,,,,,0,False,2026-12-06
 even,even,,,တောင်,,rec,general,existing,,,,Used as an intensive especially to indicate something unexpected.,,,,,0,False,2026-12-06
@@ -706,15 +706,15 @@ feed,feed,,,စာ,,rec,general,existing,,,,Food for domestic livestock.,,,,,0,F
 female-child,female child,女兒、女孩兒、女孩子,,သူငယ်မ,,rec,general,existing,,,,A youthful female person.,,,,,0,False,2026-12-06
 fennel,fennel,茴香,,စမုန်စပါး,စမုံစပါး,rec,agri,,Foeniculum vulgare,,,,,မြန်မာလို aniseed၊ dill၊ fennel သုံးမျိုးလုံးကို စမုန်စပါး လို့ ခေါ်လေ့ရှိပါတယ်။ အပင်မျိုး မတူပါဘူး။,"In Burmese, aniseed, dill and fennel are often all called စမုန်စပါး, though they are different plants.",緬甸文常把茴芹、蒔蘿、茴香都叫做 စမုန်စပါး，但它們是不同的植物。,0,False,
 fennel-leaf,fennel leaf,,,စမုန်စပါးရွက်,,rec,agri,,,,,,,,,,0,False,
-fennel-seed,fennel seed,,,စမုန်စပါးစေ့,,rec,agri,,,,,,,,,,0,False,
+fennel-seed,fennel seed,,,စမုန်စပါးစေ့,,rec,agri,,,,,Aromatic anis-scented seeds.,,,,,0,False,
 fennel-tuber,fennel tuber,,,စမုန်စပါးဥ,,rec,agri,,,,,,,,,,0,False,
 fenugreek,fenugreek,,,ပဲနံ့သာ,,rec,agri,,,,,,,,,,0,False,
 fenugreek-leaf,fenugreek leaf,,,ပဲနံ့သာရွက်,,rec,agri,,,,,,,,,,0,False,
-fenugreek-seed,fenugreek seed,,,ပဲနံ့သာစေ့,,rec,agri,,,,,,,,,,0,False,
+fenugreek-seed,fenugreek seed,,,ပဲနံ့သာစေ့,,rec,agri,,,,,Aromatic seeds used as seasoning especially in curry.,,,,,0,False,
 fermentation,fermentation,發酵,,ကစော်ဖောက်,,rec,agri,,,,,,,,,,0,False,
 ferredoxin,ferredoxin,鐵氧還蛋白,,သံအောက်ဆီဂျင်ပြန်ဖြစ်အသားဓာတ်,,rec,chem,,,,,,,,,,0,False,
-ferritin,ferritin,鐵蛋白,,သံအသားဓာတ်,,rec,chem,,,,,,,,,,0,False,
-fertilizer,fertilizer,肥料,,မြေသြဇာ,ဓာတ်မြေဩဇာ,rec,agri,,,,,,,,,,0,False,
+ferritin,ferritin,鐵蛋白,,သံအသားဓာတ်,,rec,chem,,,,,A protein containing 20% iron that is found in the intestines and liver and spleen; it is one of the chief forms in which iron is stored in the body.,,,,,0,False,
+fertilizer,fertilizer,肥料,,မြေသြဇာ,ဓာတ်မြေဩဇာ,rec,agri,,,,,Any substance such as manure or a mixture of nitrates used to make soil more fertile.,,,,,0,False,
 fertilizer-bag,fertilizer bag,肥料袋,,မြေဆီအိတ်,,rec,agri,,,,,,,,,,0,False,
 field-glass,field glass,小型望遠鏡、小望遠鏡、望遠鏡,,မှန်ပြောင်း,,rec,general,existing,,,,A small refracting telescope.,,,,,0,False,2026-12-06
 field-trip,field trip,,,လေ့လာရေးခရီး,,rec,general,existing,,,,A group excursion (to a museum or the woods or some historic place) for firsthand examination.,,,,,0,False,2026-12-06
@@ -759,7 +759,7 @@ foam,foam,,,ဆူ,,rec,general,existing,,,,Become bubbly or frothy or foaming.,
 fodder,fodder,,,ကျွဲစာ,နွားစာ;စာ,rec,general,existing,,,,Coarse food (especially for livestock) composed of entire plants or the leaves and stalks of a cereal crop.,,,,,0,False,2026-12-06
 foliar-fertilizer,foliar fertilizer,葉面肥,,အရွက်မျက်နှာပြင်မြေသြဇာ,,rec,agri,,,,,,,,,,0,False,
 food,food,滋養物、營養物、食品,,စာ,အစာ,rec,general,existing,,,,Any substance that can be metabolized by an animal to give energy and build tissue.,,,,,0,False,2026-12-06
-food-waste,food waste,廚餘,,စားကျွင်းစားကျန်,,rec,agri,,,,,,,,,,0,False,
+food-waste,food waste,廚餘,,စားကျွင်းစားကျန်,,rec,agri,,,,,Food that is discarded (as from a kitchen).,,,,,0,False,
 foot,foot,英尺,,ပေ,,rec,general,existing,,,,A linear unit of length equal to 12 inches or a third of a yard.,,,,,0,False,2026-12-06
 forbid,forbid,不準、嚴禁、禁止,,တား,,rec,general,existing,,,,Command against.,,,,,0,False,2026-12-06
 forefront,forefront,,,ဦး,,rec,general,existing,,,,The part in the front or nearest the viewer.,,,,,0,False,2026-12-06
@@ -787,17 +787,17 @@ fry,fry,,,ကြော်,,rec,general,existing,,,,Cook on a hot surface using f
 function,function,功能,,လုပ်ကိုင်မှု,ဆောင်ရွက်မှု;လုပ်ဆောင်မှု,rec,agri,,,,,,,,,,0,False,
 fungicide,fungicide,殺菌劑,,မှိုသတ်ဆေး,,rec,agri,,,,အပင်ရောဂါ ဖြစ်စေတဲ့ မှိုကို သတ်တဲ့ ဒါမှမဟုတ် ကြီးထွားမှု ဟန့်တားတဲ့ ဆေး။,A substance that kills fungi or stops them growing.,殺死真菌或抑制真菌生長的藥劑。,,,,0,False,
 galangal,galangal,,,ပဒဲကော,,rec,agri,,,,,,,,,,0,False,
-galingale,galingale,,,ပဒဲကော,,rec,agri,,,,,,,,,,0,False,
+galingale,galingale,,,ပဒဲကော,,rec,agri,,,,,European sedge having rough-edged leaves and spikelets of reddish flowers and aromatic roots.,,,,,0,False,
 gall-nut,gall nut,,,ပဉ္စကာနီသီး,,rec,agri,,,,,,,,,,0,False,
 game,game,遊戲,,ဂိမ်း,,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
 garam-masala,"garam masala, spice mixture, curry powder",,,ဟင်းချက်မှုန့်,,rec,agri,,,,,,,,,,0,False,
 garden,garden,種植園、花園,,ဥယျာဉ်,,rec,general,existing,,,,A plot of ground where plants are cultivated.,,,,,0,False,2026-12-06
-gardenia,gardenia,梔子花,,ဇီဇဝါ,ဇီဇဝါပန်း,rec,agri,,,,,,,,,,0,False,
+gardenia,gardenia,梔子花,,ဇီဇဝါ,ဇီဇဝါပန်း,rec,agri,,,,,Any of various shrubs and small trees of the genus Gardenia having large fragrant white or yellow flowers.,,,,,0,False,
 garland-chrysanthemum,garland chrysanthemum (wild),山茼蒿山茼蒿,,တောင်အော်ရွက်ရိုင်း,တောင်အော်ရွက်,rec,agri,,Glebionis coronaria,,,,,,,,0,False,
 garlic,garlic,大蒜,,ကြက်သွန်ဖြူ,,rec,agri,,,,,,,,,,0,False,
 garlic-chives,garlic chives,韭菜,,ဂျူးပင်,ဂျူးဆိုင် / ဂျိုုးချိုုင်,rec,agri,,Allium tuberosum,,,,,,,,0,False,
 garlic-pear,garlic pear,,,ခံတက်ပင်,,rec,agri,,,,,,,,,,0,False,
-gasket,gasket,墊片,,အခံပြား,ဂတ်စကက်,rec,transport,calque,,"အခံ (pad, base) + ပြား (flat piece)",,,,တရုတ် 墊片 (အခံ + အပြား) နဲ့ ဖွဲ့ပုံ တူပါတယ်။,After Chinese 墊片 'pad + piece'.,仿中文「墊片」：墊＋片。,0,True,
+gasket,gasket,墊片,,အခံပြား,ဂတ်စကက်,rec,transport,calque,,"အခံ (pad, base) + ပြား (flat piece)",,Seal consisting of a ring for packing pistons or sealing a pipe joint.,,တရုတ် 墊片 (အခံ + အပြား) နဲ့ ဖွဲ့ပုံ တူပါတယ်။,After Chinese 墊片 'pad + piece'.,仿中文「墊片」：墊＋片。,0,True,
 gasoline,gasoline,汽油,,ဓာတ်ဆီ,,rec,general,existing,,,,A volatile flammable mixture of hydrocarbons (hexane and heptane and octane etc.) derived from petroleum; used mainly as a fuel in internal-combustion engines.,,,,,0,False,2026-12-06
 gather,gather,,,စု,,rec,general,existing,,,,Assemble or get together.,,,,,0,False,2026-12-06
 gauze,gauze,紗布,,ပိတ်ကျဲစ,ပိတ်ကျဲ,rec,agri,,,,,,,,,,0,False,
@@ -839,7 +839,7 @@ grassland,grassland,,,မြက်ခင်းပြင်,,rec,general,existing
 greasy-spot,greasy spot,油脂病,,အဆီရောဂါ,,rec,pest,,,,,,,,,,0,False,
 greathearted,greathearted,,,လက်လွယ်,,rec,general,existing,,,,Noble and generous in spirit.,,,,,0,False,2026-12-06
 greece,Greece,,,ဂရိ,ဂရိနိုင်ငံ,rec,general,existing,,,,A republic in southeastern Europe on the southern part of the Balkan peninsula; known for grapes and olives and olive oil.,,,,,0,False,2026-12-06
-green-gram,green gram,,,ပဲတီစိမ်း,,rec,agri,,,,,,,,,,0,False,
+green-gram,green gram,,,ပဲတီစိမ်း,,rec,agri,,,,,Erect bushy annual widely cultivated in warm regions of India and Indonesia and United States for forage and especially its edible seeds; chief source of bean sprouts used in Chinese cookery; sometimes placed in genus Phaseolus.,,,,,0,False,
 green-scale,green scale,黃綠介殼蟲,,ဝါစိမ်းပိုးစေနှဲ,,rec,pest,,,,,,,,,,0,False,
 green-stem-lettuce,green stem lettuce,綠葉嫩莖萵苣,,ရွက်စိမ်းရိုးနုဆလတ်,,rec,agri,,Lactuca sativa,,,,,,,,0,False,
 green-stink-bug,green stink bug,綠蝽,,ကြမ်းပိုးစိမ်း,ဂျပိုးစိမ်း,rec,pest,,Nezara viridula,,,,,,,,0,False,
@@ -853,11 +853,11 @@ grow-bag,grow bag,美植袋,,မြေအိတ်,,rec,agri,,,,,,,,,,0,False,
 guangzhou,Guangzhou,,,ကွမ်ကျိုးမြို့,,rec,general,existing,,,,A city on the Zhu Jiang delta in southern China; the capital of Guangdong province and a major deep-water port.,,,,,0,False,2026-12-06
 guava,guava,芭樂,番石榴,မာလကာသီး,,rec,agri,,Psidium guajava,,,,,,,,0,False,
 guest,guest,客人、被邀請者,,ဧည့်သည်,,rec,general,existing,,,,A visitor to whom hospitality is extended.,,,,,0,False,2026-12-06
-guitar,guitar,,,ဂီတာ,ဂစ်တား,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
+guitar,guitar,,,ဂီတာ,ဂစ်တား,open,daily,borrowing,,,,A stringed instrument usually having six strings; played by strumming or plucking.,,,,,0,False,2026-12-06
 gummy-stem-blight,gummy stem blight,蔓枯病,,ပင်စည်အစေးထွက်ရောဂါ,နွယ်ညိုးရောဂါ,rec,pest,,,,,,,,,,0,False,
 gutter,gutter,簷槽,,မြောင်း,,rec,general,existing,,,,A channel along the eaves or on the roof; collects and carries away rainwater.,,,,,0,False,2026-12-06
 guyana,Guyana,,,ဂိုင်ယာနာနိုင်ငံ,,rec,general,existing,,,,"A republic in northeastern South America; formerly part of the British Empire, but it achieved independence from the United Kingdom in 1966.",,,,,0,False,2026-12-06
-gym,gym,,,ဂျင်မ်,ဂျင်,open,health,borrowing,,,,,,,,,0,False,2026-12-06
+gym,gym,,,ဂျင်မ်,ဂျင်,open,health,borrowing,,,,Athletic facility equipped for sports or physical training.,,,,,0,False,2026-12-06
 hack,hack,,,ဟက်,,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
 hacker,hacker,,,ဟက်ကာ,,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
 hall,hall,,,ခန်းမ,ဟော;ဟောလ်,rec,daily,,,,,,,,,,0,False,2026-12-06
@@ -872,10 +872,10 @@ heavy,heavy,密度大的、比重大的、沉重的,,လေးလံ,,rec,genera
 hedge,hedge,,,တိမ်း,တိမ်းရှောင်;ရှောင်တိမ်း,rec,general,existing,,,,"Avoid or try to avoid fulfilling, answering, or performing (duties, questions, or issues).",,,,,0,False,2026-12-06
 heel,heel,踵、鞋後跟,,ရှူးဖိနပ်တို့၏ခွာ,,rec,general,existing,,,,The bottom of a shoe or boot; the back part of a shoe or boot that touches the ground and provides elevation.,,,,,0,False,2026-12-06
 help,help,協助、幫、幫助,,မစ,,rec,general,existing,,,,Give help or assistance; be of service.,,,,,0,False,2026-12-06
-hemoglobin,hemoglobin,血紅素,,သွေးနီဒြပ်,ဟေမိုဂလိုဘင်,rec,chem;health,calque,,သွေး (blood) + နီ (red) + ဒြပ် (substance),,,,,,,0,False,
+hemoglobin,hemoglobin,血紅素,,သွေးနီဒြပ်,ဟေမိုဂလိုဘင်,rec,chem;health,calque,,သွေး (blood) + နီ (red) + ဒြပ် (substance),,A hemoprotein composed of globin and heme that gives red blood cells their characteristic color; function primarily to transport oxygen from the lungs to the body tissues.,,,,,0,False,
 herb,"herb, herbaceous plant",草本,,ပင်ပျော့,,rec,agri,,,,,,,,,,0,False,
 hero,hero,勇士、英雄,,လူစွမ်းကောင်း,,rec,general,existing,,,,A man distinguished by exceptional courage and nobility and strength.,,,,,0,False,2026-12-06
-hibiscus,hibiscus,木槿,,ခေါင်ရန်းပန်း,ခေါင်ရန်း,rec,agri,,,,,,,,,,0,False,
+hibiscus,hibiscus,木槿,,ခေါင်ရန်းပန်း,ခေါင်ရန်း,rec,agri,,,,,Any plant of the genus Hibiscus.,,,,,0,False,
 hide-body-covering,hide (body covering),毛皮、皮、皮膚,,အရေ,,rec,general,existing,,,,Body covering of a living animal.,,,,,2,False,2026-12-06
 hide-verb,hide (verb),藏、躲藏、隱匿,,မြှုပ်,,rec,general,existing,,,,Prevent from being seen or discovered.,,,,,3,False,2026-12-06
 high-value-cash-crop,high-value cash crop,高經濟作物,,စီးပွားဖြစ်သီးနှံ,,rec,agri,,,,,,,,,,0,False,
@@ -946,7 +946,7 @@ intention,intention,意向、意圖,,အကြံ,,rec,general,existing,,,,An ac
 intercropping,intercropping,套種,,ရောစိုက်ခြင်း,,rec,agri,,,,,,,,,,0,False,
 interest,interest,利息,,အတိုး,,rec,general,existing,,,,A fixed charge for borrowing money; usually a percentage of the amount borrowed.,,,,,0,False,2026-12-06
 international,international,國際的,,အပြည်ပြည်ဆိုင်ရာ,,rec,general,existing,,,,Concerning or belonging to all or at least two or more nations.,,,,,0,False,2026-12-06
-internet,internet,網際網路,,အင်တာနက်,,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
+internet,internet,網際網路,,အင်တာနက်,,open,tech,borrowing,,,,A computer network consisting of a worldwide network of computer networks that use the TCP/IP network protocols to facilitate data transmission and exchange.,,,,,0,False,2026-12-06
 interpreter,interpreter,,,စကားပြန်,,rec,general,existing,,,,Someone who mediates between speakers of different languages.,,,,,0,False,2026-12-06
 interrupt-act,interrupt (act),,,နှောင့်ယှက်,နှောင့်,rec,general,existing,,,,Destroy the peace or tranquility of.,,,,,3,False,2026-12-06
 interrupt-chime-in,interrupt (chime in),中斷、干擾、打斷,,နှောင့်ယှက်,နှောင့်,rec,general,existing,,,,Interfere in someone else's activity.,,,,,4,False,2026-12-06
@@ -987,7 +987,7 @@ kazakhstan,Kazakhstan,,,ကာဇက်စတန်,,rec,general,existing,,,,A l
 kidnap,kidnap,拐帶、綁架、綁票,,အဓမ္မခေါ်သွား,,rec,general,existing,,,,Take away to an undisclosed location against their will and usually in order to extract a ransom.,,,,,0,False,2026-12-06
 kidney,kidney,腎、腎臟、腰子,,ကျောက်ကပ်,,rec,health,existing,,,,Either of two bean-shaped excretory organs that filter wastes (especially urea) from the blood and excrete them and water in urine.,,,,,0,False,2026-12-06
 kidney-stone,kidney stone,,,ကျောက်,,rec,general,existing,,,,A calculus formed in the kidney.,,,,,0,False,2026-12-06
-kilometre,kilometre,,,ကီလိုမီတာ,,open,transport,borrowing,,,,,,,,,0,False,2026-12-06
+kilometre,kilometre,,,ကီလိုမီတာ,,open,transport,borrowing,,,,A metric unit of length equal to 1000 meters (or 0.621371 miles).,,,,,0,False,2026-12-06
 kind,kind,,,မျိုး,,rec,general,existing,,,,A category of things distinguished by some common characteristic or quality.,,,,,0,False,2026-12-06
 king-of-bitters,king of bitters,,,ငရုတ်ခါးမျိုး,ငရုတ်ခါးမျုိုး,rec,agri,,,,,,,,,,0,False,
 kite,kite,風箏,,စွန်,,rec,general,existing,,,,Plaything consisting of a light frame covered with tissue paper; flown in wind at end of a string.,,,,,0,False,2026-12-06
@@ -995,7 +995,7 @@ kiwi,kiwi,奇異果,猕猴桃,ကီဝီသီး,,rec,agri,,,,,,,,,,0,False,
 knee,knee,膝、膝關節、膝蓋,,ဒူး,,rec,health,existing,,,,Hinge joint in the human leg connecting the tibia and fibula with the femur and protected in front by the patella.,,,,,0,False,2026-12-06
 knife,knife,刀、刀子,,ဓား,,rec,general,existing,,,,Edge tool used as a cutting instrument; has a pointed blade with a sharp edge and a handle.,,,,,0,False,2026-12-06
 knol-kohl,knol-kohl,,,နိုကိုဥ,,rec,agri,,,,,,,,,,0,False,
-knotgrass,knotgrass,,,ပုစွန်စာရွက်,,rec,agri,,,,,,,,,,0,False,
+knotgrass,knotgrass,,,ပုစွန်စာရွက်,,rec,agri,,,,,Low-growing weedy grass with spikelets along the leaf stems.,,,,,0,False,
 konjac,konjac,蒟蒻,,ဝဥ,,rec,agri,,Amorphophallus konjac,,,,,,,,0,False,
 korea,Korea,,,ကိုရီးယား,,rec,general,existing,,,,An Asian peninsula (off Manchuria) separating the Yellow Sea and the Sea of Japan; the Korean name is Dae-Han-Min-Gook or Han-Gook.,,,,,0,False,2026-12-06
 kudzu-root,kudzu root,葛根,,ကုဇုမြစ်,,rec,agri,,Pueraria lobata,,,,,,,,0,False,
@@ -1003,7 +1003,7 @@ kwan-yin,Kwan-yin,,,ကွမ်ယင်,ကွမ်ယင်မယ်တေ�
 kyrgyzstan,Kyrgyzstan,,,ကာဂျစ်စတန်,,rec,general,existing,,,,A landlocked republic in west central Asia bordering on northwestern China; formerly an Asian soviet but became independent in 1991.,,,,,0,False,2026-12-06
 k-co,K₂CO₃,碳酸鉀,,ပိုတက်စီယမ်ကာဗွန်နိတ်,,open,chem,,,,,,,,,,0,False,
 lablab-bean,"lablab bean, kidney bean",,,ပဲကြီး,,rec,agri,,,,,,,,,,0,False,
-laburnum,laburnum,金鏈花,,ငုဝါပန်းတစ်မျိုး,,rec,agri,,,,,,,,,,0,False,
+laburnum,laburnum,金鏈花,,ငုဝါပန်းတစ်မျိုး,,rec,agri,,,,,Flowering shrubs or trees having bright yellow flowers; all parts of the plant are poisonous.,,,,,0,False,
 lactic-acid-bacteria,lactic acid bacteria,乳酸菌,,နို့ချဉ်မှို,,rec,agri,,,,,,,,,,0,False,
 ladybird,ladybird,瓢蟲,,လိပ်ခုံးကျိုင်း,လေဒီဘတ်ပိုးတောင်မာ,rec,pest,,,,,,,,,,0,False,
 lakh,lakh,十萬,,သိန်း,,rec,agri,,,,,,,,,,0,False,
@@ -1011,7 +1011,7 @@ land-object,land (object),土地、地、地面,,ကုန်း,,rec,general,ex
 land-object-2,"land (object, 2)",,,မြေ,,rec,general,existing,,,,Material in the top layer of the surface of the earth in which plants can grow (especially with reference to its quality or use).,,,,,2,False,2026-12-06
 language,language,語言,,ဘာသာစကား,စကား,rec,general,existing,,,,A systematic means of communicating by the use of sounds or conventional symbols.,,,,,0,False,2026-12-06
 lao,Lao,,,လာအိုစာ,,rec,general,existing,,,,The Tai language of a Buddhist people living in the area of the Mekong River in Thailand and Laos.,,,,,0,False,2026-12-06
-laptop,laptop,,,လက်ပ်တော့,,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
+laptop,laptop,,,လက်ပ်တော့,,open,tech,borrowing,,,,A portable computer small enough to use in your lap.,,,,,0,False,2026-12-06
 larch,larch,落葉松,,ထင်းရှူးပင်တစ်မျိုး,,rec,agri,,Larix,,,,,,,,0,False,
 large-intestine,large intestine,,,အူမကြီး,,rec,health,existing,,,,Beginning with the cecum and ending with the rectum; includes the cecum and the colon and the rectum; extracts moisture from food residues which are later excreted as feces.,,,,,0,False,2026-12-06
 larva,larva,幼蟲,,အကောင်လောင်း,ပိုးတီ,rec,pest,,,,,,,,,,0,False,
@@ -1081,7 +1081,7 @@ little,little,,,ကလေး,,rec,general,existing,,,,"(of children and animals)
 little-brother,little brother,,,ညီ,,rec,general,existing,,,,A younger brother.,,,,,0,False,2026-12-06
 little-sister,little sister,,,ညီမ,,rec,general,existing,,,,A younger sister.,,,,,0,False,2026-12-06
 liver,liver,肝、肝臟,,အသည်း,,rec,health,existing,,,,Large and complicated reddish-brown glandular organ located in the upper right portion of the abdominal cavity; secretes bile and functions in metabolism of protein and carbohydrate and fat; synthesizes substances involved in the clotting of the blood; synthesizes vitamin A; detoxifies poisonous substances and breaks down worn-out erythrocytes.,,,,,0,False,2026-12-06
-loanword,loanword,外來語、借詞,,ချေးငှားစကားလုံး,,rec,daily,calque,,ချေးငှား (borrow) + စကားလုံး (word),,,,,,,0,True,2026-12-05
+loanword,loanword,外來語、借詞,,ချေးငှားစကားလုံး,,rec,daily,calque,,ချေးငှား (borrow) + စကားလုံး (word),,A word borrowed from another language; e.g. `blitz' is a German word borrowed into modern English.,,,,,0,True,2026-12-05
 logic-common-sense,logic (common sense),,,ယုတ္တိ,,rec,general,existing,,,,Reasoned and reasonable judgment.,,,,,2,False,2026-12-06
 logic-philosophy,logic (philosophy),,,ယုတ္တိဗေဒ,တက္ကဗေဒ,rec,general,existing,,,,The branch of philosophy that analyzes inference.,,,,,1,False,2026-12-06
 logic-system,logic (system),,,ယုတ္တိ,,rec,general,existing,,,,A system of reasoning.,,,,,5,False,2026-12-06
@@ -1095,13 +1095,13 @@ loquat,loquat,枇杷,,တရုတ်နှင်းသီး,,rec,agri,,Eriobot
 lotus,lotus,荷花,,ကြာပန်း,ကြာပင်;ကြာ,rec,agri,,,,,,,,,,0,False,
 lotus-root,lotus root,蓮藕,,ကြာစွယ်,,rec,agri,,Nelumbo nucifera,,,,,,,,0,False,
 loud,loud,吵鬧的、喧囂的、喧鬧的,,ကျယ်,,rec,general,existing,,,,Characterized by or producing sound of great volume or intensity.,,,,,0,False,2026-12-06
-loudspeaker,loudspeaker,,,အသံချဲ့စက်,လောက်စပီကာ;လော်စပီကာ,rec,tech,,,,,,,,,,0,False,2026-12-06
+loudspeaker,loudspeaker,,,အသံချဲ့စက်,လောက်စပီကာ;လော်စပီကာ,rec,tech,,,,,Electro-acoustic transducer that converts electrical signals into sounds loud enough to be heard at a distance.,,,,,0,False,2026-12-06
 louse,louse,寄生蟲、蝨、蝨子,,သန်း,,rec,general,existing,,,,Wingless usually flattened bloodsucking insect parasitic on warm-blooded animals.,,,,,0,False,2026-12-06
 love,love,,,အချစ်,,rec,general,existing,,,,A strong positive emotion of regard and affection.,,,,,0,False,2026-12-06
 lukewarm,lukewarm,,,နွေး,,rec,general,existing,,,,Moderately warm.,,,,,0,False,2026-12-06
 lumber,lumber,製材、成材、方材,,သစ်,,rec,general,existing,,,,The wood of trees cut and prepared for use as building material.,,,,,0,False,2026-12-06
 lungi,lungi,腰布、長布料,,လုံချည်,,rec,general,existing,,,,A long piece of brightly colored cloth (cotton or silk) used as clothing (a skirt or loincloth or sash etc.) in India and Pakistan and Burma.,,,,,0,False,2026-12-06
-lutein,lutein,葉黃素,,ရွက်ဝါဒြပ်,လူတင်း,rec,chem,calque,,ရွက် (leaf) + ဝါ (yellow) + ဒြပ် (substance),,,,တရုတ် 葉黃素 (အရွက် + ဝါ + ဒြပ်) နဲ့ ဖွဲ့ပုံ တူပါတယ်။,"Same formation as Chinese 葉黃素, 'leaf + yellow + substance'.",構詞與中文「葉黃素」相同：葉＋黃＋素。,0,True,
+lutein,lutein,葉黃素,,ရွက်ဝါဒြပ်,လူတင်း,rec,chem,calque,,ရွက် (leaf) + ဝါ (yellow) + ဒြပ် (substance),,Yellow carotenoid pigments in plants and animal fats and egg yolks.,,တရုတ် 葉黃素 (အရွက် + ဝါ + ဒြပ်) နဲ့ ဖွဲ့ပုံ တူပါတယ်။,"Same formation as Chinese 葉黃素, 'leaf + yellow + substance'.",構詞與中文「葉黃素」相同：葉＋黃＋素。,0,True,
 luxembourg-ville,Luxembourg-Ville,,,လူဇင်ဘတ်နိုင်ငံ,,rec,general,existing,,,,The capital and largest city of Luxembourg.,,,,,0,False,2026-12-06
 lynx,lynx,山貓、猞猁,,ကြောင်မြီးတို,,rec,general,existing,,,,Short-tailed wildcats with usually tufted ears; valued for their fur.,,,,,0,False,2026-12-06
 macadamia,macadamia,夏威夷豆,,မက္ကာဒေးမီးယား,,rec,agri,,Macadamia,,,,,,,,0,False,
@@ -1121,7 +1121,7 @@ malay,Malay,,,မလေး,မလေးလူမျိုး;ပသျှူး;
 malay-peninsula,Malay Peninsula,,,မလေး ကျွန်းဆွယ်,,rec,general,existing,,,,A peninsula in southeastern Asia occupied by parts of Malaysia and Thailand and Myanmar.,,,,,0,False,2026-12-06
 manager,manager,經理、主管,,တာဝန်ခံ,မန်နေဂျာ,both,work,extension,,တာဝန် (duty) + ခံ (bear),,,,,,,0,True,
 mancozeb,mancozeb,鋅錳乃浦,,မန်ကိုဇက်,,open,chem,,,,,,,,,,0,False,
-mandolin,mandolin,,,မယ်ဒလင်,မယ်ဒိုလင်,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
+mandolin,mandolin,,,မယ်ဒလင်,မယ်ဒိုလင်,open,daily,borrowing,,,,"A stringed instrument related to the lute, usually played with a plectrum.",,,,,0,False,2026-12-06
 manfully,manfully,男子氣概地、雄偉地,,ကျားကျားလျားလျား,,rec,general,existing,,,,In a manful manner; with qualities thought to befit a man.,,,,,0,False,2026-12-06
 mango,mango,芒果,,သရက်သီး,,rec,agri,,Mangifera indica,,,,,,,,0,False,
 mangosteen,mangosteen,,,မင်းကွတ်,,rec,general,existing,,,,Two- to three-inch tropical fruit with juicy flesh suggestive of both peaches and pineapples.,,,,,0,False,2026-12-06
@@ -1138,14 +1138,14 @@ medicine,medicine,醫學、方劑學,,အာယုဗ္ဗေဒ,,rec,general,e
 meet,meet,使聚攏、使聚集、相遇,,စုရုံး,,rec,general,existing,,,,Collect in one place.,,,,,0,False,2026-12-06
 membrane,membrane,膜,,အမြှေးပါး,အမြှေး,rec,agri,,,,,,,,,,0,False,
 menagerie,menagerie,動物園,,တိရစ္ဆာန်ဥယျာဉ်,တိရစ္ဆာန်ရုံ,rec,general,existing,,,,The facility where wild animals are housed for exhibition.,,,,,0,False,2026-12-06
-mentha,Mentha,薄荷,,ပူစီနံ,,rec,agri,,,,,,,,,,0,False,
+mentha,Mentha,薄荷,,ပူစီနံ,,rec,agri,,,,,Mint plants.,,,,,0,False,
 menthol,menthol,薄荷腦（薄荷醇）,,ပရုတ်အေး,,rec,chem,,,,,,,,,,0,False,
 merchandise,merchandise,產品、製品、商品,,ကုန်,,rec,general,existing,,,,Commodities offered for sale.,,,,,0,False,2026-12-06
 mercury,mercury,水銀、汞,,ပြဒါး,,rec,general,existing,,,,A heavy silvery toxic univalent and bivalent metallic element; the only metal that is liquid at ordinary temperatures.,,,,,0,False,2026-12-06
 metabolism,metabolism,新陳代謝,,ဇီဝအားပြောင်းခြင်း,,rec,agri,,,,,,,,,,0,False,
 metallic-element,metallic element,金屬、金屬元素,,သတ္တု,,rec,general,existing,,,,Any of several chemical elements that are usually shiny solids that conduct heat or electricity and can be formed into sheets etc..,,,,,0,False,2026-12-06
 metarhizium-anisopliae,Metarhizium anisopliae,黑殭菌,,ဖုတ်မှိုမဲ,,rec,agri,,,,,,,,,,0,False,
-methanol,methanol,甲醇,,သစ်သားအရက်ပျံ,မက်သနော,rec,chem,calque,,သစ်သား (wood) + အရက်ပျံ (spirit),,,,အင်္ဂလိပ် wood alcohol (သစ်သား + အရက်ပျံ) ကို ဘာသာပြန်ထားတာ ဖြစ်ပါတယ်။,A calque of English 'wood alcohol'.,仿英文 wood alcohol（木精）。,0,True,
+methanol,methanol,甲醇,,သစ်သားအရက်ပျံ,မက်သနော,rec,chem,calque,,သစ်သား (wood) + အရက်ပျံ (spirit),,A light volatile flammable poisonous liquid alcohol; used as an antifreeze and solvent and fuel and as a denaturant for ethyl alcohol.,,အင်္ဂလိပ် wood alcohol (သစ်သား + အရက်ပျံ) ကို ဘာသာပြန်ထားတာ ဖြစ်ပါတယ်။,A calque of English 'wood alcohol'.,仿英文 wood alcohol（木精）。,0,True,
 method,method,做法、辦法、方法,,စနစ်,,rec,general,existing,,,,"A way of doing something, especially a systematic way; implies an orderly logical arrangement (usually in steps).",,,,,0,False,2026-12-06
 metre,metre,,,မီတာ,,open,transport,borrowing,,,,,,,,,0,False,2026-12-06
 metric-unit,metric unit,十進位制單位,,မက်ထရစ်,,rec,general,existing,,,,A decimal unit of measurement of the metric system (based on meters and kilograms and seconds).,,,,,0,False,2026-12-06
@@ -1156,8 +1156,8 @@ microbial-activation-method,microbial activation method,微生物活化法,,အ�
 microbial-fertilizer,microbial fertilizer,菌肥,,မှိုမြေဆွေး,ပိုးမြေဆွေး,rec,agri,,,,,,,,,,0,False,
 microbial-inoculant-fertilizer,microbial inoculant fertilizer,微生物菌肥,,စပါးခွံမြေဆွေး,,rec,agri,,,,,,,,,,0,False,
 microbial-solution,microbial solution,微生物菌水,,အဏုဇီဝမှိုရည်,,rec,agri,,,,,,,,,,0,False,
-microorganism,microorganism,微生物,,အဏုဇီဝ,,rec,agri,,,,,,,,,,0,False,
-microphone,microphone,,,မိုက်ကရိုဖုန်း,,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
+microorganism,microorganism,微生物,,အဏုဇီဝ,,rec,agri,,,,,Any organism of microscopic size.,,,,,0,False,
+microphone,microphone,,,မိုက်ကရိုဖုန်း,,open,tech,borrowing,,,,Device for converting sound waves into electrical energy.,,,,,0,False,2026-12-06
 middle-part,middle (part),中期、中間,,မဇ္ဇိမ,,rec,general,existing,,,,An intermediate part or section; - Aristotle.,,,,,2,False,2026-12-06
 middle-point,middle (point),中、中期、中間,,မဇ္ဇိမ,,rec,general,existing,,,,Time between the beginning and the end of a temporal period.,,,,,4,False,2026-12-06
 middle-ages,Middle Ages,中世紀、中古、中古時代,,အမှောင်ခေတ်,,rec,general,existing,,,,The period of history between classical antiquity and the Italian Renaissance.,,,,,0,False,2026-12-06
@@ -1171,7 +1171,7 @@ military-academy,military academy,,,စစ်တက္ကသိုလ်,,rec,ge
 military-training,military training,,,စစ်သင်တန်း,,rec,general,existing,,,,Training soldiers in military procedures.,,,,,0,False,2026-12-06
 milk-beverage,milk (beverage),奶、牛奶,,နို့,,rec,general,existing,,,,A white nutritious liquid secreted by mammals and used as food by human beings.,,,,,1,False,2026-12-06
 milk-foodstuff,milk (foodstuff),,,နို့,,rec,general,existing,,,,Any of several nutritive milklike liquids.,,,,,4,False,2026-12-06
-milk-powder,milk powder,牛奶粉,,နှို့မှုန့်,,rec,agri,,,,,,,,,,0,False,
+milk-powder,milk powder,牛奶粉,,နှို့မှုန့်,,rec,agri,,,,,Dehydrated milk.,,,,,0,False,
 milk-tomato,milk tomato (pale cherry tomato),牛奶蕃茄,,နွားနို့ခရမ်းချဉ်,,rec,agri,,,,,,,,,,0,False,
 millipede,millipede,千足蟲,,ကင်းနားသန်,,rec,pest,,,,,,,,,,0,False,
 mind,mind,,,အကြံ,,rec,general,existing,,,,Your intention; what you intend to do.,,,,,0,False,2026-12-06
@@ -1196,11 +1196,11 @@ moringa,"moringa, drumstick tree",辣木,,ဒန့်တလွန်,,rec,agri,
 morning,morning,上午、午前、拂曉,,နံနက်,,rec,general,existing,,,,The time period between dawn and noon.,,,,,0,False,2026-12-06
 moscow,Moscow,,,မော်စကို,,rec,general,existing,,,,A city of central European Russia; formerly capital of both the Soviet Union and Soviet Russia; since 1991 the capital of the Russian Federation.,,,,,0,False,2026-12-06
 moses-in-the-cradle,Moses-in-the-cradle,紫背萬年青,,ဂမုန်းပင်,,rec,agri,,Tradescantia spathacea,,,,,,,,0,False,
-moss,moss,青苔,,မြေပြစ်ပင်,ရေညှိ,rec,agri,,,,,,,,,,0,False,
+moss,moss,青苔,,မြေပြစ်ပင်,ရေညှိ,rec,agri,,,,,Tiny leafy-stemmed flowerless plants.,,,,,0,False,
 moth,moth,蛾,,ပိုးဖလံ,,rec,pest,,,,,,,,,,0,False,
 mother,mother,媽媽、娘、母,,အမေ,အမိ,rec,general,existing,,,,A woman who has given birth to a child (also used as a term of address to your mother).,,,,,0,False,2026-12-06
 motorboat,motorboat,,,မော်တော်ဘုတ်,,open,transport,borrowing,,,,,,,,,0,False,2026-12-06
-motorcar,motorcar,,,မော်တော်ကား,,open,transport,borrowing,,,,,,,,,0,False,2026-12-06
+motorcar,motorcar,,,မော်တော်ကား,,open,transport,borrowing,,,,A motor vehicle with four wheels; usually propelled by an internal combustion engine.,,,,,0,False,2026-12-06
 mountain,mountain,大山、山、山脈,,တောင်,,rec,general,existing,,,,A land mass that projects well above its surroundings; higher than a hill.,,,,,0,False,2026-12-06
 mountain-goat,mountain goat,石山羊、雪羊,,တောင်ဆိတ်,,rec,general,existing,,,,Sure-footed mammal of mountainous northwestern North America.,,,,,0,False,2026-12-06
 mouth,mouth,口、口腔、嘴,,ပါးစပ်,,rec,health,existing,,,,The opening through which food is taken in and vocalizations emerge.,,,,,0,False,2026-12-06
@@ -1209,7 +1209,7 @@ much,much,,,များ,,rec,general,existing,,,,(quantifier used with mass nou
 mud,mud,泥、泥土、泥漿,,ဗွက်,,rec,general,existing,,,,Water soaked soil; soft wet earth.,,,,,0,False,2026-12-06
 mulberry,mulberry,桑葚,,ပိုးစာပင်,,rec,agri,,Morus,,,,,,,,0,False,
 mule,mule,馬騾、騾,,လား,,rec,general,existing,,,,Hybrid offspring of a male donkey and a female horse; usually sterile.,,,,,0,False,2026-12-06
-mung-bean,mung bean,,,ပဲတီ,ပဲနောက်,rec,agri,,,,,,,,,,0,False,
+mung-bean,mung bean,,,ပဲတီ,ပဲနောက်,rec,agri,,,,,Erect bushy annual widely cultivated in warm regions of India and Indonesia and United States for forage and especially its edible seeds; chief source of bean sprouts used in Chinese cookery; sometimes placed in genus Phaseolus.,,,,,0,False,
 murder,murder,兇殺、殺人、殺戮,,လူသတ်မှု,,rec,general,existing,,,,Unlawful premeditated killing of a human being by a human being.,,,,,0,False,2026-12-06
 muscovado,muscovado (dark brown sugar),黑糖,,သကြားညို,,rec,agri,,,,,,,,,,0,False,
 mushroom-agaric,mushroom (agaric),,,မှို,,rec,agri,existing,,,,"Mushrooms and related fleshy fungi (including toadstools, puffballs, morels, coral fungi, etc.).",,,,,2,False,2026-12-06
@@ -1219,8 +1219,8 @@ mushroom-vegetable,mushroom (vegetable),,,မှို,,rec,general,existing,,,,
 mushroom-grow-bag,mushroom grow bag,菌菇包,,မှိုထုပ်,,rec,agri,,,,,,,,,,0,False,
 musk,musk,麝香,,ကတိုးပန်း,,rec,agri,,,,,,,,,,0,False,
 mustard-greens,mustard greens,芥菜,,မုန်ညှင်းစိမ်း,,rec,agri,,Brassica juncea,,,,,,,,0,False,
-mustard-oil,mustard oil,,,မုန်ညင်းဆီ,,rec,agri,,,,,,,,,,0,False,
-mustard-seed,mustard seed,,,မုန်ညင်းစေ့,,rec,agri,,,,,,,,,,0,False,
+mustard-oil,mustard oil,,,မုန်ညင်းဆီ,,rec,agri,,,,,Oil obtained from mustard seeds and used in making soap.,,,,,0,False,
+mustard-seed,mustard seed,,,မုန်ညင်းစေ့,,rec,agri,,,,,Black or white seeds ground to make mustard pastes or powders.,,,,,0,False,
 myanmar,Myanmar,,,ဗမာ,မြန်မာပြည်;ဗမာပြည်;ပြည်ထောင်စုမြန်မာနိုင်ငံတော်,rec,general,existing,,,,A mountainous republic in southeastern Asia on the Bay of Bengal.,,,,,0,False,2026-12-06
 myrrh,myrrh,沒藥,,မုရန်,မုရန်စေး,rec,agri,,Commiphora myrrha,,,,,,,,0,False,
 nag-complain,nag (complain),,,တွတ်,မြည်တွန်တောက်တီး,rec,general,existing,,,,Bother persistently with trivial complaints.,,,,,3,False,2026-12-06
@@ -1236,12 +1236,12 @@ narrow-leaf-water-spinach,narrow-leaf water spinach,竹葉空心菜,,ဝါး�
 narrow-leaved-paperbark,narrow-leaved paperbark,澳洲茶樹,,ဩစတြေးလျလက်ဖက်ပင်,,rec,agri,,Melaleuca alternifolia,,,,,,,,0,False,
 narrow-range-oil,narrow-range oil (horticultural oil),窄域油,,ကျုံ့ဆီ,ကျိုင်ယွိယို,rec,agri,,,,,,,,,,0,False,
 national-capital,national capital,,,မြို့တော်,,rec,general,existing,,,,The capital city of a nation.,,,,,0,False,2026-12-06
-nationality,nationality,,,လူမျိုး,,rec,general,existing,,,,People having common origins or traditions and often comprising a nation.,,,,,0,False,2026-12-06
+nationality,nationality,,,လူမျိုး,နိုင်ငံသား,rec,general,existing,,,,People having common origins or traditions and often comprising a nation.,,,,,0,False,2026-12-06
 natto,natto,納豆,,ဂျပန်ပဲပုပ်,,rec,agri,,,,,,,,,,0,False,
 natural-enemy,natural enemy,天敵,,သဘာဝရန်သူ,,rec,agri,,,,,,,,,,0,False,
 navy,navy,海軍,,ရေတပ်,,rec,general,existing,,,,An organization of military vessels belonging to a country and available for sea warfare.,,,,,0,False,2026-12-06
 near,near,近的、靠近的,,နီး,,rec,general,existing,,,,Not far distant in time or space or degree or circumstances.,,,,,0,False,2026-12-06
-necktie,necktie,,,လည်စည်း,နက္ကတိုင်,rec,daily,,,,,,,,,,0,False,2026-12-06
+necktie,necktie,,,လည်စည်း,နက္ကတိုင်,rec,daily,,,,,Neckwear consisting of a long narrow piece of material worn (mostly by men) under a collar and tied in knot at the front.,,,,,0,False,2026-12-06
 needle,needle,針,,အပ်,,rec,general,existing,,,,A sharp pointed implement (usually steel).,,,,,0,False,2026-12-06
 neem-oil,neem oil,苦楝油,,တမာဆီ,,rec,agri,,,,,,,,,,0,False,
 neglect,neglect,,,ပေယျာလကန်,,rec,general,existing,,,,Leave undone or leave out.,,,,,0,False,2026-12-06
@@ -1260,7 +1260,7 @@ niece,niece,,,တူမ,,rec,general,existing,,,,A daughter of your brother or s
 night-school,night school,,,ညကျောင်း,,rec,general,existing,,,,A school that holds classes in the evenings for students who cannot attend during the day.,,,,,0,False,2026-12-06
 nitrate-reductase,nitrate reductase,硝酸還原酶,,နိုက်ထရစ်အက်ဆစ်ပြန်ဖြစ်ကစော်ဒြပ်,,rec,chem,,,,,,,,,,0,False,
 nitrifying-bacteria,nitrifying bacteria,硝化細菌,,နိုက်ထရိတ်ထွက်ဘက်တီးရီးယား,,rec,chem,,,,,,,,,,0,False,
-nitrogenase,nitrogenase,固氮酶,,နိုက်ထရိုဂျင်ကစော်ဒြပ်ခဲ,,rec,chem,,,,,,,,,,0,False,
+nitrogenase,nitrogenase,固氮酶,,နိုက်ထရိုဂျင်ကစော်ဒြပ်ခဲ,,rec,chem,,,,,An enzyme of nitrogen-fixing microorganisms that catalyzes the conversion of nitrogen to ammonia.,,,,,0,False,
 noble,noble,崇高的、高尚的、高潔的,,မဟာ,,rec,general,existing,,,,Having or showing or indicative of high or elevated character.,,,,,0,False,2026-12-06
 nodding-clerodendron,nodding clerodendron,,,ငါးရံ့ပတူရွက်,,rec,agri,,,,,,,,,,0,False,
 noise-sound,noise (sound),,,သံ,အသံ,rec,general,existing,,,,The auditory experience of sound that lacks musical quality; sound that is a disagreeable auditory experience.,,,,,2,False,2026-12-06
@@ -1277,7 +1277,7 @@ nose,nose,鼻子,,နှာခေါင်း,,rec,health,existing,,,,The organ 
 not,not,,,ဘူး,,rec,general,existing,,,,Negation of a word or group of words.,,,,,0,False,2026-12-06
 noun,noun,名詞,,နာမ,,rec,general,existing,,,,"A content word that can be used to refer to a person, place, thing, quality, or action.",,,,,0,False,2026-12-06
 now,now,,,ခု,,rec,general,existing,,,,The momentary present.,,,,,0,False,2026-12-06
-nucleotide,nucleotide,核苷酸,,နျူကလီအိုတိုက်,,open,chem,,,,,,,,,,0,False,
+nucleotide,nucleotide,核苷酸,,နျူကလီအိုတိုက်,,open,chem,,,,,A phosphoric ester of a nucleoside; the basic structural unit of nucleic acids (DNA or RNA).,,,,,0,False,
 number,number,數、數字、數目,,နံပါတ်,,rec,general,existing,,,,The property possessed by a sum or total or indefinite quantity of units or individuals.,,,,,0,False,2026-12-06
 numeral,numeral,數、數字、數詞,,ဂဏန်း,,rec,general,existing,,,,A symbol used to represent a number.,,,,,0,False,2026-12-06
 nursery-shed,nursery shed,苗棚,,ပျိုးခြံ,,rec,agri,,,,,,,,,,0,False,
@@ -1287,14 +1287,14 @@ oak,oak,橡樹,,သစ်ချ,ဝက်သစ်ချပင်;ဝက်သ�
 oats,oats,燕麥,,အုတ်ဂျုံ,မြင်းစားဂျုံ,rec,agri,,Avena sativa,,,,,,,,0,False,
 ocean-floor,ocean floor,,,ပင်လယ်ကြမ်းပြင်,,rec,general,existing,,,,The bottom of a sea or ocean.,,,,,0,False,2026-12-06
 odds-and-ends,odds and ends,,,တိုလီမိုလီ,တို့တို့တိတိ,rec,general,existing,,,,A motley assortment of things.,,,,,0,False,2026-12-06
-odometer,odometer,里程表,,မိုင်တိုင်,အိုဒိုမီတာ,rec,transport,extension,,"မိုင် (mile) + တိုင် (post, gauge)",,,,,,,0,True,
+odometer,odometer,里程表,,မိုင်တိုင်,အိုဒိုမီတာ,rec,transport,extension,,"မိုင် (mile) + တိုင် (post, gauge)",,A meter that shows mileage traversed.,,,,,0,True,
 office,office,事務所、辦公室,,ရုံး,,rec,general,existing,,,,Place of business where professional or clerical duties are performed.,,,,,0,False,2026-12-06
 ogre,ogre,,,ဘီလူး,,rec,general,existing,,,,(folklore) a giant who likes to eat human beings.,,,,,0,False,2026-12-06
 oil,oil,油、油性物、油狀物,,ဆီ,,rec,general,existing,,,,A slippery or viscous liquid or liquefiable substance not miscible with water.,,,,,0,False,2026-12-06
 oil-seal,oil seal,油封,,ဝိုက်စီး,,rec,transport,,,,,,,,,,0,False,
 okra,okra,秋葵,,ရုံးပတီသီး,,rec,agri,,Abelmoschus esculentus,,,,,,,,0,False,
 old,old,,,ဟောင်း,,rec,general,existing,,,,Of long duration; not new.,,,,,0,False,2026-12-06
-olive-oil,olive oil,橄欖油,,သံလွင်ဆီ,,rec,agri,,,,,,,,,,0,False,
+olive-oil,olive oil,橄欖油,,သံလွင်ဆီ,,rec,agri,,,,,Oil from olives.,,,,,0,False,
 olympic,olympic,,,အိုလံပစ်,အိုလန်ပစ်,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
 olympic-games,Olympic Games,,,အိုလံပစ်,,rec,general,existing,,,,The modern revival of the ancient games held once every 4 years in a selected country.,,,,,0,False,2026-12-06
 omen,omen,,,နိမိတ်,,rec,general,existing,,,,A sign of something about to happen.,,,,,0,False,2026-12-06
@@ -1307,21 +1307,21 @@ orange-jasmine,orange jasmine,七里香,,ယုဇနပင်,ယုဇနပ�
 orange-blossom,orange-blossom,橘子花,,လိမ္မော်ပန်း,,rec,agri,,,,,,,,,,0,False,
 orangutan,orangutan,猩猩,,လူဝံ,,rec,general,existing,,,,Large long-armed ape of Borneo and Sumatra having arboreal habits.,,,,,0,False,2026-12-06
 orchestra,orchestra,樂團、樂隊、管弦樂團,,သံစုံတီးဝိုင်း,သံစုံတီးဝိုင်းကြီး,rec,general,existing,,,,A musical organization consisting of a group of instrumentalists including string players.,,,,,0,False,2026-12-06
-orchid,orchid,蘭花,,သစ်ခွပန်း,,rec,agri,,,,,,,,,,0,False,
+orchid,orchid,蘭花,,သစ်ခွပန်း,,rec,agri,,,,,Any of numerous plants of the orchid family usually having flowers of unusual shapes and beautiful colors.,,,,,0,False,
 order-purchase,order (purchase),,,အော်ဒါ,,open,work,borrowing,,,,,,,,,0,False,2026-12-06
 oregano,oregano,牛至,,တောရှုံးပင်,အိုရီဂွန်တောရှုံးပင်,rec,agri,,Origanum vulgare,,,,,,,,0,False,
 organic,organic,有機,,ဇီဝ,,rec,agri,,,,,,,,,,0,False,
-organic-fertilizer,organic fertilizer,有機肥料,,သဘာဝမြေသြဇာ,,rec,agri,,,,,,,,,,0,False,
+organic-fertilizer,organic fertilizer,有機肥料,,သဘာဝမြေသြဇာ,,rec,agri,,,,,A fertilizer that is derived from animal or vegetable matter.,,,,,0,False,
 organic-matter,organic matter,有機物/ 有機質,,ဇီဝပစ္စည်း,,rec,agri,,,,,,,,,,0,False,
 organization,organization,團體、機構、組織,,အဖွဲ့,,rec,general,existing,,,,A group of people who work together.,,,,,0,False,2026-12-06
 organize,organize,有機化、有機化組織、組織,,စည်းရုံး,စုစည်း,rec,general,existing,,,,Bring order and organization to.,,,,,0,False,2026-12-06
 oriental-fruit-fly,oriental fruit fly,東方果實蠅,,အရှေ့တိုင်းသီးထိုးယင်,,rec,pest,,Bactrocera dorsalis,,,,,,,,0,False,
 oriental-melon,oriental melon,香瓜,,သခွားမွှေး,,rec,agri,,Cucumis melo var. makuwa,,,,,,,,0,False,
 orotund,orotund,,,လုံး,,rec,general,existing,,,,(of sounds) full and rich.,,,,,0,False,2026-12-06
-osmanthus,osmanthus,桂花,,ပင်လုံးကြိုင်,တရုတ်ရေမွှေး,rec,agri,,,,,,,,,,0,False,
-osmosis,osmosis,滲透,,တစ်ဖက်သတ်စိမ့်ဝင်ခြင်း,,rec,agri,,,,,,,,,,0,False,
-oven,oven,烤箱,,ကင်စက်,,rec,agri,,,,,,,,,,0,False,
-oxidase,oxidase,氧化酶,,အောက်ဆီဂျင်ကစော်ဒြပ်,,rec,chem,,,,,,,,,,0,False,
+osmanthus,osmanthus,桂花,,ပင်လုံးကြိုင်,တရုတ်ရေမွှေး,rec,agri,,,,,Widely distributed genus of evergreen shrubs or trees of southern United States and Middle East and China and Japan.,,,,,0,False,
+osmosis,osmosis,滲透,,တစ်ဖက်သတ်စိမ့်ဝင်ခြင်း,,rec,agri,,,,,"(biology, chemistry) diffusion of molecules through a semipermeable membrane from a place of higher concentration to a place of lower concentration until the concentration on both sides is equal.",,,,,0,False,
+oven,oven,烤箱,,ကင်စက်,,rec,agri,,,,,Kitchen appliance used for baking or roasting.,,,,,0,False,
+oxidase,oxidase,氧化酶,,အောက်ဆီဂျင်ကစော်ဒြပ်,,rec,chem,,,,,Any of the enzymes that catalyze biological oxidation.,,,,,0,False,
 oyster-shell-powder,oyster shell powder,蚵殼粉,,ကမာခွံမှုန့်,,rec,agri,,,,,,,,,,0,False,
 p2o5,P2O5,磷酐,,ဖော့စဖရပ်အိုက်ရိုက်,,open,chem,,,,,,,,,,0,False,
 paddy,paddy,,,စပါး,,rec,agri,,,,,,,,,,0,False,
@@ -1353,13 +1353,13 @@ peach-brown-rot,peach brown rot,桃褐病,,မက်မွန်ညိုရေ�
 peach-leaf-curl,peach leaf curl,桃縮葉病,,မက်မွန်ရွက်ကျုံ့ရောဂါ,,rec,pest,,Taphrina deformans,,,,,,,,0,False,
 peanut,peanut,花生,花生,မြေပဲ,,rec,agri,,Arachis hypogaea,,,,,,,,0,False,
 pear,pear,梨子,,သစ်တော်သီး,,rec,agri,,Pyrus,,,,,,,,0,False,
-pectin,pectin,果膠,,အသီးကော်,,rec,agri,,,,,,,,,,0,False,
+pectin,pectin,果膠,,အသီးကော်,,rec,agri,,,,,Any of various water-soluble colloidal carbohydrates that occur in ripe fruit and vegetables; used in making fruit jellies and jams.,,,,,0,False,
 peeled-pickled-chili,peeled pickled chili,剝皮辣椒,,အခွံငရုပ်?,,rec,agri,,,,,,,,,,0,False,
-penicillium,Penicillium,,,စိမ်းပြာမှို,ပင်နဆီလီယမ်,rec,agri,calque,,စိမ်းပြာ (blue-green) + မှို (fungus),,,,တရုတ် 青黴 (စိမ်းပြာရောင် + မှို) ကို ကိုးကားပြီး ဖွဲ့ထားပါတယ်။,After Chinese 青黴 'blue-green mould'.,仿中文「青黴」：青色＋真菌。,0,True,
+penicillium,Penicillium,,,စိမ်းပြာမှို,ပင်နဆီလီယမ်,rec,agri,calque,,စိမ်းပြာ (blue-green) + မှို (fungus),,Genus of fungi commonly growing as green or blue molds on decaying food; used in making cheese and as a source of penicillin.,,တရုတ် 青黴 (စိမ်းပြာရောင် + မှို) ကို ကိုးကားပြီး ဖွဲ့ထားပါတယ်။,After Chinese 青黴 'blue-green mould'.,仿中文「青黴」：青色＋真菌。,0,True,
 pennant,pennant,,,အလံ,,rec,general,existing,,,,A flag longer than it is wide (and often tapering).,,,,,0,False,2026-12-06
 pennyroyal,pennyroyal,普列薄荷,,တောကြောမြက်,,rec,agri,,Mentha pulegium,,,,,,,,0,False,
 pension,pension,,,ပင်စင်,,open,work,borrowing,,,,,,,,,0,False,2026-12-06
-peony,peony,芍藥,,ပိုနီပန်း,,rec,agri,,,,,,,,,,0,False,
+peony,peony,芍藥,,ပိုနီပန်း,,rec,agri,,,,,Any of numerous plants widely cultivated for their showy single or double red or pink or white flowers.,,,,,0,False,
 pepper,pepper,,,ငရုတ်ကောင်း,,rec,agri,,,,,,,,,,0,False,
 peppermint,peppermint,胡椒薄荷,,ငရုတ်ပူစီနံ,,rec,agri,,Mentha × piperita,,,,,,,,0,False,
 percent,percent,,,ရာခိုင်နှုန်း,ပါဆင့်,rec,work,,,,,,,,,,0,False,2026-12-06
@@ -1370,18 +1370,18 @@ period-punctuation,period (punctuation),句號、句點,,။,,rec,general,existi
 periscope,periscope,,,မှန်ပြောင်း,,rec,general,existing,,,,An optical instrument that provides a view of an otherwise obstructed field.,,,,,0,False,2026-12-06
 person,person,個人、個體、凡人,,မနုဿ,လူ;ပုဂ္ဂိုလ်,rec,general,existing,,,,A human being.,,,,,0,False,2026-12-06
 pest,pest (insect),害蟲,,ဖျက်ပိုး,,rec,pest,,,,,,,,,,0,False,
-pesticide,pesticide,殺蟲劑,,ပိုးသတ်ဆေး,,rec,agri,,,,,,,,,,0,False,
+pesticide,pesticide,殺蟲劑,,ပိုးသတ်ဆေး,,rec,agri,,,,,A chemical used to kill pests (as rodents or insects).,,,,,0,False,
 petroleum,petroleum,,,ရေနံ,,rec,general,existing,,,,A dark oil consisting mainly of hydrocarbons.,,,,,0,False,2026-12-06
 ph,pH,酸鹼值,,ချဉ်ငံဓာတ်,,rec,agri,,,,,,,,,,0,False,
 philippines,Philippines,,,ဖိလစ်ပိုင်နိုင်ငံ,,rec,general,existing,,,,A republic on the Philippine Islands; achieved independence from the United States in 1946.,,,,,0,False,2026-12-06
-phloem,phloem,韌皮部,,သစ်မာတစ်ရှူး,,rec,agri,,,,,,,,,,0,False,
+phloem,phloem,韌皮部,,သစ်မာတစ်ရှူး,,rec,agri,,,,,"(botany) tissue that conducts synthesized food substances (e.g., from leaves) to parts where needed; consists primarily of sieve tubes.",,,,,0,False,
 phone,phone,電話、手機,,ဖုန်း,တယ်လီဖုန်း;ဖုံး,open,daily;tech,borrowing,,,,,,မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။,Fully absorbed into Burmese; listed to record its origin.,已完全融入緬甸文，收錄是為了說明來源。,0,False,2026-12-06
-phospholipid,phospholipid,磷脂,,ဖော့စဖရပ်အက်ဆစ်အဆီ,,rec,chem,,,,,,,,,,0,False,
+phospholipid,phospholipid,磷脂,,ဖော့စဖရပ်အက်ဆစ်အဆီ,,rec,chem,,,,,Any of various compounds composed of fatty acids and phosphoric acid and a nitrogenous base; an important constituent of membranes.,,,,,0,False,
 phosphorescence,phosphorescence,,,မီးစုန်း,,rec,general,existing,,,,A fluorescence that persists after the bombarding radiation has ceased.,,,,,0,False,2026-12-06
 phosphorus,phosphorus,磷,,ဖော့စဖရပ်,ဖော့စဖရတ်,open,chem,,,,,,,,,,0,False,
 phosphorylation,phosphorylation,光合磷酸化,,အလင်းဖြင့်ဖော့စဖရပ်အက်ဆစ်ဖွဲ့စည်းခြင်း,,rec,agri,,,,,,,,,,0,False,
-photo,photo,照片,,ဓာတ်ပုံ,ဖိုတို,rec,daily,existing,,ဓာတ် (element) + ပုံ (picture),,,,,,,0,False,2026-12-06
-photosynthesis,photosynthesis,光合作用,,အလင်းဖြင့်အစာဖွဲ့စည်းခြင်း,,rec,agri,,,,,,,,,,0,False,
+photo,photo,照片,,ဓာတ်ပုံ,ဖိုတို,rec,daily,existing,,ဓာတ် (element) + ပုံ (picture),,A representation of a person or scene in the form of a print or transparent slide; recorded by a camera on light-sensitive material.,,,,,0,False,2026-12-06
+photosynthesis,photosynthesis,光合作用,,အလင်းဖြင့်အစာဖွဲ့စည်းခြင်း,,rec,agri,,,,,Synthesis of compounds with the aid of radiant energy (especially in plants).,,,,,0,False,
 photosynthetic-bacteria,photosynthetic bacteria,光合菌,,အလင်းဖွဲ့စည်းမှို,,rec,agri,,,,,,,,,,0,False,
 physiological-process,physiological process,生理作用,,ဇီဝအတွင်းဖြစ်စဉ်,ဇီဝကမ္မ,rec,agri,,,,,,,,,,0,False,
 phytophthora-leaf-sport,Phytophthora leaf spot,,,ပင်ခြေပုပ်ဒေါင်းမြီးကွက်ရောဂါ,,rec,pest,,,,,,,,,,0,False,
@@ -1396,12 +1396,12 @@ ping-pong,ping pong,,,ပိန်ပေါင်,ပင်ပေါင်း,op
 pink,pink,右竹花,,ဇော်မွားပန်း,,rec,agri,,,,,,,,,,0,False,
 pipe-cylinder,pipe (cylinder),筒、管、管子,,ပြောင်း,,rec,general,existing,,,,A hollow cylindrical shape.,,,,,3,False,2026-12-06
 pipe-tube,pipe (tube),,,ဆေးတံ,,rec,general,existing,,,,A tube with a small bowl at one end; used for smoking tobacco.,,,,,1,False,2026-12-06
-pistol,pistol,,,ပစ်တို,ပစ္စတို,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
-pizza,pizza,,,ပီဇာ,ပစ်ဇာ,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
+pistol,pistol,,,ပစ်တို,ပစ္စတို,open,daily,borrowing,,,,A firearm that is held and fired with one hand.,,,,,0,False,2026-12-06
+pizza,pizza,,,ပီဇာ,ပစ်ဇာ,open,daily,borrowing,,,,Italian open pie made of thin bread dough spread with a spiced mixture of e.g. tomato sauce and cheese.,,,,,0,False,2026-12-06
 plan,plan,計劃、設計,,စနစ်,,rec,general,existing,,,,A series of steps to be carried out or goals to be accomplished.,,,,,0,False,2026-12-06
 plant,plant,植物、植物群,,အပင်,,rec,general,existing,,,,(botany) a living organism lacking the power of locomotion.,,,,,0,False,2026-12-06
 plant-ash,plant ash,草木灰,,သစ်မြက်ပြာ,,rec,agri,,,,,,,,,,0,False,
-plant-hormone,plant hormone,植物激素,,အပင်ဟော်မုန်း,,rec,agri,,,,,,,,,,0,False,
+plant-hormone,plant hormone,植物激素,,အပင်ဟော်မုန်း,,rec,agri,,,,,(botany) a plant product that acts like a hormone.,,,,,0,False,
 plaza,plaza,,,ပလာဇာ,,open,work,borrowing,,,,,,,,,0,False,2026-12-06
 plug-electric,plug (electric),,,ပလပ်ဂ်,,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
 plum-bossom,plum blossom,梅花,,ဇီးပန်း,,rec,agri,,,,,,,,,,0,False,
@@ -1415,13 +1415,13 @@ political-orientation,political orientation,思想體系、思想意識、意識
 politician,politician,從政者、政客、政治家,,နိုင်ငံရေးသမား,,rec,general,existing,,,,A person active in party politics.,,,,,0,False,2026-12-06
 politics,politics,政治,,နိုင်ငံရေး,,rec,general,existing,,,,Social relations involving intrigue to gain authority or power.,,,,,0,False,2026-12-06
 pond,pond,,,ကန်,အင်း;အိုင်,rec,general,existing,,,,A small lake.,,,,,0,False,2026-12-06
-poppy-seed,poppy seed,,,ဘိန်းစေ့,,rec,agri,,,,,,,,,,0,False,
+poppy-seed,poppy seed,,,ဘိန်းစေ့,,rec,agri,,,,,Small grey seed of a poppy flower; used whole or ground in baked items.,,,,,0,False,
 portugal,Portugal,,,ပေါ်တူဂီနိုင်ငံ,,rec,general,existing,,,,A republic in southwestern Europe on the Iberian Peninsula; Portuguese explorers and colonists in the 15th and 16th centuries created a vast overseas empire (including Brazil).,,,,,0,False,2026-12-06
 post-job,post (job),職位,,ရာထူး,တာဝန်,rec,work,,,,,,,,,,2,False,2026-12-06
 post-mail,post (mail),郵件；郵局,邮件；邮局,စာ,စာတိုက်,rec,daily,,,,,,,,,,3,False,2026-12-06
 post,"post (social media, blog)",貼文,帖子、动态,တင်စာ,ပို့စ်;ကပ်စာ,rec,tech,compound,,တင် (put up) + စာ (writing),Facebook လို လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ် တင်လိုက်တဲ့ စာ၊ ဓာတ်ပုံ ဒါမှမဟုတ် ဗီဒီယို တစ်ခု။,"A single item of text, photo or video published on social media or a blog.",在社群網站或部落格上發布的一則文字、照片或影片。,post ဆိုတာ လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ်မှာ တင်လိုက်တဲ့ အကြောင်းအရာ တစ်ခု ဖြစ်ပြီး ဆောင်းပါး နဲ့ မတူပါ။ post တင်တယ် ဆိုတဲ့ အသုံးကနေ တင်စာ လို့ ဖွဲ့ထားပါတယ်။,"A post is a single item put up on social media or a blog, not the same as ဆောင်းပါး (article). တင်စာ builds on the everyday phrase 'post တင်တယ်'.",post 是發布在社群媒體或部落格上的一則內容，和 ဆောင်းပါး（文章）不同。တင်စာ 接續大家已經在說的「post တင်တယ်」。,1,True,2026-12-05
 pot-marigold,"pot marigold, calendula",金盞花,,ထပ်တစ်ရာပန်း,,rec,agri,,Calendula officinalis,,,,,,,,0,False,
-potassium-manganate,potassium permanganate,高錳酸鉀,,ပိုတက်ဆီယမ် ပါမန်ဂနိတ်,ကောင်းမုံစွမ်းကျာ,open,agri,,,,,,,,,,0,False,
+potassium-manganate,potassium permanganate,高錳酸鉀,,ပိုတက်ဆီယမ် ပါမန်ဂနိတ်,ကောင်းမုံစွမ်းကျာ,open,agri,,,,,A poisonous salt that forms dark purple crystals and is purple-red when dissolved in water; used as an oxidizing and bleaching agent and as a disinfectant and antiseptic.,,,,,0,False,
 potato,potato,馬鈴薯,马铃薯、土豆,အာလူး,,rec,agri,,Solanum tuberosum,,,,,,,,0,False,
 potting-soil,potting soil,培養土,,မွေးမြေ,,rec,agri,,,,,,,,,,0,False,
 powdery-mildew,powdery mildew,白粉病,,ဖားဥမှိုရောဂါ,အဖြူမှုန့်ရောဂါ,rec,pest;agri,existing,,ဖားဥ (frog spawn) + မှို (fungus) + ရောဂါ (disease),,,,မြန်မာလို ရှိပြီးသား ကောင်းတဲ့ အခေါ်အဝေါ်ကို ဦးစားပေး သုံးထားပါတယ်။,"An existing Burmese name, used first.",緬甸文既有說法，優先採用。,0,True,
@@ -1437,7 +1437,7 @@ press-touch,press (touch),壓、按、撳,,နှိပ်,,rec,general,existing
 prey,prey,獵物,,စာ,,rec,general,existing,,,,Animal hunted or caught for food.,,,,,0,False,2026-12-06
 print,print,印刷,,ပုံနှိပ်,,rec,general,existing,,,,Reproduce by printing.,,,,,0,False,2026-12-06
 prison,prison,拘留所、班房、監牢,,အကျဉ်းထောင်,,rec,general,existing,,,,A correctional institution where persons are confined while on trial or for punishment.,,,,,0,False,2026-12-06
-probiotic,probiotic,益生菌,,အကျိုးရှိမှို,,rec,agri,,,,,,,,,,0,False,
+probiotic,probiotic,益生菌,,အကျိုးရှိမှို,,rec,agri,,,,,A beneficial bacterium found in the intestinal tract of healthy mammals; often considered to be a plant.,,,,,0,False,
 processed-product,processed product,加工品,,တန်ဖိုးမြှင့်ထုတ်ကုန်,,rec,agri,,,,,,,,,,0,False,
 profile,profile,,,ပရိုဖိုင်း,ပရိဖိုင်းလ်,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
 pronoun,pronoun,,,နာမ်စား,,rec,general,existing,,,,A function word that is used in place of a noun or noun phrase.,,,,,0,False,2026-12-06
@@ -1445,9 +1445,9 @@ proof,proof,證據,,အထောက်အထား,,rec,general,existing,,,,Any 
 proper-noun,proper noun,,,တစ်ဦးဆိုင်နာမ်,ဧကဝိဓနာမ်,rec,general,existing,,,,A noun that denotes a particular thing; usually capitalized.,,,,,0,False,2026-12-06
 prosecute,prosecute,從事、從事於、實行,,ပြု,,rec,general,existing,,,,Carry out or participate in an activity; be involved in.,,,,,0,False,2026-12-06
 prostitute,prostitute,,,ပြည့်တန်ဆာ,,rec,general,existing,,,,A woman who engages in sexual intercourse for money.,,,,,0,False,2026-12-06
-protein,protein,蛋白質,,အသားဓာတ်,ပရိုတိန်း,rec,agri,,,,,,,,,,0,False,
+protein,protein,蛋白質,,အသားဓာတ်,ပရိုတိန်း,rec,agri,,,,,Any of a large group of nitrogenous organic compounds that are essential constituents of living cells; consist of polymers of amino acids; essential in the diet of animals for growth and for repair of tissues; can be obtained from meat and eggs and milk and legumes.,,,,,0,False,
 proverb,proverb,,,ဆိုထုံး,စကားပုံ,rec,general,existing,,,,A condensed but memorable saying embodying some important fact of experience that is taken as true by many people.,,,,,0,False,2026-12-06
-psycho,psycho,,,ဆိုက်ကို,,open,health,borrowing,,,,,,,,,0,False,2026-12-06
+psycho,psycho,,,ဆိုက်ကို,,open,health,borrowing,,,,A person afflicted with psychosis.,,,,,0,False,2026-12-06
 psyllid,psyllid,木蝨,,ကြမ်းပိုး,,rec,pest,,,,,,,,,,0,False,
 pulp,pulp,果肉,,အသား,,rec,agri,existing,,,,A soft moist part of a fruit.,,,,,0,False,2026-12-06
 pumpkin,pumpkin,南瓜,,ရွှေဖရုံသီး,ရွှေဖရုံ,rec,agri,,Cucurbita,,,,,,,,0,False,
@@ -1508,8 +1508,8 @@ restaurant,restaurant,小飯館、餐廳、餐館,,စားသောက်ဆ�
 reticulated-python,reticulated python,,,စပါးအုံးမြွေ,,rec,general,existing,,,,Of southeast Asia and East Indies; the largest snake in the world.,,,,,0,False,2026-12-06
 revolve,revolve,公轉、旋轉、繞轉,,ပတ်,,rec,general,existing,,,,Turn on or around an axis or a center.,,,,,0,False,2026-12-06
 rhinoceros-beetle,rhinoceros beetle,獨角仙,,ချေးပိုးထိုး,,rec,pest,,,,,,,,,,0,False,
-rhizobium,rhizobium,根瘤菌,,မြစ်ဖုမှို,ရိုင်ဇိုဘီယမ်;အမြစ်အကျိတ်ပိုး,rec,agri;chem,existing;compound,,မြစ် (root) + ဖု (nodule) + မှို,,,,လယ်သမားတွေ အသုံးများတဲ့ အခေါ်အဝေါ် ဖြစ်လို့ ဦးစားပေး သုံးထားပါတယ်။ သိပ္ပံနည်းအရ rhizobium က ဘက်တီးရီးယား ဖြစ်ပြီး မှို မဟုတ်ပါ။,"The term farmers commonly use, so it comes first. Scientifically, rhizobium is a bacterium, not a fungus.",農民常用的說法，依原則 1 優先採用。學術上根瘤菌屬於細菌（ဘက်တီးရီးယား），不是真菌。,0,True,
-rhizome,rhizome,根莖類,,မြေအောက်ပင်စည်,ရိုင်ဇုမ်း,rec,agri,,,,,,,,,,0,False,
+rhizobium,rhizobium,根瘤菌,,မြစ်ဖုမှို,ရိုင်ဇိုဘီယမ်;အမြစ်အကျိတ်ပိုး,rec,agri;chem,existing;compound,,မြစ် (root) + ဖု (nodule) + မှို,,The type genus of Rhizobiaceae; usually occur in the root nodules of legumes; can fix atmospheric oxygen.,,လယ်သမားတွေ အသုံးများတဲ့ အခေါ်အဝေါ် ဖြစ်လို့ ဦးစားပေး သုံးထားပါတယ်။ သိပ္ပံနည်းအရ rhizobium က ဘက်တီးရီးယား ဖြစ်ပြီး မှို မဟုတ်ပါ။,"The term farmers commonly use, so it comes first. Scientifically, rhizobium is a bacterium, not a fungus.",農民常用的說法，依原則 1 優先採用。學術上根瘤菌屬於細菌（ဘက်တီးရီးယား），不是真菌。,0,True,
+rhizome,rhizome,根莖類,,မြေအောက်ပင်စည်,ရိုင်ဇုမ်း,rec,agri,,,,,A horizontal plant stem with shoots above and roots below serving as a reproductive structure.,,,,,0,False,
 rhythm,rhythm,旋律、節奏,,စည်းချက်,,rec,general,existing,,,,The basic rhythmic unit in a piece of music.,,,,,0,False,2026-12-06
 rice,rice,,,ဆန်,,rec,agri,,,,,,,,,,0,False,
 rice-bean,rice bean,,,ပဲရင်း,,rec,agri,,,,,,,,,,0,False,
@@ -1562,13 +1562,13 @@ rust-ferric-oxide,rust (ferric oxide),生鏽、類似鐵鏽的斑痕或外層、
 rye,rye,裸麥,,ကောက်,ရိုင်းစပါး,rec,agri,,Secale cereale,,,,,,,,0,False,
 sacha-inchi,sacha inchi,印加果,,ကြယ်ပဲ,,rec,agri,,Plukenetia volubilis,,,,,,,,0,False,
 safety-rating,safety rating,安全評等,安全评级,ဘေးကင်းရေး အဆင့်,,rec,transport,calque,,ဘေးကင်း (safe) + ရေး + အဆင့် (grade),,,,,,,0,True,
-safflower,safflower,,,ဆူးပန်းရွက်,ဆူးပန်း,rec,agri,,,,,,,,,,0,False,
+safflower,safflower,,,ဆူးပန်းရွက်,ဆူးပန်း,rec,agri,,,,,Thistlelike Eurasian plant widely grown for its red or orange flower heads and seeds that yield a valuable oil.,,,,,0,False,
 saffron,saffron,番紅花,藏红花,ကုံကုမာ,ကံုကမံ;ကုံကုမံ,rec,agri,,,,,,,,,,0,False,
 sage,sage,鼠尾草,,ကလျာဏီ,,rec,agri,,Salvia officinalis,,,,,,,,0,False,
 sago-palm,sago palm (cycad),蘇鐵,,မုံတိုင်ပင်,,rec,agri,,Cycas revoluta,,,,,,,,0,False,
 sailing-vessel,sailing vessel,,,ရွက်သင်္ဘော,,rec,general,existing,,,,A vessel that is powered by the wind; often having several masts.,,,,,0,False,2026-12-06
 sal-tree,sal tree,娑羅樹,,အင်ကြင်းပင်,,rec,agri,,Shorea robusta,,,,,,,,0,False,
-salad,salad,沙拉脫,,ထိုင်ဝမ်ဆပ်ပြာရည်,,rec,agri,,,,,,,,,,0,False,
+salad,salad,沙拉脫,,ထိုင်ဝမ်ဆပ်ပြာရည်,,rec,agri,,,,,Food mixtures either arranged on a plate or tossed and served with a moist dressing; usually consisting of or including greens.,,,,,0,False,
 salad-dish,salad (dish),沙拉、色拉,,အသုပ်,,rec,general,existing,,,,Food mixtures either arranged on a plate or tossed and served with a moist dressing; usually consisting of or including greens.,,,,,1,False,2026-12-06
 salad-garden-lettuce,salad ; garden lettuce,,,ဆလပ်ရွက်,,rec,agri,,,,,,,,,,0,False,
 salt,salt,鹽、食鹽,,ဆား,,rec,general,existing,,,,White crystalline form of especially sodium chloride used to season and preserve food.,,,,,0,False,2026-12-06
@@ -1626,10 +1626,10 @@ service-record,service record,保養紀錄,,ပြုပြင်ထိန်း
 sesame,sesame,,,နှမ်း,,rec,agri,,Sesamum indicum,,,,,,,,0,False,
 sesame-flower,sesame flower,芝麻花,,ပန်းနှမ်း,,rec,agri,,,,,,,,,,0,False,
 sesame-meal,sesame meal,芝麻粕,,နှမ်းကြိတ်ဖတ်,,rec,agri,,,,,,,,,,0,False,
-sesame-oil,sesame oil,,,နှမ်းဆီ,,rec,agri,,,,,,,,,,0,False,
-sesame-seed,sesame seed,,,နှမ်းစေ့,,rec,agri,,,,,,,,,,0,False,
+sesame-oil,sesame oil,,,နှမ်းဆီ,,rec,agri,,,,,Oil obtained from sesame seeds.,,,,,0,False,
+sesame-seed,sesame seed,,,နှမ်းစေ့,,rec,agri,,,,,Small oval seeds of the sesame plant.,,,,,0,False,
 sesames,"sesames, sesame",,,နှမ်း,,rec,agri,,,,,,,,,,0,False,
-sesbania-grandiflora,sesbania grandiflora,,,ပေါက်ပန်းဖြူရွက်,,rec,agri,,,,,,,,,,0,False,
+sesbania-grandiflora,sesbania grandiflora,,,ပေါက်ပန်းဖြူရွက်,,rec,agri,,,,,A softwood tree with lax racemes of usually red or pink flowers; tropical Australia and Asia; naturalized in southern Florida and West Indies.,,,,,0,False,
 set,set,,,သွင်း,,rec,general,existing,,,,Put into a position that will restore a normal state.,,,,,0,False,2026-12-06
 shanghai-bok-choy,Shanghai bok choy,青江菜,,ထိုင်ဝမ်မုန်ညှင်း,,rec,agri,,Brassica rapa subsp. chinensis,,,,,,,,0,False,
 shape,shape,,,ပုံ,,rec,general,existing,,,,Any spatial attributes (especially as defined by outline).,,,,,0,False,2026-12-06
@@ -1665,7 +1665,7 @@ skill,skill,成就、技能、技藝,,ပညာ,အတတ်,rec,general,existin
 skin,skin,外皮、皮、皮膚,,အရေ,,rec,health,existing,,,,A natural protective body covering and site of the sense of touch.,,,,,0,False,2026-12-06
 skull,skull,頭蓋骨、頭骨、腦殼,,ဦးခွံ,,rec,health,existing,,,,The bony skeleton of the head of vertebrates.,,,,,0,False,2026-12-06
 sky,sky,天空,,ကောင်းကင်,,rec,general,existing,,,,The atmosphere and outer space as viewed from the earth.,,,,,0,False,2026-12-06
-slaked-lime,slaked lime,白石灰,,ထုံး,,rec,agri,,,,,,,,,,0,False,
+slaked-lime,slaked lime,白石灰,,ထုံး,,rec,agri,,,,,A caustic substance produced by heating limestone.,,,,,0,False,
 slang,slang,,,ဗန်းစကား,ဗန်း,rec,general,existing,,,,A characteristic language of a particular group (as among thieves).,,,,,0,False,2026-12-06
 sleep,sleep,,,အိပ်,,rec,general,existing,,,,Be asleep.,,,,,0,False,2026-12-06
 slender-adjective,slender (adjective),,,သွယ်,,rec,general,existing,,,,Being of delicate or slender build; - Frank Norris.,,,,,1,False,2026-12-06
@@ -1687,7 +1687,7 @@ snake-gourd,snake gourd,,,ပဲလင်းမြွေသီး,ဗုံလ�
 snout,snout,口吻、口鼻部,,နှုတ်သီး,,rec,general,existing,,,,A long projecting or anterior elongation of an animal's head; especially the nose.,,,,,0,False,2026-12-06
 snow,snow,下雪、降雪、雪,,နှင်း,,rec,general,existing,,,,Precipitation falling from clouds in the form of ice crystals.,,,,,0,False,2026-12-06
 snow-leopard,snow leopard,雪豹,,နှင်းကျားသစ်,,rec,general,existing,,,,Large feline of upland central Asia having long thick whitish fur.,,,,,0,False,2026-12-06
-snowdrop,snowdrop,雪花蓮,,နှင်းခေါင်းလောင်းပန်း,,rec,agri,,,,,,,,,,0,False,
+snowdrop,snowdrop,雪花蓮,,နှင်းခေါင်းလောင်းပန်း,,rec,agri,,,,,Common anemone of eastern North America with solitary pink-tinged white flowers.,,,,,0,False,
 soak,soak,泡、浸、浸泡,,စိမ်,,rec,general,existing,,,,Submerge in a liquid.,,,,,0,False,2026-12-06
 soap,soap,肥皂,,ဆပ်ပြာ,,rec,general,existing,,,,A cleansing agent made from the salts of vegetable or animal fats.,,,,,0,False,2026-12-06
 soap-acacia-leaves,soap acacia leaves,,,ကင်ပွန်းရွက်,,rec,agri,,,,,,,,,,0,False,
@@ -1697,7 +1697,7 @@ socialist,socialist,,,ဆိုရှယ်လစ်,,open,law,borrowing,,,,,,,,
 aloes,Socotrine aloe,蘆薈,,ရှားစောင်းလက်ပပ်,,rec,agri,,,,,,,,,,0,False,
 soft-rot,soft rot,軟腐病,,ပျော့ပုပ်ရောဂါ,,rec,pest,,,,,,,,,,0,False,
 solanum-molongena,solanum molongena,,,ခရမ်းကြွပ်သီး,,rec,agri,,,,,,,,,,0,False,
-solanum-nigrum,Solanum nigrum,龍葵,,ဗောက်လောက်ညို,,rec,agri,,,,,,,,,,0,False,
+solanum-nigrum,Solanum nigrum,龍葵,,ဗောက်လောက်ညို,,rec,agri,,,,,Eurasian herb naturalized in America having white flowers and poisonous hairy foliage and bearing black berries that are sometimes poisonous but sometimes edible.,,,,,0,False,
 solar,solar,,,နေရောင်ခြည်သုံး,ဆိုလာ,rec,tech,,,,,,,,,,0,False,2026-12-06
 solid-matter,solid (matter),固體,,ခဲ,,rec,general,existing,,,,Matter that is solid at room temperature and pressure.,,,,,1,False,2026-12-06
 solid-shape,solid (shape),三維形狀、立體、立方體,,ခဲ,,rec,general,existing,,,,A three-dimensional shape.,,,,,3,False,2026-12-06
@@ -1715,7 +1715,7 @@ southern-blight,southern blight,,,မှိုဖြူ ပင်ခြေပု
 soviet-union,Soviet Union,,,ဆိုဗီယက်ယူနီယံ,,rec,general,existing,,,,A former communist country in eastern Europe and northern Asia; established in 1922; included Russia and 14 other soviet socialist republics (Ukraine and Byelorussia and others); officially dissolved 31 December 1991.,,,,,0,False,2026-12-06
 soya-bean,"soya bean, horse gram",黃豆,,ပဲပုပ်,ပဲပိစပ်,rec,agri,,,,,,,,,,0,False,
 soybean,soybean,,,ပဲကျပ်ပြင်,,rec,agri,,,,,,,,,,0,False,
-soybean-meal,soybean meal,大豆粕,,ပဲပုပ်ကြိတ်ဖတ်,,rec,agri,,,,,,,,,,0,False,
+soybean-meal,soybean meal,大豆粕,,ပဲပုပ်ကြိတ်ဖတ်,,rec,agri,,,,,Meal made from soybeans.,,,,,0,False,
 spain,Spain,,,စပိန်နိုင်ငံ,,rec,general,existing,,,,A parliamentary monarchy in southwestern Europe on the Iberian Peninsula; a former colonial power.,,,,,0,False,2026-12-06
 sparrow,sparrow,,,စာကလေး,,rec,general,existing,,,,Any of several small dull-colored singing birds feeding on seeds or insects.,,,,,0,False,2026-12-06
 spasm,spasm,抽筋、痙攣,,ကြွက်တက်ခြင်း,,rec,general,existing,,,,A painful and involuntary muscular contraction.,,,,,0,False,2026-12-06
@@ -1727,7 +1727,7 @@ spider-mite,spider mite,葉蟎,,ကမျဉ်းနီကောင်,,rec,pes
 spinach,spinach,菠菜,,ဒေါက်ခွပင်,ဟင်းနုနွယ်,rec,agri,,Spinacia oleracea,,,,,,,,0,False,
 spit,spit,吐、吐出、吐口,,ထွေး,,rec,general,existing,,,,Expel or eject (saliva or phlegm or sputum) from the mouth.,,,,,0,False,2026-12-06
 sponsor,sponsor,,,စပွန်ဆာ,,open,work,borrowing,,,,,,တချို့က စပွန်စာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written စပွန်စာ, which does not match the pronunciation.",,0,False,2026-12-06
-spore,spore,孢子,,မှိုမျိုးမှုံ,စပိုး,rec,agri;chem,compound,,မှို (fungus) + မျိုး (seed) + မှုံ (powder),,,,,,,0,False,
+spore,spore,孢子,,မှိုမျိုးမှုံ,စပိုး,rec,agri;chem,compound,,မှို (fungus) + မျိုး (seed) + မှုံ (powder),,A small usually single-celled asexual reproductive body produced by many nonflowering plants and fungi and some bacteria and protozoans and that are capable of developing into a new individual without sexual fusion.,,,,,0,False,
 spreader,spreader (adjuvant),展著劑,,ပြန့်ကပ်ဆေး,ကျံကျောကျိ,rec,agri,,,,,,,,,,0,False,
 spring,spring,噴泉、泉、泉水,,စိမ့်စမ်း,,rec,general,existing,,,,A natural flow of ground water.,,,,,0,False,2026-12-06
 stairway,stairway,樓梯,,လှေကား,,rec,general,existing,,,,A way of access (upward and downward) consisting of a set of steps.,,,,,0,False,2026-12-06
@@ -1741,7 +1741,7 @@ star-fruit,star fruit,楊桃,,စောင်းလျားသီး,,rec,agri,
 starch,starch,澱粉,,ကစီဓာတ်,,rec,chem,,,,,,,,,,0,False,
 state-administrative-district,state (administrative district),縣、國家、州,,ပြည်နယ်,,rec,general,existing,,,,The territory occupied by one of the constituent administrative districts of a nation.,,,,,1,False,2026-12-06
 state-express,state (express),告訴、宣稱、講,,ဆို,,rec,general,existing,,,,Express in words.,,,,,9,False,2026-12-06
-state-political-unit,state (political unit),共和國、國、國土,,နိုင်ငံ,ပြည်,rec,general,existing,,,,A politically organized body of people under a single government.,,,,,4,False,2026-12-06
+state-political-unit,state (political unit),共和國、國、國土,,နိုင်ငံ,ပြည်;တိုင်းပြည်;တိုင်းနိုင်ငံ,rec,general,existing,,,,A politically organized body of people under a single government.,,,,,4,False,2026-12-06
 steep,steep,,,စိမ်,,rec,general,existing,,,,Let sit in a liquid to extract a flavor or to cleanse.,,,,,0,False,2026-12-06
 steinernema-abbasi,Steinernema abbasi,蟲生線蟲,,သံထွက်သံကောင်,,rec,pest,,,,,,,,,,0,False,
 stem-borer,stem borer,鑽心蟲,,ပင်စည်ထိုးပိုး,,rec,pest,,,,,,,,,,0,False,
@@ -1770,7 +1770,7 @@ sun,sun,太陽、日,,သူရကန်,,rec,general,existing,,,,The star that 
 sunday,Sunday,週日、星期天、星期日,,တနင်္ဂနွေ,,rec,general,existing,,,,First day of the week; observed as a day of rest and worship by most Christians.,,,,,0,False,2026-12-06
 sunflower,sunflower,向日葵,,နေကြာ,နေကြာပင်,rec,agri,,Helianthus annuus,,,,,,,,0,False,
 super,super,,,ဆူပါ,,open,daily,borrowing,,,,,,တချို့က စူပါ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written စူပါ, which does not match the pronunciation.",,0,False,2026-12-06
-supermarket,supermarket,,,ဆူပါမားကက်,,open,work,borrowing,,,,,,တချို့က စူပါမားက် လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written စူပါမားက်, which does not match the pronunciation.",,0,False,2026-12-06
+supermarket,supermarket,,,ဆူပါမားကက်,,open,work,borrowing,,,,A large self-service grocery store selling groceries and dairy products and household goods.,,တချို့က စူပါမားက် လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written စူပါမားက်, which does not match the pronunciation.",,0,False,2026-12-06
 supernumerary,supernumerary,,,ဇာတ်ရံ,,rec,general,existing,,,,A minor actor in crowd scenes.,,,,,0,False,2026-12-06
 supplement,supplement,增補,,ဖြည့်စွက်,ဖြည့်,rec,general,existing,,,,Add as a supplement to what seems insufficient.,,,,,0,False,2026-12-06
 support-influence,support (influence),,,မ,,rec,general,existing,,,,Something providing immaterial assistance to a person or cause or interest.,,,,,3,False,2026-12-06
@@ -1788,7 +1788,7 @@ swell-grow,swell (grow),,,ရောင်,,rec,general,existing,,,,Cause to beco
 swing-mechanical-device,swing (mechanical device),鞦韆,,ဒန်း,,rec,general,existing,,,,Mechanical device used as a plaything to support someone swinging back and forth.,,,,,2,False,2026-12-06
 swing-travel,swing (travel),,,ဒန်းစီး,,rec,general,existing,,,,Change direction with a swinging motion; turn.,,,,,12,False,2026-12-06
 switzerland,Switzerland,,,ဆွစ်ဇာလန်နိုင်ငံ,,rec,general,existing,,,,A landlocked federal republic in central Europe.,,,,,0,False,2026-12-06
-sword-bean,sword bean,,,ပဲဒလက်,,rec,agri,,,,,,,,,,0,False,
+sword-bean,sword bean,,,ပဲဒလက်,,rec,agri,,,,,Twining tropical Old World plant bearing long pods usually with red or brown beans; long cultivated in Orient for food.,,,,,0,False,
 symbiosis,symbiosis,共生,,အတူကာကွယ်ရှင်သန်,,rec,agri,,,,,,,,,,0,False,
 synonym,synonym,,,ကြောင်းတူသံကွဲ,သံကွဲကြောင်းတူ,rec,general,existing,,,,Two words that can be interchanged in a context are said to be synonymous relative to that context.,,,,,0,False,2026-12-06
 synthesis,synthesis,合成,,ပေါင်းစပ်,,rec,agri,,,,,,,,,,0,False,
@@ -1796,7 +1796,7 @@ system-group,system (group),體制、體系、制度,,စနစ်,,rec,general,
 system-method,system (method),,,စနစ်,,rec,general,existing,,,,A complex of methods or rules governing behavior.,,,,,4,False,2026-12-06
 system-plan-of-action,system (plan of action),,,စနစ်,,rec,general,existing,,,,A procedure or process for obtaining an objective.,,,,,7,False,2026-12-06
 systeme-international-d-unites,Systeme International d'Unites,國際單位制,,အပြည်ပြည်ဆိုင်ရာ ယူနစ် စနစ်,,rec,general,existing,,,,A complete metric system of units of measurement for scientists; fundamental quantities are length (meter) and mass (kilogram) and time (second) and electric current (ampere) and temperature (kelvin) and amount of matter (mole) and luminous intensity (candela).,,,,,0,False,2026-12-06
-t-shirt,t-shirt,,,တီရှပ်,,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
+t-shirt,t-shirt,,,တီရှပ်,,open,daily,borrowing,,,,A close-fitting pullover shirt.,,,,,0,False,2026-12-06
 table,table,,,စားပွဲ,,rec,general,existing,,,,A piece of furniture having a smooth flat top that is usually supported by one or more vertical legs.,,,,,0,False,2026-12-06
 tablet-computer,tablet (computer),,,တက်ဘလက်,,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
 taipei,Taipei,,,ထိုင်ပေမြို့,,rec,general,existing,,,,The capital of Nationalist China; located in northern Taiwan.,,,,,0,False,2026-12-06
@@ -1818,12 +1818,12 @@ teach,teach,教、教導、教授,,စာသင်,သင်,rec,general,existin
 teacher,teacher,教師、教練、老師,,ဆရာမ,,rec,general,existing,,,,A person whose occupation is teaching.,,,,,0,False,2026-12-06
 teakettle,teakettle,,,ရေနွေးအိုး,,rec,general,existing,,,,Kettle for boiling water to make tea.,,,,,0,False,2026-12-06
 tease,tease,取笑、挑逗,,နောက်,ပြောင်,rec,general,existing,,,,Mock or make fun of playfully.,,,,,0,False,2026-12-06
-teasel,teasel,起容草,,ဆပ်သဖူးပန်း,,rec,agri,,,,,,,,,,0,False,
+teasel,teasel,起容草,,ဆပ်သဖူးပန်း,,rec,agri,,,,,Any of several herbs of the genus Dipsacus native to the Old World having flower heads surrounded by spiny bracts.,,,,,0,False,
 technique,technique,,,အတတ်,,rec,general,existing,,,,A practical method or art applied to some particular task.,,,,,0,False,2026-12-06
 telescope,telescope,,,မှန်ပြောင်း,,rec,general,existing,,,,A magnifier of images of distant objects.,,,,,0,False,2026-12-06
 television,television,電視,,ရုပ်မြင်သံကြား,တီဗီ;ရုပ်မြင်သံကြားစက်;တီဗွီ,rec,daily;tech,compound,,ရုပ် (image) + မြင် (see) + သံ (sound) + ကြား (hear),,,,ပစ္စည်းအသစ် ဝင်လာချိန်မှာ မြန်မာ စကားလုံးနဲ့ ဖွဲ့ခဲ့တဲ့ ဥပမာကောင်း ဖြစ်ပါတယ်။ အင်္ဂလိပ် tele-vision က အဝေး + မြင်၊ တရုတ် 電視 က လျှပ်စစ် + ကြည့်၊ မြန်မာက ရုပ်မြင် + သံကြား ဖြစ်ပါတယ်။,"A classic Burmese coinage from when the object arrived. English tele-vision is 'far + see', Chinese 電視 'electric + look', Burmese 'see images + hear sounds'.",新物品引進時，緬甸文用自己的詞造出的經典例子。英文 tele-vision 是「遠＋看」，中文「電視」是「電＋看」，緬甸文則是「看見影像、聽見聲音」。,0,True,
 template,template,,,အတိုင်း,,rec,general,existing,,,,A model or standard for making comparisons.,,,,,0,False,2026-12-06
-tennis,tennis,,,တင်းနစ်,,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
+tennis,tennis,,,တင်းနစ်,,open,daily,borrowing,,,,A game played with rackets by two or four players who hit a ball back and forth over a net that divides the court.,,,,,0,False,2026-12-06
 tense,tense,,,တက်,,rec,general,existing,,,,"Become tense, nervous, or uneasy.",,,,,0,False,2026-12-06
 termite,termite,白蟻,,ခြ,,rec,pest,,,,,,,,,,0,False,
 termite-mushroom,termite mushroom,雞肉絲菇（雞樅菌）,鸡枞菌,မှို,,rec,agri,,Termitomyces,,,,,,,,0,False,
@@ -1869,7 +1869,7 @@ touch-verb-13,"touch (verb, 13)",使接觸、使相碰、接觸,,တို့,�
 towel,towel,毛巾,,မျက်နှာသုတ်ပဝါ,,rec,general,existing,,,,A rectangular piece of absorbent cloth (or paper) for drying or wiping.,,,,,0,False,2026-12-06
 tower,tower,,,မျှော်စင်,တာဝါ,rec,daily,,,,,,,,,,0,False,2026-12-06
 township,township,,,မြို့နယ်,,rec,general,existing,,,,An administrative division of a county.,,,,,0,False,2026-12-06
-trace-element,trace element,微量元素,,အနည်းလိုဒြပ်စင်,,rec,agri,,,,,,,,,,0,False,
+trace-element,trace element,微量元素,,အနည်းလိုဒြပ်စင်,,rec,agri,,,,,An element that occurs at very small quantities in the body but is nonetheless important for many biological processes.,,,,,0,False,
 trade-occupation,trade (occupation),職業,,ပညာ,အတတ်,rec,general,existing,,,,The skilled practice of a practical occupation.,,,,,2,False,2026-12-06
 trade-verb,trade (verb),買賣、交易、經商,,ကုန်သွယ်,,rec,general,existing,,,,Engage in the trade of.,,,,,8,False,2026-12-06
 trainee,trainee,,,ပညာသင်,အလုပ်သင်,rec,general,existing,,,,Someone who is being trained.,,,,,0,False,2026-12-06
@@ -1893,7 +1893,7 @@ truth,truth,真實性、真理,,အမှန်,အစစ်အမှန်,rec,
 tube-conduit,tube (conduit),,,ပြောင်း,,rec,general,existing,,,,Conduit consisting of a long hollow object (usually cylindrical) used to hold and conduct objects or liquids or gases.,,,,,1,False,2026-12-06
 tube-structure,tube (structure),管狀結構、管狀部分,,ပြောင်း,,rec,health,existing,,,,(anatomy) any hollow cylindrical body structure.,,,,,4,False,2026-12-06
 tuesday,Tuesday,週二、星期二、禮拜二,,အင်္ဂါ,,rec,general,existing,,,,The third day of the week; the second working day.,,,,,0,False,2026-12-06
-tulip,tulip,鬱金香,,ကျူးလစ်ပန်း,,rec,agri,,,,,,,,,,0,False,
+tulip,tulip,鬱金香,,ကျူးလစ်ပန်း,,rec,agri,,,,,Any of numerous perennial bulbous herbs having linear or broadly lanceolate leaves and usually a single showy flower.,,,,,0,False,
 tunisia,Tunisia,,,တူနီးရှားနိုင်ငံ,,rec,general,existing,,,,A republic in northwestern Africa on the Mediterranean coast; achieved independence from France in 1956.,,,,,0,False,2026-12-06
 turf,turf,,,မြက်ခင်း,,rec,general,existing,,,,Surface layer of ground containing a mat of grass and grass roots.,,,,,0,False,2026-12-06
 turkey,Turkey,,,တူရကီ,,rec,general,existing,,,,"A Eurasian republic in Asia Minor and the Balkans; on the collapse of the Ottoman Empire in 1918, the Young Turks, led by Kemal Ataturk, established a republic in 1923.",,,,,0,False,2026-12-06
@@ -1909,21 +1909,21 @@ underground-river,underground river,暗河,,မြေအောက်‌မြစ
 undertake,undertake,,,ပြု,,rec,general,existing,,,,Enter upon an activity or enterprise.,,,,,0,False,2026-12-06
 unfold,unfold,,,ခင်း,,rec,general,existing,,,,Spread out or open from a closed or folded state.,,,,,0,False,2026-12-06
 uniform,uniform,,,ယူနီဖောင်း,,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
-union-organization,union (organization),協會、同盟、工會,,အဖွဲ့,,rec,general,existing,,,,An organization of employees formed to bargain with the employer.,,,,,1,False,2026-12-06
+union-organization,union (organization),協會、同盟、工會,,အဖွဲ့,သမဂ္ဂ,rec,general,existing,,,,An organization of employees formed to bargain with the employer.,,,,,1,False,2026-12-06
 union-political-unit,union (political unit),,,ပြည်ထောင်စု,အဖွဲ့,rec,general,existing,,,,A political unit formed from previously independent people or organizations.,,,,,7,False,2026-12-06
 united-states,United States,,,အမေရိကန်ပြည်ထောင်စု,အမေရိကန်;အမေရိက,rec,general,existing,,,,North American republic containing 50 states - 48 conterminous states in North America plus Alaska in northwest North America and the Hawaiian Islands in the Pacific Ocean; achieved independence in 1776.,,,,,0,False,2026-12-06
 universe,universe,萬物、世界、太空,,လောက,,rec,general,existing,,,,Everything that exists anywhere.,,,,,0,False,2026-12-06
 urals,Urals,,,ယူရယ်တောင်တန်း,,rec,general,existing,,,,A mountain range in western Russia extending from the Arctic to the Caspian Sea; forms part of the traditional boundary between Europe and Asia.,,,,,0,False,2026-12-06
-urea,urea,尿素,,ဆီးဒြပ်,ယူရီးယား,rec,chem;agri,calque,,ဆီး (urine) + ဒြပ် (substance),,,,,,,0,False,
+urea,urea,尿素,,ဆီးဒြပ်,ယူရီးယား,rec,chem;agri,calque,,ဆီး (urine) + ဒြပ် (substance),,The chief solid component of mammalian urine; synthesized from ammonia and carbon dioxide and used as fertilizer and in animal feed and in plastics.,,,,,0,False,
 usurer,usurer,,,ငွေတိုးချသူ,,rec,general,existing,,,,Someone who lends money at excessive rates of interest.,,,,,0,False,2026-12-06
 uterus,uterus,,,သားအိမ်,,rec,health,existing,,,,A hollow muscular organ in the pelvic cavity of females; contains the developing fetus.,,,,,0,False,2026-12-06
 valley,valley,山谷、溪谷,,တောင်ကြား,,rec,general,existing,,,,A long depression in the surface of the land that usually contains a river.,,,,,0,False,2026-12-06
 vapidly,vapidly,,,ပေါ့ရွှတ်ရွှတ်,,rec,general,existing,,,,In a vapid manner.,,,,,0,False,2026-12-06
 vapor,vapor,水汽、水蒸氣、蒸氣,,အငွေ့,ငွေ့,rec,general,existing,,,,A visible suspension in the air of particles of some substance.,,,,,0,False,2026-12-06
-vascular-bundle,vascular bundle,維管束,,အစာရည်ကြောစည်း,,rec,agri,,,,,,,,,,0,False,
+vascular-bundle,vascular bundle,維管束,,အစာရည်ကြောစည်း,,rec,agri,,,,,A unit strand of the vascular system in stems and leaves of higher plants consisting essentially of xylem and phloem.,,,,,0,False,
 vegetable-oil,vegetable oil,植物油、菜油,,ဆီ,,rec,general,existing,,,,Any of a group of liquid edible fats that are obtained from plants.,,,,,0,False,2026-12-06
 vehicle,vehicle,車輛,,ယာဉ်,,rec,general,existing,,,,A conveyance that transports people or objects.,,,,,0,False,2026-12-06
-velvet-bean,velvet bean,,,ပဲကတ္တီပါ,,rec,agri,,,,,,,,,,0,False,
+velvet-bean,velvet bean,,,ပဲကတ္တီပါ,,rec,agri,,,,,The annual woody vine of Asia having long clusters of purplish flowers and densely hairy pods; cultivated in southern United States for green manure and grazing.,,,,,0,False,
 venezuela,Venezuela,,,ဗင်နီဇွဲလားနိုင်ငံ,,rec,general,existing,,,,A republic in northern South America on the Caribbean; achieved independence from Spain in 1811; rich in oil.,,,,,0,False,2026-12-06
 venus,Venus,太白星、金星,,သောကြာဂြိုဟ်,,rec,general,existing,,,,The second nearest planet to the sun; it is peculiar in that its rotation is slow and retrograde (in the opposite sense of the Earth and all other planets except Uranus); it is visible from Earth as an early `morning star' or an `evening star'.,,,,,0,False,2026-12-06
 veranda,veranda,,,ဝရန်တာ,,rec,general,existing,,,,A porch along the outside of a building (sometimes partly enclosed).,,,,,0,False,2026-12-06
@@ -1941,7 +1941,7 @@ violin,violin,,,တယော,,rec,general,existing,,,,Bowed stringed instrument 
 virgo,Virgo,,,ကန်,,rec,general,existing,,,,The sixth sign of the zodiac; the sun is in this sign from about August 23 to September 22.,,,,,0,False,2026-12-06
 visa,visa,簽證,,ဗီဇာ,,open,law,borrowing,,,,,,,,,0,False,2026-12-06
 viscous-substance,viscous substance,黏稠物質,,စေးကပ်ပစ္စည်းများ,,rec,agri,,,,,,,,,,0,False,
-vitamin,vitamin,,,ဗီတာမင်,ဗစ်တာမင်;ဗိုက်တာမင်,open,health,borrowing,,,,,,,,,0,False,2026-12-06
+vitamin,vitamin,,,ဗီတာမင်,ဗစ်တာမင်;ဗိုက်တာမင်,open,health,borrowing,,,,Any of a group of organic substances essential in small quantities to normal metabolism.,,,,,0,False,2026-12-06
 voice-communication,voice (communication),,,အသံ,သံ,rec,general,existing,,,,The sound made by the vibration of vocal folds modified by the resonance of the vocal tract.,,,,,2,False,2026-12-06
 voice-sound,voice (sound),,,သံ,အသံ,rec,general,existing,,,,The distinctive quality or pitch or condition of a person's speech.,,,,,1,False,2026-12-06
 volleyball,volleyball,,,ဘော်လီဘော,,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
@@ -1967,7 +1967,7 @@ wealth-material-resource,wealth (material resource),財產、財富,,ဘော�
 wealth-property,wealth (property),有價值的東西、財物,,ဘောဂ,,rec,general,existing,,,,Property that has economic utility: a monetary value or an exchange value.,,,,,4,False,2026-12-06
 wear,wear,,,စွပ်,,rec,general,existing,,,,Put clothing on one's body.,,,,,0,False,2026-12-06
 weather,weather,天氣、天氣條件,,ဥတု,,rec,general,existing,,,,The atmospheric conditions that comprise the state of the atmosphere in terms of temperature and wind and clouds and precipitation.,,,,,0,False,2026-12-06
-webpage,webpage,網頁,,ကွန်ရက်စာမျက်နှာ,ဝဘ်ပေ့ချ်,rec,tech,calque,,ကွန်ရက် (network) + စာမျက်နှာ (page),,,,,,,0,True,
+webpage,webpage,網頁,,ကွန်ရက်စာမျက်နှာ,ဝဘ်ပေ့ချ်,rec,tech,calque,,ကွန်ရက် (network) + စာမျက်နှာ (page),,A document connected to the World Wide Web and viewable by anyone connected to the internet who has a web browser.,,,,,0,True,
 website,website,網站,,ကွန်ရက်နေရာ,ဝဘ်ဆိုက်,rec,tech,calque,,ကွန်ရက် (network) + နေရာ (place),အင်တာနက်ပေါ်မှာ လိပ်စာ တစ်ခုတည်းအောက် စုထားတဲ့ ကွန်ရက်စာမျက်နှာ အစုအဝေး။,A set of web pages grouped under one address on the internet.,網際網路上同一個網址底下的一組網頁。,,,,0,True,
 wedding,wedding,婚禮、結婚儀式,,အာဝါဟဝိဝါဟ,,rec,general,existing,,,,The social event at which the ceremony of marriage is performed.,,,,,0,False,2026-12-06
 wednesday,Wednesday,週三、星期三、禮拜三,,ဗုဒ္ဓဟူး,,rec,general,existing,,,,The fourth day of the week; the third working day.,,,,,0,False,2026-12-06
@@ -2008,7 +2008,7 @@ wisdom,wisdom,,,ဉာဏ,,rec,general,existing,,,,The trait of utilizing knowle
 woman,woman,女人、女性、婦女,,မိန်းမ,,rec,general,existing,,,,An adult female person (as opposed to a man).,,,,,0,False,2026-12-06
 wood,wood,木、木頭、木料,,သစ်,,rec,general,existing,,,,The hard fibrous lignified substance under the bark of trees.,,,,,0,False,2026-12-06
 wood-apple,wood apple,象橘,,သီးသီး,,rec,agri,,Limonia acidissima,,,,,,,,0,False,
-wood-vinegar,wood vinegar,木醋液,,သစ်ချဉ်ရည်,,rec,agri,,,,,,,,,,0,False,
+wood-vinegar,wood vinegar,木醋液,,သစ်ချဉ်ရည်,,rec,agri,,,,,"A red-brown liquid formed in distillation of wood which contains acetic acid, methanol, acetone, wood oils, and tars.",,,,,0,False,
 word,word,單詞、字詞、詞,,စကားလုံး,,rec,general,existing,,,,A unit of language that native speakers can identify.,,,,,0,False,2026-12-06
 wording,wording,吐字、措辭、用語,,စာသား,,rec,general,existing,,,,The manner in which something is expressed in words; - G.S.Patton.,,,,,0,False,2026-12-06
 workshop,workshop,工場、車間,,စက်ရုံ,အလုပ်ရုံ;ဝပ်ရှော့,rec,general,existing,,,,Small workplace where handcrafts or manufacturing are done.,,,,,0,False,2026-12-06
@@ -2019,7 +2019,7 @@ writing-written-communication,writing (written communication),,,စာ,,rec,gene
 writing-written-communication-2,"writing (written communication, 2)",,,အရေး,စာ,rec,general,existing,,,,The work of a writer; anything expressed in letters of the alphabet (especially when considered from the point of view of style and effect).,,,,,2,False,2026-12-06
 wrong,wrong,不正確的、錯誤的,,မှား,,rec,general,existing,,,,Based on or acting or judging in error.,,,,,0,False,2026-12-06
 xanthine-dehydrogenase-xdh,xanthine dehydrogenase; XDH,黃嘌吟脫氫酶,,ပျူရင်းဝါဟိုက်ဒရိုဂျင်မဲ့ကစော်ဒြပ်,,rec,chem,,,,,,,,,,0,False,
-xylem,xylem,木質部,,ရေကြော,,rec,agri,,,,,,,,,,0,False,
+xylem,xylem,木質部,,ရေကြော,,rec,agri,,,,,"The woody part of plants: the supporting and water-conducting tissue, consisting primarily of tracheids and vessels.",,,,,0,False,
 xylem-vascular-tissue,xylem (vascular tissue),木質部,,အသား,,rec,agri,existing,,,,"The woody part of plants: the supporting and water-conducting tissue, consisting primarily of tracheids and vessels.",,,,,1,False,2026-12-06
 yangon,Yangon,,,ရန်ကုန်,,rec,general,existing,,,,The capital and largest city of Myanmar; located in the south near the Irrawaddy river delta.,,,,,0,False,2026-12-06
 yarrow,yarrow,西洋蓍草,,၁၂ရာသီပန်းပင်,,rec,agri,,Achillea millefolium,,,,,,,,0,False,
