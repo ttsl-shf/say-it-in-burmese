@@ -238,7 +238,7 @@ blue-light,blue light,藍光,,အပြာရောင်အလင်း,,rec,he
 blue-phaseolus,blue phaseolus,,,စွန်တာပြာ,,rec,agri,,,,အပြာရောင် ပန်းပွင့်တဲ့ ပဲမျိုးနွယ် နွယ်ပင်။,A climbing bean-family plant with blue flowers.,開藍色花的豆科攀緣植物。,,,,0,False,
 bluebottle,bluebottle,矢車菊,,ယင်မမဲရိုင်း,,rec,agri,,,,အပြာရောင် ပန်းပွင့်တဲ့ ပန်းပင်။,A plant with bright blue flowers (cornflower).,開亮藍色花的植物（矢車菊）。,,,,0,False,
 blueprint,blueprint,,,အတိုင်း,,rec,general,existing,,,,Something intended as a guide for making something else.,,,,,0,False,2026-12-06
-board,board,活動船板,,အဖွဲ့,,rec,general,existing,,,,A committee having supervisory powers.,,,,,0,False,2026-12-06
+board,board,董事會、理事會,,အဖွဲ့,,rec,general,existing,,,,A committee having supervisory powers.,有監督權力的委員會（董事會、理事會）。,,,,0,False,2026-12-06
 bode,bode,,,နိမိတ်ပြ,,rec,general,existing,,,,Indicate by signs.,,,,,0,False,2026-12-06
 bodhi-tree,bodhi tree,菩提樹,,ဗောဓိညောင်ပင်,,rec,agri,,Ficus religiosa,,ဗုဒ္ဓ ဘုရားဖြစ်ခဲ့တဲ့ နှလုံးပုံ အရွက်ရှိ ညောင်ပင်။,The fig tree with heart-shaped leaves under which the Buddha was enlightened.,葉呈心形、佛陀在其下悟道的榕屬樹（菩提樹）。,,,,0,False,
 body-of-a-vehicle,body (of a vehicle),,,ဘောဒီ,,open,transport,borrowing,,,ကားရဲ့ အပြင်ဘက် ကိုယ်ထည်။,The outer shell of a vehicle.,車輛的外殼、車身。,,,,0,False,2026-12-06
@@ -329,7 +329,7 @@ call-on-the-carpet,call on the carpet,,,မြည်,မြည်တွန်တ
 cambium,cambium,形成層,,အစာကြော,,rec,agri,,,,အပင် ပင်စည် ထူလာအောင် ဆဲလ်အသစ် ထုတ်ပေးတဲ့ အလွှာ။,The layer in a stem that makes new cells so it grows thicker.,莖中產生新細胞、使莖變粗的組織（形成層）。,,,,0,False,
 cambodia,Cambodia,,,ကမ္ဘောဒီးယားနိုင်ငံ,ကမ္ဗောဒီးယား;ကမ္ဘောဒီးယား,rec,general,existing,,,,A nation in southeastern Asia; was part of Indochina under French rule until 1946.,,,,,0,False,2026-12-06
 camellia,camellia,茶花,,တရုတ်ဖယောင်းပန်း,,rec,agri,,,,အရွက် ပြောင်ပြီး ပန်းလှလှ ပွင့်တဲ့ ချုံပင်၊ လက်ဖက်လည်း ဒီမျိုးနွယ်ပါ။,Any of several shrubs or small evergreen trees having solitary white or pink or reddish flowers.,葉片光亮、花朵美麗的灌木，茶也屬這一類（山茶花）。,,,,0,False,
-camellia-seed,camellia seed,苦茶籽,,豐本效速,,rec,agri,,,,ဆီ ကြိတ်ယူလို့ရတဲ့ လက်ဖက်မျိုးနွယ် အစေ့။,Seeds of a camellia plant pressed for oil.,可榨油的山茶屬種子（苦茶籽）。,,,,0,False,
+camellia-seed,camellia seed,苦茶籽,,လက်ဖက်စိမ်းစေ့,,rec,agri,,,,ဆီ ကြိတ်ယူလို့ရတဲ့ လက်ဖက်မျိုးနွယ် အစေ့။,Seeds of a camellia plant pressed for oil.,可榨油的山茶屬種子（苦茶籽）。,,,,0,False,
 camphor-oil,camphor oil,樟腦油,,ပရုတ်ဆီ,,rec,agri,,,,ပရုတ်ပင်ကနေ ရတဲ့ အနံ့ပြင်းတဲ့ ဆီ၊ ဆေးနဲ့ ပိုးရှောင်ဖို့ သုံးတယ်။,Oil distilled from camphor resin.,取自樟樹、氣味強烈的油，用於藥用和驅蟲（樟腦油）。,,,,0,False,
 camphor-tree,camphor tree,(香)樟樹,,နလင်ကျော်,,rec,agri,,Cinnamomum camphora,,ပရုတ်ဆီ ရတဲ့ အနံ့မွှေးတဲ့ သစ်ပင်ကြီး။,A large fragrant tree that gives camphor oil.,可產樟腦油的大型芳香樹（樟樹）。,,,,0,False,
 canal,canal,溝渠、運河,,တူးမြောင်း,,rec,general,existing,,,,Long and narrow strip of water made for boats or for irrigation.,,,,,0,False,2026-12-06
@@ -1257,8 +1257,8 @@ methanol,methanol,甲醇,,သစ်သားအရက်ပျံ,မက်သ�
 method,method,做法、辦法、方法,,စနစ်,,rec,general,existing,,,,"A way of doing something, especially a systematic way; implies an orderly logical arrangement (usually in steps).",,,,,0,False,2026-12-06
 metre,metre,,,မီတာ,,open,transport,borrowing,,,အလျားကို တိုင်းတဲ့ ယူနစ်၊ စင်တီမီတာ ၁၀၀။,A unit of length equal to 100 centimetres.,長度單位，等於 100 公分（公尺）。,,,,0,False,2026-12-06
 metric-unit,metric unit,十進位制單位,,မက်ထရစ်,,rec,general,existing,,,,A decimal unit of measurement of the metric system (based on meters and kilograms and seconds).,,,,,0,False,2026-12-06
-mexican,mexican,左手香,,ဇီယာရွက်ထူ,,rec,agri,,,,အရွက် ထူပြီး အနံ့ ပြင်းတဲ့ ဆေးဖက်ဝင် အပင်။,"A herb with thick, strong-smelling leaves, used in medicine.",葉片肥厚、氣味濃烈、可入藥的香草（左手香）。,,,,0,False,
 mexican-marigold,Mexican marigold,芳香萬壽菊,,ကုလားမွှေးပန်း,,rec,agri,,Tagetes lemmonii,,အဝါရောင် ပန်းပွင့်ပြီး အရွက် အနံ့ ပြင်းတဲ့ ချုံပင်။,A shrub with yellow flowers and strongly scented leaves.,開黃花、葉子氣味濃烈的灌木（芳香萬壽菊）。,,,,0,False,
+mexican,Mexican mint,左手香,,ဇီယာရွက်ထူ,,rec,agri,,,,အရွက် ထူပြီး အနံ့ ပြင်းတဲ့ ဆေးဖက်ဝင် အပင်။,"A herb with thick, strong-smelling leaves, used in medicine.",葉片肥厚、氣味濃烈、可入藥的香草（左手香）。,,,,0,False,
 microbe,microbe (bacteria or fungi),菌,,မှို,,rec,agri,,,,မျက်စိနဲ့ မမြင်ရတဲ့ ဘက်တီးရီးယား ဒါမှမဟုတ် မှို လို သေးငယ်တဲ့ သက်ရှိ။,A tiny living thing such as a bacterium or fungus.,細菌或真菌等肉眼看不見的微小生物（菌）。,,,,0,False,
 microbial-activation-method,microbial activation method,微生物活化法,,အဏုဇီဝတက်ကြွနည်း,,rec,agri,,,,အကျိုးပြု ပိုးမွှားတွေကို အစာ ကျွေးပြီး အရေအတွက် များလာအောင် မွေးတဲ့ နည်း။,Feeding helpful microbes so that they multiply before use.,給有益微生物提供養分讓其增殖的方法（微生物活化法）。,,,,0,False,
 microbial-fertilizer,microbial fertilizer,菌肥,,မှိုမြေဆွေး,ပိုးမြေဆွေး,rec,agri,,,,အကျိုးပြု ပိုးမွှား ပါတဲ့ မြေဩဇာ။,Fertiliser containing helpful microbes.,含有有益微生物的肥料（菌肥）。,,,,0,False,
@@ -1499,7 +1499,7 @@ pesticide,pesticide,殺蟲劑,,ပိုးသတ်ဆေး,,rec,agri,,,,ဖ�
 petroleum,petroleum,,,ရေနံ,,rec,general,existing,,,,A dark oil consisting mainly of hydrocarbons.,,,,,0,False,2026-12-06
 ph,pH,酸鹼值,,ချဉ်ငံဓာတ်,,rec,agri,,,,ပစ္စည်းတစ်ခု ဘယ်လောက် ချဉ်သလဲ၊ ငံသလဲ ပြတဲ့ တိုင်းတာချက် (၀ ကနေ ၁၄)။,A measure of how acidic or alkaline something is (0 to 14).,表示酸鹼程度的數值，0 到 14（酸鹼值）。,,,,0,False,
 philippines,Philippines,,,ဖိလစ်ပိုင်နိုင်ငံ,,rec,general,existing,,,,A republic on the Philippine Islands; achieved independence from the United States in 1946.,,,,,0,False,2026-12-06
-phloem,phloem,韌皮部,,သစ်မာတစ်ရှူး,,rec,agri,,,,အရွက်က ချက်ထားတဲ့ အစာကို အပင် တစ်ကိုယ်လုံး ပို့ပေးတဲ့ တစ်ရှူး။,"(botany) tissue that conducts synthesized food substances (e.g., from leaves) to parts where needed; consists primarily of sieve tubes.",把葉子製造的養分運送到全株的組織（韌皮部）。,,,,0,False,
+phloem,phloem,韌皮部,,အစာကြော,,rec,agri,,,,အရွက်က ချက်ထားတဲ့ အစာကို အပင် တစ်ကိုယ်လုံး ပို့ပေးတဲ့ တစ်ရှူး။,"(botany) tissue that conducts synthesized food substances (e.g., from leaves) to parts where needed; consists primarily of sieve tubes.",把葉子製造的養分運送到全株的組織（韌皮部）。,,,,0,False,
 phone,phone,電話、手機,,ဖုန်း,တယ်လီဖုန်း;ဖုံး,open,daily;tech,borrowing,,,အဝေးက လူနဲ့ စကားပြောနိုင်တဲ့ ကိရိယာ။,A device for talking to someone far away.,可與遠方的人通話的電話。,မြန်မာဘာသာထဲ ပြည့်ပြည့်ဝဝ ဝင်ရောက်ပြီးသား စကားလုံး ဖြစ်လို့ ဇာစ်မြစ်ကို ဖော်ပြဖို့ ထည့်သွင်းထားပါတယ်။,Fully absorbed into Burmese; listed to record its origin.,已完全融入緬甸文，收錄是為了說明來源。,0,False,2026-12-06
 phospholipid,phospholipid,磷脂,,ဖော့စဖရပ်အက်ဆစ်အဆီ,,rec,chem,,,,ဆဲလ် အမြှေးကို ဖွဲ့စည်းတဲ့ ဖော့စဖရပ် ပါတဲ့ အဆီ။,Any of various compounds composed of fatty acids and phosphoric acid and a nitrogenous base; an important constituent of membranes.,構成細胞膜、含磷的脂質。,,,,0,False,
 phosphorescence,phosphorescence,,,မီးစုန်း,,rec,general,existing,,,,A fluorescence that persists after the bombarding radiation has ceased.,,,,,0,False,2026-12-06
@@ -1708,7 +1708,7 @@ russia,Russia,,,ရုရှားနိုင်ငံ,,rec,general,existing,,,
 russian,Russian,,,ရုရှားဘာသာ,,rec,general,existing,,,,The Slavic language that is the official language of Russia.,,,,,0,False,2026-12-06
 rust,rust,鏽病,,သံချေးမှိုရောဂါ,,rec,pest,,,,အရွက်ပေါ်မှာ သံချေးရောင် အမှုန့်ကွက်တွေ ပေါ်တဲ့ မှိုရောဂါ။,A fungal disease with rust-coloured powdery spots on leaves.,葉片出現鐵鏽色粉狀斑點的真菌病害（鏽病）。,,,,0,False,
 rust-ferric-oxide,rust (ferric oxide),生鏽、類似鐵鏽的斑痕或外層、鏽,,သံချေး,,rec,general,existing,,,,A red or brown oxide coating on iron or steel caused by the action of oxygen and moisture.,,,,,1,False,2026-12-06
-rye,rye,裸麥,,ကောက်,ရိုင်းစပါး,rec,agri,,Secale cereale,,မုန့်နဲ့ အရက် လုပ်တဲ့ အအေးဒဏ် ခံနိုင်တဲ့ ကောက်ပဲသီးနှံ။,A hardy cereal grain used for bread and whisky.,耐寒、用來做麵包和釀酒的穀物（黑麥、裸麥）。,,,,0,False,
+rye,rye,裸麥,,ရိုင်းစပါး,ကောက်,rec,agri,,Secale cereale,,မုန့်နဲ့ အရက် လုပ်တဲ့ အအေးဒဏ် ခံနိုင်တဲ့ ကောက်ပဲသီးနှံ။,A hardy cereal grain used for bread and whisky.,耐寒、用來做麵包和釀酒的穀物（黑麥、裸麥）。,,,,0,False,
 sacha-inchi,sacha inchi,印加果,,ကြယ်ပဲ,,rec,agri,,Plukenetia volubilis,,ကြယ်ပုံ အတောင့်ထဲမှာ ဆီ များတဲ့ အစေ့ ရှိတဲ့ နွယ်ပင်။,A vine with star-shaped pods holding oil-rich seeds.,結星形果莢、種子富含油脂的藤本（印加果）。,,,,0,False,
 safety-rating,safety rating,安全評等,安全评级,ဘေးကင်းရေး အဆင့်,,rec,transport,calque,,ဘေးကင်း (safe) + ရေး + အဆင့် (grade),ကားက တိုက်မိရင် စီးသူကို ဘယ်လောက် ကာကွယ်နိုင်သလဲ စစ်ဆေးပြီး ပေးတဲ့ အဆင့်။,A score showing how well a car protects people in a crash.,評估汽車碰撞時保護乘員能力的評等。,,,,0,True,
 safflower,safflower,紅花,,ဆူးပန်းရွက်,ဆူးပန်း,rec,agri,,,,အဝါ၊ လိမ္မော်ရောင် ပန်း ပွင့်ပြီး အစေ့ကနေ ဆီ ရတဲ့ အပင်။,Thistlelike Eurasian plant widely grown for its red or orange flower heads and seeds that yield a valuable oil.,開黃橙色花、種子可榨油的植物（紅花）。,,,,0,False,
@@ -1717,8 +1717,8 @@ sage,sage,鼠尾草,,ကလျာဏီ,,rec,agri,,Salvia officinalis,,ဟင်
 sago-palm,sago palm (cycad),蘇鐵,,မုံတိုင်ပင်,,rec,agri,,Cycas revoluta,,ထန်းပင်လို အရွက် ရှိပြီး ဖြည်းဖြည်း ကြီးတဲ့ ရှေးဟောင်း အပင်၊ အဆိပ်ရှိတယ်။,"A slow-growing, palm-like ancient plant; it is poisonous.",形似棕櫚、生長緩慢的古老植物，有毒（蘇鐵）。,,,,0,False,
 sailing-vessel,sailing vessel,,,ရွက်သင်္ဘော,,rec,general,existing,,,,A vessel that is powered by the wind; often having several masts.,,,,,0,False,2026-12-06
 sal-tree,sal tree,娑羅樹,,အင်ကြင်းပင်,,rec,agri,,Shorea robusta,,သစ်သား မာပြီး ဗုဒ္ဓဘာသာနဲ့ ဆက်စပ်တဲ့ သစ်ပင်ကြီး။,A large hardwood tree linked with Buddhism.,木材堅硬、與佛教有關的大樹（娑羅樹）。,,,,0,False,
-salad,salad,沙拉脫,,ထိုင်ဝမ်ဆပ်ပြာရည်,,rec,agri,,,,ပန်းကန် ဆေးတဲ့ အရည် ထိုင်ဝမ် အမှတ်တံဆိပ် တစ်ခု။,Food mixtures either arranged on a plate or tossed and served with a moist dressing; usually consisting of or including greens.,台灣的洗碗精品牌（沙拉脫）。,,,,0,False,
 salad-dish,salad (dish),沙拉、色拉,,အသုပ်,,rec,general,existing,,,,Food mixtures either arranged on a plate or tossed and served with a moist dressing; usually consisting of or including greens.,,,,,1,False,2026-12-06
+salad,Salad (dishwashing liquid brand),沙拉脫,,ထိုင်ဝမ်ဆပ်ပြာရည်,,rec,agri,,,,ပန်းကန် ဆေးတဲ့ အရည် ထိုင်ဝမ် အမှတ်တံဆိပ် တစ်ခု။,A dishwashing liquid brand from Taiwan.,台灣的洗碗精品牌（沙拉脫）。,,,,0,False,
 salad-garden-lettuce,salad ; garden lettuce,生菜,,ဆလပ်ရွက်,,rec,agri,,,,အစိမ်း စားတဲ့ ဆလတ် ဟင်းရွက်။,Lettuce eaten raw in salads.,生吃做沙拉的萵苣（生菜）。,,,,0,False,
 salmonella,Salmonella,沙門氏菌,,ဆယ်မိုနဲလား,,open,health,,,,ကြက်ဥစိမ်း၊ အသားစိမ်းကနေ ကူးတတ်ပြီး အစာအဆိပ်သင့်စေတဲ့ ဘက်တီးရီးယား။,"Bacteria that cause food poisoning, often from raw eggs or meat.",常由生蛋、生肉傳染、造成食物中毒的細菌。,,,,0,False,2026-12-06
 salt,salt,鹽、食鹽,,ဆား,,rec,general,existing,,,,White crystalline form of especially sodium chloride used to season and preserve food.,,,,,0,False,2026-12-06

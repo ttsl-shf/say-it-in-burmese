@@ -8537,7 +8537,7 @@
 {
 "id": "board",
 "en": "board",
-"zh": "活動船板",
+"zh": "董事會、理事會",
 "zh_cn": "",
 "term": "အဖွဲ့",
 "others": [],
@@ -8552,7 +8552,7 @@
 "form": "",
 "def_my": "",
 "def_en": "A committee having supervisory powers.",
-"def_zh": "",
+"def_zh": "有監督權力的委員會（董事會、理事會）。",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -11806,7 +11806,7 @@
 "id": "camellia-seed",
 "en": "camellia seed",
 "zh": "苦茶籽",
-"term": "豐本效速",
+"term": "လက်ဖက်စိမ်းစေ့",
 "status": "rec",
 "domains": [
 "agri"
@@ -44804,32 +44804,6 @@
 "sense": 0
 },
 {
-"id": "mexican",
-"en": "mexican",
-"zh": "左手香",
-"term": "ဇီယာရွက်ထူ",
-"status": "rec",
-"domains": [
-"agri"
-],
-"form": "",
-"note_zh": "",
-"refs": [],
-"wf": [],
-"note_my": "",
-"note_en": "",
-"sci": "",
-"others": [],
-"reviewed": false,
-"added": "",
-"examples": [],
-"zh_cn": "",
-"def_my": "အရွက် ထူပြီး အနံ့ ပြင်းတဲ့ ဆေးဖက်ဝင် အပင်။",
-"def_en": "A herb with thick, strong-smelling leaves, used in medicine.",
-"def_zh": "葉片肥厚、氣味濃烈、可入藥的香草（左手香）。",
-"sense": 0
-},
-{
 "id": "mexican-marigold",
 "en": "Mexican marigold",
 "zh": "芳香萬壽菊",
@@ -44853,6 +44827,32 @@
 "def_my": "အဝါရောင် ပန်းပွင့်ပြီး အရွက် အနံ့ ပြင်းတဲ့ ချုံပင်။",
 "def_en": "A shrub with yellow flowers and strongly scented leaves.",
 "def_zh": "開黃花、葉子氣味濃烈的灌木（芳香萬壽菊）。",
+"sense": 0
+},
+{
+"id": "mexican",
+"en": "Mexican mint",
+"zh": "左手香",
+"term": "ဇီယာရွက်ထူ",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"zh_cn": "",
+"def_my": "အရွက် ထူပြီး အနံ့ ပြင်းတဲ့ ဆေးဖက်ဝင် အပင်။",
+"def_en": "A herb with thick, strong-smelling leaves, used in medicine.",
+"def_zh": "葉片肥厚、氣味濃烈、可入藥的香草（左手香）。",
 "sense": 0
 },
 {
@@ -53208,7 +53208,7 @@
 "id": "phloem",
 "en": "phloem",
 "zh": "韌皮部",
-"term": "သစ်မာတစ်ရှူး",
+"term": "အစာကြော",
 "status": "rec",
 "domains": [
 "agri"
@@ -53219,6 +53219,10 @@
 {
 "text": "Princeton WordNet 3.0 (English definitions)",
 "url": "http://wordnetweb.princeton.edu/perl/webwn?s=phloem"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အစာကြော",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_233"
 }
 ],
 "wf": [],
@@ -60588,7 +60592,7 @@
 "id": "rye",
 "en": "rye",
 "zh": "裸麥",
-"term": "ကောက်",
+"term": "ရိုင်းစပါး",
 "status": "rec",
 "domains": [
 "agri"
@@ -60610,7 +60614,7 @@
 "note_en": "",
 "sci": "Secale cereale",
 "others": [
-"ရိုင်းစပါး"
+"ကောက်"
 ],
 "reviewed": false,
 "added": "",
@@ -60866,37 +60870,6 @@
 "sense": 0
 },
 {
-"id": "salad",
-"en": "salad",
-"zh": "沙拉脫",
-"term": "ထိုင်ဝမ်ဆပ်ပြာရည်",
-"status": "rec",
-"domains": [
-"agri"
-],
-"form": "",
-"note_zh": "",
-"refs": [
-{
-"text": "Princeton WordNet 3.0 (English definitions)",
-"url": "http://wordnetweb.princeton.edu/perl/webwn?s=salad"
-}
-],
-"wf": [],
-"note_my": "",
-"note_en": "",
-"sci": "",
-"others": [],
-"reviewed": false,
-"added": "",
-"examples": [],
-"zh_cn": "",
-"def_my": "ပန်းကန် ဆေးတဲ့ အရည် ထိုင်ဝမ် အမှတ်တံဆိပ် တစ်ခု။",
-"def_en": "Food mixtures either arranged on a plate or tossed and served with a moist dressing; usually consisting of or including greens.",
-"def_zh": "台灣的洗碗精品牌（沙拉脫）。",
-"sense": 0
-},
-{
 "id": "salad-dish",
 "en": "salad (dish)",
 "zh": "沙拉、色拉",
@@ -60936,6 +60909,37 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 1
+},
+{
+"id": "salad",
+"en": "Salad (dishwashing liquid brand)",
+"zh": "沙拉脫",
+"term": "ထိုင်ဝမ်ဆပ်ပြာရည်",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Princeton WordNet 3.0 (English definitions)",
+"url": "http://wordnetweb.princeton.edu/perl/webwn?s=salad"
+}
+],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"zh_cn": "",
+"def_my": "ပန်းကန် ဆေးတဲ့ အရည် ထိုင်ဝမ် အမှတ်တံဆိပ် တစ်ခု။",
+"def_en": "A dishwashing liquid brand from Taiwan.",
+"def_zh": "台灣的洗碗精品牌（沙拉脫）。",
+"sense": 0
 },
 {
 "id": "salad-garden-lettuce",
