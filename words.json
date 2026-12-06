@@ -23,8 +23,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ac"
 }
 ],
 "reviewed": false,
@@ -54,12 +54,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -89,10 +84,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 },
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=account"
 }
 ],
 "reviewed": false,
@@ -142,7 +139,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=acetic%20acid"
 }
 ],
 "wf": [],
@@ -174,7 +172,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=acidity"
 }
 ],
 "wf": [],
@@ -241,12 +240,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -372,10 +366,12 @@
 "id": "aeroplane",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 },
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=aeroplane"
 }
 ],
 "wf": [
@@ -473,12 +469,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -580,7 +571,8 @@
 "note_zh": "尿味＋氣體，與 urea（ဆီးဒြပ်）同一系列。",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ammonia"
 }
 ],
 "wf": [
@@ -790,7 +782,7 @@
 "id": "anthrax",
 "en": "anthrax",
 "zh": "炭疽病",
-"term": "ထောင့်သန်းရောဂါ",
+"term": "ထောင့်သန်းနာ",
 "status": "rec",
 "domains": [
 "pest"
@@ -799,7 +791,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=anthrax"
 }
 ],
 "wf": [],
@@ -807,7 +800,7 @@
 "note_en": "",
 "sci": "",
 "others": [
-"ထောင့်သန်းနာ"
+"ထောင့်သန်းရောဂါ"
 ],
 "reviewed": false,
 "added": "",
@@ -821,7 +814,7 @@
 {
 "en": "antibiotic",
 "zh": "抗生素",
-"term": "ပဋိဇီဝဓာတ်",
+"term": "ပဋိဇီဝဒြပ်",
 "status": "rec",
 "domains": [
 "chem",
@@ -837,6 +830,7 @@
 "calque"
 ],
 "others": [
+"ပဋိဇီဝဓာတ်",
 "အင်တီဘိုင်အောတစ်",
 "ပဋိဇီဝဆေး"
 ],
@@ -865,7 +859,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=aphids"
 }
 ],
 "wf": [],
@@ -1183,12 +1178,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -1233,7 +1223,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=avocado"
 }
 ],
 "wf": [],
@@ -1541,12 +1532,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -1624,7 +1610,8 @@
 "note_zh": "已完全融入緬甸文，收錄是為了說明來源。",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "reviewed": false,
@@ -1649,7 +1636,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=barley"
 }
 ],
 "wf": [],
@@ -1827,8 +1815,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=battery"
 }
 ],
 "reviewed": false,
@@ -2226,8 +2214,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bicycle"
 }
 ],
 "reviewed": false,
@@ -2257,12 +2249,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -2634,12 +2621,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -2797,12 +2779,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -2860,8 +2837,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bomb"
 }
 ],
 "reviewed": false,
@@ -3394,8 +3371,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bumper"
 }
 ],
 "reviewed": false,
@@ -3425,12 +3402,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -3514,14 +3486,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 },
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
-},
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bus"
 }
 ],
 "reviewed": false,
@@ -3572,10 +3542,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 },
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cabbage"
 }
 ],
 "wf": [],
@@ -3636,7 +3608,8 @@
 "id": "calcium",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=calcium"
 }
 ],
 "wf": [
@@ -3813,8 +3786,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cancel"
 }
 ],
 "reviewed": false,
@@ -3841,13 +3814,13 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက ကင်စာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that ကင်စာ is a misspelling.",
+"note_my": "တချို့က ကင်စာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written ကင်စာ, which does not match the pronunciation.",
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cancer"
 }
 ],
 "reviewed": false,
@@ -3959,8 +3932,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cap"
 }
 ],
 "reviewed": false,
@@ -3992,8 +3965,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=car"
 }
 ],
 "reviewed": false,
@@ -4077,8 +4054,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=carbine"
 }
 ],
 "reviewed": false,
@@ -4187,7 +4164,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=carnation"
 }
 ],
 "wf": [],
@@ -4258,8 +4236,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cartoon"
 }
 ],
 "reviewed": false,
@@ -4367,12 +4345,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -4391,7 +4364,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=caterpillar"
 }
 ],
 "wf": [],
@@ -4450,10 +4424,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 },
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cauliflower"
 }
 ],
 "wf": [],
@@ -4488,7 +4464,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=celery"
 }
 ],
 "wf": [],
@@ -4556,12 +4533,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -4640,15 +4612,10 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက ဆင်တာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that ဆင်တာ is a misspelling.",
+"note_my": "တချို့က ဆင်တာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written ဆင်တာ, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -4673,15 +4640,10 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက ဆင်ကျူရီ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that ဆင်ကျူရီ is a misspelling.",
+"note_my": "တချို့က ဆင်ကျူရီ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written ဆင်ကျူရီ, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -5774,12 +5736,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -5798,7 +5755,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=clove"
 }
 ],
 "wf": [],
@@ -5884,7 +5842,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cocoa"
 }
 ],
 "wf": [],
@@ -6033,8 +5992,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=coffee"
 }
 ],
 "reviewed": false,
@@ -6144,8 +6103,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=collar"
 }
 ],
 "reviewed": false,
@@ -6203,8 +6162,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=college"
 }
 ],
 "reviewed": false,
@@ -6251,7 +6210,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=comment"
 }
 ],
 "wf": [
@@ -6299,8 +6259,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=communist"
 }
 ],
 "reviewed": false,
@@ -6361,7 +6321,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=company"
 }
 ],
 "reviewed": false,
@@ -6481,9 +6442,9 @@
 "id": "computer",
 "en": "computer",
 "zh": "電腦",
-"term": "ကွန်ပျူတာ",
+"term": "ကွန်ပြူတာ",
 "others": [
-"ကွန်ပြူတာ"
+"ကွန်ပျူတာ"
 ],
 "status": "open",
 "domains": [
@@ -6499,11 +6460,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 },
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=computer"
 }
 ],
 "reviewed": false,
@@ -6539,8 +6501,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=conference"
 }
 ],
 "reviewed": false,
@@ -6587,7 +6549,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -7010,7 +6973,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cumin"
 }
 ],
 "wf": [],
@@ -7181,12 +7145,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -7257,7 +7216,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -7341,7 +7301,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=dandelion"
 }
 ],
 "wf": [],
@@ -7378,12 +7339,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -7443,8 +7399,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=democracy"
 }
 ],
 "reviewed": false,
@@ -7491,7 +7447,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -7601,7 +7558,8 @@
 "note_zh": "緬甸文常把茴芹、蒔蘿、茴香都叫做 စမုန်စပါး，但它們是不同的植物。",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=dill"
 }
 ],
 "wf": [],
@@ -7644,8 +7602,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=director"
 }
 ],
 "reviewed": false,
@@ -7729,8 +7687,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=doctor"
 }
 ],
 "reviewed": false,
@@ -7788,8 +7750,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=dollar"
 }
 ],
 "reviewed": false,
@@ -7866,7 +7828,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=drum%20stick"
 }
 ],
 "wf": [],
@@ -7934,12 +7897,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -8012,7 +7970,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=elder"
 }
 ],
 "wf": [],
@@ -8135,8 +8094,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=email"
 }
 ],
 "reviewed": false,
@@ -8198,8 +8157,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=engine"
 }
 ],
 "reviewed": false,
@@ -8231,8 +8190,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=engineer"
 }
 ],
 "reviewed": false,
@@ -8391,7 +8350,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=eucalyptus"
 }
 ],
 "wf": [],
@@ -8435,8 +8395,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=euro"
 }
 ],
 "reviewed": false,
@@ -8745,7 +8705,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fertilizer"
 }
 ],
 "wf": [],
@@ -8803,7 +8764,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fig"
 }
 ],
 "wf": [],
@@ -9415,7 +9377,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=gardenia"
 }
 ],
 "wf": [],
@@ -9475,7 +9438,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -9589,7 +9553,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=gauze"
 }
 ],
 "wf": [],
@@ -9627,13 +9592,13 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက ဂီရာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that ဂီရာ is a misspelling.",
+"note_my": "တချို့က ဂီရာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written ဂီရာ, which does not match the pronunciation.",
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=gear"
 }
 ],
 "reviewed": false,
@@ -9680,7 +9645,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ginger"
 }
 ],
 "wf": [],
@@ -10042,12 +10008,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -10315,8 +10276,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=guitar"
 }
 ],
 "reviewed": false,
@@ -10376,12 +10337,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -10409,12 +10365,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -10442,12 +10393,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -10478,8 +10424,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=hall"
 }
 ],
 "reviewed": false,
@@ -10583,7 +10529,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=hibiscus"
 }
 ],
 "wf": [],
@@ -10650,12 +10597,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -10683,12 +10625,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -10863,7 +10800,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=humus"
 }
 ],
 "wf": [],
@@ -10895,7 +10833,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=hyacinth"
 }
 ],
 "wf": [],
@@ -10966,12 +10905,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -11323,12 +11257,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -11409,8 +11338,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=internet"
 }
 ],
 "reviewed": false,
@@ -11435,7 +11364,8 @@
 "id": "ion",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ion"
 }
 ],
 "wf": [
@@ -11470,7 +11400,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=iris"
 }
 ],
 "wf": [],
@@ -11580,10 +11511,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 },
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=jasmine"
 }
 ],
 "wf": [],
@@ -11630,8 +11563,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=jeans"
 }
 ],
 "reviewed": false,
@@ -11663,12 +11596,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -11804,8 +11732,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=kilometre"
 }
 ],
 "reviewed": false,
@@ -12088,7 +12020,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ladybird"
 }
 ],
 "wf": [],
@@ -12120,7 +12053,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -12159,12 +12093,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -12209,7 +12138,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=larva"
 }
 ],
 "wf": [],
@@ -12591,7 +12521,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=lentil"
 }
 ],
 "wf": [],
@@ -12623,7 +12554,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=lettuce"
 }
 ],
 "wf": [],
@@ -12664,12 +12596,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -12778,12 +12705,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -13073,10 +12995,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 },
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=lotus"
 }
 ],
 "wf": [],
@@ -13145,12 +13069,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -13234,12 +13153,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -13284,7 +13198,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=mahogany"
 }
 ],
 "wf": [],
@@ -13352,12 +13267,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -13402,7 +13312,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=manager"
 }
 ],
 "wf": [
@@ -13475,8 +13386,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=mandolin"
 }
 ],
 "reviewed": false,
@@ -13497,7 +13408,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -13565,12 +13477,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -13589,7 +13496,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=membrane"
 }
 ],
 "wf": [],
@@ -13766,8 +13674,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "reviewed": false,
@@ -14007,12 +13915,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -14042,8 +13945,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=mile"
 }
 ],
 "reviewed": false,
@@ -14153,8 +14056,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=mine"
 }
 ],
 "reviewed": false,
@@ -14236,12 +14139,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -14260,7 +14158,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -14435,8 +14334,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=motorboat"
 }
 ],
 "reviewed": false,
@@ -14466,12 +14365,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -14700,7 +14594,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=myrrh"
 }
 ],
 "wf": [],
@@ -14977,12 +14872,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -15393,10 +15283,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 },
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=oak"
 }
 ],
 "wf": [],
@@ -15429,7 +15321,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=oats"
 }
 ],
 "wf": [],
@@ -15582,8 +15475,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=olympic"
 }
 ],
 "reviewed": false,
@@ -15687,7 +15580,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=orange%20jasmine"
 }
 ],
 "wf": [],
@@ -15780,12 +15674,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -16278,7 +16167,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -16389,7 +16279,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -16562,12 +16453,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -16673,12 +16559,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -16812,14 +16693,12 @@
 "note_zh": "已完全融入緬甸文，收錄是為了說明來源。",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 },
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
-},
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=phone"
 }
 ],
 "reviewed": false,
@@ -16870,7 +16749,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=phosphorus"
 }
 ],
 "wf": [],
@@ -16935,12 +16815,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -17095,7 +16970,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=pimpernel"
 }
 ],
 "wf": [],
@@ -17153,7 +17029,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -17196,12 +17073,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -17259,8 +17131,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=pistol"
 }
 ],
 "reviewed": false,
@@ -17292,12 +17164,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -17377,12 +17244,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -17410,12 +17272,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -17469,12 +17326,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -17530,7 +17382,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=post"
 }
 ],
 "reviewed": false,
@@ -17664,7 +17517,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -17840,12 +17694,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -17901,12 +17750,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -17951,7 +17795,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=pumpkin"
 }
 ],
 "wf": [],
@@ -18067,13 +17912,13 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက လေဒီယို လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that လေဒီယို is a misspelling.",
+"note_my": "တချို့က လေဒီယို လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written လေဒီယို, which does not match the pronunciation.",
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=radio"
 }
 ],
 "reviewed": false,
@@ -18442,7 +18287,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=rhizome"
 }
 ],
 "wf": [],
@@ -18719,8 +18565,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=rifle"
 }
 ],
 "reviewed": false,
@@ -18778,8 +18624,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=rocket"
 }
 ],
 "reviewed": false,
@@ -18886,7 +18732,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -19084,15 +18931,10 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက ယူပီး လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that ယူပီး is a misspelling.",
+"note_my": "တချို့က ယူပီး လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written ယူပီး, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -19137,7 +18979,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=rye"
 }
 ],
 "wf": [],
@@ -19223,7 +19066,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=safflower"
 }
 ],
 "wf": [],
@@ -19255,7 +19099,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=saffron"
 }
 ],
 "wf": [],
@@ -19715,7 +19560,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=sedge"
 }
 ],
 "wf": [],
@@ -20179,8 +20025,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=shirt"
 }
 ],
 "reviewed": false,
@@ -20238,12 +20088,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -20274,8 +20119,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=shoes"
 }
 ],
 "reviewed": false,
@@ -20331,12 +20176,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -20364,12 +20204,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -20416,7 +20251,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=silt"
 }
 ],
 "wf": [],
@@ -20753,12 +20589,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -20890,12 +20721,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -21083,8 +20909,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=speaker"
 }
 ],
 "reviewed": false,
@@ -21157,7 +20983,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -21195,15 +21022,10 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက စပွန်စာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that စပွန်စာ is a misspelling.",
+"note_my": "တချို့က စပွန်စာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written စပွန်စာ, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -21290,12 +21112,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -21505,12 +21322,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -21566,8 +21378,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=studio"
 }
 ],
 "reviewed": false,
@@ -21599,12 +21411,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -21680,7 +21487,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=sunflower"
 }
 ],
 "wf": [],
@@ -21718,15 +21526,10 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက စူပါ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that စူပါ is a misspelling.",
+"note_my": "တချို့က စူပါ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written စူပါ, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -21751,15 +21554,10 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက စူပါမားက် လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that စူပါမားက် is a misspelling.",
+"note_my": "တချို့က စူပါမားက် လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written စူပါမားက်, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -21784,15 +21582,10 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက စာဗေး လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that စာဗေး is a misspelling.",
+"note_my": "တချို့က စာဗေး လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written စာဗေး, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -22006,8 +21799,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=t-shirt"
 }
 ],
 "reviewed": false,
@@ -22037,12 +21830,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -22148,12 +21936,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -22183,12 +21966,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -22216,12 +21994,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -22319,14 +22092,12 @@
 "id": "television",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 },
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
-},
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=television"
 }
 ],
 "wf": [
@@ -22373,8 +22144,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=tennis"
 }
 ],
 "reviewed": false,
@@ -22456,12 +22227,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -22757,8 +22523,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=tower"
 }
 ],
 "reviewed": false,
@@ -22987,7 +22753,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=turnip"
 }
 ],
 "wf": [],
@@ -23026,15 +22793,10 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက တာရာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that တာရာ is a misspelling.",
+"note_my": "တချို့က တာရာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written တာရာ, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -23062,15 +22824,10 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက အာထွာစောင်း လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that အာထွာစောင်း is a misspelling.",
+"note_my": "တချို့က အာထွာစောင်း လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written အာထွာစောင်း, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -23124,12 +22881,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -23350,15 +23102,10 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက ဗီနိုင်း လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that ဗီနိုင်း is a misspelling.",
+"note_my": "တချို့က ဗီနိုင်း လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written ဗီနိုင်း, which does not match the pronunciation.",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -23443,12 +23190,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -23478,8 +23220,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=volleyball"
 }
 ],
 "reviewed": false,
@@ -23639,12 +23381,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -23775,7 +23512,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, Nanyang Technological University, CC BY 4.0"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
 }
 ],
 "wf": [],
@@ -24100,12 +23838,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -24187,12 +23920,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -24263,7 +23991,8 @@
 "note_zh": "",
 "refs": [
 {
-"text": "Ornagai English–Myanmar dictionary (Htain Lin Shwe, ornagai.com)"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=wormwood"
 }
 ],
 "wf": [],
@@ -24485,13 +24214,13 @@
 "def_my": "",
 "def_en": "",
 "def_zh": "",
-"note_my": "ဒေါက်တာတင့်ဆွေက ရောဂ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။",
-"note_en": "Dr Tint Swe notes that ရောဂ is a misspelling.",
+"note_my": "တချို့က ရောဂ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။",
+"note_en": "Sometimes written ရောဂ, which does not match the pronunciation.",
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yoga"
 }
 ],
 "reviewed": false,
@@ -24521,12 +24250,7 @@
 "note_my": "",
 "note_en": "",
 "note_zh": "",
-"refs": [
-{
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
-}
-],
+"refs": [],
 "reviewed": false,
 "added": "2026-12-06",
 "examples": [],
@@ -24556,8 +24280,12 @@
 "note_zh": "",
 "refs": [
 {
-"text": "ဒေါက်တာတင့်ဆွေ (2019). ဗမာစာ ဘိုစာ. Dr. Tint Swe's Writings",
-"url": "https://doctortintswe.blogspot.com/2019/11/blog-post_10.html"
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero"
 }
 ],
 "reviewed": false,

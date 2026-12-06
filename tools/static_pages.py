@@ -123,8 +123,8 @@ def word_page(w, related, sibs=()):
     if w.get("note_zh"): rows.append(("說明", f'<span lang="zh-Hant">{e(w["note_zh"])}</span>'))
     for ex in w.get("examples", []):
         rows.append(("ဥပမာ · Example", e(ex.get("my", ""))))
-    refs = [r.get("text", "") for r in w.get("refs", []) if r.get("text")]
-    if refs: rows.append(("ကိုးကား · References", "<br>".join(e(r) for r in refs)))
+    refs = [(f'<a href="{e(r["url"])}" rel="noopener">{e(r["text"])}</a>' if r.get("url") else e(r["text"])) for r in w.get("refs", []) if r.get("text")]
+    if refs: rows.append(("ကိုးကား · References", "<br>".join(refs)))
     dl = "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in rows)
     d0 = w["domains"][0] if w["domains"] and w["domains"][0] in DOM else None
     crumb = f'<div class="crumb"><a href="{up}">{e(SITE)}</a> › <a href="{up}f/{d0}/">{e(DOM[d0][1])}</a></div>' if d0 else ""
@@ -283,7 +283,7 @@ def index_static(W):
     p = os.path.join(ROOT, "index.html")
     s = open(p, encoding="utf-8").read()
     rows = "".join(f'<a class="row" href="w/{e(w["id"])}/"><span class="en">{e(w["en"])}</span><span class="my">{e(w.get("term") or "")}' +
-                   (f'<span class="oth">{e("၊ ".join(w.get("others", [])))}</span>' if w.get("others") else "") + '</span></a>' for w in W[:50])
+                   (f'<span class="oth"> ({e("၊ ".join(w.get("others", [])))})</span>' if w.get("others") else "") + '</span></a>' for w in W[:50])
     more = f'<p class="sfoot">{len(W)} ဝေါဟာရ · ' + " · ".join(f'<a href="f/{d}/">{v[0]} {e(v[1])}</a>' for d, v in DOM.items() if any(d in w["domains"] for w in W)) + "</p>"
     lst = f"<!--seo-list-->{rows}{more}<!--/seo-list-->"
     sub = f'<!--seo-sub-->{e(MISSION["my"])} {e(MISSION["en"])}<!--/seo-sub-->'

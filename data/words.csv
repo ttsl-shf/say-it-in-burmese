@@ -26,8 +26,8 @@ anaerobic-fermentation,anaerobic fermentation,厭氧醱酵,,အောက်ဆ�
 angular-leaf-spot,angular leaf spot,,,ဒေါင်းမြီးကွက်ရောဂါ,ဒင်္ဂါးကွက်ရောဂါ,rec,pest,,,,,,,,,,0,False,
 aniseed,aniseed,茴芹（洋茴香）,,စမုန်စပါး,,rec,agri,,Pimpinella anisum,,,,,မြန်မာလို aniseed၊ dill၊ fennel သုံးမျိုးလုံးကို စမုန်စပါး လို့ ခေါ်လေ့ရှိပါတယ်။ အပင်မျိုး မတူပါဘူး။,"In Burmese, aniseed, dill and fennel are often all called စမုန်စပါး, though they are different plants.",緬甸文常把茴芹、蒔蘿、茴香都叫做 စမုန်စပါး，但它們是不同的植物。,0,False,
 antagonism,antagonism,拮抗作用,,ဆန့်ကျင်မှု,,rec,agri,,,,,,,,,,0,False,
-anthrax,anthrax,炭疽病,,ထောင့်သန်းရောဂါ,ထောင့်သန်းနာ,rec,pest,,,,,,,,,,0,False,
-antibiotic,antibiotic,抗生素,,ပဋိဇီဝဓာတ်,အင်တီဘိုင်အောတစ်;ပဋိဇီဝဆေး,rec,chem;health;agri,pali;calque,,"ပဋိ (Pali paṭi, against) + ဇီဝ (Pali jīva, life) + ဓာတ် (element)",,,,ပါဠိ ဝေါဟာရရင်းနဲ့ anti + bio + tic ကို တစ်ပိုင်းချင်း ကိုက်ညီအောင် ဖွဲ့ထားပါတယ်။,Pali roots matching anti + bio + tic part by part.,用巴利語詞根逐一對應 anti + bio + tic。,0,False,
+anthrax,anthrax,炭疽病,,ထောင့်သန်းနာ,ထောင့်သန်းရောဂါ,rec,pest,,,,,,,,,,0,False,
+antibiotic,antibiotic,抗生素,,ပဋိဇီဝဒြပ်,ပဋိဇီဝဓာတ်;အင်တီဘိုင်အောတစ်;ပဋိဇီဝဆေး,rec,chem;health;agri,pali;calque,,"ပဋိ (Pali paṭi, against) + ဇီဝ (Pali jīva, life) + ဓာတ် (element)",,,,ပါဠိ ဝေါဟာရရင်းနဲ့ anti + bio + tic ကို တစ်ပိုင်းချင်း ကိုက်ညီအောင် ဖွဲ့ထားပါတယ်။,Pali roots matching anti + bio + tic part by part.,用巴利語詞根逐一對應 anti + bio + tic。,0,False,
 aphids,aphids,蚜蟲,,ပျပိုး,ဖြုတ်စိမ်း,rec,pest,,,,အပင်ရဲ့ အရွက်နုနဲ့ အညွန့်တွေမှာ စုနေပြီး အရည် စုပ်စားတဲ့ ပိုးကောင် သေးသေးလေးတွေ။,Small insects that cluster on young leaves and shoots and suck the sap.,聚集在嫩葉和嫩梢上吸食汁液的小型昆蟲。,,,,0,False,
 app,app,應用程式（App）,,အက်ပ်,အက်ပလီကေးရှင်း,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
 armyworm,armyworm,夜盜蟲,,ငမြှောင်တောင်,,rec,pest,,,,,,,,,,0,False,
@@ -135,7 +135,7 @@ camellia-seed,camellia seed,苦茶籽,,豐本效速,,rec,agri,,,,,,,,,,0,False,
 camphor-oil,camphor oil,樟腦油,,ပရုတ်ဆီ,,rec,agri,,,,,,,,,,0,False,
 camphor-tree,camphor tree,(香)樟樹,,နလင်ကျော်,,rec,agri,,Cinnamomum camphora,,,,,,,,0,False,
 cancel,cancel,,,ပယ်ဖျက်,ကင်ဆယ်,rec,work,,,,,,,,,,0,False,2026-12-06
-cancer,cancer,,,ကင်ဆာ,,open,health,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက ကင်စာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that ကင်စာ is a misspelling.,,0,False,2026-12-06
+cancer,cancer,,,ကင်ဆာ,,open,health,borrowing,,,,,,တချို့က ကင်စာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ကင်စာ, which does not match the pronunciation.",,0,False,2026-12-06
 candyleaf,candyleaf,甜菊,,ပျားရည်မြက်,,rec,agri,,Stevia rebaudiana,,,,,,,,0,False,
 canna-lily,canna lily,美人蕉,,စံနွင်းနက်,,rec,agri,,Canna indica,,,,,,,,0,False,
 cantaloupe,"cantaloupe, honeydew melon",哈密瓜,,သခွားမွှေး,,rec,agri,,Cucumis melo,,,,,,,,0,False,
@@ -162,8 +162,8 @@ cell-division,cell division,細胞分裂,,ဆဲလ်ကွဲခြင်း,,
 cell-phone,cell phone,,,ဆဲလ်ဖုန်း,,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
 cell-wall,cell wall,細胞壁,,ဆဲလ်နံရံ,,rec,agri,,,,,,,,,,0,False,
 celtuce,"celtuce, stem lettuce",萵筍,,ဆလတ်ရိုး,မူစွန်း / မှိုစွန်း,rec,agri,,Lactuca sativa var. augustana,,,,,,,,0,False,
-centre,centre,,,စင်တာ,,open,daily,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက ဆင်တာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that ဆင်တာ is a misspelling.,,0,False,2026-12-06
-century,century,,,စင်ကျူရီ,,open,daily,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက ဆင်ကျူရီ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that ဆင်ကျူရီ is a misspelling.,,0,False,2026-12-06
+centre,centre,,,စင်တာ,,open,daily,borrowing,,,,,,တချို့က ဆင်တာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ဆင်တာ, which does not match the pronunciation.",,0,False,2026-12-06
+century,century,,,စင်ကျူရီ,,open,daily,borrowing,,,,,,တချို့က ဆင်ကျူရီ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ဆင်ကျူရီ, which does not match the pronunciation.",,0,False,2026-12-06
 ceylon-ironwood,Ceylon ironwood,鐵力木,,ကန့်‌ကော်,,rec,agri,,Mesua ferrea,,,,,,,,0,False,
 chamomile,chamomile,洋甘菊,,ချာမိုမိုင်း,,open,agri,,,,,,,,,,0,False,
 chayote,chayote,佛手瓜,,ဂေါ်ရခါး,ဂော်ရခါးသီး;ဂေါ်ရခါးသီး,rec,agri,,Sechium edule,,,,,,,,0,False,
@@ -229,7 +229,7 @@ compost,compost,堆肥,,မြေဆွေး,,rec,agri,,,,သစ်ရွက်
 compost-accelerator,compost accelerator,腐熟劑,,ဆွေးမြန်မှို,ပုပ်မြန်ပိုး;ဆွေးမြန်အားစွမ်းမှို;မြေဆွေးပုပ်မြန်အားစွမ်းပိုး,rec,agri,,,,,,,,,,0,False,
 composting,composting (maturation),腐熟,,ပုပ်ဆွေး,,rec,agri,,,,,,,,,,0,False,
 composting-site,composting site,堆肥場,,မြေဆွေးရုံ,,rec,agri,,,,,,,,,,0,False,
-computer,computer,電腦,,ကွန်ပျူတာ,ကွန်ပြူတာ,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
+computer,computer,電腦,,ကွန်ပြူတာ,ကွန်ပျူတာ,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
 conference,conference,,,ညီလာခံ,ကွန်ဖရင့်,rec,work,,,,,,,,,,0,False,2026-12-06
 conima-leaves,"conima leaves, concinna leaves",,,ဆူးပုတ်ရွက်,,rec,agri,,,,,,,,,,0,False,
 copper,copper,銅,,ကြေးနီ,,rec,chem,,,,,,,,,,0,False,
@@ -341,7 +341,7 @@ garlic-chives,garlic chives,韭菜,,ဂျူးပင်,ဂျူးဆို�
 garlic-pear,garlic pear,,,ခံတက်ပင်,,rec,agri,,,,,,,,,,0,False,
 gasket,gasket,墊片,,အခံပြား,ဂတ်စကက်,rec,transport,calque,,"အခံ (pad, base) + ပြား (flat piece)",,,,တရုတ် 墊片 (အခံ + အပြား) နဲ့ ဖွဲ့ပုံ တူပါတယ်။,After Chinese 墊片 'pad + piece'.,仿中文「墊片」：墊＋片。,0,True,
 gauze,gauze,紗布,,ပိတ်ကျဲစ,ပိတ်ကျဲ,rec,agri,,,,,,,,,,0,False,
-gear,gear,,,ဂီယာ,,open,transport,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက ဂီရာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that ဂီရာ is a misspelling.,,0,False,2026-12-06
+gear,gear,,,ဂီယာ,,open,transport,borrowing,,,,,,တချို့က ဂီရာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ဂီရာ, which does not match the pronunciation.",,0,False,2026-12-06
 giant-taro,giant taro,海芋,,ကုက္ကိုပွင့်,,rec,agri,,Alocasia macrorrhizos,,,,,,,,0,False,
 ginger,ginger,薑,,ဂျင်း,ချင်း,rec,agri,,Zingiber officinale,,,,,,,,0,False,
 ginger-salad,ginger salad,,,ဂျင်းစိမ်း,,rec,agri,,,,,,,,,,0,False,
@@ -640,7 +640,7 @@ pumpkin,pumpkin,南瓜,,ရွှေဖရုံသီး,ရွှေဖရု�
 purple-basil,purple basil,紫羅勒,,ခရမ်းပင်စိမ်းမွှေး,,rec,agri,,,,,,,,,,0,False,
 purpureocillium-lilacinum,Purpureocillium lilacinum,淡紫擬青黴,,ခရမ်းနုပီစလိုမှို,,rec,agri,,Purpureocillium lilacinum,,,,,,,,0,False,
 pythium,Pythium,腐黴菌,,ပုပ်မှို,,rec,pest,,Pythium,,,,,,,,0,False,
-radio,radio,,,ရေဒီယို,,open,daily,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက လေဒီယို လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that လေဒီယို is a misspelling.,,0,False,2026-12-06
+radio,radio,,,ရေဒီယို,,open,daily,borrowing,,,,,,တချို့က လေဒီယို လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written လေဒီယို, which does not match the pronunciation.",,0,False,2026-12-06
 red-kuri-squash,red kuri squash,紅海栗子南瓜,,ပင်လယ်နီသစ်ချရွှေဖရုံသီး,,rec,agri,,Cucurbita maxima,,,,,,,,0,False,
 red-leaf-lettuce,red leaf lettuce (loose leaf),紅葉拔葉甜萵苣,,ရွက်နီခွာဆလတ်ချို,,rec,agri,,Lactuca sativa,,,,,,,,0,False,
 red-oak-leaf-lettuce,red oak leaf lettuce (frilly),紅葉皺葉萵苣,,ရွက်နီတွန့်ဆလတ်,,rec,agri,,Lactuca sativa,,,,,,,,0,False,
@@ -677,7 +677,7 @@ rosemary,rosemary,迷迭香,,ရို့စ်မေရီ,မီတယ်ရ�
 rosewood,rosewood (Dalbergia),酸枝木,,တမလန်း,,rec,agri,,Dalbergia,,,,,,,,0,False,
 roundabout,roundabout,圓環,环岛,အဝိုင်း,,rec,transport,extension,,အဝိုင်း (circle),လမ်းဆုံ အလယ်မှာ အဝိုင်း ထားပြီး ယာဉ်တွေ တစ်ဖက်တည်း လှည့်ပတ်မောင်းရတဲ့ လမ်းဆုံ။,A junction where traffic goes one way around a central island.,車輛繞著中央圓形島單向行駛的路口。,,,,0,True,
 runner-bean,runner bean (oil bean),油豆,,ပဲစာဥ,,rec,agri,,,,,,,,,,0,False,
-rupee,rupee,,,ရူးပီး,,open,work,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက ယူပီး လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that ယူပီး is a misspelling.,,0,False,2026-12-06
+rupee,rupee,,,ရူးပီး,,open,work,borrowing,,,,,,တချို့က ယူပီး လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ယူပီး, which does not match the pronunciation.",,0,False,2026-12-06
 rust,rust,鏽病,,သံချေးမှိုရောဂါ,,rec,pest,,,,,,,,,,0,False,
 rye,rye,裸麥,,ကောက်,ရိုင်းစပါး,rec,agri,,Secale cereale,,,,,,,,0,False,
 sacha-inchi,sacha inchi,印加果,,ကြယ်ပဲ,,rec,agri,,Plukenetia volubilis,,,,,,,,0,False,
@@ -753,7 +753,7 @@ speaker-audio,speaker (audio),,,စပီကာ,,open,tech,borrowing,,,,,,,,,0,F
 spearmint,spearmint,綠薄荷 / 留蘭香,,ပူဒီနာ,,rec,agri,,Mentha spicata,,,,,,,,0,False,
 spider-mite,spider mite,葉蟎,,ကမျဉ်းနီကောင်,,rec,pest,,,,,,,,,,0,False,
 spinach,spinach,菠菜,,ဒေါက်ခွပင်,ဟင်းနုနွယ်,rec,agri,,Spinacia oleracea,,,,,,,,0,False,
-sponsor,sponsor,,,စပွန်ဆာ,,open,work,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက စပွန်စာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that စပွန်စာ is a misspelling.,,0,False,2026-12-06
+sponsor,sponsor,,,စပွန်ဆာ,,open,work,borrowing,,,,,,တချို့က စပွန်စာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written စပွန်စာ, which does not match the pronunciation.",,0,False,2026-12-06
 spore,spore,孢子,,မှိုမျိုးမှုံ,စပိုး,rec,agri;chem,compound,,မှို (fungus) + မျိုး (seed) + မှုံ (powder),,,,,,,0,False,
 spreader,spreader (adjuvant),展著劑,,ပြန့်ကပ်ဆေး,ကျံကျောကျိ,rec,agri,,,,,,,,,,0,False,
 star-celebrity,star (celebrity),,,စတား,,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
@@ -771,9 +771,9 @@ style,style,,,စတိုင်,စတိုင်လ်,open,daily,borrowing,,
 sulfur,sulfur,硫,,ကန့်,ဆာလဖာ,rec,chem;agri,existing,,,,,,မြန်မာ မူလ ဒြပ်စင်အမည် ဖြစ်ပါတယ်။,The traditional Burmese name of the element.,緬甸文原有的元素名稱。,0,False,
 sulfur-concentrate,sulfur concentrate,硫磺精,,ဆာလဖာအနှစ်,,rec,agri,,,,,,,,,,0,False,
 sunflower,sunflower,向日葵,,နေကြာ,နေကြာပင်,rec,agri,,Helianthus annuus,,,,,,,,0,False,
-super,super,,,ဆူပါ,,open,daily,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက စူပါ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that စူပါ is a misspelling.,,0,False,2026-12-06
-supermarket,supermarket,,,ဆူပါမားကက်,,open,work,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက စူပါမားက် လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that စူပါမားက် is a misspelling.,,0,False,2026-12-06
-survey,survey,,,စစ်တမ်း,ဆာရ်ဗေး,rec,work,,,,,,,ဒေါက်တာတင့်ဆွေက စာဗေး လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that စာဗေး is a misspelling.,,0,False,2026-12-06
+super,super,,,ဆူပါ,,open,daily,borrowing,,,,,,တချို့က စူပါ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written စူပါ, which does not match the pronunciation.",,0,False,2026-12-06
+supermarket,supermarket,,,ဆူပါမားကက်,,open,work,borrowing,,,,,,တချို့က စူပါမားက် လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written စူပါမားက်, which does not match the pronunciation.",,0,False,2026-12-06
+survey,survey,,,စစ်တမ်း,ဆာရ်ဗေး,rec,work,,,,,,,တချို့က စာဗေး လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written စာဗေး, which does not match the pronunciation.",,0,False,2026-12-06
 sweet-basil,sweet basil,九層塔,罗勒,ပင်စိမ်း,ပင်စိမ်းချို,rec,agri,,Ocimum basilicum L.,,,,,,,,0,False,
 sweet-potato,sweet potato,地瓜,红薯,ကန်စွန်းဥ,,rec,agri,,,,,,,,,,0,False,
 sweet-potato-weevil,sweet potato weevil,甘藷蟻象,,ကန်စွန်းဥပိုး,,rec,pest,,Cylas formicarius,,,,,,,,0,False,
@@ -817,8 +817,8 @@ turmeric,turmeric,薑黃,,နနွင်း,,rec,agri,,,,,,,,,,0,False,
 turmeric-powder,turmeric powder,,,နနွင်းမှုန့်,,rec,agri,,,,,,,,,,0,False,
 turning-the-compost-pile,turning the compost pile,翻堆,,မွှေ,,rec,agri,,,,,,,,,,0,False,
 turnip,turnip,大頭菜,,ခါဗုဥ,မုန်လာဥဖြူ;တရုတ်မုန်လာ,rec,agri,,,,,,,,,,0,False,
-tyre,tyre,,,တိုင်ယာ,,open,transport,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက တာရာ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that တာရာ is a misspelling.,,0,False,2026-12-06
-ultrasound,ultrasound,,,အာထွာဆောင်း,အာထရာဆောင်း;အာလ်ထွာဆောင်း,open,health,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက အာထွာစောင်း လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that အာထွာစောင်း is a misspelling.,,0,False,2026-12-06
+tyre,tyre,,,တိုင်ယာ,,open,transport,borrowing,,,,,,တချို့က တာရာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written တာရာ, which does not match the pronunciation.",,0,False,2026-12-06
+ultrasound,ultrasound,,,အာထွာဆောင်း,အာထရာဆောင်း;အာလ်ထွာဆောင်း,open,health,borrowing,,,,,,တချို့က အာထွာစောင်း လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written အာထွာစောင်း, which does not match the pronunciation.",,0,False,2026-12-06
 underground-river,underground river,暗河,,မြေအောက်‌မြစ်,,rec,agri,,,,,,,,,,0,False,
 uniform,uniform,,,ယူနီဖောင်း,,open,daily,borrowing,,,,,,,,,0,False,2026-12-06
 urea,urea,尿素,,ဆီးဒြပ်,ယူရီးယား,rec,chem;agri,calque,,ဆီး (urine) + ဒြပ် (substance),,,,,,,0,False,
@@ -828,7 +828,7 @@ vessel,vessel (xylem),導管,,ပြွန်,,rec,agri,,,,,,,,,,0,False,
 vetiver,vetiver,岩蘭草、香根草,,မြက်မြစ်မွှေး,ဗက်တီဗာ;ကုန်းလျောမြက်,rec,agri,calque,Chrysopogon zizanioides,မြက် (grass) + မြစ် (root) + မွှေး (fragrant),,,,,,,0,False,
 vibe-coding,vibe coding,氛圍程式設計（vibe coding）,氛围编程,,,open,tech,borrowing,,,,,,၂၀၂၅ ခုနှစ်ကစပြီး ခေတ်စားလာတဲ့ စကားလုံး ဖြစ်ပါတယ်။ လိုချင်တာကို သာမန်စကားနဲ့ ပြောပြပြီး AI က ကုဒ်ရေးပေးတာ၊ ကိုယ်တိုင် ကုဒ် မရေး၊ သေချာ မစစ်ဆေးတဲ့ နည်းကို ဆိုလိုပါတယ်။,"A term popular since 2025: describing what you want in plain language and letting AI write the code, without writing or closely reading it yourself.",2025 年起流行的說法：用自然語言描述想要的結果，由 AI 寫程式，使用者自己不寫、也不細看程式碼。,0,False,
 video,video,影片,,ဗီဒီယို,,open,tech,borrowing,,,,,,,,,0,False,2026-12-06
-vinyl,vinyl,,,ဗိုင်နဲလ်,,open,daily,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက ဗီနိုင်း လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that ဗီနိုင်း is a misspelling.,,0,False,2026-12-06
+vinyl,vinyl,,,ဗိုင်နဲလ်,,open,daily,borrowing,,,,,,တချို့က ဗီနိုင်း လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ဗီနိုင်း, which does not match the pronunciation.",,0,False,2026-12-06
 visa,visa,簽證,,ဗီဇာ,,open,law,borrowing,,,,,,,,,0,False,2026-12-06
 viscous-substance,viscous substance,黏稠物質,,စေးကပ်ပစ္စည်းများ,,rec,agri,,,,,,,,,,0,False,
 vitamin,vitamin,,,ဗီတာမင်,ဗစ်တာမင်;ဗိုက်တာမင်,open,health,borrowing,,,,,,,,,0,False,2026-12-06
@@ -869,7 +869,7 @@ yeast,yeast,酵母菌,,ရစ်မှို,တဆေး,rec,agri,,,,,,,,,,0,Fa
 yellow-champaca,yellow champaca,黃玉蘭,,စံကားဝါ,,rec,agri,,Magnolia champaca,,,,,,,,0,False,
 yellow-zucchini,yellow zucchini,黃櫛瓜,,အဝါရောင်သခွား,,rec,agri,,Cucurbita pepo,,,,,,,,0,False,
 yesterday-today-and-tomorrow,yesterday-today-and-tomorrow,番茉莉,,ဖြူပြာမူရာပန်း,,rec,agri,,Brunfelsia hopeana,,,,,,,,0,False,
-yoga,yoga,,,ယောဂ,,open,health,borrowing,,,,,,ဒေါက်တာတင့်ဆွေက ရောဂ လို့ ရေးရင် မှားတယ်လို့ ဆိုပါတယ်။,Dr Tint Swe notes that ရောဂ is a misspelling.,,0,False,2026-12-06
+yoga,yoga,,,ယောဂ,,open,health,borrowing,,,,,,တချို့က ရောဂ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ရောဂ, which does not match the pronunciation.",,0,False,2026-12-06
 yuan,yuan,,,ယွန်,,open,work,borrowing,,,,,,,,,0,False,2026-12-06
 zero,zero,,,သုည,ဇီးရိုး,rec,daily,,,,,,,,,,0,False,2026-12-06
 zinc,zinc,鋅,,သွပ်,,rec,chem,,,,,,,,,,0,False,
