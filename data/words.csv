@@ -55,6 +55,7 @@ age-develop,age (develop),變老、顯老,,အို,,rec,general,existing,,,,Be
 age-property,age (property),壽命、年歲、年紀,,အသက်,အသက်အရွယ်,rec,general,existing,,,,How long something has existed.,,,,,1,False,2026-12-06
 aggregate,aggregate,同分異構體、聚集,,အစိုင်,,rec,general,existing,,,,A sum total of many heterogenous things taken together.,,,,,0,False,2026-12-06
 agree,agree,同意、贊成,,သဘောတူ,,rec,general,existing,,,,"Consent or assent to a condition, or agree to do something.",,,,,0,False,2026-12-06
+agreed-value,agreed value (insurance),約定價值,,သဘောတူတန်ဖိုး,,rec,transport;daily,calque,,သဘောတူ (agreed) + တန်ဖိုး (value),,,,,,,0,False,2026-12-07
 agrestic,agrestic,,,တော,,rec,general,existing,,,,Characteristic of the fields or country.,,,,,0,False,2026-12-06
 agricultural-economics,agricultural economics,農業經濟學,,စိုက်ပျိုးစီးပွားရေးပညာ,,rec,agri,,,,စိုက်ပျိုးရေးဆိုင်ရာ စီးပွားရေး လေ့လာတဲ့ ပညာ။,The study of the business and economics of farming.,研究農業經營與經濟的學科。,,,,0,False,2026-12-06
 agricultural-engineering,agricultural engineering,農業工程,,စိုက်ပျိုးရေးအင်ဂျင်နီယာ,,rec,agri,,,,စက်ကိရိယာ၊ ရေသွင်းစနစ် စတဲ့ စိုက်ပျိုးရေးဆိုင်ရာ အင်ဂျင်နီယာပညာ။,"Engineering for farming, such as machines and irrigation.",用於農業的工程，如農機和灌溉。,,,,0,False,2026-12-06
@@ -392,6 +393,7 @@ capacity-building,capacity building,能力建設,,စွမ်းဆောင်
 capital,capital,首都,,မြို့တော်,,rec,general,existing,,,,A seat of government.,,,,,0,False,2026-12-06
 capsaicin,capsaicin,辣椒素,,ကပ်ဆိုက်စင်,,open,chem,,,,ငရုတ်သီး စပ်စေတဲ့ ဒြပ်။,The substance that makes chilli hot.,讓辣椒產生辣味的物質。,,,,0,False,2026-12-06
 car,car,,,ကား,,open,transport,borrowing,,,ဘီး လေးလုံးပါပြီး အင်ဂျင်နဲ့ မောင်းတဲ့ ယာဉ်။,A four-wheeled vehicle driven by an engine.,四個輪子、靠引擎行駛的車輛。,,,,0,False,2026-12-06
+car-dealer,car dealer / car yard,車行、二手車商,,ကားအရောင်းဆိုင်,,rec,transport,existing,,ကား (car) + အရောင်း (selling) + ဆိုင် (shop),,,,,,,0,False,2026-12-07
 car-malt-grass,car malt grass,貓穗草,,ကြောင်ဆေးပင်,,rec,agri,,,,ကြောင်တွေ စားဖို့ စိုက်တဲ့ မြက်နုလေး။,Young grass grown for cats to eat.,種給貓吃的嫩草（貓草）。,,,,0,False,
 caraway-seed,caraway seed,,,ကရဝေးစေ့,,rec,agri,,,,မုန့်နဲ့ ဟင်းထဲ ထည့်တဲ့ အနံ့မွှေးတဲ့ အစေ့ ကွေးကွေးလေး။,Aromatic seeds of the caraway plant; used widely as seasoning.,用來為麵包和料理調味的小彎形種子（葛縷子）。,,,,0,False,
 carbamate,carbamate,胺基甲酸鹽類（殺蟲劑）,,ကာဘာမိတ်,,open,pest,,,,အင်းဆက် အာရုံကြောကို တိုက်တဲ့ ပိုးသတ်ဆေးအုပ်စု။,A group of insecticides that act on insects' nerves.,作用於昆蟲神經的一類殺蟲劑。,,,,0,False,2026-12-06
@@ -440,6 +442,7 @@ ceylon-ironwood,Ceylon ironwood,鐵力木,,ကန့်‌ကော်,,rec,agri
 chamomile,chamomile,洋甘菊,,ချာမိုမိုင်း,,open,agri,,,,လက်ဖက်ရည်လို ဖျော်သောက်တဲ့ အဖြူ၊ အဝါ ပန်းလေး။,Eurasian plant with apple-scented foliage and white-rayed flowers and feathery leaves used medicinally; in some classification systems placed in genus Anthemis.,可泡茶的小白黃花（洋甘菊）。,,,,0,False,
 change-verb,change (verb),變、變化、改變,,ပြင်,,rec,general,existing,,,,"Become different in some particular way, without permanently losing one's or its former characteristics or essence.",,,,,13,False,2026-12-06
 change-verb-11,"change (verb, 11)",修改、引起變化、改變,,ပြင်,,rec,general,existing,,,,Cause to change; make different; cause a transformation.,,,,,11,False,2026-12-06
+change-of-ownership,change of registered person,車輛過戶,,ပိုင်ဆိုင်သူ ပြောင်းလဲမှု,ပိုင်ဆိုင်မှု လွှဲပြောင်းခြင်း,rec,transport;law,calque,,ပိုင်ဆိုင်သူ (owner) + ပြောင်းလဲမှု (change),,,,,,,0,False,2026-12-07
 channel,channel,深水航道,,ရေလက်ကြား,မြစ်ကြော;ရေကြောင်း,rec,general,existing,,,,A deep and relatively narrow body of water (as in a river or a harbor or a strait linking two larger bodies) that allows the best passage for vessels.,,,,,0,False,2026-12-06
 chapped,chapped,,,ပပ်,,rec,general,existing,,,,Used of skin roughened as a result of cold or exposure.,,,,,0,False,2026-12-06
 chayote,chayote,佛手瓜,,ဂေါ်ရခါး,ဂော်ရခါးသီး;ဂေါ်ရခါးသီး,rec,agri,,Sechium edule,,အစိမ်းရောင် ဖရုံလို အသီး၊ ဟင်းချက်စားတယ်။,A green squash-like fruit cooked as a vegetable.,可煮食的綠色瓜類（佛手瓜）。,,,,0,False,
@@ -587,6 +590,7 @@ compost-accelerator,compost accelerator,腐熟劑,,ဆွေးမြန်မ�
 composting,composting (maturation),腐熟,,ပုပ်ဆွေး,,rec,agri,,,,အပင်နဲ့ အစားအစာ အကြွင်းအကျန်တွေကို ပုပ်ဆွေးစေပြီး မြေဩဇာ လုပ်တာ။,Letting plant and food waste rot down into fertiliser.,讓植物和廚餘腐熟成肥料的過程（腐熟、堆肥）。,,,,0,False,
 composting-site,composting site,堆肥場,,မြေဆွေးရုံ,,rec,agri,,,,ဆွေးမြေဩဇာ လုပ်တဲ့ နေရာ။,A place where compost is made.,製作堆肥的場所（堆肥場）。,,,,0,False,
 compound-interest,compound interest,複利、複合利息,,အတိုးရင်းပွား,,rec,general,existing,,,,Interest calculated on both the principal and the accrued interest.,,,,,0,False,2026-12-06
+comprehensive-insurance,comprehensive insurance,全險,,အပြည့်အစုံ အာမခံ,,rec,transport;daily,calque,,အပြည့်အစုံ (complete) + အာမခံ (insurance),,,,,,,0,False,2026-12-07
 computer,computer,電腦,,ကွန်ပြူတာ,ကွန်ပျူတာ,open,tech,borrowing,,,အချက်အလက်တွေကို လက်ခံ၊ တွက်ချက်၊ သိမ်းဆည်းပေးတဲ့ လျှပ်စစ်စက်။,"An electronic machine that takes in, processes and stores information.",接收、運算和儲存資料的電子機器（電腦）。,,,,0,False,2026-12-06
 concession-agreement,concession agreement,特許經營協議,,လုပ်ငန်းလုပ်ကိုင်ခွင့် သဘောတူစာချုပ်,,rec,law,,,,ကုမ္ပဏီကို စီမံကိန်း လုပ်ကိုင်ခွင့်၊ မြေသုံးခွင့် ပေးတဲ့ စာချုပ်။,A contract giving a company the right to run a project or use land.,授權公司經營某項目或使用土地的合約。,,,,0,False,2026-12-06
 concisely,concisely,,,တိုတိုတောင်းတောင်း,,rec,general,existing,,,,In a concise manner; in a few words.,,,,,0,False,2026-12-06
@@ -967,6 +971,7 @@ evening-day,evening (day),傍晚、晚上、薄暮,,ညနေခင်း,,rec,g
 evening-time-period,evening (time period),傍晚、晚上、黃昏,,ညချမ်း,,rec,general,existing,,,,The early part of night (from dinner until bedtime) spent in a special way.,,,,,3,False,2026-12-06
 evening-time-period-2,"evening (time period, 2)",後期,,ညချမ်း,,rec,general,existing,,,,A later concluding time period.,,,,,2,False,2026-12-06
 everest,Everest,,,ဧဝရက်တောင်,,rec,general,existing,,,,"A mountain in the central Himalayas on the border of Tibet and Nepal; the highest mountain peak in the world (29,028 feet high).",,,,,0,False,2026-12-06
+excess,excess (insurance),自負額,,ကိုယ်ပေးရမယ့် ငွေ,,rec,transport;daily,phrase,,ကိုယ် (oneself) + ပေးရမယ့် (must pay) + ငွေ (money),,,,,,,0,False,2026-12-07
 excessive-adjective,excessive (adjective),,,များ,ကြူး,rec,general,existing,,,,Beyond normal limits.,,,,,1,False,2026-12-06
 excessive-adjective-2,"excessive (adjective, 2)",,,များ,,rec,general,existing,,,,"Unrestrained, especially with regard to feelings.",,,,,2,False,2026-12-06
 exhibit,exhibit,呈現、展出、顯示,,ပြ,,rec,general,existing,,,,"Show an attribute, property, knowledge, or skill.",,,,,0,False,2026-12-06
@@ -1125,6 +1130,7 @@ galangal,galangal,南薑,,ပဒဲကော,,rec,agri,,,,ဂျင်းနဲ�
 galingale,galingale,南薑,,ပဒဲကော,,rec,agri,,,,ဂျင်းနဲ့ ဆင်တူတဲ့ ဟင်းခတ် အမြစ်ဥ။,European sedge having rough-edged leaves and spikelets of reddish flowers and aromatic roots.,類似薑的調味根莖（南薑）。,,,,0,False,
 gall-nut,gall nut,五倍子,,ပဉ္စကာနီသီး,,rec,agri,,,,အပင်ပေါ်မှာ ပိုးကောင်ကြောင့် ဖြစ်တဲ့ အဖုအထစ်၊ ဆေးနဲ့ ဆိုးဆေးမှာ သုံးတယ်။,"A growth on a plant caused by insects, used in medicine and dyes.",昆蟲在植物上造成的瘤狀物，用於藥材和染料（五倍子、沒食子）。,,,,0,False,
 game,game,遊戲,,ဂိမ်း,,open,tech,borrowing,,,ကစားရတဲ့ အရာ၊ အထူးသဖြင့် ဖုန်း၊ ကွန်ပြူတာပေါ်က ဂိမ်း။,"Something you play, especially a video game on a phone or computer.",遊戲，特別是手機或電腦上的電子遊戲。,,,,0,False,2026-12-06
+garage,garage (car repair),修車廠,,ကားပြင်ဆိုင်,,rec,transport,existing,,ကား (car) + ပြင် (repair) + ဆိုင် (shop),,,,,,,0,False,2026-12-07
 garam-masala,"garam masala, spice mixture, curry powder",綜合香料（瑪薩拉）,,ဟင်းချက်မှုန့်,,rec,agri,,,,ဟင်းချက်ဖို့ အမွှေး အမျိုးမျိုး ရောကြိတ်ထားတဲ့ အမှုန့်။,A ground mix of spices used in cooking.,多種香料磨成的混合粉，用於烹調（綜合香料、咖哩粉）。,,,,0,False,
 garden,garden,種植園、花園,,ဥယျာဉ်,,rec,general,existing,,,,A plot of ground where plants are cultivated.,,,,,0,False,2026-12-06
 gardenia,gardenia,梔子花,,ဇီဇဝါ,ဇီဇဝါပန်း,rec,agri,,,,အဖြူရောင် ပန်းပွင့်ပြီး အနံ့ အရမ်း မွှေးတဲ့ ချုံပင်။,Any of various shrubs and small trees of the genus Gardenia having large fragrant white or yellow flowers.,開香氣濃郁白花的灌木（梔子花）。,,,,0,False,
@@ -1472,6 +1478,7 @@ letter,letter,字母、文字、文字字元,,အက္ခရာ,,rec,general,ex
 lettuce,lettuce,萵苣,生菜、莴苣,ဆလတ်,ဆလတ်ရွက်,rec,agri,,,,အစိမ်း စားတဲ့ အရွက် နုနု ဟင်းရွက်။,"A leafy vegetable with soft leaves, usually eaten raw.",葉子柔嫩、多生吃的蔬菜（萵苣、生菜）。,,,,0,False,
 level,level,變為平地、夷平、拆卸,,ဖျက်,,rec,general,existing,,,,Tear down so as to make flat with the ground.,,,,,0,False,2026-12-06
 level-playing-field,level playing field,公平競爭環境,,အားလုံးတပြေးညီယှဉ်ပြိုင်နေခြင်း,,rec,civic,compound,,,ယှဉ်ပြိုင်သူ အားလုံး တူညီတဲ့ အခွင့်အလမ်း ရှိတဲ့ အခြေအနေ။,A situation where all competitors have the same chances.,所有競爭者機會均等的情況（公平競爭環境）。,,,,0,False,2026-12-06
+liability-limit,liability limit,賠償上限,,သူများကို လျော်ပေးမယ့် ပမာဏ,,rec,transport;daily,phrase,,သူများ (others) + လျော်ပေး (compensate) + ပမာဏ (amount),,,,,,,0,False,2026-12-07
 liberal,liberal,,,လစ်ဘရယ်,,open,law,borrowing,,,လွတ်လပ်ခွင့်နဲ့ ပြောင်းလဲမှုကို အလေးထားတဲ့ (အမြင်၊ လူ)။,Supporting individual freedom and openness to change.,重視個人自由、對改變持開放態度的（自由派）。,,,,0,False,2026-12-06
 liberal-democracy,liberal democracy,自由民主,,လစ်ဘရယ်ဒီမိုကရေစီ,သဘောထားကြီး ဒီမိုကရေစီ;လူနည်းစုငဲ့ညာ ဒီမိုကရေစီ,rec,civic,compound,,,လွတ်လပ်တဲ့ ရွေးကောက်ပွဲနဲ့အတူ တစ်ဦးချင်း အခွင့်အရေး၊ လူနည်းစု အခွင့်အရေးကို ကာကွယ်တဲ့ ဒီမိုကရေစီ။,Democracy with free elections that also protects individual and minority rights.,既有自由選舉，又保障個人和少數群體權利的民主（自由民主）。,,,,0,False,2026-12-06
 liberties,"liberties, freedoms",自由,,လွတ်လပ်မှုများ,လွတ်လပ်ခွင့်များ,rec,civic,compound,,,လူတွေ လွတ်လပ်စွာ လုပ်ဆောင်ခွင့်တွေ။,The freedoms people have to act and choose.,人們自由行動和選擇的權利（自由）。,,,,0,False,2026-12-06
@@ -1792,6 +1799,7 @@ now,now,,,ခု,,rec,general,existing,,,,The momentary present.,,,,,0,False,202
 nozzle,nozzle,噴嘴,,နော်ဇယ်,,open,agri,,,,ရေပိုက်၊ ဆေးဖျန်းစက် ထိပ်က ရေထွက်ပေါက်။,The tip of a hose or sprayer that controls how water or spray comes out.,水管或噴霧器出口，控制水或藥液噴出的方式。,,,,0,False,2026-12-06
 nucleotide,nucleotide,核苷酸,,နျူကလီအိုတိုက်,,open,chem,,,,DNA နဲ့ RNA ကို ဖွဲ့စည်းတဲ့ အခြေခံ ယူနစ်။,A phosphoric ester of a nucleoside; the basic structural unit of nucleic acids (DNA or RNA).,組成 DNA 和 RNA 的基本單位。,,,,0,False,
 number,number,數、數字、數目,,နံပါတ်,,rec,general,existing,,,,The property possessed by a sum or total or indefinite quantity of units or individuals.,,,,,0,False,2026-12-06
+number-plate,number plate,車牌,,ကားနံပါတ်ပြား,,rec,transport,compound,,ကား (car) + နံပါတ် (number) + ပြား (plate),,,,,,,0,False,2026-12-07
 numeral,numeral,數、數字、數詞,,ဂဏန်း,,rec,general,existing,,,,A symbol used to represent a number.,,,,,0,False,2026-12-06
 nursery-shed,nursery shed,苗棚,,ပျိုးခြံ,,rec,agri,,,,ပျိုးပင် ပျိုးထောင်ဖို့ အမိုးပါ နေရာ။,A covered place for raising seedlings.,培育幼苗的有頂棚場所（苗棚）。,,,,0,False,
 nutmeg,nutmeg,肉豆蔻,,ဇာတိပ္ဖိုလ်သီး,ဇာဒိပ္ဖိုလ်သီး,rec,agri,,,,မုန့်နဲ့ ဟင်းထဲ ကြိတ်ထည့်တဲ့ အနံ့မွှေးတဲ့ အစေ့။,A fragrant seed grated into food and sweets.,磨碎加入料理和甜點的芳香種子（肉豆蔻）。,,,,0,False,
@@ -2024,6 +2032,7 @@ power-tiller,power tiller,耕耘機,,ထွန်စက်,,rec,agri,,,,လယ�
 power-sharing,power-sharing,權力分享,,အာဏာခွဲဝေခြင်း,အာဏာခွဲဝေမှု,rec,civic,compound,,,အုပ်စု အမျိုးမျိုး အစိုးရ အာဏာကို မျှဝေ ကျင့်သုံးတာ။,Different groups sharing government power.,不同群體共同分享政府權力（權力分享）。,,,,0,False,2026-12-06
 prairie,prairie,,,ပရေရီမြက်ခင်းပြင်,,rec,general,existing,,,,A treeless grassy plain.,,,,,0,False,2026-12-06
 pre-emergence-herbicide,pre-emergence herbicide,萌前除草劑,,မျိုးစေ့မပေါက်မီ အသုံးပြုသည့် ပေါင်းသတ်ဆေး,,rec,pest,,,,မျိုးစေ့ မပေါက်ခင် သုံးတဲ့ ပေါင်းသတ်ဆေး။,A weedkiller used before the seeds come up.,在種子發芽出土前使用的除草劑。,,,,0,False,2026-12-06
+pre-purchase-inspection,pre-purchase inspection,購車前檢查,,မဝယ်ခင် ကျွမ်းကျင်သူ စစ်ဆေးချက်,ဝယ်ခင် ကျွမ်းကျင်သူ စစ်ဆေးချက်,rec,transport,phrase,,မဝယ်ခင် (before buying) + ကျွမ်းကျင်သူ (expert) + စစ်ဆေးချက် (inspection),,,,,,,0,False,2026-12-07
 preamble,preamble,序言,,နိဒါန်း,,rec,civic,existing,,,ဥပဒေ၊ ဖွဲ့စည်းပုံ စတာတွေရဲ့ အစမှာ ရည်ရွယ်ချက်ကို ဖော်ပြတဲ့ အပိုင်း။,The opening part of a law or constitution that states its purpose.,法律或憲法開頭說明宗旨的部分（序言）。,,,,0,False,2026-12-06
 precision-farming,precision farming,精準農業,,တိကျသောစိုက်ပျိုးရေးစနစ်,,rec,agri,,,,ဒေတာနဲ့ နည်းပညာသုံးပြီး လယ်ကွက်ရဲ့ နေရာတိုင်းကို လိုသလောက် တိတိကျကျ ပေးတဲ့ စိုက်ပျိုးနည်း။,Farming that uses data and technology to give each part of a field exactly what it needs.,用數據和科技，讓田地每一處得到剛好需要的照顧。,,,,0,False,2026-12-06
 preempt-get,preempt (get),,,ဦး,,rec,general,existing,,,,Acquire for oneself before others can do so.,,,,,2,False,2026-12-06
@@ -2585,6 +2594,7 @@ thiamine,thiamine,硫胺素（維生素 B1）,,သိုင်ယာမင်း
 thick,thick,,,မို,,rec,general,existing,,,,Abounding; having a lot of.,,,,,0,False,2026-12-06
 think,think,思索、思考、想,,စဉ်းစား,,rec,general,existing,,,,"Use or exercise the mind or one's power of reason in order to make inferences, decisions, or arrive at a solution or judgments.",,,,,0,False,2026-12-06
 third,third,,,တတိယ,,rec,general,existing,,,,Coming next after the second and just before the fourth in position.,,,,,0,False,2026-12-06
+third-party-insurance,third party insurance,第三責任險,,တတိယ ပုဂ္ဂိုလ် အာမခံ,,rec,transport;daily,calque,,တတိယ (third) + ပုဂ္ဂိုလ် (person) + အာမခံ (insurance),,,,,,,0,False,2026-12-07
 thoroughly-adverb,thoroughly (adverb),,,ဘယ်ပြန်ညာပြန်,,rec,general,existing,,,,In an exhaustive manner.,,,,,1,False,2026-12-06
 thoroughly-adverb-2,"thoroughly (adverb, 2)",,,ဘယ်ပြန်ညာပြန်,,rec,general,existing,,,,Completely and absolutely (`good' is sometimes used informally for `thoroughly').,,,,,2,False,2026-12-06
 three-leaved-caper,three leaved caper,魚木葉,,ခံတက်ရွက်,,rec,agri,,,,အရွက် သုံးရွက်စီ ပါပြီး ဆေးနဲ့ အစားအစာမှာ သုံးတဲ့ သစ်ပင်ရဲ့ အရွက်။,Leaves of a three-leaved tree used in food and medicine.,三出葉、可入菜和藥用的樹葉（魚木葉）。,,,,0,False,
@@ -2687,6 +2697,7 @@ upland-rice,upland rice,陸稻（旱稻）,,တောင်ယာစပါး,,r
 upper-house,upper house,上議院,,အထက်လွှတ်တော်,,rec,civic,compound,,,လွှတ်တော် နှစ်ရပ် ရှိတဲ့ နိုင်ငံမှာ ဒုတိယ လွှတ်တော်၊ မြန်မာမှာ အမျိုးသားလွှတ်တော်။,The second chamber of a two-chamber parliament.,兩院制國會中的第二院（上議院）。,,,,0,False,2026-12-06
 urals,Urals,,,ယူရယ်တောင်တန်း,,rec,general,existing,,,,A mountain range in western Russia extending from the Arctic to the Caspian Sea; forms part of the traditional boundary between Europe and Asia.,,,,,0,False,2026-12-06
 urea,urea,尿素,,ဆီးဒြပ်,ယူရီးယား,rec,chem;agri,calque,,ဆီး (urine) + ဒြပ် (substance),ဆီးထဲမှာ ပါပြီး နိုက်ထရိုဂျင် မြေဩဇာအဖြစ် အများဆုံး သုံးတဲ့ ဒြပ်။,The chief solid component of mammalian urine; synthesized from ammonia and carbon dioxide and used as fertilizer and in animal feed and in plastics.,存在於尿液中、最常用的氮肥（尿素）。,,,,0,False,
+used-car,used car,二手車,,တစ်ပတ်ရစ်ကား,,rec,transport,existing,,တစ်ပတ်ရစ် (second-hand) + ကား (car),,,,,,,0,False,2026-12-07
 username,username,使用者名稱,,အသုံးပြုသူနာမည်,,rec,tech,,,,အကောင့်ဝင်ဖို့ သုံးတဲ့ နာမည်။,The name you use to sign in to an account.,登入帳號時使用的名稱。,,,,0,False,2026-12-06
 usurer,usurer,,,ငွေတိုးချသူ,,rec,general,existing,,,,Someone who lends money at excessive rates of interest.,,,,,0,False,2026-12-06
 uterus,uterus,,,သားအိမ်,,rec,health,existing,,,ကလေး ကိုယ်ဝန်ဆောင်ရာ အမျိုးသမီးရဲ့ သားအိမ်။,A hollow muscular organ in the pelvic cavity of females; contains the developing fetus.,女性孕育胎兒的子宮。,,,,0,False,2026-12-06
@@ -2702,6 +2713,8 @@ vegetative-growth,vegetative growth,營養生長,,ပင်ပိုင်းဆ
 vegetative-phase,vegetative phase,營養生長期,,ပင်ပိုင်းကြီးထွားသည့်ကာလ,,rec,agri,,,,ပန်းမပွင့်ခင် အရွက်၊ ပင်စည် ကြီးထွားတဲ့ ကာလ။,The period when a plant grows leaves and stems before flowering.,開花前長葉長莖的時期。,,,,0,False,2026-12-06
 vegetative-propagation,vegetative propagation,營養繁殖,,ပင်ပိုင်းဆိုင်ရာမျိုးပွားမှု,,rec,agri,,,,မျိုးစေ့မဟုတ်ဘဲ ကိုင်းဖြတ်၊ ဥ စတာတွေနဲ့ အပင်သစ် ပွားခြင်း။,"Growing new plants from cuttings, bulbs or other parts instead of seed.",用插條、球莖等而非種子繁殖新植株。,,,,0,False,2026-12-06
 vehicle,vehicle,車輛,,ယာဉ်,,rec,general,existing,,,,A conveyance that transports people or objects.,,,,,0,False,2026-12-06
+vehicle-history-report,vehicle history report,車輛歷史報告,,ကားသမိုင်း အစီရင်ခံစာ,,rec,transport,calque,,ကား (car) + သမိုင်း (history) + အစီရင်ခံစာ (report),,,,,,,0,False,2026-12-07
+vehicle-licence,vehicle licence (rego),車輛牌照費（rego）,,ကားလိုင်စင်ကြေး,,rec,transport;law,borrowing;compound,,ကား (car) + လိုင်စင် (licence) + ကြေး (fee),,,,,,,0,False,2026-12-07
 velvet-bean,velvet bean,刺毛黧豆,,ပဲကတ္တီပါ,,rec,agri,,,,အတောင့်မှာ ကတ္တီပါလို အမွေး ပါတဲ့ ပဲ၊ မြေဆီ ကောင်းအောင် စိုက်တယ်။,The annual woody vine of Asia having long clusters of purplish flowers and densely hairy pods; cultivated in southern United States for green manure and grazing.,豆莢有絨毛、種來改良土壤的豆類（絨毛豆、刺毛黧豆）。,,,,0,False,
 venezuela,Venezuela,,,ဗင်နီဇွဲလားနိုင်ငံ,,rec,general,existing,,,,A republic in northern South America on the Caribbean; achieved independence from Spain in 1811; rich in oil.,,,,,0,False,2026-12-06
 venus,Venus,太白星、金星,,သောကြာဂြိုဟ်,,rec,general,existing,,,,The second nearest planet to the sun; it is peculiar in that its rotation is slow and retrograde (in the opposite sense of the Earth and all other planets except Uranus); it is visible from Earth as an early `morning star' or an `evening star'.,,,,,0,False,2026-12-06
@@ -2741,6 +2754,7 @@ walk,walk,步行、行走、走,,လမ်းလျှောက်,,rec,general,
 war,war,,,စစ်,,rec,general,existing,,,,The waging of armed conflict against an enemy.,,,,,0,False,2026-12-06
 warm,warm,暖和、溫暖的,,နွေး,ပူ,rec,general,existing,,,,Having or producing a comfortable and agreeable degree of heat or imparting or maintaining heat.,,,,,0,False,2026-12-06
 warning-level,warning level,警戒水位,,သတိပေးရေမှတ်,,rec,daily,,,,ရေကြီးနိုင်လို့ သတိပေးရတဲ့ မြစ်ရေအမြင့်။,The river height at which people are warned of flooding.,發出洪水警告的河川水位。,,,,0,False,2026-12-06
+warrant-of-fitness,Warrant of Fitness (WoF),車輛安全檢驗（WoF）,,ကား လုံခြုံမှု စစ်ဆေးချက်,,rec,transport;law,calque,,ကား (car) + လုံခြုံမှု (safety) + စစ်ဆေးချက် (inspection),,,,,,,0,False,2026-12-07
 wasp,wasp,黃蜂,,နကျယ်ကောင်,,rec,pest,,,,ခါးသေးပြီး တုပ်တတ်တဲ့ ပိုးကောင်။,A thin-waisted insect that can sting.,腰細、會螫人的黃蜂。,,,,0,False,
 watch,watch,懷錶、手錶,,နာရီ,,rec,general,existing,,,,A small portable timepiece.,,,,,0,False,2026-12-06
 water,water,水,,ရေ,,rec,general,existing,,,,Binary compound that occurs at room temperature as a clear colorless odorless tasteless liquid; freezes into ice below 0 degrees centigrade and boils above 100 degrees centigrade; widely used as a solvent.,,,,,0,False,2026-12-06

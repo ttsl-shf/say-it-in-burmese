@@ -2134,6 +2134,35 @@
 "sense": 0
 },
 {
+"id": "agreed-value",
+"en": "agreed value (insurance)",
+"zh": "約定價值",
+"term": "သဘောတူတန်ဖိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"transport",
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "သဘောတူ (agreed) + တန်ဖိုး (value)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "agrestic",
 "en": "agrestic",
 "zh": "",
@@ -13954,6 +13983,34 @@
 "sense": 0
 },
 {
+"id": "car-dealer",
+"en": "car dealer / car yard",
+"zh": "車行、二手車商",
+"term": "ကားအရောင်းဆိုင်",
+"others": [],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ကား (car) + အရောင်း (selling) + ဆိုင် (shop)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "car-malt-grass",
 "en": "car malt grass",
 "zh": "貓穗草",
@@ -15623,6 +15680,37 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 11
+},
+{
+"id": "change-of-ownership",
+"en": "change of registered person",
+"zh": "車輛過戶",
+"term": "ပိုင်ဆိုင်သူ ပြောင်းလဲမှု",
+"others": [
+"ပိုင်ဆိုင်မှု လွှဲပြောင်းခြင်း"
+],
+"status": "rec",
+"domains": [
+"transport",
+"law"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ပိုင်ဆိုင်သူ (owner) + ပြောင်းလဲမှု (change)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "channel",
@@ -20582,6 +20670,35 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "comprehensive-insurance",
+"en": "comprehensive insurance",
+"zh": "全險",
+"term": "အပြည့်အစုံ အာမခံ",
+"others": [],
+"status": "rec",
+"domains": [
+"transport",
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "အပြည့်အစုံ (complete) + အာမခံ (insurance)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "computer",
@@ -34006,6 +34123,35 @@
 "sense": 0
 },
 {
+"id": "excess",
+"en": "excess (insurance)",
+"zh": "自負額",
+"term": "ကိုယ်ပေးရမယ့် ငွေ",
+"others": [],
+"status": "rec",
+"domains": [
+"transport",
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "ကိုယ် (oneself) + ပေးရမယ့် (must pay) + ငွေ (money)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "excessive-adjective",
 "en": "excessive (adjective)",
 "zh": "",
@@ -39554,6 +39700,34 @@
 "def_en": "Something you play, especially a video game on a phone or computer.",
 "def_zh": "遊戲，特別是手機或電腦上的電子遊戲。",
 "sense": 0
+},
+{
+"id": "garage",
+"en": "garage (car repair)",
+"zh": "修車廠",
+"term": "ကားပြင်ဆိုင်",
+"others": [],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ကား (car) + ပြင် (repair) + ဆိုင် (shop)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "garam-masala",
@@ -51688,6 +51862,35 @@
 "sense": 0
 },
 {
+"id": "liability-limit",
+"en": "liability limit",
+"zh": "賠償上限",
+"term": "သူများကို လျော်ပေးမယ့် ပမာဏ",
+"others": [],
+"status": "rec",
+"domains": [
+"transport",
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "သူများ (others) + လျော်ပေး (compensate) + ပမာဏ (amount)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "liberal",
 "en": "liberal",
 "zh": "",
@@ -62859,6 +63062,34 @@
 "sense": 0
 },
 {
+"id": "number-plate",
+"en": "number plate",
+"zh": "車牌",
+"term": "ကားနံပါတ်ပြား",
+"others": [],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ကား (car) + နံပါတ် (number) + ပြား (plate)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "numeral",
 "en": "numeral",
 "zh": "數、數字、數詞",
@@ -70759,6 +70990,36 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "pre-purchase-inspection",
+"en": "pre-purchase inspection",
+"zh": "購車前檢查",
+"term": "မဝယ်ခင် ကျွမ်းကျင်သူ စစ်ဆေးချက်",
+"others": [
+"ဝယ်ခင် ကျွမ်းကျင်သူ စစ်ဆေးချက်"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "မဝယ်ခင် (before buying) + ကျွမ်းကျင်သူ (expert) + စစ်ဆေးချက် (inspection)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "preamble",
@@ -90366,6 +90627,35 @@
 "sense": 0
 },
 {
+"id": "third-party-insurance",
+"en": "third party insurance",
+"zh": "第三責任險",
+"term": "တတိယ ပုဂ္ဂိုလ် အာမခံ",
+"others": [],
+"status": "rec",
+"domains": [
+"transport",
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "တတိယ (third) + ပုဂ္ဂိုလ် (person) + အာမခံ (insurance)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "thoroughly-adverb",
 "en": "thoroughly (adverb)",
 "zh": "",
@@ -94014,6 +94304,34 @@
 "sense": 0
 },
 {
+"id": "used-car",
+"en": "used car",
+"zh": "二手車",
+"term": "တစ်ပတ်ရစ်ကား",
+"others": [],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "တစ်ပတ်ရစ် (second-hand) + ကား (car)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "username",
 "en": "username",
 "zh": "使用者名稱",
@@ -94552,6 +94870,64 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "vehicle-history-report",
+"en": "vehicle history report",
+"zh": "車輛歷史報告",
+"term": "ကားသမိုင်း အစီရင်ခံစာ",
+"others": [],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ကား (car) + သမိုင်း (history) + အစီရင်ခံစာ (report)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
+"id": "vehicle-licence",
+"en": "vehicle licence (rego)",
+"zh": "車輛牌照費（rego）",
+"term": "ကားလိုင်စင်ကြေး",
+"others": [],
+"status": "rec",
+"domains": [
+"transport",
+"law"
+],
+"wf": [
+"borrowing",
+"compound"
+],
+"sci": "",
+"form": "ကား (car) + လိုင်စင် (licence) + ကြေး (fee)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "velvet-bean",
@@ -95939,6 +96315,35 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "warrant-of-fitness",
+"en": "Warrant of Fitness (WoF)",
+"zh": "車輛安全檢驗（WoF）",
+"term": "ကား လုံခြုံမှု စစ်ဆေးချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"transport",
+"law"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ကား (car) + လုံခြုံမှု (safety) + စစ်ဆေးချက် (inspection)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "wasp",
