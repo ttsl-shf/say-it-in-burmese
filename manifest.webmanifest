@@ -1,0 +1,16 @@
+{
+  "name": "မြန်မာလို ဘယ်လိုခေါ်မလဲ · Say it in Burmese",
+  "short_name": "မြန်မာလို",
+  "description": "Burmese words for loanwords and modern concepts, with meanings in Burmese, English and Chinese.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b4f8a",
+  "lang": "my",
+  "icons": [
+    {"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

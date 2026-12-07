@@ -125,6 +125,10 @@ def word_page(w, related, sibs=()):
     if w.get("note_zh"): rows.append(("說明", f'<span lang="zh-Hant">{e(w["note_zh"])}</span>'))
     for ex in w.get("examples", []):
         rows.append(("ဥပမာ · Example", e(ex.get("my", ""))))
+    VL = {"agree": "ထောက်ခံ · endorses", "prefer": "အခြား အခေါ်အဝေါ် အကြံပြု · prefers another term", "note": "မှတ်ချက် · comment"}
+    for x in w.get("experts", []):
+        rows.append(("🎓 ကျွမ်းကျင်သူ သုံးသပ်ချက် · Expert review", f'<b>{e(x.get("name",""))}</b>{(" (" + e(x["role"]) + ")") if x.get("role") else ""}: {e(VL.get(x.get("verdict"), ""))}{(" <b>" + e(x["form"]) + "</b>") if x.get("form") else ""}{("<br>" + e(x["note"])) if x.get("note") else ""}'))
+    if w.get("suggested_by"): rows.append(("💡 အကြံပြုသူ · Suggested by", e(", ".join(w["suggested_by"]))))
     refs = [(f'<a href="{e(r["url"])}" rel="noopener">{e(r["text"])}</a>' if r.get("url") else e(r["text"])) for r in w.get("refs", []) if r.get("text")]
     if refs: rows.append(("ကိုးကား · References", "<br>".join(refs)))
     dl = "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in rows)
