@@ -1108,7 +1108,7 @@ form-make,form (make),使組成、有機化、組織,,စည်းရုံး,,
 form-of-government,form of government,政體,,အစိုးရစနစ်,,rec,civic,compound,,,နိုင်ငံ တစ်ခုကို အုပ်ချုပ်တဲ့ ပုံစံ၊ ဥပမာ သမ္မတ စနစ်၊ ပါလီမန် စနစ်။,"The way a country is governed, such as a presidential or parliamentary system.",國家的統治形式，例如總統制或議會制（政體）。,,,,0,False,2026-12-06
 fraction-part,fraction (part),一小部分,,အပိုင်း,,rec,general,existing,,,,A small part or item forming a piece of a whole.,,,,,2,False,2026-12-06
 fraction-rational-number,fraction (rational number),分數,,အပိုင်းဂဏန်း,,rec,general,existing,,,,The quotient of two rational numbers.,,,,,3,False,2026-12-06
-fractional-share,fractional share,零股（碎股）,,ရှယ်ယာ အစိတ်အပိုင်း,,rec,daily,calque,,ရှယ်ယာ (share) + အစိတ်အပိုင်း (part),,,,,,,0,True,2026-12-07
+fractional-share,fractional share,零股（碎股）,,အစုရှယ်ယာ အစိတ်အပိုင်း,ရှယ်ယာ အစိတ်အပိုင်း,rec,daily,calque,,အစုရှယ်ယာ (share) + အစိတ်အပိုင်း (part),,,,,,,0,True,2026-12-07
 fragrant,fragrant,芬香的,,မွှေး,,rec,general,existing,,,,Pleasant-smelling.,,,,,0,False,2026-12-06
 france,France,,,ပြင်သစ်နိုင်ငံ,,rec,general,existing,,,,A republic in western Europe; the largest country wholly in Europe.,,,,,0,False,2026-12-06
 frankincense,frankincense,乳香,,လောဗန်,,rec,agri,,Boswellia,,အမွှေးတိုင်နဲ့ ဆေးမှာ သုံးတဲ့ သစ်ပင်ကနေ ရတဲ့ အနံ့မွှေးတဲ့ အစေး။,A fragrant tree resin used in incense and medicine.,取自樹木、用於焚香和藥用的芳香樹脂（乳香）。,,,,0,False,
@@ -1344,7 +1344,7 @@ induce,induce,,,ပြု,,rec,general,existing,,,,Cause to do; cause to act in 
 information-technology,information technology (IT),資訊科技,,သတင်းအချက်အလက် နည်းပညာ,အိုင်တီ,both,tech,calque,,သတင်းအချက်အလက် (information) + နည်းပညာ (technology),ကွန်ပြူတာ၊ ကွန်ရက်တွေနဲ့ အချက်အလက် သိမ်းဆည်း၊ ပို့ဆောင်တဲ့ နည်းပညာ။,The use of computers and networks to store and send information.,使用電腦與網路處理和傳遞資訊的技術（資訊科技）。,,,,0,False,2026-12-06
 ingredient,"ingredient, component",成分,,ပါဝင်ပစ္စည်း,,rec,agri,,,,တစ်ခုခု လုပ်ရာမှာ ပါဝင်တဲ့ ပစ္စည်း တစ်ခု။,One of the things something is made from.,構成某物的其中一種材料（成分）。,,,,0,False,
 initial,initial,單詞的第一個字母,,အတိုကောက်,,rec,general,existing,,,,The first letter of a word (especially a person's name).,,,,,0,False,2026-12-06
-ipo,initial public offering (IPO),首次公開發行（IPO）,,ရှယ်ယာ ပထမဆုံး အများပြည်သူ ရောင်းချခြင်း,,rec,daily,phrase,,ရှယ်ယာ (share) + ပထမဆုံး (first) + အများပြည်သူ (public) + ရောင်းချခြင်း (selling),,,,,,,0,True,2026-12-07
+ipo,initial public offering (IPO),首次公開發行（IPO）,,အစုရှယ်ယာ ပထမဆုံး အများပြည်သူ ရောင်းချခြင်း,ရှယ်ယာ ပထမဆုံး အများပြည်သူ ရောင်းချခြင်း,rec,daily,phrase,,အစုရှယ်ယာ (share) + ပထမဆုံး (first) + အများပြည်သူ (public) + ရောင်းချခြင်း (selling),,,,,,,0,True,2026-12-07
 initiate,initiate,,,ပဏ္ဍိတ,,rec,general,existing,,,,Someone who has been admitted to membership in a scholarly field.,,,,,0,False,2026-12-06
 initiator,initiator,起爆劑,,အစဖောက်ဆေး,,rec,agri,,,,ဓာတုဖြစ်စဉ် တစ်ခု စတင်ဖြစ်အောင် ထည့်တဲ့ ပစ္စည်း။,A substance added to start a chemical process.,加入以啟動化學反應的物質（起始劑）。,,,,0,False,
 inorganic-copper-fungicide,inorganic copper fungicide,無機銅劑,,သက်မဲ့ကြေးနီဆေး,,rec,chem,,,,ကြေးနီ ပါဝင်ပြီး မှိုရောဂါကို ကာကွယ်တဲ့ သက်မဲ့ ဓာတုဆေး။,A non-carbon copper chemical used to prevent fungal disease.,含銅、用來預防真菌病害的無機藥劑。,,,,0,False,
@@ -2347,8 +2347,9 @@ sesbania-grandiflora,sesbania grandiflora,大花田菁,,ပေါက်ပန်
 set,set,,,သွင်း,,rec,general,existing,,,,Put into a position that will restore a normal state.,,,,,0,False,2026-12-06
 shanghai-bok-choy,Shanghai bok choy,青江菜,,ထိုင်ဝမ်မုန်ညှင်း,,rec,agri,,Brassica rapa subsp. chinensis,,အရိုး အစိမ်းနုရောင်ရှိတဲ့ တရုတ် မုန်ညှင်း အမျိုးအစား။,A Chinese cabbage with pale green stalks.,梗呈淡綠色的中國小白菜（青江菜）。,,,,0,False,
 shape,shape,,,ပုံ,,rec,general,existing,,,,Any spatial attributes (especially as defined by outline).,,,,,0,False,2026-12-06
-share-stock,share (stock),股票、股份,,ရှယ်ယာ,စတော့ရှယ်ယာ,rec,daily,existing;borrowing,,"ရှယ်ယာ (share, from English)",,,,,,,0,True,2026-12-07
+share-stock,share (stock),股票、股份,,အစုရှယ်ယာ,ရှယ်ယာ;စတော့ရှယ်ယာ,rec,daily,existing;compound,,"အစု (portion, share) + ရှယ်ယာ (share, from English)",,,,,,,0,True,2026-12-07
 shared-revenues,shared revenues,共享稅收,,ဝင်ငွေခွဲဝေမှုစနစ်,,rec,civic,compound,,,အစိုးရ အဆင့် အမျိုးမျိုး ခွဲဝေ ယူတဲ့ အခွန်ဝင်ငွေ။,Tax income divided between levels of government.,各級政府共同分配的稅收（共享稅收）。,,,,0,False,2026-12-06
+shareholder,shareholder,股東,,အစုရှယ်ယာရှင်,ရှယ်ယာရှင်;အစုရှင်,rec,daily;law,existing,,အစုရှယ်ယာ (share) + ရှင် (owner),,,,,,,0,True,2026-12-07
 sheath-blight,sheath blight,紋枯病,,ရွက်ဖုံးခြောက်ရောဂါ,အစင်းညှိုးရောဂါ,rec,pest,,,,စပါးရွက်ဖုံးမှာ မြွေရေခွံလို အကွက်တွေ ဖြစ်ပြီး ခြောက်သွားတဲ့ မှိုရောဂါ။,A fungal disease making snake-skin-like patches on rice leaf sheaths.,稻葉鞘出現雲紋狀病斑並枯乾的真菌病害（紋枯病）。,,,,0,False,
 shelf-life,shelf life,保存期限（櫃架壽命）,,သိမ်းဆည်းထားနိုင်သည့် သက်တမ်း,,rec,daily,,,,အစားအစာကို ကောင်းကောင်း သိမ်းထားနိုင်တဲ့ ကာလ။,How long a food can be stored and still be good to use.,食品可以保存並仍適合食用的時間。,,,,0,False,2026-12-06
 shininess,shininess,,,ရည်,,rec,general,existing,,,,The visual property of something that shines with reflected light.,,,,,0,False,2026-12-06

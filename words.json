@@ -38907,8 +38907,10 @@
 "id": "fractional-share",
 "en": "fractional share",
 "zh": "零股（碎股）",
-"term": "ရှယ်ယာ အစိတ်အပိုင်း",
-"others": [],
+"term": "အစုရှယ်ယာ အစိတ်အပိုင်း",
+"others": [
+"ရှယ်ယာ အစိတ်အပိုင်း"
+],
 "status": "rec",
 "domains": [
 "daily"
@@ -38917,7 +38919,7 @@
 "calque"
 ],
 "sci": "",
-"form": "ရှယ်ယာ (share) + အစိတ်အပိုင်း (part)",
+"form": "အစုရှယ်ယာ (share) + အစိတ်အပိုင်း (part)",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -47020,8 +47022,10 @@
 "id": "ipo",
 "en": "initial public offering (IPO)",
 "zh": "首次公開發行（IPO）",
-"term": "ရှယ်ယာ ပထမဆုံး အများပြည်သူ ရောင်းချခြင်း",
-"others": [],
+"term": "အစုရှယ်ယာ ပထမဆုံး အများပြည်သူ ရောင်းချခြင်း",
+"others": [
+"ရှယ်ယာ ပထမဆုံး အများပြည်သူ ရောင်းချခြင်း"
+],
 "status": "rec",
 "domains": [
 "daily"
@@ -47030,7 +47034,7 @@
 "phrase"
 ],
 "sci": "",
-"form": "ရှယ်ယာ (share) + ပထမဆုံး (first) + အများပြည်သူ (public) + ရောင်းချခြင်း (selling)",
+"form": "အစုရှယ်ယာ (share) + ပထမဆုံး (first) + အများပြည်သူ (public) + ရောင်းချခြင်း (selling)",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -81812,8 +81816,9 @@
 "id": "share-stock",
 "en": "share (stock)",
 "zh": "股票、股份",
-"term": "ရှယ်ယာ",
+"term": "အစုရှယ်ယာ",
 "others": [
+"ရှယ်ယာ",
 "စတော့ရှယ်ယာ"
 ],
 "status": "rec",
@@ -81822,10 +81827,10 @@
 ],
 "wf": [
 "existing",
-"borrowing"
+"compound"
 ],
 "sci": "",
-"form": "ရှယ်ယာ (share, from English)",
+"form": "အစု (portion, share) + ရှယ်ယာ (share, from English)",
 "note_my": "",
 "note_en": "",
 "note_zh": "",
@@ -81871,6 +81876,38 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "shareholder",
+"en": "shareholder",
+"zh": "股東",
+"term": "အစုရှယ်ယာရှင်",
+"others": [
+"ရှယ်ယာရှင်",
+"အစုရှင်"
+],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "အစုရှယ်ယာ (share) + ရှင် (owner)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": true,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "sheath-blight",
