@@ -434,6 +434,7 @@ cemetery,cemetery,公墓、墓地,,သုသာန်,,rec,general,existing,,,,A
 center-adjective,center (adjective),,,မဇ္ဇိမ,,rec,general,existing,,,,Equally distant from the extremes.,,,,,22,False,2026-12-06
 center-area,center (area),中央、中心、中心點,,အလယ်,,rec,general,existing,,,,An area that is approximately central within some larger region.,,,,,1,False,2026-12-06
 centigrade,centigrade,,,စင်တီဂရိတ်,,rec,general,existing,,,,Of or relating to a temperature scale on which the freezing point of water is 0 degrees and the boiling point of water is 100 degrees.,,,,,0,False,2026-12-06
+central-bank,central bank,中央銀行,,ဗဟိုဘဏ်,,rec,daily;law,existing,,ဗဟို (central) + ဘဏ် (bank),,,,,,,0,False,2026-12-07
 centre,centre,,,စင်တာ,,open,daily,borrowing,,,လုပ်ငန်း တစ်ခုခုအတွက် စုစည်းထားတဲ့ နေရာ ဒါမှမဟုတ် အဆောက်အအုံ။,A place or building where a particular activity happens.,進行某種活動的場所或中心。,တချို့က ဆင်တာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ဆင်တာ, which does not match the pronunciation.",,0,False,2026-12-06
 centrifugal-force,centrifugal force,離心力,,ဗဟိုခွာအား,,rec,transport,,,,အကွေ့မှာ အပြင်ဘက်ကို တွန်းသလို ခံစားရတဲ့ အား။,The push outward that you feel when going round a bend.,轉彎時感覺到往外推的力。,,,,0,False,2026-12-06
 century,century,,,စင်ကျူရီ,,open,daily,borrowing,,,နှစ် တစ်ရာ။,A period of one hundred years.,一百年（世紀）。,တချို့က ဆင်ကျူရီ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ဆင်ကျူရီ, which does not match the pronunciation.",,0,False,2026-12-06
@@ -1134,6 +1135,7 @@ fruit-set,fruit set,著果,,အသီးဖြစ်ပေါ်ခြင်း,
 fry,fry,,,ကြော်,,rec,general,existing,,,,Cook on a hot surface using fat.,,,,,0,False,2026-12-06
 function,function,功能,,လုပ်ကိုင်မှု,ဆောင်ရွက်မှု;လုပ်ဆောင်မှု,rec,agri,,,,တစ်ခုခုက လုပ်ဆောင်ပေးတဲ့ အလုပ် ဒါမှမဟုတ် အသုံးဝင်ပုံ။,What something does or is used for.,某物所起的作用或用途（功能）。,,,,0,False,
 fund-investment,fund (investment),基金,,ရန်ပုံငွေ,,rec,daily,existing,,ရန်ပုံ (fund) + ငွေ (money),,,,,,,0,True,2026-12-07
+fund-manager,fund manager,基金經理,,ရန်ပုံငွေ တာဝန်ခံ,,rec,daily,calque,,ရန်ပုံငွေ (fund) + တာဝန်ခံ (manager),,,,,,,0,False,2026-12-07
 fundamental-rights,fundamental rights,基本權利,,အခြေခံအခွင့်အရေးများ,,rec,civic,compound,,,လူတိုင်း ရထိုက်ပြီး ဥပဒေက ကာကွယ်ပေးတဲ့ အခြေခံ အခွင့်အရေးတွေ။,"The basic rights everyone should have, protected by law.",每個人都應享有、受法律保障的基本權利。,,,,0,False,2026-12-06
 fungicide,fungicide,殺菌劑,,မှိုသတ်ဆေး,,rec,agri,,,,အပင်ရောဂါ ဖြစ်စေတဲ့ မှိုကို သတ်တဲ့ ဒါမှမဟုတ် ကြီးထွားမှု ဟန့်တားတဲ့ ဆေး။,A substance that kills fungi or stops them growing.,殺死真菌或抑制真菌生長的藥劑。,,,,0,False,
 fungus-gnat,fungus gnat,蕈蚋,,မှက်,,rec,pest,,,,စိုစွတ်တဲ့ အိုးမြေထဲ ပိုးလောက်နေတဲ့ အမည်းရောင် ယင်သေးလေး။,Tiny dark flies whose larvae live in damp potting soil.,幼蟲生活在潮濕盆土中的小型黑色蚋蟲。,,,,0,False,2026-12-06
@@ -1341,6 +1343,7 @@ indigenous-people,indigenous people,原住民,,ဒေသခံတိုင်း
 individual-rights,individual rights,個人權利,,လူတစ်ဦးချင်း၏အခွင့်အရေးများ,,rec,civic,compound,,,လူ တစ်ဦးချင်းစီ ပိုင်တဲ့ အခွင့်အရေးတွေ။,Rights that belong to each individual person.,屬於每個人的權利（個人權利）。,,,,0,False,2026-12-06
 indonesia,Indonesia,,,အင်ဒိုနီးရှားနိုင်ငံ,,rec,general,existing,,,,"A republic in southeastern Asia on an archipelago including more than 13,000 islands; achieved independence from the Netherlands in 1945; the principal oil producer in the Far East and Pacific regions.",,,,,0,False,2026-12-06
 induce,induce,,,ပြု,,rec,general,existing,,,,Cause to do; cause to act in a specified manner.,,,,,0,False,2026-12-06
+inflation,inflation,通貨膨脹,,ငွေကြေးဖောင်းပွမှု,,rec,daily,existing,,ငွေကြေး (currency) + ဖောင်းပွမှု (swelling),,,,,,,0,False,2026-12-07
 information-technology,information technology (IT),資訊科技,,သတင်းအချက်အလက် နည်းပညာ,အိုင်တီ,both,tech,calque,,သတင်းအချက်အလက် (information) + နည်းပညာ (technology),ကွန်ပြူတာ၊ ကွန်ရက်တွေနဲ့ အချက်အလက် သိမ်းဆည်း၊ ပို့ဆောင်တဲ့ နည်းပညာ။,The use of computers and networks to store and send information.,使用電腦與網路處理和傳遞資訊的技術（資訊科技）。,,,,0,False,2026-12-06
 ingredient,"ingredient, component",成分,,ပါဝင်ပစ္စည်း,,rec,agri,,,,တစ်ခုခု လုပ်ရာမှာ ပါဝင်တဲ့ ပစ္စည်း တစ်ခု။,One of the things something is made from.,構成某物的其中一種材料（成分）。,,,,0,False,
 initial,initial,單詞的第一個字母,,အတိုကောက်,,rec,general,existing,,,,The first letter of a word (especially a person's name).,,,,,0,False,2026-12-06
@@ -1363,6 +1366,7 @@ integrated-farming,integrated farming,綜合農業（複合經營）,,ပေါ�
 intention,intention,意向、意圖,,အကြံ,,rec,general,existing,,,,An act of intending; a volition that you intend to carry out.,,,,,0,False,2026-12-06
 intercropping,intercropping,套種,,ရောစိုက်ခြင်း,,rec,agri,,,,သီးနှံ နှစ်မျိုး ဒါမှမဟုတ် ပိုများတာကို တစ်မြေတည်းမှာ တစ်ပြိုင်တည်း စိုက်တာ။,Growing two or more crops together on the same land.,在同一塊地同時種兩種以上作物（間作、套種）。,,,,0,False,
 interest,interest,利息,,အတိုး,,rec,general,existing,,,,A fixed charge for borrowing money; usually a percentage of the amount borrowed.,,,,,0,False,2026-12-06
+interest-rate,interest rate,利率,,အတိုးနှုန်း,,rec,daily,existing,,အတိုး (interest) + နှုန်း (rate),,,,,,,0,False,2026-12-07
 international,international,國際的,,အပြည်ပြည်ဆိုင်ရာ,,rec,general,existing,,,,Concerning or belonging to all or at least two or more nations.,,,,,0,False,2026-12-06
 internet,internet,網際網路,,အင်တာနက်,,open,tech,borrowing,,,ကမ္ဘာတစ်ဝှမ်းက ကွန်ပြူတာတွေကို ချိတ်ဆက်ထားတဲ့ ကွန်ရက်ကြီး။,A computer network consisting of a worldwide network of computer networks that use the TCP/IP network protocols to facilitate data transmission and exchange.,連接全世界電腦的網際網路。,,,,0,False,2026-12-06
 interpreter,interpreter,,,စကားပြန်,,rec,general,existing,,,,Someone who mediates between speakers of different languages.,,,,,0,False,2026-12-06
@@ -1704,6 +1708,7 @@ moon,Moon,,,စန္ဒါ,စန်း;လ;သော်တာ,rec,general,exis
 moonlight,moonlight,,,လရောင်,,rec,general,existing,,,,The light of the Moon.,,,,,0,False,2026-12-06
 moringa,"moringa, drumstick tree",辣木,,ဒန့်တလွန်,,rec,agri,,Moringa oleifera,,အရွက်၊ အတောင့် စားလို့ရပြီး အာဟာရ ပြည့်တဲ့ သစ်ပင်။,A tree whose nutritious leaves and pods are eaten.,葉和豆莢可食、營養豐富的樹（辣木）。,,,,0,False,
 morning,morning,上午、午前、拂曉,,နံနက်,,rec,general,existing,,,,The time period between dawn and noon.,,,,,0,False,2026-12-06
+mortgage,mortgage (home loan),房貸,,အိမ်ချေးငွေ,အိမ်ရာ ချေးငွေ,rec,daily,compound,,အိမ် (home) + ချေးငွေ (loan),,,,,,,0,False,2026-12-07
 moscow,Moscow,,,မော်စကို,,rec,general,existing,,,,A city of central European Russia; formerly capital of both the Soviet Union and Soviet Russia; since 1991 the capital of the Russian Federation.,,,,,0,False,2026-12-06
 moses-in-the-cradle,Moses-in-the-cradle,紫背萬年青,,ဂမုန်းပင်,,rec,agri,,Tradescantia spathacea,,အရွက် အပေါ်ဘက် အစိမ်း၊ အောက်ဘက် ခရမ်းရောင် ရှိတဲ့ အလှစိုက် အပင်။,An ornamental plant with leaves green on top and purple underneath.,葉面綠、葉背紫的觀賞植物（紫背萬年青）。,,,,0,False,
 moss,moss,青苔,,မြေပြစ်ပင်,ရေညှိ,rec,agri,,,,စိုစွတ်တဲ့ နေရာမှာ ပေါက်တဲ့ သေးငယ်ပြီး အမြစ်မရှိ၊ ပန်းမပွင့်တဲ့ အစိမ်းရောင် အပင်။,Tiny leafy-stemmed flowerless plants.,生長在潮濕處、無花無真根的小型綠色植物（青苔）。,,,,0,False,
@@ -1909,6 +1914,8 @@ party,party,黨、政黨,,ပါတီ,,rec,general;civic,existing,,,,An organiz
 party-agent,party agent,政黨代理人,,ပါတီဝန်ထမ်း,,rec,civic,compound,,,မဲရုံမှာ ပါတီ ကိုယ်စား စောင့်ကြည့်သူ။,A person who watches the voting at a polling station on behalf of a party.,代表政黨在投票所監督投開票的人（政黨代理人）。,,,,0,False,2026-12-06
 party-block-vote,party block vote,政黨全額連記制,,မဲအများဆုံးရပါတီမှအနိုင်ရစနစ်,,rec,civic,compound,,,မဲဆန္ဒနယ် တစ်ခုမှာ မဲ အများဆုံး ရတဲ့ ပါတီက နေရာ အားလုံး ယူတဲ့ စနစ်။,A system where the party with the most votes in a district wins all its seats.,選區內得票最多的政黨贏得全部席次的制度（政黨全額連記制）。,,,,0,False,2026-12-06
 passion-fruit,passion fruit,百香果,,ပင်မှည့်,,rec,agri,,Passiflora edulis,,အထဲမှာ အချဉ်အချို အစေ့ အရည်တွေ ပါတဲ့ အခွံ ခရမ်းရောင် ဒါမှမဟုတ် အဝါ အသီး။,A purple or yellow fruit full of sweet-sour seeds and juice.,果皮紫或黃、內有酸甜籽和汁的水果（百香果）。,,,,0,False,
+passive-income,passive income,被動收入,,အလုပ်မလုပ်ဘဲ ရတဲ့ ဝင်ငွေ,,rec,daily,phrase,,အလုပ်မလုပ်ဘဲ (without working) + ရတဲ့ (received) + ဝင်ငွေ (income),,,,,,,0,False,2026-12-07
+passport,passport,護照,,နိုင်ငံကူးလက်မှတ်,ပတ်စ်ပို့,rec,daily;law,existing,,"နိုင်ငံကူး (crossing countries) + လက်မှတ် (ticket, certificate)",,,,,,,0,False,2026-12-07
 pasteurization,pasteurization,巴氏殺菌,,အပူပေးသတ်ခြင်း,,rec,health,,,,နွားနို့ စတဲ့ အစားအစာကို ခဏ အပူပေးပြီး အန္တရာယ်ရှိ ပိုးတွေ သတ်ခြင်း။,Heating food such as milk briefly to kill harmful germs.,把牛奶等食物短時間加熱以殺死有害病菌。,,,,0,False,2026-12-06
 pasture-science,pasture science,牧草學,,စားကျက်သိပ္ပံ,,rec,agri,,,,တိရစ္ဆာန် ကျွေးဖို့ စားကျက်မြေတွေကို လေ့လာတဲ့ ပညာ။,The study of grasslands used for feeding animals.,研究餵養牲畜之草地的學科。,,,,0,False,2026-12-06
 patchouli,patchouli,廣藿香,,သနပ်ပစ္စည်း,,rec,agri,,Pogostemon cablin,,ရေမွှေးနဲ့ အမွှေးဆီ လုပ်တဲ့ အနံ့ ပြင်းတဲ့ အရွက် ရှိတဲ့ အပင်။,A plant with strongly scented leaves used in perfume.,葉子香味濃、用於香水和精油的植物（廣藿香）。,,,,0,False,
@@ -2010,6 +2017,7 @@ poem,poem,詩、詩歌,,ကဗျာ,,rec,general,existing,,,,A composition writ
 poetry,poetry,詩、詩歌、詩集,,ကဗျာ,,rec,general,existing,,,,Literature in metrical form.,,,,,0,False,2026-12-06
 police,police,公安、警、警察,,ရဲ,ပုလိပ်,rec,general,existing,,,,The force of policemen and officers.,,,,,0,False,2026-12-06
 police-matron,police matron,,,ရဲမေ,,rec,general,existing,,,,A woman policeman.,,,,,0,False,2026-12-06
+policy-rate,policy rate (official cash rate),政策利率（基準利率）,,မူဝါဒ အတိုးနှုန်း,,rec,daily,calque,,မူဝါဒ (policy) + အတိုးနှုန်း (interest rate),,,,,,,0,False,2026-12-07
 polish-shoe,polish (shoe),,,ပေါလစ်ရှ်,,open,daily,borrowing,,,ဖိနပ် စတာတွေကို ပြောင်လက်အောင် တိုက်တဲ့ ဆေး။,A cream rubbed on shoes and other things to make them shine.,讓鞋子等發亮的擦拭劑（鞋油）。,,,,0,False,2026-12-06
 political-accountability,political accountability,政治問責,,နိုင်ငံရေးအရတာဝန်ခံမှု,နိုင်ငံရေးတာဝန်ခံမှု,rec,civic,compound,,,နိုင်ငံရေး ခေါင်းဆောင်တွေက ကိုယ့် ဆုံးဖြတ်ချက်အတွက် ပြည်သူကို ဖြေရှင်း တာဝန်ယူရခြင်း။,Politicians having to answer to the public for their decisions.,政治人物須為其決定向人民負責（政治問責）。,,,,0,False,2026-12-06
 political-accountability-cycle,political accountability cycle,政治問責循環,,နိုင်ငံရေးအရရှင်းလင်းပြရန်တာဝန်ရှိခြင်းစက်ဝိုင်း,,rec,civic,compound,,,ရွေးကောက်ပွဲ၊ အုပ်ချုပ်မှု၊ ပြည်သူ့ စစ်ဆေးမှု ဆက်တိုက် လည်ပတ်တဲ့ တာဝန်ခံမှု သံသရာ။,"The repeating cycle of election, government and public scrutiny.",選舉、執政、公眾監督不斷循環的問責過程（政治問責循環）。,,,,0,False,2026-12-06
@@ -2089,6 +2097,7 @@ protein,protein,蛋白質,,အသားဓာတ်,ပရိုတိန်း,
 prototype,prototype,原型,,မူလနမူနာပုံစံ,,rec,tech,,,,အကြံကို စမ်းသပ်ဖို့ ပထမဆုံး လုပ်ကြည့်တဲ့ နမူနာ။,"The first model of something, made to test the idea.",為了測試構想而做的第一個樣品。,,,,0,False,2026-12-06
 protozoa,protozoa,原生動物,,ပရိုတိုဇိုအာ,,open,agri,,,,ဆဲလ်တစ်ခုတည်းပါတဲ့ သက်ရှိတွေ၊ တချို့က ရောဂါဖြစ်စေတယ်။,"Single-celled living things, some of which cause disease.",單細胞生物，有些會引起疾病。,,,,0,False,2026-12-06
 proverb,proverb,,,ဆိုထုံး,စကားပုံ,rec,general,existing,,,,A condensed but memorable saying embodying some important fact of experience that is taken as true by many people.,,,,,0,False,2026-12-06
+provider-kiwisaver,"provider (KiwiSaver, insurance)",（KiwiSaver、保險）提供者,,ပံ့ပိုးသူ,,rec,daily,existing,,ပံ့ပိုး (provide) + သူ (one who),,,,,,,0,False,2026-12-07
 province,"province, provincial",省、州,,ပြည်နယ်,တိုင်းဒေသကြီး,rec,civic,compound,,,နိုင်ငံ တစ်ခုထဲက အုပ်ချုပ်ရေး ဒေသ ကြီး တစ်ခု။,A large administrative region within a country.,國家內的大型行政區（省、州）。,,,,0,False,2026-12-06
 provincial-equality,provincial equality,各省平等,,ပြည်နယ် တိုင်းဒေသကြီးများ၏တန်းတူညီမျှမှု,,rec,civic,compound,,,ပြည်နယ်၊ တိုင်းဒေသကြီး အားလုံး အခွင့်အရေး တန်းတူ ရှိခြင်း။,All provinces or states having equal status and rights.,各省或各州地位和權利平等（各省平等）。,,,,0,False,2026-12-06
 provision-law,provision (law),條款、規定,,ပြဋ္ဌာန်းချက်,,rec,civic,derivation,,,ဥပဒေ ဒါမှမဟုတ် စာချုပ်ထဲက သတ်မှတ်ချက် တစ်ခု။,A clause or rule in a law or agreement.,法律或協議中的一項規定（條款）。,,,,0,False,2026-12-06
@@ -2183,6 +2192,7 @@ responsiveness,responsiveness,回應性,,အလျင်အမြန်အရေ
 restaurant,restaurant,小飯館、餐廳、餐館,,စားသောက်ဆိုင်,,rec,general,existing,,,,A building where people go to eat.,,,,,0,False,2026-12-06
 results,results (election),選舉結果,,ရလဒ်များ,,rec,civic,compound,,,ရွေးကောက်ပွဲမှာ ဘယ်သူ ဘယ်လောက် မဲ ရလဲ ဆိုတဲ့ နောက်ဆုံး အဖြေ။,The final outcome of an election.,選舉的最終結果。,,,,0,False,2026-12-06
 reticulated-python,reticulated python,,,စပါးအုံးမြွေ,,rec,general,existing,,,,Of southeast Asia and East Indies; the largest snake in the world.,,,,,0,False,2026-12-06
+return-investment,return (investment),投資報酬,,ပြန်ရငွေ,အမြတ်နှုန်း,rec,daily,compound,,ပြန်ရ (get back) + ငွေ (money),,,,,,,0,False,2026-12-07
 revenue-insurance,revenue insurance,收入保險,,ဝင်ငွေအာမခံ,,rec,work,,,,အထွက်နည်း၊ ဈေးကျလို့ ဝင်ငွေ ဆုံးရှုံးတာကို ကာကွယ်တဲ့ အာမခံ။,Farm insurance that protects a farmer's income from low yields or prices.,保障農民因減產或價跌造成收入損失的保險。,,,,0,False,2026-12-06
 revenue-sharing,revenue sharing,收入分享,,ဝင်ငွေခွဲဝေသုံးစွဲခြင်း,,rec,civic,compound,,,ဗဟိုနဲ့ ဒေသ အစိုးရတွေကြား အခွန်ဝင်ငွေ ခွဲဝေတာ။,Dividing tax revenue between central and local governments.,中央與地方政府分配稅收（收入分享）。,,,,0,False,2026-12-06
 revolve,revolve,公轉、旋轉、繞轉,,ပတ်,,rec,general,existing,,,,Turn on or around an axis or a center.,,,,,0,False,2026-12-06
@@ -2604,6 +2614,7 @@ template,template,,,အတိုင်း,,rec,general,existing,,,,A model or st
 temporary-protected-status,temporary protected status,暫時保護身分,,ယာယီနေထိုင်ခွင့်,,rec,law,,,,အကျပ်အတည်းကြုံနေတဲ့ နိုင်ငံသားတွေကို အမေရိကန်မှာ ယာယီ နေထိုင် အလုပ်လုပ်ခွင့်ပေးတဲ့ အခွင့်။,A US status letting people from crisis-hit countries stay and work for a time.,美國讓受危機國家人民暫時居留和工作的身分。,,,,0,False,2026-12-06
 tennis,tennis,,,တင်းနစ်,,open,daily,borrowing,,,ပိုက်ကွန်ကို ဖြတ်ပြီး ရက်ကက်နဲ့ ဘောလုံး ရိုက်ကစားတဲ့ အားကစား။,A game played with rackets by two or four players who hit a ball back and forth over a net that divides the court.,用球拍隔網擊球的網球。,,,,0,False,2026-12-06
 tense,tense,,,တက်,,rec,general,existing,,,,"Become tense, nervous, or uneasy.",,,,,0,False,2026-12-06
+term-deposit,term deposit,定期存款,,ပုံသေ အပ်ငွေ,ပုံသေ စုငွေ,rec,daily,existing,,ပုံသေ (fixed) + အပ်ငွေ (deposit),,,,,,,0,False,2026-12-07
 termite,termite,白蟻,,ခြ,,rec,pest,,,,သစ်သားကို စားတဲ့ ခြ။,An insect that eats wood.,啃食木材的白蟻。,,,,0,False,
 termite-mushroom,termite mushroom,雞肉絲菇（雞樅菌）,鸡枞菌,မှို,,rec,agri,,Termitomyces,,တောင်ပိုအိမ်နား ပေါက်ပြီး အရသာ ကောင်းတဲ့ မှို။,A tasty mushroom that grows from termite nests.,長在白蟻巢上、味道鮮美的菇（雞肉絲菇）。,,,,0,False,
 terracing,terracing,梯田（築梯田）,,လှေကားထစ်မြေ,,rec,agri,,,,တောင်စောင်းကို လှေကားထစ်ပုံ ညီညာအောင် လုပ်ပြီး စိုက်ပျိုးခြင်း။,Cutting a hillside into flat steps for farming.,把山坡開成一階一階平台來耕種。,,,,0,False,2026-12-06

@@ -15412,6 +15412,35 @@
 "sense": 0
 },
 {
+"id": "central-bank",
+"en": "central bank",
+"zh": "中央銀行",
+"term": "ဗဟိုဘဏ်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ဗဟို (central) + ဘဏ် (bank)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "centre",
 "en": "centre",
 "zh": "",
@@ -39799,6 +39828,34 @@
 "def_zh": ""
 },
 {
+"id": "fund-manager",
+"en": "fund manager",
+"zh": "基金經理",
+"term": "ရန်ပုံငွေ တာဝန်ခံ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ရန်ပုံငွေ (fund) + တာဝန်ခံ (manager)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "fundamental-rights",
 "en": "fundamental rights",
 "zh": "基本權利",
@@ -46904,6 +46961,34 @@
 "sense": 0
 },
 {
+"id": "inflation",
+"en": "inflation",
+"zh": "通貨膨脹",
+"term": "ငွေကြေးဖောင်းပွမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ငွေကြေး (currency) + ဖောင်းပွမှု (swelling)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "information-technology",
 "en": "information technology (IT)",
 "zh": "資訊科技",
@@ -47678,6 +47763,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "interest-rate",
+"en": "interest rate",
+"zh": "利率",
+"term": "အတိုးနှုန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "အတိုး (interest) + နှုန်း (rate)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "international",
@@ -59604,6 +59717,36 @@
 "sense": 0
 },
 {
+"id": "mortgage",
+"en": "mortgage (home loan)",
+"zh": "房貸",
+"term": "အိမ်ချေးငွေ",
+"others": [
+"အိမ်ရာ ချေးငွေ"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "အိမ် (home) + ချေးငွေ (loan)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "moscow",
 "en": "Moscow",
 "zh": "",
@@ -66716,6 +66859,65 @@
 "sense": 0
 },
 {
+"id": "passive-income",
+"en": "passive income",
+"zh": "被動收入",
+"term": "အလုပ်မလုပ်ဘဲ ရတဲ့ ဝင်ငွေ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "အလုပ်မလုပ်ဘဲ (without working) + ရတဲ့ (received) + ဝင်ငွေ (income)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
+"id": "passport",
+"en": "passport",
+"zh": "護照",
+"term": "နိုင်ငံကူးလက်မှတ်",
+"others": [
+"ပတ်စ်ပို့"
+],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "နိုင်ငံကူး (crossing countries) + လက်မှတ် (ticket, certificate)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "pasteurization",
 "en": "pasteurization",
 "zh": "巴氏殺菌",
@@ -70135,6 +70337,34 @@
 "sense": 0
 },
 {
+"id": "policy-rate",
+"en": "policy rate (official cash rate)",
+"zh": "政策利率（基準利率）",
+"term": "မူဝါဒ အတိုးနှုန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "မူဝါဒ (policy) + အတိုးနှုန်း (interest rate)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "polish-shoe",
 "en": "polish (shoe)",
 "zh": "",
@@ -72866,6 +73096,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "provider-kiwisaver",
+"en": "provider (KiwiSaver, insurance)",
+"zh": "（KiwiSaver、保險）提供者",
+"term": "ပံ့ပိုးသူ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ပံ့ပိုး (provide) + သူ (one who)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "province",
@@ -76203,6 +76461,36 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "return-investment",
+"en": "return (investment)",
+"zh": "投資報酬",
+"term": "ပြန်ရငွေ",
+"others": [
+"အမြတ်နှုန်း"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ပြန်ရ (get back) + ငွေ (money)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "revenue-insurance",
@@ -90825,6 +91113,36 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "term-deposit",
+"en": "term deposit",
+"zh": "定期存款",
+"term": "ပုံသေ အပ်ငွေ",
+"others": [
+"ပုံသေ စုငွေ"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ပုံသေ (fixed) + အပ်ငွေ (deposit)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "termite",
