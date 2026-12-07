@@ -5900,6 +5900,35 @@
 "sense": 0
 },
 {
+"id": "auto-invest",
+"en": "auto-invest",
+"zh": "定期定額（自動投資）",
+"term": "အလိုအလျောက် ပုံမှန် ရင်းနှီးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"tech",
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "အလိုအလျောက် (automatic) + ပုံမှန် (regular) + ရင်းနှီးခြင်း (investing)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "automatic",
 "en": "automatic",
 "zh": "",
@@ -17278,6 +17307,34 @@
 "sense": 0
 },
 {
+"id": "circle-of-competence",
+"en": "circle of competence",
+"zh": "能力圈",
+"term": "ကိုယ်နားလည်တဲ့ နယ်ပယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "ကိုယ် (oneself) + နားလည်တဲ့ (understood) + နယ်ပယ် (field)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "citizen-assessment-of-democracy",
 "en": "citizen assessment of democracy",
 "zh": "公民民主評估",
@@ -28512,6 +28569,64 @@
 "sense": 0
 },
 {
+"id": "diversification",
+"en": "diversification (investment)",
+"zh": "分散投資",
+"term": "ခွဲဝေ ရင်းနှီးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "ခွဲဝေ (spread) + ရင်းနှီးခြင်း (investing)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
+"id": "dividend",
+"en": "dividend",
+"zh": "股利、股息",
+"term": "အမြတ်ဝေစု",
+"others": [
+"အမြတ်ခွဲဝေငွေ"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "အမြတ် (profit) + ဝေစု (share given out)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "djankol-bean",
 "en": "djankol bean, danyia",
 "zh": "臭豆",
@@ -28854,6 +28969,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "dollar-cost-averaging",
+"en": "dollar-cost averaging",
+"zh": "定期定額",
+"term": "ပုံမှန် ပမာဏတူ ရင်းနှီးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "ပုံမှန် (regular) + ပမာဏတူ (same amount) + ရင်းနှီးခြင်း (investing)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "dolomite (soil amendment)",
@@ -30558,6 +30701,34 @@
 "def_en": "How living things relate to each other and their surroundings, or the study of this.",
 "def_zh": "生物與環境之間的關係，或研究它的學問（生態）。",
 "sense": 0
+},
+{
+"id": "economic-moat",
+"en": "economic moat",
+"zh": "護城河（競爭優勢）",
+"term": "စီးပွားရေး ကျုံး",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "စီးပွားရေး (business) + ကျုံး (moat)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "economic-rights",
@@ -32754,6 +32925,34 @@
 "sense": 0
 },
 {
+"id": "emergency-fund",
+"en": "emergency fund",
+"zh": "緊急預備金",
+"term": "အရေးပေါ်သုံးငွေ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "အရေးပေါ် (emergency) + သုံးငွေ (spending money)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "employment",
 "en": "employment",
 "zh": "勞動、工作、職業",
@@ -34226,6 +34425,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 2
+},
+{
+"id": "etf",
+"en": "exchange-traded fund (ETF)",
+"zh": "指數股票型基金（ETF）",
+"term": "ရှယ်ယာဈေးကွက်မှာ ရောင်းဝယ်တဲ့ ရန်ပုံငွေ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "ရှယ်ယာဈေးကွက် (stock market) + ရောင်းဝယ် (trade) + ရန်ပုံငွေ (fund)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "exhibit",
@@ -36445,6 +36672,64 @@
 "sense": 0
 },
 {
+"id": "financial-advice",
+"en": "financial advice",
+"zh": "財務建議",
+"term": "ငွေကြေး အကြံဉာဏ်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ငွေကြေး (finance) + အကြံဉာဏ် (advice)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
+"id": "financial-adviser",
+"en": "financial adviser",
+"zh": "財務顧問",
+"term": "ငွေကြေး အကြံပေး",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"work"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ငွေကြေး (finance) + အကြံပေး (adviser)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "finger",
 "en": "finger",
 "zh": "手指、指頭",
@@ -38619,6 +38904,34 @@
 "sense": 3
 },
 {
+"id": "fractional-share",
+"en": "fractional share",
+"zh": "零股（碎股）",
+"term": "ရှယ်ယာ အစိတ်အပိုင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ရှယ်ယာ (share) + အစိတ်အပိုင်း (part)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "fragrant",
 "en": "fragrant",
 "zh": "芬香的",
@@ -39454,6 +39767,34 @@
 "def_en": "What something does or is used for.",
 "def_zh": "某物所起的作用或用途（功能）。",
 "sense": 0
+},
+{
+"id": "fund-investment",
+"en": "fund (investment)",
+"zh": "基金",
+"term": "ရန်ပုံငွေ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ရန်ပုံ (fund) + ငွေ (money)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "fundamental-rights",
@@ -46028,6 +46369,35 @@
 "sense": 0
 },
 {
+"id": "income-tax",
+"en": "income tax",
+"zh": "所得稅",
+"term": "ဝင်ငွေခွန်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ဝင်ငွေ (income) + ခွန် (tax)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "increase",
 "en": "increase",
 "zh": "",
@@ -46104,6 +46474,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "index-fund",
+"en": "index fund",
+"zh": "指數基金",
+"term": "ညွှန်းကိန်း ရန်ပုံငွေ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ညွှန်းကိန်း (index) + ရန်ပုံငွေ (fund)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "india",
@@ -46617,6 +47015,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "ipo",
+"en": "initial public offering (IPO)",
+"zh": "首次公開發行（IPO）",
+"term": "ရှယ်ယာ ပထမဆုံး အများပြည်သူ ရောင်းချခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "ရှယ်ယာ (share) + ပထမဆုံး (first) + အများပြည်သူ (public) + ရောင်းချခြင်း (selling)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "initiate",
@@ -51862,6 +52288,34 @@
 "sense": 0
 },
 {
+"id": "leverage-finance",
+"en": "leverage (finance)",
+"zh": "槓桿（借錢投資）",
+"term": "ချေးငွေနဲ့ ရင်းနှီးမြှုပ်နှံခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "ချေးငွေ (borrowed money) + နဲ့ (with) + ရင်းနှီးမြှုပ်နှံခြင်း (investing)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "liability-limit",
 "en": "liability limit",
 "zh": "賠償上限",
@@ -52617,6 +53071,34 @@
 "def_en": "A cave formed when water dissolves limestone.",
 "def_zh": "地下水溶蝕石灰岩形成的洞穴（溶洞）。",
 "sense": 0
+},
+{
+"id": "limit-order",
+"en": "limit order",
+"zh": "限價單",
+"term": "ဈေးသတ်မှတ် အော်ဒါ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ဈေး (price) + သတ်မှတ် (set) + အော်ဒါ (order)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "en": "limited (company)",
@@ -54259,6 +54741,34 @@
 "sense": 0
 },
 {
+"id": "lump-sum-investing",
+"en": "lump-sum investing",
+"zh": "單筆投資",
+"term": "တစ်ခါတည်း အကုန် ရင်းနှီးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "တစ်ခါတည်း (at once) + အကုန် (all) + ရင်းနှီးခြင်း (investing)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "lungi",
 "en": "lungi",
 "zh": "腰布、長布料",
@@ -55360,6 +55870,34 @@
 "sense": 0
 },
 {
+"id": "managed-fund",
+"en": "managed fund",
+"zh": "共同基金（主動管理型基金）",
+"term": "စီမံခန့်ခွဲ ရန်ပုံငွေ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "စီမံခန့်ခွဲ (managed) + ရန်ပုံငွေ (fund)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "en": "manager",
 "zh": "經理、主管",
 "term": "တာဝန်ခံ",
@@ -55821,6 +56359,34 @@
 "sense": 0
 },
 {
+"id": "margin-call",
+"en": "margin call",
+"zh": "追繳保證金",
+"term": "ငွေထပ်ဖြည့်ခိုင်းခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "ငွေ (money) + ထပ်ဖြည့် (top up again) + ခိုင်းခြင်း (being told to)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "margin-of-error",
 "en": "margin of error",
 "zh": "誤差範圍",
@@ -55850,6 +56416,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "margin-of-safety",
+"en": "margin of safety",
+"zh": "安全邊際",
+"term": "ဘေးကင်းရေး ကွာဟချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ဘေးကင်းရေး (safety) + ကွာဟချက် (gap)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "marginal-constituencies",
@@ -71564,6 +72158,35 @@
 "sense": 0
 },
 {
+"id": "price-notification",
+"en": "price notification / price alert",
+"zh": "到價通知",
+"term": "ဈေးနှုန်း သတိပေးချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"tech",
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ဈေးနှုန်း (price) + သတိပေးချက် (alert)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "print",
 "en": "print",
 "zh": "印刷",
@@ -74580,6 +75203,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "regular-variable-investing",
+"en": "regular investing with varying amounts",
+"zh": "定期不定額",
+"term": "ပုံမှန် ပမာဏပြောင်း ရင်းနှီးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "ပုံမှန် (regular) + ပမာဏပြောင်း (changing amount) + ရင်းနှီးခြင်း (investing)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "relative-humidity",
@@ -81158,6 +81809,37 @@
 "sense": 0
 },
 {
+"id": "share-stock",
+"en": "share (stock)",
+"zh": "股票、股份",
+"term": "ရှယ်ယာ",
+"others": [
+"စတော့ရှယ်ယာ"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing",
+"borrowing"
+],
+"sci": "",
+"form": "ရှယ်ယာ (share, from English)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "shared-revenues",
 "en": "shared revenues",
 "zh": "共享稅收",
@@ -86572,6 +87254,34 @@
 "sense": 0
 },
 {
+"id": "stock-market",
+"en": "stock market / share market",
+"zh": "股市",
+"term": "ရှယ်ယာဈေးကွက်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ရှယ်ယာ (share) + ဈေးကွက် (market)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "stoma",
 "en": "stoma",
 "zh": "氣孔",
@@ -86642,6 +87352,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "stop-loss",
+"en": "stop-loss",
+"zh": "停損",
+"term": "အရှုံးဖြတ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "အရှုံး (loss) + ဖြတ်ခြင်း (cutting)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "store",
@@ -89027,6 +89765,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "take-profit",
+"en": "take-profit",
+"zh": "停利",
+"term": "အမြတ်သိမ်းခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "အမြတ် (profit) + သိမ်းခြင်း (collecting)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "talk",
@@ -92144,6 +92910,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "transaction-fee",
+"en": "transaction fee (brokerage)",
+"zh": "交易手續費",
+"term": "ဝယ်ရောင်းကြေး",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ဝယ် (buy) + ရောင်း (sell) + ကြေး (fee)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "transience",
@@ -95838,6 +96632,34 @@
 "sense": 1
 },
 {
+"id": "volatility",
+"en": "volatility (price)",
+"zh": "波動",
+"term": "ဈေးအတက်အကျ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ဈေး (price) + အတက်အကျ (ups and downs)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "volleyball",
 "en": "volleyball",
 "zh": "",
@@ -96416,6 +97238,35 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "watchlist",
+"en": "watchlist",
+"zh": "自選清單、觀察清單",
+"term": "စောင့်ကြည့်စာရင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"tech",
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "စောင့်ကြည့် (watch) + စာရင်း (list)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-07",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "water",
