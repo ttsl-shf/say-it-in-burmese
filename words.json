@@ -21781,7 +21781,6 @@
 "zh_cn": "",
 "term": "ဖွဲ့စည်းပုံအခြေခံဥပဒေတရားရုံး",
 "others": [
-"ခုံရုံး",
 "ဖွဲ့စည်းပုံအခြေခံဥပဒေခုံရုံး"
 ],
 "status": "rec",
@@ -99614,13 +99613,11 @@
 },
 {
 "id": "zipper-system",
-"en": "zipper system",
+"en": "zipper system, zipper",
 "zh": "拉鍊式名單",
 "zh_cn": "",
 "term": "ဇစ်စနစ်",
-"others": [
-"zipper"
-],
+"others": [],
 "status": "rec",
 "domains": [
 "civic"
