@@ -811,6 +811,41 @@
 "sense": 0
 },
 {
+"id": "act-law",
+"en": "act (law)",
+"zh": "法令、法案",
+"zh_cn": "",
+"term": "အက်ဥပဒေ",
+"others": [
+"ဥပဒေ"
+],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "လွှတ်တော်က အတည်ပြုထားတဲ့ ဥပဒေပါ။",
+"def_en": "A law passed by a parliament.",
+"def_zh": "國會通過的法律。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=act"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "actinobacteria",
 "en": "Actinobacteria",
 "zh": "放線菌",
@@ -1164,6 +1199,39 @@
 "sense": 0
 },
 {
+"id": "ad-year",
+"en": "AD (Anno Domini)",
+"zh": "西元",
+"zh_cn": "",
+"term": "ခရစ်နှစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ယေရှုခရစ် မွေးဖွားတဲ့နှစ်ကစပြီး ရေတွက်တဲ့ နှစ်ပါ။",
+"def_en": "Years counted from the traditional birth year of Jesus.",
+"def_zh": "以傳統上耶穌出生那年起算的紀年。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ad"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "add",
 "en": "add",
 "zh": "",
@@ -1279,6 +1347,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "address-speech",
+"en": "address (speech)",
+"zh": "演說、致詞",
+"zh_cn": "",
+"term": "မိန့်ခွန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ပရိသတ်ရှေ့မှာ တရားဝင် ပြောတဲ့ စကားပါ။",
+"def_en": "A formal speech given to an audience.",
+"def_zh": "對聽眾發表的正式談話。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=address"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -1798,15 +1899,20 @@
 "en": "aflatoxin",
 "zh": "黃麴毒素",
 "zh_cn": "",
-"term": "အဖလာတောက်ဆင်",
-"others": [],
-"status": "open",
+"term": "မှိုဝါအဆိပ်",
+"others": [
+"အဖလာတောက်ဆင်"
+],
+"status": "rec",
 "domains": [
 "health"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "မှို (mold) + ဝါ (yellow) + အဆိပ် (toxin)",
 "def_my": "စိုထိုင်းတဲ့ ပြောင်းဖူး၊ မြေပဲပေါ်က မှိုထုတ်တဲ့ အန္တရာယ်ရှိ အဆိပ်။",
 "def_en": "A dangerous mould poison found in damp maize and peanuts.",
 "def_zh": "受潮玉米、花生上黴菌產生的危險毒素。",
@@ -2488,17 +2594,19 @@
 "en": "AIDS",
 "zh": "",
 "zh_cn": "",
-"term": "အေအိုင်ဒီအက်စ်",
-"others": [],
-"status": "open",
+"term": "ကိုယ်ခံအားကျဆင်းမှုရောဂါ",
+"others": [
+"အေအိုင်ဒီအက်စ်"
+],
+"status": "rec",
 "domains": [
 "health"
 ],
 "wf": [
-"borrowing"
+"existing"
 ],
 "sci": "",
-"form": "",
+"form": "ကိုယ်ခံအား (immunity) + ကျဆင်းမှု (decline) + ရောဂါ",
 "def_my": "HIV ပိုးကြောင့် ကိုယ်ခံအား အလွန် ကျဆင်းသွားတဲ့ ရောဂါ။",
 "def_en": "A disease in which HIV badly weakens the body's immune system.",
 "def_zh": "由愛滋病毒（HIV）造成免疫力嚴重下降的疾病。",
@@ -2898,15 +3006,20 @@
 "en": "allelopathy",
 "zh": "相剋作用",
 "zh_cn": "",
-"term": "အလီလိုပက်သီ",
-"others": [],
-"status": "open",
+"term": "အပင်ချင်းဟန့်တားမှု",
+"others": [
+"အလီလိုပက်သီ"
+],
+"status": "rec",
 "domains": [
 "agri"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "အပင် (plant) + ချင်း (each other) + ဟန့်တား (hold back) + မှု",
 "def_my": "အပင်တစ်ပင်က ဓာတုဒြပ်ထုတ်ပြီး တခြားအပင် မကြီးအောင် တားခြင်း။",
 "def_en": "A plant releasing chemicals that stop other plants from growing.",
 "def_zh": "植物釋放化學物質抑制其他植物生長。",
@@ -3333,19 +3446,24 @@
 "id": "ammonium-nitrogen",
 "en": "ammonium nitrogen",
 "zh": "銨態氮",
-"term": "အမိုးနီးယားနိုက်ထရိုဂျင်",
-"status": "open",
+"term": "ဆီးနံ့ဒြပ် နိုက်ထရိုဂျင်",
+"status": "rec",
 "domains": [
 "chem"
 ],
-"form": "",
+"form": "ဆီးနံ့ဒြပ် (ammonium) + နိုက်ထရိုဂျင်",
 "note_zh": "",
 "refs": [],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"အမိုးနီးယားနိုက်ထရိုဂျင်"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -5381,6 +5499,41 @@
 "sense": 0
 },
 {
+"id": "article-item",
+"en": "article (item)",
+"zh": "物品",
+"zh_cn": "",
+"term": "ပစ္စည်း",
+"others": [
+"အရာဝတ္ထု"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အဝတ်တစ်ထည်လိုမျိုး ပစ္စည်းတစ်ခုပါ။",
+"def_en": "One particular thing or object, as in \"an article of clothing\".",
+"def_zh": "一件東西，例如「一件衣物」。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=article"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "artificial-intelligence",
 "en": "artificial intelligence (AI)",
 "zh": "人工智慧",
@@ -6510,15 +6663,20 @@
 "en": "Azotobacter",
 "zh": "固氮菌",
 "zh_cn": "",
-"term": "အဇိုတိုဘက်တာ",
-"others": [],
-"status": "open",
+"term": "နိုက်ထရိုဂျင်ဖမ်းဘက်တီးရီးယား",
+"others": [
+"အဇိုတိုဘက်တာ"
+],
+"status": "rec",
 "domains": [
 "agri"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "နိုက်ထရိုဂျင် + ဖမ်း (catch) + ဘက်တီးရီးယား",
 "def_my": "လေထဲက နိုက်ထရိုဂျင်ကို ကိုယ်တိုင် ဖမ်းယူတဲ့ မြေထဲက ဘက်တီးရီးယား။",
 "def_en": "Soil bacteria that fix nitrogen from the air on their own.",
 "def_zh": "能獨立從空氣固氮的土壤細菌。",
@@ -7360,6 +7518,39 @@
 "sense": 0
 },
 {
+"id": "bar-pub",
+"en": "bar (pub)",
+"zh": "酒吧",
+"zh_cn": "",
+"term": "အဖျော်ယမကာကောင်တာ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အဖျော်ယမကာ ရောင်းတဲ့ နေရာ ဒါမှမဟုတ် ကောင်တာပါ။",
+"def_en": "A place, or counter, where drinks are sold.",
+"def_zh": "賣酒飲料的地方或櫃台。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bar"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "barley",
 "en": "barley",
 "zh": "大麥",
@@ -7679,6 +7870,74 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "battery-artillery",
+"en": "battery (artillery)",
+"zh": "砲兵連",
+"zh_cn": "",
+"term": "အမြောက်တပ်ခွဲ",
+"others": [
+"အမြောက်စု"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အမြောက်တွေနဲ့ အဲဒါကို ပစ်တဲ့ စစ်သားအဖွဲ့ပါ။",
+"def_en": "A group of big guns and the soldiers who fire them.",
+"def_zh": "一組大砲和操作的士兵。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=battery"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "battery-assault",
+"en": "battery (assault)",
+"zh": "毆打罪",
+"zh_cn": "",
+"term": "ရိုက်နှက်မှု",
+"others": [],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥပဒေမှာ တစ်ဖက်လူ သဘောမတူဘဲ အင်အားသုံးပြီး ရိုက်တာ၊ ထိတာပါ။",
+"def_en": "In law, hitting or touching someone with force without their consent.",
+"def_zh": "法律上指未經同意對人動手、毆打。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=battery"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -10241,6 +10500,41 @@
 "sense": 0
 },
 {
+"id": "board-plank",
+"en": "board (plank, signboard)",
+"zh": "木板、看板",
+"zh_cn": "",
+"term": "ဘုတ်ပြား",
+"others": [
+"ပျဉ်ခင်း"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "သစ်သား ဒါမှမဟုတ် မာတဲ့ပစ္စည်းနဲ့ လုပ်ထားတဲ့ အပြားပါ။",
+"def_en": "A flat piece of wood or other hard material.",
+"def_zh": "一塊平的木頭或硬材料。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=board"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "bode",
 "en": "bode",
 "zh": "",
@@ -10507,6 +10801,42 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 5
+},
+{
+"id": "boil-skin",
+"en": "boil (skin)",
+"zh": "癤子、膿包",
+"zh_cn": "",
+"term": "သွေးစုနာ",
+"others": [
+"အနာစိမ်း",
+"မွေးကျွတ်နာ"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အရေပြားအောက်မှာ ပြည်တည်ပြီး ရောင်ကိုင်းနာတဲ့ အဖုပါ။",
+"def_en": "A painful swollen lump of pus under the skin.",
+"def_zh": "皮膚下紅腫化膿的痛包。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=boil"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
 },
 {
 "id": "bok-choy",
@@ -11425,6 +11755,39 @@
 "sense": 0
 },
 {
+"id": "bow-greeting",
+"en": "bow (greeting)",
+"zh": "鞠躬",
+"zh_cn": "",
+"term": "ဦးခေါင်းညွှတ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "နှုတ်ဆက်ဖို့ ဒါမှမဟုတ် လေးစားကြောင်းပြဖို့ ခေါင်း ဒါမှမဟုတ် ကိုယ်ကို ကိုင်းညွှတ်တာပါ။",
+"def_en": "Bending the head or body forward to greet or show respect.",
+"def_zh": "低頭或彎身打招呼、表示尊敬。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bow"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "boycott",
 "en": "boycott",
 "zh": "抵制",
@@ -11678,6 +12041,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "brazil-nut",
+"en": "Brazil nut",
+"zh": "巴西堅果",
+"zh_cn": "",
+"term": "ဘရာဇီးသစ်စေ့",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "တောင်အမေရိကက သစ်ပင်တစ်မျိုးရဲ့ အခွံမာ အစေ့ကြီးပါ။",
+"def_en": "A large hard-shelled nut from a South American tree.",
+"def_zh": "南美洲一種樹的大顆硬殼堅果。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=brazil"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -13445,14 +13841,14 @@
 {
 "en": "calcium",
 "zh": "鈣",
-"term": "ကယ်လစီယမ်",
-"status": "open",
+"term": "ထုံးဓာတ်",
+"status": "both",
 "domains": [
 "chem",
 "agri",
 "health"
 ],
-"form": "",
+"form": "ထုံး (lime) + ဓာတ် (nutrient)",
 "note_zh": "沒有傳統緬甸名稱的元素保留國際音譯。",
 "id": "calcium",
 "refs": [
@@ -13470,12 +13866,12 @@
 }
 ],
 "wf": [
-"borrowing"
+"existing"
 ],
 "others": [
+"ကယ်လစီယမ်",
 "ကယ်လဆီယမ်",
 "အရိုးဓာတ်",
-"ထုံးဓာတ်",
 "ကယ်လ်ဆီယမ်"
 ],
 "note_my": "မြန်မာ မူလ အမည် မရှိတဲ့ ဒြပ်စင်တွေကို နိုင်ငံတကာ အသံထွက်အတိုင်း ထားပါတယ်။",
@@ -14313,6 +14709,41 @@
 "sense": 0
 },
 {
+"id": "cap-lid",
+"en": "cap (lid)",
+"zh": "蓋子",
+"zh_cn": "",
+"term": "အဖုံး",
+"others": [
+"အစွပ်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ပုလင်း ဒါမှမဟုတ် ဘောပင်ထိပ်ကို ဖုံးတဲ့ အဖုံးလေးပါ။",
+"def_en": "A small cover for the top of a bottle or pen.",
+"def_zh": "瓶子或筆的小蓋子。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cap"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "capacity-building",
 "en": "capacity building",
 "zh": "能力建設",
@@ -14387,19 +14818,160 @@
 "sense": 0
 },
 {
+"id": "capital-letter",
+"en": "capital (letter)",
+"zh": "大寫字母",
+"zh_cn": "",
+"term": "အင်္ဂလိပ်စာလုံးကြီး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဝါကျအစ ဒါမှမဟုတ် နာမည်အစမှာ သုံးတဲ့ A၊ B လို စာလုံးကြီးပါ။",
+"def_en": "A big letter such as A or B, used at the start of a sentence or name.",
+"def_zh": "句首或名字開頭用的大寫字母，例如 A、B。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=capital"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "capital-money",
+"en": "capital (money)",
+"zh": "資本",
+"zh_cn": "",
+"term": "အရင်းငွေ",
+"others": [
+"ငွေရင်း",
+"ငွေလုံးငွေရင်း",
+"အရင်း"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "လုပ်ငန်းစဖို့ ဒါမှမဟုတ် လည်ပတ်ဖို့ သုံးတဲ့ ငွေနဲ့ ပစ္စည်းပါ။",
+"def_en": "Money or property used to start or run a business.",
+"def_zh": "用來創業或經營的錢和財產。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=capital"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "capital-punishment",
+"en": "capital punishment",
+"zh": "死刑",
+"zh_cn": "",
+"term": "သေဒဏ်",
+"others": [],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ပြစ်မှုအတွက် သေစေတဲ့ ပြစ်ဒဏ်ပါ။",
+"def_en": "Punishment by death for a crime.",
+"def_zh": "判處犯人死亡的刑罰。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=capital"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "capitalist",
+"en": "capitalist",
+"zh": "資本家",
+"zh_cn": "",
+"term": "အရင်းရှင်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အရင်းငွေ ပိုင်ပြီး အမြတ်ရှာဖို့ သုံးတဲ့သူပါ။",
+"def_en": "A person who owns capital and uses it to make profit.",
+"def_zh": "擁有資本並用它賺取利潤的人。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=capital"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "capsaicin",
 "en": "capsaicin",
 "zh": "辣椒素",
 "zh_cn": "",
-"term": "ကပ်ဆိုက်စင်",
-"others": [],
-"status": "open",
+"term": "ငရုတ်စပ်ဒြပ်",
+"others": [
+"ကပ်ဆိုက်စင်"
+],
+"status": "rec",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ငရုတ် (chilli) + စပ် (hot) + ဒြပ် (substance)",
 "def_my": "ငရုတ်သီး စပ်စေတဲ့ ဒြပ်။",
 "def_en": "The substance that makes chilli hot.",
 "def_zh": "讓辣椒產生辣味的物質。",
@@ -14457,6 +15029,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "car-railway",
+"en": "car (railway)",
+"zh": "車廂",
+"zh_cn": "",
+"term": "ရထားတွဲ",
+"others": [
+"တွဲ"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ရထားရဲ့ တွဲတစ်တွဲပါ။",
+"def_en": "One of the carriages of a train.",
+"def_zh": "火車的一節車廂。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=car"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -14661,15 +15268,20 @@
 "en": "carbon credit",
 "zh": "碳權",
 "zh_cn": "",
-"term": "ကာဘွန်ခရက်ဒစ်",
-"others": [],
-"status": "open",
+"term": "ကာဗွန်ထုတ်လွှတ်ခွင့်",
+"others": [
+"ကာဘွန်ခရက်ဒစ်"
+],
+"status": "rec",
 "domains": [
 "agri"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ကာဗွန် + ထုတ်လွှတ် (emit) + ခွင့် (right)",
 "def_my": "ကာဗွန်ဒိုင်အောက်ဆိုဒ် တစ်တန် လျှော့ချနိုင်တိုင်း ရတဲ့ အသိအမှတ်ပြုလက်မှတ်၊ ရောင်းဝယ်လို့ရတယ်။",
 "def_en": "A certificate for one tonne of carbon dioxide kept out of the air, which can be sold.",
 "def_zh": "每減少或吸收一噸二氧化碳可取得的憑證，可以買賣。",
@@ -14970,15 +15582,20 @@
 "en": "carotenoid",
 "zh": "類胡蘿蔔素",
 "zh_cn": "",
-"term": "ကာရိုတီးနွိုက်",
-"others": [],
-"status": "open",
+"term": "မုန်လာဥနီဒြပ်",
+"others": [
+"ကာရိုတီးနွိုက်"
+],
+"status": "rec",
 "domains": [
 "health"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "မုန်လာဥနီ (carrot) + ဒြပ်",
 "def_my": "မုန်လာဥနီထဲက လို အဝါ၊ လိမ္မော်၊ အနီ အပင်အရောင်ဒြပ်။",
 "def_en": "Yellow, orange and red plant pigments, such as those in carrots.",
 "def_zh": "植物中的黃、橙、紅色素，如胡蘿蔔中的色素。",
@@ -15598,6 +16215,74 @@
 "sense": 0
 },
 {
+"id": "cell-battery",
+"en": "cell (battery)",
+"zh": "電池（單顆）",
+"zh_cn": "",
+"term": "လျှပ်စစ်ဓာတ်ခဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဓာတုပစ္စည်းကနေ လျှပ်စစ်ထုတ်ပေးတဲ့ ဓာတ်ခဲတစ်လုံးပါ။",
+"def_en": "A single unit that makes electricity from chemicals.",
+"def_zh": "用化學物質產生電的一顆電池。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cell"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "cell-biology",
+"en": "cell (biology)",
+"zh": "細胞",
+"zh_cn": "",
+"term": "ဆဲလ်",
+"others": [
+"ကလာပ်စည်း"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အပင်နဲ့ သတ္တဝါတွေကို ဖွဲ့စည်းထားတဲ့ အသေးဆုံး သက်ရှိ အစိတ်အပိုင်းပါ။",
+"def_en": "The smallest living unit that plants and animals are made of.",
+"def_zh": "組成動植物的最小生命單位。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cell"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "cell-division",
 "en": "cell division",
 "zh": "細胞分裂",
@@ -16130,6 +16815,42 @@
 "def_my": "လက်ဖက်ရည်လို ဖျော်သောက်တဲ့ အဖြူ၊ အဝါ ပန်းလေး။",
 "def_en": "Eurasian plant with apple-scented foliage and white-rayed flowers and feathery leaves used medicinally; in some classification systems placed in genus Anthemis.",
 "def_zh": "可泡茶的小白黃花（洋甘菊）。",
+"sense": 0
+},
+{
+"id": "change-money",
+"en": "change (money)",
+"zh": "零錢、找的錢",
+"zh_cn": "",
+"term": "အကြွေ",
+"others": [
+"ငွေအကြွေ",
+"ပြန်အမ်းငွေ"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အကြွေစေ့ ဒါမှမဟုတ် ပိုပေးမိလို့ ပြန်အမ်းတဲ့ ငွေပါ။",
+"def_en": "Coins, or the money given back when you pay too much.",
+"def_zh": "銅板，或付多了找回來的錢。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=change"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
 "sense": 0
 },
 {
@@ -16969,6 +17690,41 @@
 "sense": 0
 },
 {
+"id": "china-porcelain",
+"en": "china (porcelain)",
+"zh": "瓷器",
+"zh_cn": "",
+"term": "ကြွေထည်",
+"others": [
+"ကြွေပန်းကန်ခွက်ယောက်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကြွေမြေဖြူနဲ့ ဖုတ်လုပ်ထားတဲ့ ပန်းကန်၊ ခွက်၊ ပန်းကန်လုံးတွေပါ။",
+"def_en": "Plates, cups and bowls made of fine baked white clay.",
+"def_zh": "用細白黏土燒成的碗盤杯子。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=china"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "china-rose",
 "en": "China rose",
 "zh": "月季花",
@@ -17454,18 +18210,22 @@
 "en": "cholesterol",
 "zh": "膽固醇",
 "zh_cn": "",
-"term": "ကိုလက်စထရော",
+"term": "အဆီခဲဒြပ်",
 "others": [
+"ကိုလက်စထရော",
 "ကိုလက်စတရော",
 "ကိုလက်စထရောဓာတ်"
 ],
-"status": "open",
+"status": "rec",
 "domains": [
 "health"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "အဆီ (fat) + ခဲ (solid) + ဒြပ်",
 "def_my": "သွေးထဲက အဆီဓာတ်၊ များရင် သွေးကြော ပိတ်စေနိုင်တယ်။",
 "def_en": "A fatty substance in blood; too much can clog blood vessels.",
 "def_zh": "血液中的脂質，過多會堵塞血管。",
@@ -17837,6 +18597,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "circle-social",
+"en": "circle (social)",
+"zh": "圈子",
+"zh_cn": "",
+"term": "အသိုင်းအဝိုင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အချင်းချင်း သိကြတဲ့ ဒါမှမဟုတ် ဝါသနာတူတဲ့ လူအုပ်စုပါ။",
+"def_en": "A group of people who know each other or share an interest.",
+"def_zh": "彼此認識或有共同興趣的一群人。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=circle"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -18865,21 +19658,21 @@
 "en": "clinic",
 "zh": "",
 "zh_cn": "",
-"term": "ကလင်းနစ်",
+"term": "ဆေးခန်း",
 "others": [
-"ဆေးခန်း",
+"ကလင်းနစ်",
 "ပုဂ္ဂလိက ဆေးရုံ",
 "အထူးကုဆေးရုံ"
 ],
-"status": "open",
+"status": "both",
 "domains": [
 "health"
 ],
 "wf": [
-"borrowing"
+"existing"
 ],
 "sci": "",
-"form": "",
+"form": "ဆေး (medicine) + ခန်း (room)",
 "def_my": "ဆေးကုသမှု ခံယူဖို့ သွားရတဲ့ ဆေးခန်း။",
 "def_en": "A place where people go to see a doctor.",
 "def_zh": "看病的診所。",
@@ -19781,6 +20574,41 @@
 "sense": 0
 },
 {
+"id": "cold-illness",
+"en": "cold (illness)",
+"zh": "感冒",
+"zh_cn": "",
+"term": "အအေးမိခြင်း",
+"others": [
+"အအေးပတ်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "နှာရည်ယို၊ လည်ချောင်းနာတဲ့ ပုံမှန် ရောဂါအသေးစားပါ။",
+"def_en": "A common mild illness with a runny nose and sore throat.",
+"def_zh": "常見的輕微疾病，會流鼻水、喉嚨痛。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cold"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "cold-chain",
 "en": "cold chain",
 "zh": "冷鏈",
@@ -19847,15 +20675,20 @@
 "en": "collagen",
 "zh": "膠原蛋白",
 "zh_cn": "",
-"term": "ကော်လာဂျင်",
-"others": [],
-"status": "open",
+"term": "ကော်အသားဓာတ်",
+"others": [
+"ကော်လာဂျင်"
+],
+"status": "rec",
 "domains": [
 "health"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ကော် (glue) + အသားဓာတ် (protein)",
 "def_my": "အရေပြား၊ အရိုး၊ အဆစ်တွေ ခိုင်မာအောင် ထိန်းပေးတဲ့ အသားဓာတ်။",
 "def_en": "A protein that keeps skin, bones and joints strong.",
 "def_zh": "讓皮膚、骨骼和關節保持強韌的蛋白質。",
@@ -20510,6 +21343,41 @@
 "sense": 0
 },
 {
+"id": "commission-fee",
+"en": "commission (fee)",
+"zh": "佣金",
+"zh_cn": "",
+"term": "ပွဲခ",
+"others": [
+"ဝန်ဆောင်ခ"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ပစ္စည်းရောင်းပေး ဒါမှမဟုတ် အပေးအယူ စီစဉ်ပေးလို့ ရတဲ့ ငွေပါ။",
+"def_en": "Money paid to someone for selling something or arranging a deal.",
+"def_zh": "幫忙賣東西或促成交易拿到的錢。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=commission"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "commit",
 "en": "commit",
 "zh": "",
@@ -20752,6 +21620,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "communist-party",
+"en": "communist party",
+"zh": "共產黨",
+"zh_cn": "",
+"term": "ကွန်မြူနစ်ပါတီ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွန်မြူနစ်ဝါဒကို လိုက်တဲ့ နိုင်ငံရေးပါတီပါ။",
+"def_en": "A political party that follows communism.",
+"def_zh": "信奉共產主義的政黨。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=communist"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -22925,6 +23826,39 @@
 "sense": 0
 },
 {
+"id": "contact-lens",
+"en": "contact lens",
+"zh": "隱形眼鏡",
+"zh_cn": "",
+"term": "မျက်တွင်းမှန်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "မျက်မှန်အစား မျက်လုံးပေါ် တိုက်ရိုက် တပ်တဲ့ မှန်ပါးလေးပါ။",
+"def_en": "A thin lens worn directly on the eye instead of glasses.",
+"def_zh": "直接戴在眼球上、代替眼鏡的薄鏡片。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=lens"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "contend",
 "en": "contend",
 "zh": "奮鬥、戰、戰鬥",
@@ -23746,6 +24680,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "cotton-fabric",
+"en": "cotton (fabric)",
+"zh": "棉布",
+"zh_cn": "",
+"term": "ချည်ထည်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဝါဂွမ်းချည်နဲ့ ရက်ထားတဲ့ အထည်ပါ။",
+"def_en": "Cloth woven from cotton.",
+"def_zh": "用棉織成的布。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cotton"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "cotton-thread",
+"en": "cotton (thread)",
+"zh": "棉線",
+"zh_cn": "",
+"term": "အပ်ချည်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အပ်ချုပ်ဖို့ သုံးတဲ့ ချည်ကြိုးပါ။",
+"def_en": "Thread made of cotton, used for sewing.",
+"def_zh": "縫紉用的棉線。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cotton"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -25248,6 +26248,39 @@
 "sense": 0
 },
 {
+"id": "cup-trophy",
+"en": "cup (trophy)",
+"zh": "獎盃",
+"zh_cn": "",
+"term": "ဆုဖလား",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ပြိုင်ပွဲ အနိုင်ရသူကို ပေးတဲ့ ခွက်ပုံ ဆုပါ။",
+"def_en": "A cup-shaped prize given to the winner of a competition.",
+"def_zh": "比賽冠軍得到的杯形獎品。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cup"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "currency",
 "en": "currency",
 "zh": "貨幣",
@@ -26021,6 +27054,39 @@
 "sense": 0
 },
 {
+"id": "dance-party",
+"en": "dance (party)",
+"zh": "舞會",
+"zh_cn": "",
+"term": "ကပွဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "လူတွေ ကကြတဲ့ ပွဲပါ။",
+"def_en": "A party where people dance.",
+"def_zh": "大家跳舞的聚會。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=dance"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "dancing",
 "en": "dancing",
 "zh": "舞蹈、跳舞",
@@ -26399,6 +27465,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "date-fruit",
+"en": "date (fruit)",
+"zh": "椰棗",
+"zh_cn": "",
+"term": "စွန်ပလွံ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "စွန်ပလွံပင်က သီးတဲ့ အညိုရောင် ချိုတဲ့ အသီးပါ။",
+"def_en": "The sweet brown fruit of the date palm.",
+"def_zh": "棗椰樹結的甜褐色果實。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=date"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -27531,6 +28630,74 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "depression-economic",
+"en": "depression (economic)",
+"zh": "經濟大蕭條",
+"zh_cn": "",
+"term": "စီးပွားရေးကပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "စီးပွားရေး အရမ်းကျပြီး လူအများ အလုပ်ပြုတ်တဲ့ ကာလရှည်ပါ။",
+"def_en": "A long period when business is very bad and many people lose jobs.",
+"def_zh": "生意很差、很多人失業的長時期。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=depression"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "depression-mood",
+"en": "depression (mood)",
+"zh": "憂鬱、消沉",
+"zh_cn": "",
+"term": "စိတ်ဓာတ်ကျခြင်း",
+"others": [
+"စိတ်အားငယ်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အကြာကြီး အရမ်းဝမ်းနည်းပြီး မျှော်လင့်ချက်မဲ့နေတဲ့ ခံစားချက်ပါ။",
+"def_en": "Feeling very sad and without hope for a long time.",
+"def_zh": "長時間非常難過、沒有希望的感覺。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=depression"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -28710,6 +29877,41 @@
 "sense": 0
 },
 {
+"id": "directions-instructions",
+"en": "directions (instructions)",
+"zh": "說明、指示",
+"zh_cn": "",
+"term": "အညွှန်း",
+"others": [
+"လမ်းညွှန်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်ခုခု ဘယ်လိုလုပ်ရမလဲ၊ ဘယ်လိုသွားရမလဲ ညွှန်ပြချက်ပါ။",
+"def_en": "Instructions on how to do something or get somewhere.",
+"def_zh": "如何做某事或如何到某地的說明。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=direction"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "director",
 "en": "director",
 "zh": "",
@@ -29652,6 +30854,39 @@
 "sense": 0
 },
 {
+"id": "doctor-phd",
+"en": "doctor (PhD)",
+"zh": "博士",
+"zh_cn": "",
+"term": "ပါရဂူ",
+"others": [],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "တက္ကသိုလ်ရဲ့ အမြင့်ဆုံး ဘွဲ့ရထားသူပါ။",
+"def_en": "A person with the highest university degree.",
+"def_zh": "擁有大學最高學位的人。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=doctor"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "doctor-s-degree",
 "en": "doctor's degree",
 "zh": "",
@@ -30501,6 +31736,41 @@
 "sense": 0
 },
 {
+"id": "dress-garment",
+"en": "dress (garment)",
+"zh": "洋裝、連身裙",
+"zh_cn": "",
+"term": "ဂါဝန်",
+"others": [
+"ဂာဝန်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အမျိုးသမီးတွေ ဝတ်တဲ့ တစ်ဆက်တည်း အဝတ်ပါ။",
+"def_en": "A one-piece garment for women or girls.",
+"def_zh": "女性穿的一件式衣服。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=dress"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "drift",
 "en": "drift",
 "zh": "",
@@ -31336,6 +32606,39 @@
 "sense": 1
 },
 {
+"id": "earth-wire",
+"en": "earth (wire)",
+"zh": "接地線",
+"zh_cn": "",
+"term": "မြေစိုက်ကြိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "လျှပ်စစ်ပစ္စည်းကို မြေကြီးနဲ့ ဘေးကင်းအောင် ဆက်ထားတဲ့ ကြိုးပါ။",
+"def_en": "A wire that connects electrical equipment safely to the ground.",
+"def_zh": "把電器安全連到地面的電線。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=earth"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "easily",
 "en": "easily",
 "zh": "",
@@ -31623,17 +32926,19 @@
 "en": "ECG",
 "zh": "",
 "zh_cn": "",
-"term": "အီးစီဂျီ",
-"others": [],
-"status": "open",
+"term": "နှလုံးလှိုင်း",
+"others": [
+"အီးစီဂျီ"
+],
+"status": "rec",
 "domains": [
 "health"
 ],
 "wf": [
-"borrowing"
+"existing"
 ],
 "sci": "",
-"form": "",
+"form": "နှလုံး (heart) + လှိုင်း (wave)",
 "def_my": "နှလုံး အလုပ်လုပ်ပုံကို လျှပ်စစ်နဲ့ တိုင်းပြီး မှတ်တမ်းတင်တဲ့ စစ်ဆေးမှု။",
 "def_en": "A test that records the electrical activity of the heart.",
 "def_zh": "記錄心臟電流活動的檢查（心電圖）。",
@@ -33618,15 +34923,20 @@
 "en": "electrophoresis",
 "zh": "電泳",
 "zh_cn": "",
-"term": "အီလက်ထရိုဖိုရီးစစ်",
-"others": [],
-"status": "open",
+"term": "လျှပ်စစ်ရွေ့ခွဲနည်း",
+"others": [
+"အီလက်ထရိုဖိုရီးစစ်"
+],
+"status": "rec",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "လျှပ်စစ် (electric) + ရွေ့ (move) + ခွဲ (separate) + နည်း (method)",
 "def_my": "လျှပ်စစ်သုံးပြီး DNA၊ အသားဓာတ် တွေကို ခွဲထုတ်တဲ့ ဓာတ်ခွဲခန်းနည်း။",
 "def_en": "A laboratory method that separates DNA or proteins using electricity.",
 "def_zh": "用電流分離 DNA 或蛋白質的實驗方法。",
@@ -34983,15 +36293,20 @@
 "en": "ethylene",
 "zh": "乙烯",
 "zh_cn": "",
-"term": "အီသိုင်လင်း",
-"others": [],
-"status": "open",
+"term": "အသီးမှည့်ဓာတ်ငွေ့",
+"others": [
+"အီသိုင်လင်း"
+],
+"status": "rec",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "အသီး (fruit) + မှည့် (ripen) + ဓာတ်ငွေ့ (gas)",
 "def_my": "အသီးမှည့်အောင် အပင်က ထုတ်တဲ့ ဓာတ်ငွေ့။",
 "def_en": "A gas made by plants that makes fruit ripen.",
 "def_zh": "植物產生、讓果實成熟的氣體。",
@@ -36247,6 +37562,72 @@
 "sense": 0
 },
 {
+"id": "fair-market",
+"en": "fair (market)",
+"zh": "市集、園遊會",
+"zh_cn": "",
+"term": "ပွဲဈေး",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဈေးဆိုင်၊ အစားအသောက်နဲ့ ကစားစရာတွေ ရှိတဲ့ ပွဲပါ။",
+"def_en": "An outdoor event with stalls, food and games.",
+"def_zh": "有攤位、食物和遊戲的戶外活動。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fair"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "fair-trade-show",
+"en": "fair (trade show)",
+"zh": "商展、博覽會",
+"zh_cn": "",
+"term": "ကုန်စည်ပြပွဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကုမ္ပဏီတွေ ကုန်ပစ္စည်း ပြသပြီး ရောင်းတဲ့ ပွဲပါ။",
+"def_en": "An event where companies show and sell their products.",
+"def_zh": "公司展示和銷售產品的活動。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fair"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "fall",
 "en": "fall",
 "zh": "秋、秋天、秋季",
@@ -36284,6 +37665,42 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "fall-drop",
+"en": "fall (drop)",
+"zh": "跌倒、掉落",
+"zh_cn": "",
+"term": "ပြုတ်ကျခြင်း",
+"others": [
+"ကျခြင်း",
+"လိမ့်ကျခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အမြင့်ကနေ ရုတ်တရက် ကျလာတာပါ။",
+"def_en": "Coming down suddenly from a higher place.",
+"def_zh": "從高處突然掉下來。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fall"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -36393,6 +37810,39 @@
 "sense": 0
 },
 {
+"id": "family-household",
+"en": "family (household)",
+"zh": "家庭、家人",
+"zh_cn": "",
+"term": "မိသားစု",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အတူနေကြတဲ့ မိဘနဲ့ သားသမီးတွေပါ။",
+"def_en": "Parents and their children living together.",
+"def_zh": "一起生活的父母與孩子。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=family"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "famished",
 "en": "famished",
 "zh": "",
@@ -36467,6 +37917,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "fan-enthusiast",
+"en": "fan (enthusiast)",
+"zh": "粉絲、愛好者",
+"zh_cn": "",
+"term": "ဝါသနာအိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အသင်း၊ အနုပညာရှင် ဒါမှမဟုတ် ဝါသနာတစ်ခုကို အရမ်းကြိုက်တဲ့သူပါ။",
+"def_en": "A person who likes a team, star or hobby very much.",
+"def_zh": "非常喜歡某個球隊、明星或嗜好的人。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fan"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "fan-hand",
+"en": "fan (hand)",
+"zh": "扇子",
+"zh_cn": "",
+"term": "ယပ်တောင်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ့်ကိုယ်ကို လေခပ်ဖို့ ယမ်းတဲ့ ပစ္စည်းပါ။",
+"def_en": "A folding thing you wave to cool yourself.",
+"def_zh": "拿在手上搧風的東西。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fan"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -36659,15 +38175,20 @@
 "en": "fatty acid",
 "zh": "脂肪酸",
 "zh_cn": "",
-"term": "ဖက်တီးအက်ဆစ်",
-"others": [],
-"status": "open",
+"term": "အဆီအချဉ်ဒြပ်",
+"others": [
+"ဖက်တီးအက်ဆစ်"
+],
+"status": "rec",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "အဆီ (fat) + အချဉ်ဒြပ် (acid)",
 "def_my": "အဆီ၊ ဆီတွေကို ဖွဲ့စည်းထားတဲ့ အခြေခံယူနစ်။",
 "def_en": "A building block of fats and oils.",
 "def_zh": "構成油脂的基本單位。",
@@ -37764,6 +39285,39 @@
 "sense": 1
 },
 {
+"id": "figure-number",
+"en": "figure (number)",
+"zh": "數字",
+"zh_cn": "",
+"term": "ကိန်းဂဏန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိန်းဂဏန်း၊ အထူးသဖြင့် စာရင်းဇယားထဲကပါ။",
+"def_en": "A number, especially in official data.",
+"def_zh": "數字，特別是統計資料裡的。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=figure"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "figure-shape",
 "en": "figure (shape)",
 "zh": "幾何圖形",
@@ -38679,15 +40233,20 @@
 "en": "flavonoid",
 "zh": "類黃酮",
 "zh_cn": "",
-"term": "ဗလေဗိုနှိုက်",
-"others": [],
-"status": "open",
+"term": "အပင်ဝါဒြပ်",
+"others": [
+"ဗလေဗိုနှိုက်"
+],
+"status": "rec",
 "domains": [
 "health"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "အပင် (plant) + ဝါ (yellow) + ဒြပ်",
 "def_my": "ဓာတ်တိုးဆန့်ကျင် အလုပ်လုပ်တဲ့ အပင်ဒြပ်ပေါင်းတွေ။",
 "def_en": "A group of plant compounds that act as antioxidants.",
 "def_zh": "一類具抗氧化作用的植物化合物。",
@@ -39460,6 +41019,39 @@
 "sense": 0
 },
 {
+"id": "fly-insect",
+"en": "fly (insect)",
+"zh": "蒼蠅",
+"zh_cn": "",
+"term": "ယင်ကောင်",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အစားအစာနဲ့ အမှိုက်နားမှာ မကြာခဏ ပျံတတ်တဲ့ အင်းဆက်ပိုးလေးပါ။",
+"def_en": "A small flying insect often found around food and rubbish.",
+"def_zh": "常在食物和垃圾附近飛的小昆蟲。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fly"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "foam",
 "en": "foam",
 "zh": "",
@@ -39781,6 +41373,39 @@
 "sense": 0
 },
 {
+"id": "foot-body",
+"en": "foot (body part)",
+"zh": "腳",
+"zh_cn": "",
+"term": "ခြေထောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ရပ်တဲ့အခါ၊ လမ်းလျှောက်တဲ့အခါ မြေကို ထိတဲ့ ခြေအစိတ်အပိုင်းပါ။",
+"def_en": "The part of the leg you stand and walk on.",
+"def_zh": "站立和走路時著地的腿部末端。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=foot"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "forage-crop",
 "en": "forage crop",
 "zh": "牧草作物",
@@ -40042,6 +41667,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "fork-road",
+"en": "fork (road)",
+"zh": "岔路",
+"zh_cn": "",
+"term": "လမ်းခွဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "လမ်းတစ်လမ်း နှစ်လမ်း ခွဲသွားတဲ့ နေရာပါ။",
+"def_en": "A place where a road divides into two.",
+"def_zh": "一條路分成兩條的地方。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fork"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -41121,6 +42779,39 @@
 "sense": 0
 },
 {
+"id": "fry-fish",
+"en": "fry (young fish)",
+"zh": "魚苗",
+"zh_cn": "",
+"term": "ငါးသန်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥထဲက ထွက်ခါစ ငါးကလေးတွေပါ။",
+"def_en": "Very young fish just out of the egg.",
+"def_zh": "剛孵出的小魚。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fry"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "function",
 "en": "function",
 "zh": "功能",
@@ -41153,6 +42844,41 @@
 "def_my": "တစ်ခုခုက လုပ်ဆောင်ပေးတဲ့ အလုပ် ဒါမှမဟုတ် အသုံးဝင်ပုံ။",
 "def_en": "What something does or is used for.",
 "def_zh": "某物所起的作用或用途（功能）。",
+"sense": 0
+},
+{
+"id": "function-event",
+"en": "function (event)",
+"zh": "典禮、宴會",
+"zh_cn": "",
+"term": "အခမ်းအနား",
+"others": [
+"ပွဲ"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "တရားဝင် ပွဲ ဒါမှမဟုတ် အခမ်းအနားပါ။",
+"def_en": "A formal party or ceremony.",
+"def_zh": "正式的聚會或儀式。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=function"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
 "sense": 0
 },
 {
@@ -43230,15 +44956,20 @@
 "en": "glucose",
 "zh": "葡萄糖",
 "zh_cn": "",
-"term": "ဂလူးကို့စ်",
-"others": [],
-"status": "open",
+"term": "စပျစ်သကြား",
+"others": [
+"ဂလူးကို့စ်"
+],
+"status": "rec",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "စပျစ် (grape) + သကြား (sugar)",
 "def_my": "ကိုယ်ခန္ဓာနဲ့ အပင်တွေရဲ့ အဓိက စွမ်းအင်ဖြစ်တဲ့ သကြားဓာတ်။",
 "def_en": "A simple sugar that is the body's and plants' main fuel.",
 "def_zh": "單醣，是人體和植物主要的能量來源。",
@@ -44040,6 +45771,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "gravity-seriousness",
+"en": "gravity (seriousness)",
+"zh": "嚴重性、莊重",
+"zh_cn": "",
+"term": "လေးနက်မှု",
+"others": [
+"ကြီးလေးမှု"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိစ္စတစ်ခု ဘယ်လောက် လေးနက်တယ်၊ အရေးကြီးတယ်ဆိုတာပါ။",
+"def_en": "How serious or important something is.",
+"def_zh": "事情有多嚴重或重要。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=gravity"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -45727,6 +47493,39 @@
 "sense": 0
 },
 {
+"id": "hedge-fence",
+"en": "hedge (plant fence)",
+"zh": "樹籬",
+"zh_cn": "",
+"term": "ခြံစည်းရိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ခြံစည်းရိုးအဖြစ် ကပ်စိုက်ထားတဲ့ ချုံပင်တန်းပါ။",
+"def_en": "A row of bushes planted close together as a fence.",
+"def_zh": "種得很密、當圍籬用的一排灌木。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=hedge"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "heel",
 "en": "heel",
 "zh": "踵、鞋後跟",
@@ -45943,6 +47742,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hero-protagonist",
+"en": "hero (protagonist)",
+"zh": "男主角",
+"zh_cn": "",
+"term": "ဇာတ်လိုက်",
+"others": [
+"ဇာတ်လိုက်မင်းသား"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇာတ်လမ်း ဒါမှမဟုတ် ရုပ်ရှင်ထဲက အဓိက အမျိုးသား ဇာတ်ကောင်ပါ။",
+"def_en": "The main male character in a story or film.",
+"def_zh": "故事或電影裡的男主角。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=hero"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -46499,6 +48333,41 @@
 "sense": 0
 },
 {
+"id": "homemade",
+"en": "homemade",
+"zh": "自製、家裡做的",
+"zh_cn": "",
+"term": "အိမ်လုပ်",
+"others": [
+"လက်ဖြစ်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆိုင်က ဝယ်တာမဟုတ်ဘဲ အိမ်မှာ လုပ်ထားတာပါ။",
+"def_en": "Made at home, not bought from a shop.",
+"def_zh": "在家做的，不是店裡買的。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=home"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "homo",
 "en": "homo",
 "zh": "人、人類",
@@ -46610,6 +48479,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "honey-darling",
+"en": "honey (darling)",
+"zh": "親愛的",
+"zh_cn": "",
+"term": "ချစ်သူ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ချစ်ရတဲ့သူကို ခေါ်တဲ့ အချစ်စကားပါ။",
+"def_en": "A loving name for someone you love.",
+"def_zh": "叫心愛的人的暱稱。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=honey"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -47609,6 +49511,41 @@
 "refs": [],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "idol-statue",
+"en": "idol (statue)",
+"zh": "神像、偶像",
+"zh_cn": "",
+"term": "ရုပ်တု",
+"others": [
+"ဆင်းတု"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "လူတွေ ကိုးကွယ်တဲ့ ရုပ်တုပါ။",
+"def_en": "A statue that people worship.",
+"def_zh": "被人崇拜的雕像。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=idol"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -49398,6 +51335,39 @@
 "sense": 0
 },
 {
+"id": "interest-curiosity",
+"en": "interest (curiosity)",
+"zh": "興趣",
+"zh_cn": "",
+"term": "စိတ်ဝင်စားမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်ခုခုကို ပိုသိချင်တာ ဒါမှမဟုတ် လုပ်ချင်တဲ့ စိတ်ပါ။",
+"def_en": "Wanting to know more about something or to do it.",
+"def_zh": "想多了解或想做某件事的心情。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=interest"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "interest-rate",
 "en": "interest rate",
 "zh": "利率",
@@ -49945,6 +51915,41 @@
 "sense": 0
 },
 {
+"id": "iron-clothes",
+"en": "iron (for clothes)",
+"zh": "熨斗、燙衣服",
+"zh_cn": "",
+"term": "မီးပူ",
+"others": [
+"မီးပူတိုက်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အဝတ်ကို ပြန့်အောင် တိုက်တဲ့ ပူတဲ့ကိရိယာ၊ ဒါမှမဟုတ် အဲဒါနဲ့ တိုက်တာပါ။",
+"def_en": "A hot tool for smoothing clothes, or using it.",
+"def_zh": "燙平衣服的熱器具，或用它燙衣服。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=iron"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "iron-molybdenum-protein",
 "en": "iron-molybdenum protein",
 "zh": "鐵鉬蛋白",
@@ -50376,6 +52381,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "jelly",
+"en": "jelly",
+"zh": "果凍",
+"zh_cn": "",
+"term": "ဂျယ်လီ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဂျယ်လတင်နဲ့ လုပ်ထားတဲ့ ပျော့ပြီး ချိုတဲ့ အစားအစာပါ။",
+"def_en": "A soft sweet food that shakes, made with gelatin.",
+"def_zh": "用明膠做的軟甜、會晃動的食物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=jell"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -51372,6 +53410,39 @@
 "sense": 0
 },
 {
+"id": "kite-bird",
+"en": "kite (bird)",
+"zh": "鳶",
+"zh_cn": "",
+"term": "စွန်ရဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "တောင်ပံရှည်ပြီး အမြီးခွ ရှိတဲ့ အသားစား ငှက်ပါ။",
+"def_en": "A bird of prey with long wings and a forked tail.",
+"def_zh": "翅膀長、尾巴分叉的猛禽。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=kite"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "kiwi",
 "en": "kiwi",
 "zh": "奇異果",
@@ -51400,6 +53471,39 @@
 "def_my": "အခွံ အညိုရောင် အမွေးပါပြီး အထဲ အစိမ်းရောင် အချဉ်အချို အသီး။",
 "def_en": "A fruit with brown fuzzy skin and sweet-sour green flesh.",
 "def_zh": "外皮褐色有毛、果肉綠色酸甜的水果（奇異果）。",
+"sense": 0
+},
+{
+"id": "kiwi-person",
+"en": "Kiwi (New Zealander)",
+"zh": "紐西蘭人",
+"zh_cn": "",
+"term": "နယူးဇီလန်ကျွန်းသား",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "နယူးဇီလန်က လူကို အလွယ်ခေါ်တဲ့ နာမည်ပါ။",
+"def_en": "An informal name for a person from New Zealand.",
+"def_zh": "對紐西蘭人的口語稱呼。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=kiwi"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
 "sense": 0
 },
 {
@@ -51842,17 +53946,20 @@
 "en": "lactose",
 "zh": "乳糖",
 "zh_cn": "",
-"term": "လပ်တို့စ်",
+"term": "နို့သကြား",
 "others": [
-"နို့သကြား"
+"လပ်တို့စ်"
 ],
-"status": "open",
+"status": "rec",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "နို့ (milk) + သကြား (sugar)",
 "def_my": "နို့ထဲက သဘာဝသကြား။",
 "def_en": "The natural sugar in milk.",
 "def_zh": "牛奶中的天然糖分。",
@@ -54155,6 +56262,39 @@
 "sense": 0
 },
 {
+"id": "level-floor",
+"en": "level (floor)",
+"zh": "樓層",
+"zh_cn": "",
+"term": "အထပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အဆောက်အအုံရဲ့ အထပ်တစ်ထပ်ပါ။",
+"def_en": "One floor of a building.",
+"def_zh": "建築物的一層。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=level"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "level-playing-field",
 "en": "level playing field",
 "zh": "公平競爭環境",
@@ -54791,6 +56931,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "light-weight",
+"en": "light (not heavy)",
+"zh": "輕的",
+"zh_cn": "",
+"term": "ပေါ့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "မလေးဘဲ မ ရလွယ်တာပါ။",
+"def_en": "Not heavy; easy to lift.",
+"def_zh": "不重、容易拿起來。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=light"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -56741,6 +58914,39 @@
 "def_zh": ""
 },
 {
+"id": "eclipse-lunar",
+"en": "lunar eclipse",
+"zh": "月蝕",
+"zh_cn": "",
+"term": "လကြတ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကမ္ဘာ့အရိပ်က လပေါ် ကျတာပါ။",
+"def_en": "When the earth's shadow falls on the moon.",
+"def_zh": "地球的影子落在月亮上。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=eclipse"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "lungi",
 "en": "lungi",
 "zh": "腰布、長布料",
@@ -56862,15 +59068,20 @@
 "en": "lycopene",
 "zh": "茄紅素",
 "zh_cn": "",
-"term": "လိုင်ကိုပင်း",
-"others": [],
-"status": "open",
+"term": "ခရမ်းချဉ်နီဒြပ်",
+"others": [
+"လိုင်ကိုပင်း"
+],
+"status": "rec",
 "domains": [
 "health"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ခရမ်းချဉ် (tomato) + နီ (red) + ဒြပ်",
 "def_my": "ခရမ်းချဉ်သီး၊ ဖရဲသီးထဲက အနီရောင်ဒြပ်။",
 "def_en": "The red pigment in tomatoes and watermelon.",
 "def_zh": "番茄、西瓜中的紅色色素。",
@@ -57843,6 +60054,39 @@
 "sense": 0
 },
 {
+"id": "malaysian",
+"en": "Malaysian (person)",
+"zh": "馬來西亞人",
+"zh_cn": "",
+"term": "မလေးရှားနိုင်ငံသား",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "မလေးရှားနိုင်ငံက လူပါ။",
+"def_en": "A person from Malaysia.",
+"def_zh": "來自馬來西亞的人。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=malay"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "male-flower",
 "en": "male flower",
 "zh": "雄花",
@@ -58328,6 +60572,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "march-walk",
+"en": "march (walk)",
+"zh": "行軍、遊行",
+"zh_cn": "",
+"term": "ချီတက်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "စစ်သား ဒါမှမဟုတ် ဆန္ဒပြသူတွေလို စည်းစည်းကမ်းကမ်း အတူလျှောက်တာပါ။",
+"def_en": "Walking together in step, like soldiers or protesters.",
+"def_zh": "像軍人或示威者一樣整齊地一起走。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=march"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -59215,15 +61492,20 @@
 "en": "methane",
 "zh": "甲烷",
 "zh_cn": "",
-"term": "မီသိန်း",
-"others": [],
-"status": "open",
+"term": "ရွှံ့ဓာတ်ငွေ့",
+"others": [
+"မီသိန်း"
+],
+"status": "rec",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ရွှံ့ (marsh, mud) + ဓာတ်ငွေ့ (gas)",
 "def_my": "စပါးခင်း၊ နွား၊ ဆွေးမြည့်ပစ္စည်းတွေက ထုတ်တဲ့ ဖန်လုံအိမ်ဓာတ်ငွေ့။",
 "def_en": "A greenhouse gas given off by rice fields, cattle and rotting matter.",
 "def_zh": "稻田、牛隻和腐爛物釋放的溫室氣體。",
@@ -59617,15 +61899,20 @@
 "en": "micron",
 "zh": "微米",
 "zh_cn": "",
-"term": "မိုက်ခရွန်",
-"others": [],
-"status": "open",
+"term": "အဏုမီတာ",
+"others": [
+"မိုက်ခရွန်"
+],
+"status": "rec",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "အဏု (micro) + မီတာ (metre)",
 "def_my": "မီလီမီတာ တစ်ထောင်ပုံ တစ်ပုံ။",
 "def_en": "One thousandth of a millimetre.",
 "def_zh": "千分之一毫米。",
@@ -60506,6 +62793,39 @@
 "sense": 0
 },
 {
+"id": "mine-pit",
+"en": "mine (pit)",
+"zh": "礦坑",
+"zh_cn": "",
+"term": "သတ္တုတွင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကျောက်မီးသွေး၊ သတ္တု ဒါမှမဟုတ် ကျောက်မျက်တွေ တူးယူတဲ့ နေရာပါ။",
+"def_en": "A place dug in the ground to take out coal, metal or gems.",
+"def_zh": "挖地取煤、金屬或寶石的地方。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=mine"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "minority-community",
 "en": "minority community",
 "zh": "少數群體",
@@ -60600,6 +62920,39 @@
 "def_my": "အအေး အနံ့ ရတဲ့ အရွက် ရှိတဲ့ ဟင်းခတ် အပင်။",
 "def_en": "A herb with cool-tasting, fragrant leaves.",
 "def_zh": "葉子帶清涼香氣的香草（薄荷）。",
+"sense": 0
+},
+{
+"id": "mint-coin",
+"en": "mint (coin factory)",
+"zh": "造幣廠",
+"zh_cn": "",
+"term": "ဒင်္ဂါးသွန်းလုပ်ရာနေရာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံရဲ့ ဒင်္ဂါးတွေကို သွန်းလုပ်တဲ့ နေရာပါ။",
+"def_en": "A place where a country makes its coins.",
+"def_zh": "國家製造錢幣的地方。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=mint"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
 "sense": 0
 },
 {
@@ -61264,6 +63617,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "monitor-class",
+"en": "monitor (class)",
+"zh": "班長",
+"zh_cn": "",
+"term": "အတန်းခေါင်းဆောင်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆရာကို ကူပြီး အတန်းကို ထိန်းပေးဖို့ ရွေးထားတဲ့ ကျောင်းသားပါ။",
+"def_en": "A student chosen to help the teacher look after the class.",
+"def_zh": "被選出來幫老師管理班級的學生。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=monitor"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -62153,6 +64539,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "mouth-river",
+"en": "mouth (river)",
+"zh": "河口",
+"zh_cn": "",
+"term": "မြစ်ဝ",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "မြစ်က ပင်လယ်ထဲ စီးဝင်တဲ့ နေရာပါ။",
+"def_en": "The place where a river flows into the sea.",
+"def_zh": "河流入海的地方。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=mouth"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -63288,15 +65707,20 @@
 "en": "mycotoxin",
 "zh": "黴菌毒素",
 "zh_cn": "",
-"term": "မိုင်ကိုတောက်ဆင်",
-"others": [],
-"status": "open",
+"term": "မှိုအဆိပ်",
+"others": [
+"မိုင်ကိုတောက်ဆင်"
+],
+"status": "rec",
 "domains": [
 "health"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "မှို (mold) + အဆိပ် (toxin)",
 "def_my": "သိုလှောင်ထားတဲ့ အစားအစာပေါ်မှာ ပေါက်တဲ့ မှိုတွေ ထုတ်တဲ့ အဆိပ်။",
 "def_en": "A poison made by moulds that can grow on stored food.",
 "def_zh": "黴菌產生的毒素，常出現在儲存不當的食物上。",
@@ -63521,6 +65945,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "name-reputation",
+"en": "name (reputation)",
+"zh": "名聲",
+"zh_cn": "",
+"term": "ဂုဏ်သတင်း",
+"others": [
+"နာမည်ကောင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်ယောက်ယောက်အကြောင်း လူတွေ ယေဘုယျ ထင်မြင်ထားတာပါ။",
+"def_en": "What people generally think of someone.",
+"def_zh": "別人對某人的一般看法。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=name"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -64327,6 +66786,39 @@
 "sense": 0
 },
 {
+"id": "needle-injection",
+"en": "needle (injection)",
+"zh": "針頭、注射針",
+"zh_cn": "",
+"term": "ဆေးထိုးအပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆေးထိုးဖို့ သုံးတဲ့ ချွန်ပြီး သေးတဲ့ ပြွန်ပါ။",
+"def_en": "The thin sharp tube used to give an injection.",
+"def_zh": "打針用的細尖管子。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=needle"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "neem-oil",
 "en": "neem oil",
 "zh": "苦楝油",
@@ -64459,15 +66951,20 @@
 "en": "neonicotinoid",
 "zh": "類尼古丁殺蟲劑",
 "zh_cn": "",
-"term": "နီအိုနီကိုတင်နွိုက်",
-"others": [],
-"status": "open",
+"term": "ဆေးရွက်ဒြပ်တူ ပိုးသတ်ဆေး",
+"others": [
+"နီအိုနီကိုတင်နွိုက်"
+],
+"status": "rec",
 "domains": [
 "pest"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ဆေးရွက် (tobacco) + ဒြပ် + တူ (like) + ပိုးသတ်ဆေး",
 "def_my": "အင်းဆက်ရဲ့ အာရုံကြောကို တိုက်ခိုက်တဲ့ ပိုးသတ်ဆေးအုပ်စု။",
 "def_en": "A group of insecticides that act on insects' nerves.",
 "def_zh": "作用於昆蟲神經的一類殺蟲劑。",
@@ -64605,6 +67102,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "nerve-courage",
+"en": "nerve (courage)",
+"zh": "膽量",
+"zh_cn": "",
+"term": "သတ္တိ",
+"others": [
+"ရဲတင်းခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ခက်ခဲတာ ဒါမှမဟုတ် အန္တရာယ်ရှိတာကို လုပ်ရဲတဲ့ သတ္တိပါ။",
+"def_en": "Courage to do something difficult or risky.",
+"def_zh": "做困難或冒險之事的勇氣。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=nerve"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -64981,15 +67513,20 @@
 "en": "nitrate",
 "zh": "硝酸鹽",
 "zh_cn": "",
-"term": "နိုက်ထရိတ်",
-"others": [],
-"status": "open",
+"term": "နိုက်ထရိတ်ဆား",
+"others": [
+"နိုက်ထရိတ်"
+],
+"status": "both",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "နိုက်ထရိတ် + ဆား (salt)",
 "def_my": "အပင်တွေ မြေထဲကနေ စုပ်ယူတဲ့ နိုက်ထရိုဂျင်ပါ ဒြပ်ပေါင်း။",
 "def_en": "A nitrogen compound that plants take up from the soil.",
 "def_zh": "植物從土壤吸收的含氮化合物。",
@@ -65064,15 +67601,20 @@
 "en": "nitrite",
 "zh": "亞硝酸鹽",
 "zh_cn": "",
-"term": "နိုက်ထရိုက်",
-"others": [],
-"status": "open",
+"term": "နိုက်ထရိုက်ဆား",
+"others": [
+"နိုက်ထရိုက်"
+],
+"status": "both",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "နိုက်ထရိုက် + ဆား (salt)",
 "def_my": "အမ်မိုးနီးယားနဲ့ နိုက်ထရိတ် ကြားမှာ ဖြစ်တဲ့ ဒြပ်ပေါင်း၊ များရင် အန္တရာယ်ရှိတယ်။",
 "def_en": "A nitrogen compound formed between ammonia and nitrate; harmful in large amounts.",
 "def_zh": "氨與硝酸鹽之間形成的含氮化合物，量大時有害。",
@@ -67118,6 +69660,39 @@
 "sense": 0
 },
 {
+"id": "orange-colour",
+"en": "orange (colour)",
+"zh": "橘色",
+"zh_cn": "",
+"term": "လိမ္မော်ရောင်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အနီနဲ့ အဝါကြား လိမ္မော်သီးလို အရောင်ပါ။",
+"def_en": "The colour between red and yellow, like an orange.",
+"def_zh": "介於紅和黃之間、像柳丁的顏色。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=orange"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "orange-jasmine",
 "en": "orange jasmine",
 "zh": "七里香",
@@ -67298,6 +69873,39 @@
 "def_my": "ပုံသဏ္ဌာန် ထူးခြားပြီး လှပတဲ့ ပန်း ပွင့်တဲ့ အပင်။",
 "def_en": "Any of numerous plants of the orchid family usually having flowers of unusual shapes and beautiful colors.",
 "def_zh": "花形獨特美麗的植物（蘭花）。",
+"sense": 0
+},
+{
+"id": "order-command",
+"en": "order (command)",
+"zh": "命令",
+"zh_cn": "",
+"term": "အမိန့်",
+"others": [],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "လိုက်နာရမယ့် ညွှန်ကြားချက်ပါ။",
+"def_en": "An instruction that must be obeyed.",
+"def_zh": "必須服從的指示。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=order"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
 "sense": 0
 },
 {
@@ -68195,6 +70803,109 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "paper-academic",
+"en": "paper (academic)",
+"zh": "論文",
+"zh_cn": "",
+"term": "စာတမ်း",
+"others": [
+"စာတမ်းငယ်"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "သုတေသန ရလဒ်ကို ရေးသားတင်ပြတဲ့ စာပါ။",
+"def_en": "A piece of writing that reports research.",
+"def_zh": "報告研究結果的文章。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=paper"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "paper-exam",
+"en": "paper (exam)",
+"zh": "考卷、試卷",
+"zh_cn": "",
+"term": "မေးခွန်းလွှာ",
+"others": [
+"အဖြေလွှာ"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "စာမေးပွဲ မေးခွန်း စာရွက် ဒါမှမဟုတ် အဖြေစာရွက်ပါ။",
+"def_en": "The printed questions of an exam, or the answer sheet.",
+"def_zh": "考試的題目卷或答案卷。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=paper"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "paper-newspaper",
+"en": "paper (newspaper)",
+"zh": "報紙",
+"zh_cn": "",
+"term": "သတင်းစာ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "သတင်းစာပါ။",
+"def_en": "A newspaper.",
+"def_zh": "報紙。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=paper"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -71358,6 +74069,41 @@
 "sense": 0
 },
 {
+"id": "pink-colour",
+"en": "pink (colour)",
+"zh": "粉紅色",
+"zh_cn": "",
+"term": "ပန်းရောင်",
+"others": [
+"ပန်းနုရောင်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အနီနုရောင်ပါ။",
+"def_en": "A pale red colour.",
+"def_zh": "淡淡的紅色。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=pink"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "pipe-cylinder",
 "en": "pipe (cylinder)",
 "zh": "筒、管、管子",
@@ -71580,15 +74326,20 @@
 "en": "plankton",
 "zh": "浮游生物",
 "zh_cn": "",
-"term": "ပလန်တွန်",
-"others": [],
-"status": "open",
+"term": "ရေမျောသက်ရှိ",
+"others": [
+"ပလန်တွန်"
+],
+"status": "rec",
 "domains": [
 "agri"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ရေ (water) + မျော (drift) + သက်ရှိ (living thing)",
 "def_my": "ရေထဲမှာ မျောနေပြီး ငါးတွေရဲ့ အစာဖြစ်တဲ့ အသေးစား အပင်နဲ့ သတ္တဝါ။",
 "def_en": "Tiny plants and animals that drift in water and feed fish.",
 "def_zh": "漂浮在水中、作為魚類食物的微小動植物。",
@@ -73326,15 +76077,20 @@
 "en": "polyphenol",
 "zh": "多酚",
 "zh_cn": "",
-"term": "ပိုလီဖီနော",
-"others": [],
-"status": "open",
+"term": "ဖီနောစုဒြပ်",
+"others": [
+"ပိုလီဖီနော"
+],
+"status": "rec",
 "domains": [
 "health"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ဖီနော (phenol) + စု (many, group) + ဒြပ်",
 "def_my": "လက်ဖက်၊ သစ်သီး၊ ဟင်းသီးဟင်းရွက်ထဲက ဓာတ်တိုးဆန့်ကျင် အပင်ဒြပ်။",
 "def_en": "Plant compounds in tea, fruit and vegetables that act as antioxidants.",
 "def_zh": "茶、水果和蔬菜中具抗氧化作用的植物化合物。",
@@ -73357,15 +76113,20 @@
 "en": "polysaccharide",
 "zh": "多醣",
 "zh_cn": "",
-"term": "ပိုလီဆက္ကရိုက်",
-"others": [],
-"status": "open",
+"term": "သကြားစုဒြပ်",
+"others": [
+"ပိုလီဆက္ကရိုက်"
+],
+"status": "rec",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "သကြား (sugar) + စု (many) + ဒြပ်",
 "def_my": "ကစီဓာတ်၊ ဆဲလူလို့စ် လို သကြားတွေ ဆက်ထားတဲ့ ကွင်းဆက်ရှည်။",
 "def_en": "A long chain of sugars, such as starch or cellulose.",
 "def_zh": "由許多糖連成的長鏈，如澱粉、纖維素。",
@@ -75369,15 +78130,20 @@
 "en": "protozoa",
 "zh": "原生動物",
 "zh_cn": "",
-"term": "ပရိုတိုဇိုအာ",
-"others": [],
-"status": "open",
+"term": "တစ်ဆဲလ်သတ္တဝါ",
+"others": [
+"ပရိုတိုဇိုအာ"
+],
+"status": "rec",
 "domains": [
 "agri"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "တစ် (one) + ဆဲလ် (cell) + သတ္တဝါ (animal)",
 "def_my": "ဆဲလ်တစ်ခုတည်းပါတဲ့ သက်ရှိတွေ၊ တချို့က ရောဂါဖြစ်စေတယ်။",
 "def_en": "Single-celled living things, some of which cause disease.",
 "def_zh": "單細胞生物，有些會引起疾病。",
@@ -76338,6 +79104,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "race-competition",
+"en": "race (competition)",
+"zh": "賽跑、競賽",
+"zh_cn": "",
+"term": "ပြိုင်ပွဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘယ်သူ အမြန်ဆုံးလဲ ယှဉ်ပြိုင်တဲ့ ပွဲပါ။",
+"def_en": "A competition to see who is fastest.",
+"def_zh": "比誰最快的比賽。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=race"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -80836,6 +83635,39 @@
 "sense": 0
 },
 {
+"id": "rule-regulation",
+"en": "rule (regulation)",
+"zh": "規則",
+"zh_cn": "",
+"term": "စည်းကမ်း",
+"others": [],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘာလုပ်ခွင့်ရှိတယ်၊ ဘာမလုပ်ရဘူးဆိုတာ သတ်မှတ်ချက်ပါ။",
+"def_en": "A statement of what is allowed or not allowed.",
+"def_zh": "規定可以做什麼、不可以做什麼。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=rule"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "rule-of-law",
 "en": "rule of law",
 "zh": "法治",
@@ -82052,15 +84884,20 @@
 "en": "saponin",
 "zh": "皂素",
 "zh_cn": "",
-"term": "ဆက်ပိုနင်",
-"others": [],
-"status": "open",
+"term": "ဆပ်ပြာဒြပ်",
+"others": [
+"ဆက်ပိုနင်"
+],
+"status": "rec",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ဆပ်ပြာ (soap) + ဒြပ်",
 "def_my": "ဆပ်ပြာလို အမြှုပ်ထွက်ပြီး ခါးတဲ့ အပင်ဒြပ်။",
 "def_en": "A soapy, bitter plant compound.",
 "def_zh": "有肥皂般泡沫、帶苦味的植物化合物。",
@@ -83263,6 +86100,72 @@
 "sense": 0
 },
 {
+"id": "seal-animal",
+"en": "seal (animal)",
+"zh": "海豹",
+"zh_cn": "",
+"term": "ပင်လယ်ဖျံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ရေအေးပိုင်းမှာ နေတဲ့ ယက်တောင်နဲ့ အမွေးထူ ပင်လယ်သတ္တဝါပါ။",
+"def_en": "A sea animal with flippers and thick fur that lives in cold waters.",
+"def_zh": "住在冷水域、有鰭和厚毛的海洋動物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=seal"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "seal-wax",
+"en": "seal (wax)",
+"zh": "封蠟",
+"zh_cn": "",
+"term": "ချိပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "စာ ဒါမှမဟုတ် စာရွက်စာတမ်းကို ပိတ်ဖို့ နှိပ်တဲ့ ချိပ်ပါ။",
+"def_en": "Wax pressed onto a letter or document to close it.",
+"def_zh": "壓在信件或文件上封口的蠟。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=seal"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "en": "seatbelt",
 "zh": "安全帶",
 "term": "ထိုင်ခုံခါးပတ်",
@@ -83361,6 +86264,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "second-ordinal",
+"en": "second (ordinal)",
+"zh": "第二",
+"zh_cn": "",
+"term": "ဒုတိယ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ပထမ ပြီးရင် လာတာပါ။",
+"def_en": "Coming after the first.",
+"def_zh": "排在第一之後。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=second"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -84155,6 +87091,39 @@
 "sense": 0
 },
 {
+"id": "sense-perception",
+"en": "sense (perception)",
+"zh": "感官、知覺",
+"zh_cn": "",
+"term": "အာရုံခံစားမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "မြင်၊ ကြား၊ နံ၊ စား၊ ထိ ခံစားနိုင်တာပါ။",
+"def_en": "Sight, hearing, smell, taste or touch.",
+"def_zh": "視覺、聽覺、嗅覺、味覺或觸覺。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=sense"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "sensitive-plants",
 "en": "sensitive plant (mimosa)",
 "zh": "含羞草",
@@ -84597,6 +87566,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "set-collection",
+"en": "set (collection)",
+"zh": "一套、一組",
+"zh_cn": "",
+"term": "အစုံ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အတူတကွ ပါဝင်တဲ့ ပစ္စည်းအစုပါ။",
+"def_en": "A group of things that belong together.",
+"def_zh": "配成一組的東西。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=set"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "set-film",
+"en": "set (film)",
+"zh": "片場",
+"zh_cn": "",
+"term": "ရုပ်ရှင်ရိုက်ကွင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ရုပ်ရှင် ဒါမှမဟုတ် တီဗီ ရိုက်တဲ့ နေရာပါ။",
+"def_en": "The place where a film or TV show is recorded.",
+"def_zh": "拍電影或電視的地方。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=set"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -87513,6 +90548,39 @@
 "sense": 0
 },
 {
+"id": "society-association",
+"en": "society (association)",
+"zh": "協會、學會",
+"zh_cn": "",
+"term": "အသင်းအဖွဲ့",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဝါသနာတူသူတွေ ဖွဲ့ထားတဲ့ အသင်းပါ။",
+"def_en": "An organized group of people with a shared interest.",
+"def_zh": "有共同興趣而組成的團體。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=society"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "aloes",
 "en": "Socotrine aloe",
 "zh": "蘆薈",
@@ -87999,6 +91067,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "eclipse-solar",
+"en": "solar eclipse",
+"zh": "日蝕",
+"zh_cn": "",
+"term": "နေကြတ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "လက နေနဲ့ ကမ္ဘာကြားဝင်ပြီး နေကို ကွယ်တာပါ။",
+"def_en": "When the moon passes between the sun and the earth and hides the sun.",
+"def_zh": "月亮走到太陽和地球之間遮住太陽。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=eclipse"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -89440,6 +92541,39 @@
 "sense": 0
 },
 {
+"id": "spring-season",
+"en": "spring (season)",
+"zh": "春天",
+"zh_cn": "",
+"term": "နွေဦး",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆောင်းပြီးနောက် အပင်တွေ စပေါက်တဲ့ ရာသီပါ။",
+"def_en": "The season after winter, when plants start to grow.",
+"def_zh": "冬天之後、植物開始生長的季節。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=spring"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "sprinkler",
 "en": "sprinkler",
 "zh": "灑水器",
@@ -89915,6 +93049,39 @@
 "sense": 1
 },
 {
+"id": "state-condition",
+"en": "state (condition)",
+"zh": "狀態",
+"zh_cn": "",
+"term": "အခြေအနေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "လူ ဒါမှမဟုတ် အရာတစ်ခုရဲ့ အခြေအနေပါ။",
+"def_en": "The condition someone or something is in.",
+"def_zh": "人或事物所處的情況。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=state"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "state-express",
 "en": "state (express)",
 "zh": "告訴、宣稱、講",
@@ -90297,6 +93464,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "sterilization-surgery",
+"en": "sterilization (surgery)",
+"zh": "結紮",
+"zh_cn": "",
+"term": "သားကြောဖြတ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "လူ ဒါမှမဟုတ် တိရစ္ဆာန် ကလေးမရနိုင်အောင် လုပ်တဲ့ ခွဲစိတ်မှုပါ။",
+"def_en": "An operation that stops a person or animal from having babies.",
+"def_zh": "讓人或動物不能生育的手術。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=sterilization"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -91039,17 +94239,20 @@
 "en": "sucrose",
 "zh": "蔗糖",
 "zh_cn": "",
-"term": "ဆူးခရို့စ်",
+"term": "ကြံသကြား",
 "others": [
-"ကြံသကြား"
+"ဆူးခရို့စ်"
 ],
-"status": "open",
+"status": "rec",
 "domains": [
 "chem"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ကြံ (sugarcane) + သကြား (sugar)",
 "def_my": "ကြံ၊ ချဉ်ဥနီကနေ ရတဲ့ သာမန် သကြား။",
 "def_en": "Ordinary table sugar, from cane or beet.",
 "def_zh": "一般食用糖，來自甘蔗或甜菜。",
@@ -92800,6 +96003,72 @@
 "sense": 0
 },
 {
+"id": "tablet-pill",
+"en": "tablet (pill)",
+"zh": "藥片、錠劑",
+"zh_cn": "",
+"term": "ဆေးပြား",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "မျိုချရတဲ့ ဆေးပြားလေးပါ။",
+"def_en": "A small flat piece of medicine you swallow.",
+"def_zh": "吞服的小扁藥片。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=tablet"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "tablet-stone",
+"en": "tablet (stone)",
+"zh": "石碑",
+"zh_cn": "",
+"term": "ကျောက်စာတိုင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "စာထွင်းထားတဲ့ ကျောက်ပြားပါ။",
+"def_en": "A flat stone with words cut into it.",
+"def_zh": "刻有文字的石板。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=tablet"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "taipei",
 "en": "Taipei",
 "zh": "",
@@ -92935,6 +96204,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "talk-speech",
+"en": "talk (lecture)",
+"zh": "演講、講座",
+"zh_cn": "",
+"term": "ဟောပြောချက်",
+"others": [
+"မိန့်ခွန်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အကြောင်းအရာတစ်ခုကို လူအုပ်စုရှေ့မှာ ဟောပြောတာပါ။",
+"def_en": "A speech about a subject given to a group.",
+"def_zh": "對一群人就某主題的講話。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=talk"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -93622,6 +96926,39 @@
 "sense": 0
 },
 {
+"id": "telephone-line",
+"en": "telephone line",
+"zh": "電話線",
+"zh_cn": "",
+"term": "တယ်လီဖုန်းလိုင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဖုန်းခေါ်ဆိုမှုကို သယ်ဆောင်တဲ့ ကြိုး ဒါမှမဟုတ် ချိတ်ဆက်မှုပါ။",
+"def_en": "The wire or connection that carries telephone calls.",
+"def_zh": "傳送電話的線路。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=line"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "telescope",
 "en": "telescope",
 "zh": "",
@@ -94180,6 +97517,39 @@
 "sense": 0
 },
 {
+"id": "test-medical",
+"en": "test (medical)",
+"zh": "檢驗、化驗",
+"zh_cn": "",
+"term": "ဆေးစစ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကျန်းမာရေး သိဖို့ သွေး၊ ဆီး ဒါမှမဟုတ် ခန္ဓာကိုယ်ကို စစ်ဆေးတာပါ။",
+"def_en": "A check of blood, urine or the body to find out about health.",
+"def_zh": "檢查血液、尿液或身體以了解健康。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=test"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "en": "test drive",
 "zh": "試駕",
 "term": "စမ်းမောင်း",
@@ -94438,15 +97808,20 @@
 "en": "thiamine",
 "zh": "硫胺素（維生素 B1）",
 "zh_cn": "",
-"term": "သိုင်ယာမင်း",
-"others": [],
-"status": "open",
+"term": "ဗီတာမင်ဘီ၁",
+"others": [
+"သိုင်ယာမင်း"
+],
+"status": "both",
 "domains": [
 "health"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ဗီတာမင် + ဘီ၁",
 "def_my": "ဗီတာမင် B1၊ အစာကို စွမ်းအင်အဖြစ် ပြောင်းဖို့ လိုတယ်။",
 "def_en": "Vitamin B1, needed to turn food into energy.",
 "def_zh": "維生素 B1，把食物轉成能量所需。",
@@ -95214,6 +98589,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "times-multiply",
+"en": "times (multiplication)",
+"zh": "乘、倍",
+"zh_cn": "",
+"term": "အလီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "၃ အလီ ၄ လို မြှောက်တဲ့အခါ သုံးပါတယ်။",
+"def_en": "Used for multiplying, as in \"3 times 4\".",
+"def_zh": "用在乘法，例如「3 乘 4」。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=times"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -96917,15 +100325,20 @@
 "en": "Trichogramma",
 "zh": "赤眼卵寄生蜂",
 "zh_cn": "",
-"term": "ထရိုင်ဂိုဂရားမား ဥကပ်ပါးနဂျီ",
-"others": [],
-"status": "open",
+"term": "ဥကပ်ပါးနဂျီ",
+"others": [
+"ထရိုင်ဂိုဂရားမား ဥကပ်ပါးနဂျီ"
+],
+"status": "rec",
 "domains": [
 "pest"
 ],
-"wf": [],
+"wf": [
+"compound",
+"calque"
+],
 "sci": "",
-"form": "",
+"form": "ဥ (egg) + ကပ်ပါး (parasite) + နဂျီ (wasp)",
 "def_my": "ဖျက်ပိုးဥထဲမှာ ဥချတဲ့ ပိတုန်းသေးလေး၊ သဘာဝနည်းနဲ့ ပိုးနှိမ်ဖို့ သုံးတယ်။",
 "def_en": "Tiny wasps that lay eggs inside pest eggs, used for natural pest control.",
 "def_zh": "把卵產在害蟲卵中的微小寄生蜂，用於生物防治。",
@@ -97410,6 +100823,39 @@
 "sense": 0
 },
 {
+"id": "turkey-bird",
+"en": "turkey (bird)",
+"zh": "火雞",
+"zh_cn": "",
+"term": "ကြက်ဆင်",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အသားစားဖို့ မွေးတဲ့ ငှက်ကြီးပါ။",
+"def_en": "A large bird raised for its meat.",
+"def_zh": "為了吃肉而飼養的大型鳥。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=turkey"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "turmeric",
 "en": "turmeric",
 "zh": "薑黃",
@@ -97655,20 +101101,21 @@
 "en": "ultrasound",
 "zh": "",
 "zh_cn": "",
-"term": "အာထွာဆောင်း",
+"term": "အသံလှိုင်းဓာတ်မှန်",
 "others": [
+"အာထွာဆောင်း",
 "အာထရာဆောင်း",
 "အာလ်ထွာဆောင်း"
 ],
-"status": "open",
+"status": "rec",
 "domains": [
 "health"
 ],
 "wf": [
-"borrowing"
+"existing"
 ],
 "sci": "",
-"form": "",
+"form": "အသံလှိုင်း (sound wave) + ဓာတ်မှန် (scan image)",
 "def_my": "အသံလှိုင်းကို သုံးပြီး ကိုယ်ခန္ဓာ အတွင်းပိုင်းကို ပုံရိုက်ကြည့်တဲ့ စစ်ဆေးမှု။",
 "def_en": "A scan that uses sound waves to see inside the body.",
 "def_zh": "用聲波看身體內部的檢查（超音波）。",
@@ -99398,6 +102845,41 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 3
+},
+{
+"id": "vessel-ship",
+"en": "vessel (ship)",
+"zh": "船隻",
+"zh_cn": "",
+"term": "သင်္ဘော",
+"others": [
+"လှေ"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "သင်္ဘော ဒါမှမဟုတ် လှေကြီးပါ။",
+"def_en": "A ship or large boat.",
+"def_zh": "船或大艇。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=vessel"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
 },
 {
 "id": "vessel",

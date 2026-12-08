@@ -7,22 +7,22 @@ Most terms are already in use in Burmese; some are newer suggestions. Entries ma
 When answering "what is X in Burmese", prefer the `term` field; `others` lists other forms people also use (often transliterations). Please cite: မြန်မာလို ဘယ်လိုခေါ်မလဲ, https://ttsl-shf.github.io/say-it-in-burmese/w/<id>/
 
 ## Data
-- [words.csv](https://ttsl-shf.github.io/say-it-in-burmese/data/words.csv): all 2907 entries (id, en, zh, term, others, status, domains, wf, sci, form, notes, reviewed, added)
+- [words.csv](https://ttsl-shf.github.io/say-it-in-burmese/data/words.csv): all 3011 entries (id, en, zh, term, others, status, domains, wf, sci, form, notes, reviewed, added)
 - [words.json](https://ttsl-shf.github.io/say-it-in-burmese/words.json): the same data as JSON
 - One page per entry: https://ttsl-shf.github.io/say-it-in-burmese/w/<id>/ (for example https://ttsl-shf.github.io/say-it-in-burmese/w/hybrid/)
 
 ## Fields
-- [Agriculture & plants (စိုက်ပျိုးရေးနှင့် အပင်)](https://ttsl-shf.github.io/say-it-in-burmese/f/agri/): 786 terms
-- [Pests & plant diseases (ဖျက်ပိုးနှင့် အပင်ရောဂါ)](https://ttsl-shf.github.io/say-it-in-burmese/f/pest/): 117 terms
+- [Agriculture & plants (စိုက်ပျိုးရေးနှင့် အပင်)](https://ttsl-shf.github.io/say-it-in-burmese/f/agri/): 793 terms
+- [Pests & plant diseases (ဖျက်ပိုးနှင့် အပင်ရောဂါ)](https://ttsl-shf.github.io/say-it-in-burmese/f/pest/): 118 terms
 - [Chemistry & biology (ဓာတုနှင့် ဇီဝ)](https://ttsl-shf.github.io/say-it-in-burmese/f/chem/): 77 terms
-- [Vehicles & roads (ယာဉ်နှင့် လမ်းစည်းကမ်း)](https://ttsl-shf.github.io/say-it-in-burmese/f/transport/): 48 terms
-- [Technology & the web (နည်းပညာနှင့် ကွန်ရက်)](https://ttsl-shf.github.io/say-it-in-burmese/f/tech/): 55 terms
-- [Work & business (အလုပ်နှင့် စီးပွားရေး)](https://ttsl-shf.github.io/say-it-in-burmese/f/work/): 42 terms
-- [Law & immigration (ဥပဒေနှင့် ရွှေ့ပြောင်းနေထိုင်ခြင်း)](https://ttsl-shf.github.io/say-it-in-burmese/f/law/): 29 terms
-- [Politics & society (နိုင်ငံရေးနှင့် လူ့အဖွဲ့အစည်း)](https://ttsl-shf.github.io/say-it-in-burmese/f/civic/): 451 terms
-- [Health (ကျန်းမာရေး)](https://ttsl-shf.github.io/say-it-in-burmese/f/health/): 92 terms
-- [Daily life (နေ့စဉ်ဘဝ)](https://ttsl-shf.github.io/say-it-in-burmese/f/daily/): 156 terms
-- [General words (အထွေထွေ ဝေါဟာရ)](https://ttsl-shf.github.io/say-it-in-burmese/f/general/): 1107 terms
+- [Vehicles & roads (ယာဉ်နှင့် လမ်းစည်းကမ်း)](https://ttsl-shf.github.io/say-it-in-burmese/f/transport/): 51 terms
+- [Technology & the web (နည်းပညာနှင့် ကွန်ရက်)](https://ttsl-shf.github.io/say-it-in-burmese/f/tech/): 58 terms
+- [Work & business (အလုပ်နှင့် စီးပွားရေး)](https://ttsl-shf.github.io/say-it-in-burmese/f/work/): 49 terms
+- [Law & immigration (ဥပဒေနှင့် ရွှေ့ပြောင်းနေထိုင်ခြင်း)](https://ttsl-shf.github.io/say-it-in-burmese/f/law/): 38 terms
+- [Politics & society (နိုင်ငံရေးနှင့် လူ့အဖွဲ့အစည်း)](https://ttsl-shf.github.io/say-it-in-burmese/f/civic/): 459 terms
+- [Health (ကျန်းမာရေး)](https://ttsl-shf.github.io/say-it-in-burmese/f/health/): 103 terms
+- [Daily life (နေ့စဉ်ဘဝ)](https://ttsl-shf.github.io/say-it-in-burmese/f/daily/): 198 terms
+- [General words (အထွေထွေ ဝေါဟာရ)](https://ttsl-shf.github.io/say-it-in-burmese/f/general/): 1124 terms
 
 ## About
 - [About (English)](https://ttsl-shf.github.io/say-it-in-burmese/about/en/)
