@@ -40306,6 +40306,34 @@
 "sense": 19
 },
 {
+"id": "flatmate",
+"en": "flatmate",
+"zh": "室友（合租）",
+"term": "အခန်းဖော်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "အခန်း (room) + ဖော် (companion)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "flavonoid",
 "en": "flavonoid",
 "zh": "類黃酮",
@@ -45787,6 +45815,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "granny-flat",
+"en": "granny flat",
+"zh": "同一塊地上的獨立小屋",
+"term": "သီးသန့်အိမ်ငယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "သီးသန့် (separate) + အိမ်ငယ် (small house)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "grassland",
@@ -73331,6 +73387,35 @@
 "sense": 0
 },
 {
+"id": "pet-bond",
+"en": "pet bond",
+"zh": "寵物押金",
+"term": "အိမ်မွေးတိရစ္ဆာန် စရံ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "အိမ်မွေးတိရစ္ဆာန် (pet) + စရံ (deposit, bond)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "petroleum",
 "en": "petroleum",
 "zh": "",
@@ -77999,6 +78084,37 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "property-manager",
+"en": "property manager",
+"zh": "物業管理人（房屋仲介）",
+"term": "အိမ်ငှားကိုယ်စားလှယ်",
+"others": [
+"အိမ်ပွဲစား"
+],
+"status": "rec",
+"domains": [
+"daily",
+"work"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "အိမ်ငှား (renting) + ကိုယ်စားလှယ် (agent)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "proportional-electoral-system",
@@ -85720,6 +85836,34 @@
 "sense": 1
 },
 {
+"id": "school-zone",
+"en": "school zone (enrolment zone)",
+"zh": "學區",
+"term": "ကျောင်းဇုန်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ကျောင်း (school) + ဇုန် (zone)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "schoolboy",
 "en": "schoolboy",
 "zh": "",
@@ -89537,6 +89681,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "sleepout",
+"en": "sleepout",
+"zh": "（院子裡的）獨立小房間",
+"term": "ခြံဝင်းထဲက သီးသန့် အခန်းငယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "ခြံဝင်းထဲက (in the yard) + သီးသန့် (separate) + အခန်းငယ် (small room)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "slender-adjective",

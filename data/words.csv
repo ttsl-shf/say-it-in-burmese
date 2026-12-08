@@ -1112,6 +1112,7 @@ flash-flood,flash flood,山洪（暴洪）,,ရုတ်တရက်လျှံ
 flat-adjective,flat (adjective),,,ပြား,,rec,general,existing,,,,Having a relatively broad surface in relation to depth or thickness.,,,,,9,False,2026-12-06
 flat-adjective-11,"flat (adjective, 11)",,,ပြား,,rec,general,existing,,,,Stretched out and lying at full length along the ground.,,,,,11,False,2026-12-06
 flat-adjective-19,"flat (adjective, 19)",,,ပြား,,rec,general,existing,,,,Horizontally level.,,,,,19,False,2026-12-06
+flatmate,flatmate,室友（合租）,,အခန်းဖော်,,rec,daily,existing,,အခန်း (room) + ဖော် (companion),,,,,,,0,False,2026-12-08
 flavonoid,flavonoid,類黃酮,,အပင်ဝါဒြပ်,ဗလေဗိုနှိုက်,rec,health,compound;calque,,အပင် (plant) + ဝါ (yellow) + ဒြပ်,ဓာတ်တိုးဆန့်ကျင် အလုပ်လုပ်တဲ့ အပင်ဒြပ်ပေါင်းတွေ။,A group of plant compounds that act as antioxidants.,一類具抗氧化作用的植物化合物。,,,,0,False,2026-12-06
 flax,flax,亞麻,,ဗီသွာပင်,နှမ်းကြတ်ပင်;ဗီသွာလျှော်,rec,agri,,,,အမျှင်ကနေ ပိတ်စ ယက်ပြီး အစေ့ကနေ ဆီ ရတဲ့ အပင်။,A plant whose fibres make linen and whose seeds give oil.,纖維可織布、種子可榨油的植物（亞麻）。,,,,0,False,
 flaxseed,"flaxseed, linseed",亞麻籽,,နှမ်းကြတ်ပင်,,rec,agri,,Linum usitatissimum,,အာဟာရ ပါပြီး ဆီ ကြိတ်လို့ရတဲ့ နှမ်းကြတ် အစေ့။,Nutritious flax seeds that can be pressed for oil.,營養豐富、可榨油的亞麻籽。,,,,0,False,
@@ -1266,6 +1267,7 @@ grandfather,grandfather,外公、外祖父、爺爺,,အဘိုး,ဘို�
 grandiosity,grandiosity,,,စကားကြီးစကားကျယ်,,rec,general,existing,,,,High-flown style; excessive use of verbal ornamentation.,,,,,0,False,2026-12-06
 grandma,grandma,外婆、外祖母、奶奶,,ဘွားဘွား,အဖွား,rec,general,existing,,,,The mother of your father or mother.,,,,,0,False,2026-12-06
 granite,granite,花崗岩、花崗石,,နှမ်းဖတ်ကျောက်,,rec,general,existing,,,,Plutonic igneous rock having visibly crystalline texture; generally composed of feldspar and mica and quartz.,,,,,0,False,2026-12-06
+granny-flat,granny flat,同一塊地上的獨立小屋,,သီးသန့်အိမ်ငယ်,,rec,daily,compound,,သီးသန့် (separate) + အိမ်ငယ် (small house),,,,,,,0,False,2026-12-08
 grassland,grassland,,,မြက်ခင်းပြင်,,rec,general,existing,,,,Land where grass or grasslike vegetation grows and is the dominant form of plant life.,,,,,0,False,2026-12-06
 gravity,gravity,重力,,မြေဆွဲအား,ကမ္ဘာမြေထု၏ဆွဲငင်အား,rec,daily,,,,အရာဝတ္ထုတွေကို ကမ္ဘာမြေဘက် ဆွဲချတဲ့ အား။,The force that pulls things down towards the Earth.,把東西往地面拉的力量。,,,,0,False,2026-12-06
 gravity-seriousness,gravity (seriousness),嚴重性、莊重,,လေးနက်မှု,ကြီးလေးမှု,rec,general,existing,,,ကိစ္စတစ်ခု ဘယ်လောက် လေးနက်တယ်၊ အရေးကြီးတယ်ဆိုတာပါ။,How serious or important something is.,事情有多嚴重或重要。,,,,0,False,2026-12-08
@@ -2036,6 +2038,7 @@ permeability,permeability,透水性,,ရေစိမ့်ဝင်နိုင�
 person,person,個人、個體、凡人,,လူ,ပုဂ္ဂိုလ်;မနုဿ,rec,general,existing,,,,A human being.,,,,,0,False,2026-12-06
 pest,pest (insect),害蟲,,ဖျက်ပိုး,,rec,pest,,,,သီးနှံ၊ အပင် ဒါမှမဟုတ် အိမ်ကို ဖျက်ဆီးတဲ့ ပိုးကောင်။,"An insect that damages crops, plants or homes.",危害作物、植物或房屋的昆蟲（害蟲）。,,,,0,False,
 pesticide,pesticide,殺蟲劑,,ပိုးသတ်ဆေး,,rec,agri,,,,ဖျက်ပိုး၊ ပေါင်းပင်၊ ရောဂါ ကာကွယ် သတ်ဖို့ သုံးတဲ့ ဆေး။,A chemical used to kill pests (as rodents or insects).,用來殺滅害蟲、雜草或病害的藥劑（農藥、殺蟲劑）。,,,,0,False,
+pet-bond,pet bond,寵物押金,,အိမ်မွေးတိရစ္ဆာန် စရံ,,rec,daily;law,compound,,"အိမ်မွေးတိရစ္ဆာန် (pet) + စရံ (deposit, bond)",,,,,,,0,False,2026-12-08
 petroleum,petroleum,,,ရေနံ,,rec,general,existing,,,,A dark oil consisting mainly of hydrocarbons.,,,,,0,False,2026-12-06
 ph,pH,酸鹼值,,ချဉ်ငံဓာတ်,,rec,agri,,,,ပစ္စည်းတစ်ခု ဘယ်လောက် ချဉ်သလဲ၊ ငံသလဲ ပြတဲ့ တိုင်းတာချက် (၀ ကနေ ၁၄)။,A measure of how acidic or alkaline something is (0 to 14).,表示酸鹼程度的數值，0 到 14（酸鹼值）。,,,,0,False,
 philippines,Philippines,,,ဖိလစ်ပိုင်နိုင်ငံ,,rec,general,existing,,,,A republic on the Philippine Islands; achieved independence from the United States in 1946.,,,,,0,False,2026-12-06
@@ -2169,6 +2172,7 @@ promulgate,promulgate,頒布,,စတင်အာဏာသက်ရောက်�
 pronoun,pronoun,,,နာမ်စား,,rec,general,existing,,,,A function word that is used in place of a noun or noun phrase.,,,,,0,False,2026-12-06
 proof,proof,證據,,အထောက်အထား,သက်သေခံ;သက်သေ,rec,general,existing,,,,Any factual evidence that helps to establish the truth of something.,,,,,0,False,2026-12-06
 proper-noun,proper noun,,,တစ်ဦးဆိုင်နာမ်,ဧကဝိဓနာမ်,rec,general,existing,,,,A noun that denotes a particular thing; usually capitalized.,,,,,0,False,2026-12-06
+property-manager,property manager,物業管理人（房屋仲介）,,အိမ်ငှားကိုယ်စားလှယ်,အိမ်ပွဲစား,rec,daily;work,compound,,အိမ်ငှား (renting) + ကိုယ်စားလှယ် (agent),,,,,,,0,False,2026-12-08
 proportional-electoral-system,proportional electoral system,比例選舉制度,,အချိုးကျမဲခွဲသောစနစ်,,rec,civic,compound,,,ပါတီ ရတဲ့ မဲ အချိုးအတိုင်း နေရာ ခွဲပေးတဲ့ စနစ်။,A system that gives seats in proportion to votes.,依得票比例分配席次的選舉制度（比例選舉制）。,,,,0,False,2026-12-06
 proportional-representation,proportional representation,比例代表制,,အချိုးကျကိုယ်စားလှယ်ရွေးကောက်ခြင်း,အချိုးကျကိုယ်စားပြုစနစ်,rec,civic,compound,,,ပါတီ တစ်ခု ရတဲ့ မဲ ရာခိုင်နှုန်း အလိုက် လွှတ်တော် နေရာ ခွဲပေးတဲ့ စနစ်။,A system that gives parties seats in proportion to their share of the vote.,依各政黨得票比例分配議席的制度（比例代表制）。,,,,0,False,2026-12-06
 prosecute,prosecute (carry out),從事、從事於、實行,,ဆောင်ရွက်,ပြု,rec,general,existing,,,,Carry out or participate in an activity; be involved in.,,,,,0,False,2026-12-06
@@ -2385,6 +2389,7 @@ schima-wallichii,Schima wallichii,西南木荷,,သစ်ယား,,rec,agri,,Sc
 scholar,scholar,學習者、學者、文人,,စာတတ်ပေတတ်,ပညာရှင်;သုတေသီ,rec,general,existing,,,,A learned person (especially in the humanities); someone who by long study has gained mastery in one or more disciplines.,,,,,0,False,2026-12-06
 school-building,school (building),學校,,ကျောင်း,စာသင်ကျောင်း,rec,general,existing,,,,A building where young people receive education.,,,,,2,False,2026-12-06
 school-educational-institution,school (educational institution),,,ကျောင်း,,rec,general,existing,,,,An educational institution.,,,,,1,False,2026-12-06
+school-zone,school zone (enrolment zone),學區,,ကျောင်းဇုန်,,rec,daily,compound,,ကျောင်း (school) + ဇုန် (zone),,,,,,,0,False,2026-12-08
 schoolboy,schoolboy,,,ကျောင်းသား,,rec,general,existing,,,,A boy attending school.,,,,,0,False,2026-12-06
 schoolchild,schoolchild,學生、弟子,,ကျောင်းသား,ကျောင်းသူ;ကျောင်းသားသူငယ်,rec,general,existing,,,,A young person attending school (up through senior high school).,,,,,0,False,2026-12-06
 schoolgirl,schoolgirl,,,ကျောင်းသူ,,rec,general,existing,,,,A girl attending school.,,,,,0,False,2026-12-06
@@ -2493,6 +2498,7 @@ sky,sky,天空,,ကောင်းကင်,,rec,general,existing,,,,The atmosph
 slaked-lime,slaked lime,白石灰,,ထုံး,,rec,agri,,,,ထုံးကျောက်ကို ရေနဲ့ ရောပြီး ရတဲ့ အဖြူရောင် အမှုန့်၊ မြေ ချဉ်မှု လျှော့ဖို့ သုံးတယ်။,A caustic substance produced by heating limestone.,生石灰加水製成的白色粉末，用來降低土壤酸度（熟石灰）。,,,,0,False,
 slang,slang,,,ဗန်းစကား,ဗန်း,rec,general,existing,,,,A characteristic language of a particular group (as among thieves).,,,,,0,False,2026-12-06
 sleep,sleep,,,အိပ်,အိပ်စက်ခြင်း,rec,general,existing,,,,Be asleep.,,,,,0,False,2026-12-06
+sleepout,sleepout,（院子裡的）獨立小房間,,ခြံဝင်းထဲက သီးသန့် အခန်းငယ်,,rec,daily,phrase,,ခြံဝင်းထဲက (in the yard) + သီးသန့် (separate) + အခန်းငယ် (small room),,,,,,,0,False,2026-12-08
 slender-adjective,slender (adjective),,,သွယ်,,rec,general,existing,,,,Being of delicate or slender build; - Frank Norris.,,,,,1,False,2026-12-06
 slender-adjective-3,"slender (adjective, 3)",,,သွယ်,,rec,general,existing,,,,Having little width in proportion to the length or height.,,,,,3,False,2026-12-06
 slipper,slipper,,,ကွင်းထိုးဖိနပ်,,rec,general,existing,,,,Low footwear that can be slipped on and off easily; usually worn indoors.,,,,,0,False,2026-12-06
