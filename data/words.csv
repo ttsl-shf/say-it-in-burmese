@@ -1101,6 +1101,7 @@ foot,foot,英尺,,ပေ,,rec,general,existing,,,,A linear unit of length equal 
 forage-crop,forage crop,牧草作物,,ကျွဲနွားအစာကျွေးမြက်,,rec,agri,,,,ကျွဲနွား စတဲ့ တိရစ္ဆာန်တွေ ကျွေးဖို့ စိုက်တဲ့ သီးနှံ။,A crop grown to feed cattle and other animals.,種來餵牛等家畜的作物。,,,,0,False,2026-12-06
 forbid,forbid,不準、嚴禁、禁止,,တား,,rec,general,existing,,,,Command against.,,,,,0,False,2026-12-06
 forefront,forefront,,,ဦး,ထိပ်တန်းရှေ့ဆုံး,rec,general,existing,,,,The part in the front or nearest the viewer.,,,,,0,False,2026-12-06
+foreign-investment-fund,foreign investment fund (FIF),海外投資基金規則（FIF）,,နိုင်ငံခြား ရင်းနှီးမြှုပ်နှံမှု ရန်ပုံငွေ,,rec,daily;law,calque,,နိုင်ငံခြား (foreign) + ရင်းနှီးမြှုပ်နှံမှု (investment) + ရန်ပုံငွေ (fund),,,,,,,0,False,2026-12-08
 forest,forest,,,တော,,rec,general,existing,,,,The trees and other plants in a large densely wooded area.,,,,,0,False,2026-12-06
 forestry,forestry,林學,,သစ်တောပညာ,သစ်တောလုပ်ငန်း,rec,agri,,,,သစ်တော စိုက်ပျိုး ထိန်းသိမ်းရေး ပညာ။,The science of growing and caring for forests.,培育和管理森林的學問。,,,,0,False,2026-12-06
 fork,fork,叉、叉子,,ခရင်း,ခက်ရင်း,rec,general,existing,,,,Cutlery used for serving and eating food.,,,,,0,False,2026-12-06
@@ -2045,6 +2046,7 @@ pond,pond,,,ကန်,အင်း;အိုင်,rec,general,existing,,,,A sma
 poppy-seed,poppy seed,罌粟籽,,ဘိန်းစေ့,,rec,agri,,,,မုန့်ပေါ် ဖြူးတဲ့ ဘိန်းပင်ရဲ့ အစေ့ သေးလေး။,Small grey seed of a poppy flower; used whole or ground in baked items.,撒在麵包和糕點上的細小罌粟籽。,,,,0,False,
 popular-participation,popular participation,民眾參與,,လူထုကပါဝင်ပတ်သက်ခြင်း,,rec,civic,compound,,,ပြည်သူ အများ ဆုံးဖြတ်ချက်တွေမှာ ပါဝင်တာ။,The public taking part in decision-making.,民眾參與決策（民眾參與）。,,,,0,False,2026-12-06
 popular-vote,popular vote,普選票,,လူထုတစ်ရပ်လုံး၏ မဲ,,rec,civic,compound,,,တစ်နိုင်ငံလုံး မဲဆန္ဒရှင်တွေရဲ့ မဲ စုစုပေါင်း။,The total votes cast by all voters.,全體選民投下的總票數（普選票）。,,,,0,False,2026-12-06
+portfolio-investment-entity,portfolio investment entity (PIE),投資組合投資實體（PIE）,,စုပေါင်း ရင်းနှီးမြှုပ်နှံမှု အဖွဲ့အစည်း,,rec,daily;law,calque,,စုပေါင်း (pooled) + ရင်းနှီးမြှုပ်နှံမှု (investment) + အဖွဲ့အစည်း (entity),,,,,,,0,False,2026-12-08
 portugal,Portugal,,,ပေါ်တူဂီနိုင်ငံ,,rec,general,existing,,,,A republic in southwestern Europe on the Iberian Peninsula; Portuguese explorers and colonists in the 15th and 16th centuries created a vast overseas empire (including Brazil).,,,,,0,False,2026-12-06
 positive-discrimination,positive discrimination,積極平權措施,,အနှိမ်ခံခဲ့ရသောအုပ်စုများအားအထူးအခွင့်အရေးပေးလျော်ခြင်း,,rec,civic,compound,,,အရင်က အနှိမ်ခံခဲ့ရတဲ့ အုပ်စုတွေကို အထူး အခွင့်အရေး ပေးတာ။,Giving special advantages to groups that have faced disadvantage.,給予過去受歧視群體特別優待（積極平權措施）。,,,,0,False,2026-12-06
 post-job,post (job),職位,,ရာထူး,တာဝန်;တာဝန်ကျရာ,rec,work,,,,အလုပ်မှာ တစ်ယောက်ရဲ့ ရာထူး ဒါမှမဟုတ် တာဝန်။,A job or position in an organization.,職務、職位。,,,,2,False,2026-12-06
@@ -2070,6 +2072,7 @@ preferential-distribution,preferential distribution,偏好分配,,ဦးစာ�
 preferential-voting-system,preferential voting system,偏好投票制,,နှစ်သက်ရာ အသားပေး မဲပေးခြင်းစနစ်,,rec,civic,compound,,,မဲဆန္ဒရှင်က ကိုယ်စားလှယ်လောင်းတွေကို ကြိုက်တဲ့ အစဉ်အတိုင်း စီတဲ့ စနစ်။,A system in which voters rank candidates in order of preference.,選民依偏好為候選人排序的投票制度（偏好投票制）。,,,,0,False,2026-12-06
 prescribed,prescribed,規定的,,ပြဋ္ဌာန်းထားသော,,rec,civic,compound,,,ဥပဒေ ဒါမှမဟုတ် စည်းမျဉ်းက သတ်မှတ်ထားတဲ့။,Set down by a law or rule.,由法律或規則訂定的（規定的）。,,,,0,False,2026-12-06
 prescribed-by-law,prescribed by law,依法規定的,,ဥပဒေကပြဋ္ဌာန်းထားသော,,rec,civic,compound,,,ဥပဒေက သတ်မှတ်ထားတဲ့။,Set down by law.,由法律規定的。,,,,0,False,2026-12-06
+prescribed-investor-rate,prescribed investor rate (PIR),規定投資人稅率（PIR）,,ရင်းနှီးသူ အခွန်နှုန်း,,rec,daily;law,calque,,ရင်းနှီးသူ (investor) + အခွန်နှုန်း (tax rate),,,,,,,0,False,2026-12-08
 press-flatten,press (flatten),,,နှိပ်,ဖိခြင်း,rec,general,existing,,,,Place between two surfaces and apply weight or pressure.,,,,,13,False,2026-12-06
 press-machine,press (machine),,,စာပုံနှိပ်တိုက်,ပုံနှိပ်စက်,rec,general,existing,,,,Any machine that exerts pressure to form or shape or cut materials or extract liquids or compress solids.,,,,,7,False,2026-12-06
 press-machine-3,"press (machine, 3)",印刷機,,စာပုံနှိပ်စက်,ပုံနှိပ်စက်;ပုံနှိပ်တိုက်,rec,general,existing,,,,A machine used for printing.,,,,,3,False,2026-12-06
@@ -2185,6 +2188,7 @@ resemble,resemble,像、相似、類似,,တူ,ဆင်;ဆင်တူ,rec,ge
 reserved-powers,reserved powers,保留權力,,လူထုသာ ကျင့်သုံးခွင့်ရှိသော လုပ်ပိုင်ခွင့်,လူထုသာ ကျင့်သုံးခွင့်ရှိသော အာဏာများ,rec,civic,compound,,,ဖွဲ့စည်းပုံအရ အဖွဲ့ တစ်ခု ဒါမှမဟုတ် ပြည်သူအတွက် သီးသန့် ချန်ထားတဲ့ အာဏာ။,Powers kept for a particular body or for the people under a constitution.,憲法保留給特定機關或人民的權力（保留權力）。,,,,0,False,2026-12-06
 reserved-seats,reserved seats,保留席次,,သီးသန့်ဖယ်ထားသော အမတ်နေရာများ,,rec,civic,compound,,,အမျိုးသမီး၊ လူနည်းစု စတဲ့ အုပ်စု တစ်ခုအတွက် သီးသန့် ထားတဲ့ အမတ်နေရာ။,Seats in parliament set aside for a group such as women or minorities.,為婦女、少數群體等保留的國會席次（保留席次）。,,,,0,False,2026-12-06
 resident,resident,居民,,အခြေချနေထိုင်သူများ,နေထိုင်သူ;အခြေချနေထိုင်သူ,rec,civic,existing,,,နေရာ ဒါမှမဟုတ် နိုင်ငံ တစ်ခုမှာ အမြဲ ဒါမှမဟုတ် ကြာကြာ နေထိုင်သူ။,A person who lives in a place or country long-term.,長期或永久居住在某地或某國的人（居民）。,,,,0,False,2026-12-06
+resident-withholding-tax,resident withholding tax (RWT),利息預扣稅（RWT）,,အတိုးပေါ် ကြိုဖြတ်အခွန်,,rec,daily;law,phrase,,အတိုးပေါ် (on interest) + ကြိုဖြတ် (deducted in advance) + အခွန် (tax),,,,,,,0,False,2026-12-08
 residual-powers,residual powers,剩餘權力,,အကြွင်းအကျန်အာဏာများ,,rec,civic,compound,,,ဖွဲ့စည်းပုံမှာ ဘယ်အဆင့်ကိုမှ မပေးထားတဲ့ ကျန်ရှိ အာဏာတွေ။,"Powers not given to any level by the constitution, and who holds them.",憲法未明確分配的其餘權力（剩餘權力）。,,,,0,False,2026-12-06
 resolution,resolution (decision),決議,,ဆုံးဖြတ်ချက်,ဖြေရှင်းချက်,rec,civic,derivation,,,အစည်းအဝေး ဒါမှမဟုတ် အဖွဲ့က တရားဝင် ချမှတ်တဲ့ ဆုံးဖြတ်ချက်။,A formal decision made by a meeting or body.,會議或機構正式作出的決定（決議）。,,,,0,False,2026-12-06
 resound,resound,使迴響、反響、迴響,,ထစ်ကြူး,ထစ်ကြိုး,rec,general,existing,,,,Ring or echo with sound.,,,,,0,False,2026-12-06
@@ -2744,6 +2748,7 @@ uterus,uterus,,,သားအိမ်,,rec,health,existing,,,ကလေး ကိ
 valid-vote,"valid vote, valid ballot",有效票,,ခိုင်လုံသောဆန္ဒမဲ,ခိုင်လုံသောမဲ;ခိုင်လုံမဲ,rec,civic,compound,,,စည်းမျဉ်းနဲ့ ကိုက်ညီလို့ ရေတွက်ခံရတဲ့ မဲ။,A vote that follows the rules and is counted.,符合規定而被計入的選票（有效票）。,,,,0,False,2026-12-06
 validity-check,validity check,有效性審查,,အတည်ဖြစ် မဖြစ်ကို ဆန်းစစ်ခြင်း,,rec,civic,compound,,,မဲ ဒါမှမဟုတ် စာရွက်စာတမ်း တစ်ခု တရားဝင် ဖြစ် မဖြစ် စစ်ဆေးတာ။,Checking whether a vote or document is valid.,檢查選票或文件是否有效（有效性審查）。,,,,0,False,2026-12-06
 valley,valley,山谷、溪谷,,တောင်ကြား,ချိုင့်ဝှမ်း;မြစ်ဝှမ်း,rec,general,existing,,,,A long depression in the surface of the land that usually contains a river.,,,,,0,False,2026-12-06
+value-investing,value investing,價值投資,,တန်ဖိုး ရင်းနှီးမြှုပ်နှံမှု,,rec,daily,calque,,တန်ဖိုး (value) + ရင်းနှီးမြှုပ်နှံမှု (investing),,,,,,,0,False,2026-12-08
 vapidly,vapidly,,,ပေါ့ရွှတ်ရွှတ်,အရသာမရှိဘဲ,rec,general,existing,,,,In a vapid manner.,,,,,0,False,2026-12-06
 vapor,vapor,水汽、水蒸氣、蒸氣,,အငွေ့,ငွေ့,rec,general,existing,,,,A visible suspension in the air of particles of some substance.,,,,,0,False,2026-12-06
 vascular-bundle,vascular bundle,維管束,,အစာရည်ကြောစည်း,,rec,agri,,,,ပင်စည်နဲ့ အရွက်ထဲမှာ ရေနဲ့ အစာ သယ်ပေးတဲ့ ကြော အစုအဝေး။,A unit strand of the vascular system in stems and leaves of higher plants consisting essentially of xylem and phloem.,莖葉中輸送水分和養分的管束（維管束）。,,,,0,False,

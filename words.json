@@ -39896,6 +39896,35 @@
 "sense": 0
 },
 {
+"id": "foreign-investment-fund",
+"en": "foreign investment fund (FIF)",
+"zh": "海外投資基金規則（FIF）",
+"term": "နိုင်ငံခြား ရင်းနှီးမြှုပ်နှံမှု ရန်ပုံငွေ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "နိုင်ငံခြား (foreign) + ရင်းနှီးမြှုပ်နှံမှု (investment) + ရန်ပုံငွေ (fund)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "forest",
 "en": "forest",
 "zh": "",
@@ -73492,6 +73521,35 @@
 "sense": 0
 },
 {
+"id": "portfolio-investment-entity",
+"en": "portfolio investment entity (PIE)",
+"zh": "投資組合投資實體（PIE）",
+"term": "စုပေါင်း ရင်းနှီးမြှုပ်နှံမှု အဖွဲ့အစည်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "စုပေါင်း (pooled) + ရင်းနှီးမြှုပ်နှံမှု (investment) + အဖွဲ့အစည်း (entity)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "portugal",
 "en": "Portugal",
 "zh": "",
@@ -74335,6 +74393,35 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "prescribed-investor-rate",
+"en": "prescribed investor rate (PIR)",
+"zh": "規定投資人稅率（PIR）",
+"term": "ရင်းနှီးသူ အခွန်နှုန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ရင်းနှီးသူ (investor) + အခွန်နှုန်း (tax rate)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "press-flatten",
@@ -78539,6 +78626,35 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "resident-withholding-tax",
+"en": "resident withholding tax (RWT)",
+"zh": "利息預扣稅（RWT）",
+"term": "အတိုးပေါ် ကြိုဖြတ်အခွန်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "အတိုးပေါ် (on interest) + ကြိုဖြတ် (deducted in advance) + အခွန် (tax)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "residual-powers",
@@ -98550,6 +98666,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "value-investing",
+"en": "value investing",
+"zh": "價值投資",
+"term": "တန်ဖိုး ရင်းနှီးမြှုပ်နှံမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "တန်ဖိုး (value) + ရင်းနှီးမြှုပ်နှံမှု (investing)",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"zh_cn": "",
+"sense": 0,
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "vapidly",
