@@ -595,7 +595,7 @@
 },
 {
 "id": "ache",
-"en": "ache",
+"en": "ache (long for)",
 "zh": "想念、渴望",
 "zh_cn": "",
 "term": "လွမ်း",
@@ -1388,11 +1388,12 @@
 "en": "administration",
 "zh": "組織",
 "zh_cn": "",
-"term": "အဖွဲ့",
+"term": "အုပ်ချုပ်ရေးအဖွဲ့",
 "others": [
 "စီမံခန့်ခွဲခြင်း",
 "အုပ်ချုပ်ရေး",
-"အုပ်ချုပ်မှု"
+"အုပ်ချုပ်မှု",
+"အဖွဲ့"
 ],
 "status": "rec",
 "domains": [
@@ -1519,7 +1520,7 @@
 "en": "adult (adjective)",
 "zh": "",
 "zh_cn": "",
-"term": "မ",
+"term": "အရွယ်ရောက်",
 "others": [],
 "status": "rec",
 "domains": [
@@ -1821,8 +1822,10 @@
 "en": "affiliated",
 "zh": "",
 "zh_cn": "",
-"term": "စပ်",
-"others": [],
+"term": "ဆက်စပ်",
+"others": [
+"စပ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -2258,8 +2261,10 @@
 "en": "aggregate",
 "zh": "同分異構體、聚集",
 "zh_cn": "",
-"term": "အစိုင်",
-"others": [],
+"term": "စုစုပေါင်း",
+"others": [
+"အစိုင်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -2369,8 +2374,10 @@
 "en": "agrestic",
 "zh": "",
 "zh_cn": "",
-"term": "တော",
-"others": [],
+"term": "တောဆန်",
+"others": [
+"တော"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -3172,10 +3179,9 @@
 "en": "alphabet",
 "zh": "字母、字母表",
 "zh_cn": "",
-"term": "ခရာ",
+"term": "အက္ခရာ",
 "others": [
-"ဗျည်းသရအက္ခရာ",
-"အက္ခရာ"
+"ဗျည်းသရအက္ခရာ"
 ],
 "status": "rec",
 "domains": [
@@ -4136,7 +4142,7 @@
 "en": "anticipate",
 "zh": "佔先一步、提前使用",
 "zh_cn": "",
-"term": "ဦး",
+"term": "ကြိုတင်ဆောင်ရွက်",
 "others": [],
 "status": "rec",
 "domains": [
@@ -4827,8 +4833,10 @@
 "en": "arithmetic",
 "zh": "算術",
 "zh_cn": "",
-"term": "ဂဏန်း",
-"others": [],
+"term": "ဂဏန်းသင်္ချာ",
+"others": [
+"ဂဏန်း"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -5313,9 +5321,10 @@
 "en": "art (creation)",
 "zh": "藝術、藝術創作",
 "zh_cn": "",
-"term": "အတတ်",
+"term": "အနုပညာ",
 "others": [
-"အနုပညာ လက်ရာ"
+"အနုပညာ လက်ရာ",
+"အတတ်"
 ],
 "status": "rec",
 "domains": [
@@ -5360,9 +5369,10 @@
 "en": "art (superior skill)",
 "zh": "藝術、超凡技術",
 "zh_cn": "",
-"term": "အတတ်",
+"term": "အတတ်ပညာ",
 "others": [
-"အနုပညာ လက်ရာ"
+"အနုပညာ လက်ရာ",
+"အတတ်"
 ],
 "status": "rec",
 "domains": [
@@ -5718,9 +5728,10 @@
 "en": "assemble",
 "zh": "拼湊、收集、組合",
 "zh_cn": "",
-"term": "ထောင်",
+"term": "တပ်ဆင်",
 "others": [
-"ဆင်"
+"ဆင်",
+"ထောင်"
 ],
 "status": "rec",
 "domains": [
@@ -5840,11 +5851,13 @@
 },
 {
 "id": "assume",
-"en": "assume",
+"en": "assume (take on a form)",
 "zh": "呈現",
 "zh_cn": "",
-"term": "ပြု",
-"others": [],
+"term": "ပုံစံဆောင်",
+"others": [
+"ပြု"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -6015,8 +6028,10 @@
 "en": "audio",
 "zh": "聲音訊號",
 "zh_cn": "",
-"term": "သံ",
-"others": [],
+"term": "အသံ",
+"others": [
+"သံ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -7199,8 +7214,10 @@
 "en": "bald",
 "zh": "",
 "zh_cn": "",
-"term": "ဆံပင်မရှိဘူး",
-"others": [],
+"term": "ထိပ်ပြောင်",
+"others": [
+"ဆံပင်မရှိဘူး"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -7271,8 +7288,10 @@
 "en": "ball-shaped",
 "zh": "",
 "zh_cn": "",
-"term": "လုံး",
-"others": [],
+"term": "လုံးဝိုင်း",
+"others": [
+"လုံး"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -7764,8 +7783,10 @@
 "en": "basis",
 "zh": "基本原理、基礎、根本",
 "zh_cn": "",
-"term": "အခြေ",
-"others": [],
+"term": "အခြေခံ",
+"others": [
+"အခြေ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -8067,12 +8088,12 @@
 },
 {
 "id": "beam",
-"en": "beam",
+"en": "beam (of light)",
 "zh": "光束、光線、射線",
 "zh_cn": "",
-"term": "ခြည်",
+"term": "အလင်းတန်း",
 "others": [
-"အလင်းတန်း"
+"ခြည်"
 ],
 "status": "rec",
 "domains": [
@@ -8323,11 +8344,11 @@
 "en": "beginning",
 "zh": "開始、開端、根",
 "zh_cn": "",
-"term": "ရင်းမြစ်",
+"term": "အစ",
 "others": [
-"အစ",
 "အစပိုင်း",
-"မူလ"
+"မူလ",
+"ရင်းမြစ်"
 ],
 "status": "rec",
 "domains": [
@@ -8520,10 +8541,10 @@
 "en": "belief",
 "zh": "信仰、信心、信條",
 "zh_cn": "",
-"term": "ဝါဒ",
+"term": "ယုံကြည်ချက်",
 "others": [
 "ယုံကြည်မှု",
-"ယုံကြည်ချက်"
+"ဝါဒ"
 ],
 "status": "rec",
 "domains": [
@@ -8653,8 +8674,10 @@
 "en": "bespeak",
 "zh": "",
 "zh_cn": "",
-"term": "ပြ",
-"others": [],
+"term": "ညွှန်ပြ",
+"others": [
+"ပြ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -8843,10 +8866,10 @@
 },
 {
 "id": "big",
-"en": "big",
+"en": "big (generous)",
 "zh": "",
 "zh_cn": "",
-"term": "လက်လွယ်",
+"term": "ရက်ရော",
 "others": [],
 "status": "rec",
 "domains": [
@@ -8920,8 +8943,10 @@
 "en": "big cat",
 "zh": "大貓",
 "zh_cn": "",
-"term": "ကြောင်",
-"others": [],
+"term": "ကြောင်မျိုးကြီး",
+"others": [
+"ကြောင်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -9606,12 +9631,12 @@
 },
 {
 "id": "bite",
-"en": "bite",
+"en": "bite (snack)",
 "zh": "小吃、快餐、零食",
 "zh_cn": "",
-"term": "မုန့်",
+"term": "သရေစာ",
 "others": [
-"သရေစာ"
+"မုန့်"
 ],
 "status": "rec",
 "domains": [
@@ -9680,11 +9705,13 @@
 },
 {
 "id": "black",
-"en": "Black",
+"en": "Black (person)",
 "zh": "",
 "zh_cn": "",
-"term": "ကပ္ပလီ",
-"others": [],
+"term": "အာဖရိကန်နွယ်ဖွား",
+"others": [
+"ကပ္ပလီ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -9697,9 +9724,9 @@
 "def_my": "",
 "def_en": "A person with dark skin who comes from Africa (or whose ancestors came from Africa).",
 "def_zh": "",
-"note_my": "",
-"note_en": "",
-"note_zh": "",
+"note_my": "ကပ္ပလီ ဆိုတာ အထင်သေးတဲ့ အသံ ပါတတ်လို့ အာဖရိကန်နွယ်ဖွား လို့ ခေါ်တာ ပိုသင့်တော်ပါတယ်။",
+"note_en": "ကပ္ပလီ usually sounds disparaging; အာဖရိကန်နွယ်ဖွား is more neutral.",
+"note_zh": "ကပ္ပလီ 一般帶有輕視的意味，比較中性的說法是 အာဖရိကန်နွယ်ဖွား。",
 "refs": [
 {
 "text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
@@ -10426,8 +10453,10 @@
 "en": "blueprint",
 "zh": "",
 "zh_cn": "",
-"term": "အတိုင်း",
-"others": [],
+"term": "အသေးစိတ်အစီအစဉ်",
+"others": [
+"အတိုင်း"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -10460,11 +10489,13 @@
 },
 {
 "id": "board",
-"en": "board",
+"en": "board (committee)",
 "zh": "董事會、理事會",
 "zh_cn": "",
-"term": "အဖွဲ့",
-"others": [],
+"term": "ဘုတ်အဖွဲ့",
+"others": [
+"အဖွဲ့"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -10871,10 +10902,10 @@
 },
 {
 "id": "bolt",
-"en": "bolt",
+"en": "bolt (lock)",
 "zh": "",
 "zh_cn": "",
-"term": "မူလီစုပ်",
+"term": "မင်းတုံးထိုး",
 "others": [
 "တံခါးမင်းတုံး"
 ],
@@ -11308,11 +11339,13 @@
 },
 {
 "id": "border",
-"en": "border",
+"en": "border (adjoin)",
 "zh": "",
 "zh_cn": "",
-"term": "စပ်",
-"others": [],
+"term": "ထိစပ်",
+"others": [
+"စပ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -11708,14 +11741,45 @@
 "sense": 0
 },
 {
+"id": "bow-greeting",
+"en": "bow (greeting)",
+"zh": "鞠躬",
+"zh_cn": "",
+"term": "ဦးခေါင်းညွှတ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "နှုတ်ဆက်ဖို့ ဒါမှမဟုတ် လေးစားကြောင်းပြဖို့ ခေါင်း ဒါမှမဟုတ် ကိုယ်ကို ကိုင်းညွှတ်တာပါ။",
+"def_en": "Bending the head or body forward to greet or show respect.",
+"def_zh": "低頭或彎身打招呼、表示尊敬。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bow"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "bow",
-"en": "bow",
+"en": "bow (of a ship)",
 "zh": "船頭、船首",
 "zh_cn": "",
 "term": "ဦး",
-"others": [
-"လေး"
-],
+"others": [],
 "status": "rec",
 "domains": [
 "general"
@@ -11751,39 +11815,6 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
-"examples": [],
-"sense": 0
-},
-{
-"id": "bow-greeting",
-"en": "bow (greeting)",
-"zh": "鞠躬",
-"zh_cn": "",
-"term": "ဦးခေါင်းညွှတ်ခြင်း",
-"others": [],
-"status": "rec",
-"domains": [
-"daily"
-],
-"wf": [
-"existing"
-],
-"sci": "",
-"form": "",
-"def_my": "နှုတ်ဆက်ဖို့ ဒါမှမဟုတ် လေးစားကြောင်းပြဖို့ ခေါင်း ဒါမှမဟုတ် ကိုယ်ကို ကိုင်းညွှတ်တာပါ။",
-"def_en": "Bending the head or body forward to greet or show respect.",
-"def_zh": "低頭或彎身打招呼、表示尊敬。",
-"note_my": "",
-"note_en": "",
-"note_zh": "",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=bow"
-}
-],
-"reviewed": false,
-"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -12079,10 +12110,10 @@
 },
 {
 "id": "break",
-"en": "break",
+"en": "break (money)",
 "zh": "",
 "zh_cn": "",
-"term": "ဖျက်",
+"term": "အကြွေလဲ",
 "others": [],
 "status": "rec",
 "domains": [
@@ -12254,7 +12285,7 @@
 "en": "brevity",
 "zh": "",
 "zh_cn": "",
-"term": "သင်္ခါရ",
+"term": "တိုတောင်းခြင်း",
 "others": [],
 "status": "rec",
 "domains": [
@@ -12927,7 +12958,7 @@
 "en": "build up",
 "zh": "",
 "zh_cn": "",
-"term": "ဆင်",
+"term": "တိုးချဲ့",
 "others": [],
 "status": "rec",
 "domains": [
@@ -13535,11 +13566,13 @@
 },
 {
 "id": "business",
-"en": "business",
+"en": "business (matter at hand)",
 "zh": "",
 "zh_cn": "",
-"term": "အရေး",
-"others": [],
+"term": "ကိစ္စ",
+"others": [
+"အရေး"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -13622,8 +13655,10 @@
 "en": "bust up",
 "zh": "",
 "zh_cn": "",
-"term": "ဖျက်",
-"others": [],
+"term": "ချိုးဖျက်",
+"others": [
+"ဖျက်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -14014,9 +14049,9 @@
 "en": "call on the carpet",
 "zh": "",
 "zh_cn": "",
-"term": "မြည်",
+"term": "မြည်တွန်တောက်တီး",
 "others": [
-"မြည်တွန်တောက်တီး"
+"မြည်"
 ],
 "status": "rec",
 "domains": [
@@ -14499,8 +14534,10 @@
 "en": "canine",
 "zh": "",
 "zh_cn": "",
-"term": "စွယ်",
-"others": [],
+"term": "အစွယ်",
+"others": [
+"စွယ်"
+],
 "status": "rec",
 "domains": [
 "health"
@@ -15694,8 +15731,10 @@
 "en": "carve",
 "zh": "切成薄片、切片、切碎",
 "zh_cn": "",
-"term": "ပိုင်း",
-"others": [],
+"term": "ပိုင်းဖြတ်",
+"others": [
+"ပိုင်း"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -16174,47 +16213,6 @@
 "sense": 0
 },
 {
-"id": "cell",
-"en": "cell",
-"zh": "牢房",
-"zh_cn": "",
-"term": "အချုပ်ခန်း",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"existing"
-],
-"sci": "",
-"form": "",
-"def_my": "",
-"def_en": "A room where a prisoner is kept.",
-"def_zh": "",
-"note_my": "",
-"note_en": "",
-"note_zh": "",
-"refs": [
-{
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
-"url": "https://github.com/myanmaropenwordnet/mow"
-},
-{
-"text": "Chinese Open Wordnet",
-"url": "https://bond-lab.github.io/cow/"
-},
-{
-"text": "Princeton WordNet 3.0 (English definitions)",
-"url": "https://wordnet.princeton.edu/"
-}
-],
-"reviewed": false,
-"added": "2026-12-06",
-"examples": [],
-"sense": 0
-},
-{
 "id": "cell-battery",
 "en": "cell (battery)",
 "zh": "電池（單顆）",
@@ -16279,6 +16277,47 @@
 ],
 "reviewed": false,
 "added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "cell",
+"en": "cell (prison)",
+"zh": "牢房",
+"zh_cn": "",
+"term": "အချုပ်ခန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "A room where a prisoner is kept.",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "Chinese Open Wordnet",
+"url": "https://bond-lab.github.io/cow/"
+},
+{
+"text": "Princeton WordNet 3.0 (English definitions)",
+"url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
 "examples": [],
 "sense": 0
 },
@@ -16455,8 +16494,10 @@
 "en": "center (adjective)",
 "zh": "",
 "zh_cn": "",
-"term": "မဇ္ဇိမ",
-"others": [],
+"term": "အလယ်အလတ်",
+"others": [
+"မဇ္ဇိမ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -17015,8 +17056,10 @@
 "en": "chapped",
 "zh": "",
 "zh_cn": "",
-"term": "ပပ်",
-"others": [],
+"term": "အက်ကွဲ",
+"others": [
+"ပပ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -17086,8 +17129,10 @@
 "en": "checked",
 "zh": "",
 "zh_cn": "",
-"term": "ကျား",
-"others": [],
+"term": "ကျားကွက်",
+"others": [
+"ကျား"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -20490,9 +20535,9 @@
 "en": "cognition",
 "zh": "知識、認知",
 "zh_cn": "",
-"term": "ပညာ",
+"term": "သိမြင်ခြင်း",
 "others": [
-"သိမြင်ခြင်း"
+"ပညာ"
 ],
 "status": "rec",
 "domains": [
@@ -21267,8 +21312,10 @@
 "en": "commercial enterprise",
 "zh": "事業",
 "zh_cn": "",
-"term": "စီးပွား",
-"others": [],
+"term": "စီးပွားရေးလုပ်ငန်း",
+"others": [
+"စီးပွား"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -21382,9 +21429,9 @@
 "en": "commit",
 "zh": "",
 "zh_cn": "",
-"term": "ပြု",
+"term": "ကျူးလွန်",
 "others": [
-"ကျူးလွန်"
+"ပြု"
 ],
 "status": "rec",
 "domains": [
@@ -22054,11 +22101,13 @@
 },
 {
 "id": "compose",
-"en": "compose",
+"en": "compose (music)",
 "zh": "作曲、創作音樂作品",
 "zh_cn": "",
-"term": "ဖွဲ့",
-"others": [],
+"term": "တေးဖွဲ့",
+"others": [
+"ဖွဲ့"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -22867,8 +22916,10 @@
 "en": "connect",
 "zh": "使聯合、接合、聯合",
 "zh_cn": "",
-"term": "သွယ်",
-"others": [],
+"term": "ဆက်",
+"others": [
+"သွယ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -23729,8 +23780,10 @@
 "en": "construct",
 "zh": "",
 "zh_cn": "",
-"term": "တည်",
-"others": [],
+"term": "တည်ဆောက်",
+"others": [
+"တည်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -24480,8 +24533,10 @@
 "en": "corrode (damage)",
 "zh": "",
 "zh_cn": "",
-"term": "စား",
-"others": [],
+"term": "တိုက်စား",
+"others": [
+"စား"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -24517,8 +24572,10 @@
 "en": "corrode (decay)",
 "zh": "",
 "zh_cn": "",
-"term": "စား",
-"others": [],
+"term": "တိုက်စား",
+"others": [
+"စား"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -24892,8 +24949,10 @@
 "en": "countrified",
 "zh": "",
 "zh_cn": "",
-"term": "တော",
-"others": [],
+"term": "တောဆန်",
+"others": [
+"တော"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -24974,11 +25033,12 @@
 "en": "country (geographical area)",
 "zh": "鄉下、鄉村",
 "zh_cn": "",
-"term": "တော",
+"term": "ကျေးလက်",
 "others": [
 "တိုင်းသူ ပြည်သား",
 "ကျေးလက်တောရွာ",
-"အရပ်ဒေသ"
+"အရပ်ဒေသ",
+"တော"
 ],
 "status": "rec",
 "domains": [
@@ -25112,9 +25172,9 @@
 "en": "court (court)",
 "zh": "法庭",
 "zh_cn": "",
-"term": "ရုံးပြင်ကနား",
+"term": "တရားရုံး",
 "others": [
-"တရားရုံး"
+"ရုံးပြင်ကနား"
 ],
 "status": "rec",
 "domains": [
@@ -25561,9 +25621,10 @@
 "en": "crimson",
 "zh": "",
 "zh_cn": "",
-"term": "နီ",
+"term": "နီရဲ",
 "others": [
-"ကြေးသွေးရောင်"
+"ကြေးသွေးရောင်",
+"နီ"
 ],
 "status": "rec",
 "domains": [
@@ -26285,8 +26346,10 @@
 "en": "currency",
 "zh": "貨幣",
 "zh_cn": "",
-"term": "ငွေစက္ကူ",
-"others": [],
+"term": "ငွေကြေး",
+"others": [
+"ငွေစက္ကူ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -27710,11 +27773,13 @@
 },
 {
 "id": "deck",
-"en": "deck",
+"en": "deck (adorn)",
 "zh": "使增色、使生色、修飾",
 "zh_cn": "",
-"term": "ဆင်",
-"others": [],
+"term": "ဆင်ယင်",
+"others": [
+"ဆင်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -27900,10 +27965,11 @@
 "en": "definition",
 "zh": "定義、釋義",
 "zh_cn": "",
-"term": "အနက်",
+"term": "အဓိပ္ပာယ်ဖွင့်ဆိုချက်",
 "others": [
 "အဓိပ္ပါယ်",
-"အဓိပ္ပါယ်ဖွင့်ဆိုချက်"
+"အဓိပ္ပါယ်ဖွင့်ဆိုချက်",
+"အနက်"
 ],
 "status": "rec",
 "domains": [
@@ -28844,10 +28910,8 @@
 "en": "design",
 "zh": "圖樣、圖案、設計",
 "zh_cn": "",
-"term": "ဆင်",
-"others": [
-"ပုံစံ"
-],
+"term": "ပုံစံ",
+"others": [],
 "status": "rec",
 "domains": [
 "general"
@@ -29208,9 +29272,9 @@
 "en": "dialect",
 "zh": "一群人使用的特定的詞彙、土語、方言",
 "zh_cn": "",
-"term": "အသံဝဲ",
+"term": "ဒေသိယစကား",
 "others": [
-"ဒေသိယစကား"
+"အသံဝဲ"
 ],
 "status": "rec",
 "domains": [
@@ -30075,8 +30139,10 @@
 "en": "disassemble",
 "zh": "",
 "zh_cn": "",
-"term": "ဖျက်",
-"others": [],
+"term": "ဖြုတ်",
+"others": [
+"ဖျက်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -30109,12 +30175,13 @@
 },
 {
 "id": "discipline",
-"en": "discipline",
+"en": "discipline (field of study)",
 "zh": "主題、學科、領域",
 "zh_cn": "",
-"term": "ဗေဒ",
+"term": "ဘာသာရပ်",
 "others": [
-"စည်းကမ်းဥပဒေ"
+"စည်းကမ်းဥပဒေ",
+"ဗေဒ"
 ],
 "status": "rec",
 "domains": [
@@ -30373,10 +30440,8 @@
 "en": "dissident",
 "zh": "",
 "zh_cn": "",
-"term": "မိစ္ဆာ",
-"others": [
-"သဘောထားကွဲလွဲသူ"
-],
+"term": "သဘောထားကွဲလွဲသူ",
+"others": [],
 "status": "rec",
 "domains": [
 "general"
@@ -30447,8 +30512,10 @@
 "en": "distance",
 "zh": "",
 "zh_cn": "",
-"term": "အတာ",
-"others": [],
+"term": "အကွာအဝေး",
+"others": [
+"အတာ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -31235,7 +31302,7 @@
 "en": "domain",
 "zh": "",
 "zh_cn": "",
-"term": "ခေတ်",
+"term": "နယ်ပယ်",
 "others": [
 "ပိုင်နက်"
 ],
@@ -31344,9 +31411,9 @@
 "en": "door",
 "zh": "門",
 "zh_cn": "",
-"term": "ဒွာရ",
+"term": "တံခါး",
 "others": [
-"တံခါး"
+"ဒွာရ"
 ],
 "status": "rec",
 "domains": [
@@ -31391,10 +31458,9 @@
 "en": "doorsill",
 "zh": "入口、門檻、門階",
 "zh_cn": "",
-"term": "ဖိနပ်ချွတ်",
+"term": "တံခါးခုံ",
 "others": [
-"အပေါက်ဝ",
-"တံခါးခုံ"
+"အပေါက်ဝ"
 ],
 "status": "rec",
 "domains": [
@@ -31700,11 +31766,13 @@
 },
 {
 "id": "dress",
-"en": "dress",
+"en": "dress (decorate)",
 "zh": "",
 "zh_cn": "",
-"term": "ဆင်",
-"others": [],
+"term": "တန်ဆာဆင်",
+"others": [
+"ဆင်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -31772,11 +31840,13 @@
 },
 {
 "id": "drift",
-"en": "drift",
+"en": "drift (meaning)",
 "zh": "",
 "zh_cn": "",
-"term": "အဓိပ္ပါယ်",
-"others": [],
+"term": "ဆိုလိုရင်း",
+"others": [
+"အဓိပ္ပါယ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -35147,8 +35217,10 @@
 "en": "emboss",
 "zh": "",
 "zh_cn": "",
-"term": "နှိပ်",
-"others": [],
+"term": "ဖောင်းကြွပုံဖော်",
+"others": [
+"နှိပ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -35721,10 +35793,10 @@
 "en": "eon",
 "zh": "萬古、無數的年代、極長時期",
 "zh_cn": "",
-"term": "ကမ္ဘာ",
+"term": "ကပ်ကမ္ဘာ",
 "others": [
 "ကပ်",
-"ကပ်ကမ္ဘာ"
+"ကမ္ဘာ"
 ],
 "status": "rec",
 "domains": [
@@ -37052,9 +37124,10 @@
 "en": "expose",
 "zh": "呈現、展出、展現",
 "zh_cn": "",
-"term": "ပြ",
+"term": "ဖော်ပြ",
 "others": [
-"မြင်သာအောင်ပြ"
+"မြင်သာအောင်ပြ",
+"ပြ"
 ],
 "status": "rec",
 "domains": [
@@ -37279,9 +37352,9 @@
 "en": "fable",
 "zh": "",
 "zh_cn": "",
-"term": "ရှေးစကား",
+"term": "ပုံပြင်",
 "others": [
-"ပုံပြင်"
+"ရှေးစကား"
 ],
 "status": "rec",
 "domains": [
@@ -37322,8 +37395,10 @@
 "en": "fabricate",
 "zh": "偽造、製造、加工",
 "zh_cn": "",
-"term": "ဆင်",
-"others": [],
+"term": "လုပ်ကြံ",
+"others": [
+"ဆင်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -37489,11 +37564,13 @@
 },
 {
 "id": "fail",
-"en": "fail",
+"en": "fail (stop working)",
 "zh": "",
 "zh_cn": "",
-"term": "သေ",
-"others": [],
+"term": "ပျက်",
+"others": [
+"သေ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -37505,43 +37582,6 @@
 "form": "",
 "def_my": "",
 "def_en": "Stop operating or functioning.",
-"def_zh": "",
-"note_my": "",
-"note_en": "",
-"note_zh": "",
-"refs": [
-{
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
-"url": "https://github.com/myanmaropenwordnet/mow"
-},
-{
-"text": "Princeton WordNet 3.0 (English definitions)",
-"url": "https://wordnet.princeton.edu/"
-}
-],
-"reviewed": false,
-"added": "2026-12-06",
-"examples": [],
-"sense": 0
-},
-{
-"id": "fair",
-"en": "fair",
-"zh": "",
-"zh_cn": "",
-"term": "ဖြူ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"existing"
-],
-"sci": "",
-"form": "",
-"def_my": "",
-"def_en": "(used of hair or skin) pale or light-colored.",
 "def_zh": "",
 "note_my": "",
 "note_en": "",
@@ -37595,6 +37635,43 @@
 "sense": 0
 },
 {
+"id": "fair",
+"en": "fair (skin, hair)",
+"zh": "",
+"zh_cn": "",
+"term": "ဖြူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "(used of hair or skin) pale or light-colored.",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "Princeton WordNet 3.0 (English definitions)",
+"url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
 "id": "fair-trade-show",
 "en": "fair (trade show)",
 "zh": "商展、博覽會",
@@ -37629,7 +37706,7 @@
 },
 {
 "id": "fall",
-"en": "fall",
+"en": "fall (autumn)",
 "zh": "秋、秋天、秋季",
 "zh_cn": "",
 "term": "ဆောင်းဦး",
@@ -39592,7 +39669,7 @@
 },
 {
 "id": "fire",
-"en": "fire",
+"en": "fire (element)",
 "zh": "火、火元素",
 "zh_cn": "",
 "term": "တေဇော",
@@ -41056,8 +41133,10 @@
 "en": "foam",
 "zh": "",
 "zh_cn": "",
-"term": "ဆူ",
-"others": [],
+"term": "အမြှုပ်ထ",
+"others": [
+"ဆူ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -41332,8 +41411,41 @@
 "sense": 0
 },
 {
+"id": "foot-body",
+"en": "foot (body part)",
+"zh": "腳",
+"zh_cn": "",
+"term": "ခြေထောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ရပ်တဲ့အခါ၊ လမ်းလျှောက်တဲ့အခါ မြေကို ထိတဲ့ ခြေအစိတ်အပိုင်းပါ။",
+"def_en": "The part of the leg you stand and walk on.",
+"def_zh": "站立和走路時著地的腿部末端。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=foot"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "foot",
-"en": "foot",
+"en": "foot (unit)",
 "zh": "英尺",
 "zh_cn": "",
 "term": "ပေ",
@@ -41369,39 +41481,6 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
-"examples": [],
-"sense": 0
-},
-{
-"id": "foot-body",
-"en": "foot (body part)",
-"zh": "腳",
-"zh_cn": "",
-"term": "ခြေထောက်",
-"others": [],
-"status": "rec",
-"domains": [
-"health"
-],
-"wf": [
-"existing"
-],
-"sci": "",
-"form": "",
-"def_my": "ရပ်တဲ့အခါ၊ လမ်းလျှောက်တဲ့အခါ မြေကို ထိတဲ့ ခြေအစိတ်အပိုင်းပါ။",
-"def_en": "The part of the leg you stand and walk on.",
-"def_zh": "站立和走路時著地的腿部末端。",
-"note_my": "",
-"note_en": "",
-"note_zh": "",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=foot"
-}
-],
-"reviewed": false,
-"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -41482,7 +41561,7 @@
 "en": "forefront",
 "zh": "",
 "zh_cn": "",
-"term": "ဦး",
+"term": "ရှေ့တန်း",
 "others": [
 "ထိပ်တန်းရှေ့ဆုံး"
 ],
@@ -41755,8 +41834,10 @@
 "en": "form (make)",
 "zh": "使組成、有機化、組織",
 "zh_cn": "",
-"term": "စည်းရုံး",
-"others": [],
+"term": "ဖွဲ့စည်း",
+"others": [
+"စည်းရုံး"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -42403,11 +42484,13 @@
 },
 {
 "id": "fresh",
-"en": "fresh",
+"en": "fresh (new, original)",
 "zh": "",
 "zh_cn": "",
-"term": "လန်း",
-"others": [],
+"term": "ဆန်းသစ်",
+"others": [
+"လန်း"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -42615,9 +42698,10 @@
 "en": "frost",
 "zh": "",
 "zh_cn": "",
-"term": "နှင်း",
+"term": "နှင်းခဲ",
 "others": [
-"ဆီးနှင်းခဲ"
+"ဆီးနှင်းခဲ",
+"နှင်း"
 ],
 "status": "rec",
 "domains": [
@@ -44071,7 +44155,7 @@
 "en": "generous",
 "zh": "寬宏大量的、有雅量的",
 "zh_cn": "",
-"term": "လက်လွယ်",
+"term": "ရက်ရော",
 "others": [],
 "status": "rec",
 "domains": [
@@ -44483,8 +44567,10 @@
 "en": "get down",
 "zh": "動手、開始、著手",
 "zh_cn": "",
-"term": "စ",
-"others": [],
+"term": "စတင်",
+"others": [
+"စ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -44992,8 +45078,10 @@
 "en": "gluey",
 "zh": "",
 "zh_cn": "",
-"term": "ပျစ်",
-"others": [],
+"term": "စေးကပ်",
+"others": [
+"ပျစ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -45871,7 +45959,7 @@
 "en": "greathearted",
 "zh": "",
 "zh_cn": "",
-"term": "လက်လွယ်",
+"term": "စိတ်ထားမြင့်မြတ်",
 "others": [],
 "status": "rec",
 "domains": [
@@ -46255,7 +46343,7 @@
 "en": "grocery store",
 "zh": "副食商店、雜貨市場、雜貨店",
 "zh_cn": "",
-"term": "ဈေး",
+"term": "ကုန်စုံဆိုင်",
 "others": [],
 "status": "rec",
 "domains": [
@@ -47008,14 +47096,15 @@
 "en": "hanker",
 "zh": "渴望",
 "zh_cn": "",
-"term": "အောက်မေ့",
+"term": "တောင့်တ",
 "others": [
 "တ",
 "တမ်း",
 "မျှော်",
 "လွမ်း",
 "သတိရ",
-"လင့်စား"
+"လင့်စား",
+"အောက်မေ့"
 ],
 "status": "rec",
 "domains": [
@@ -47454,13 +47543,13 @@
 },
 {
 "id": "hedge",
-"en": "hedge",
+"en": "hedge (avoid answering)",
 "zh": "",
 "zh_cn": "",
-"term": "တိမ်း",
+"term": "ရှောင်တိမ်း",
 "others": [
 "တိမ်းရှောင်",
-"ရှောင်တိမ်း"
+"တိမ်း"
 ],
 "status": "rec",
 "domains": [
@@ -47577,10 +47666,10 @@
 "en": "help",
 "zh": "協助、幫、幫助",
 "zh_cn": "",
-"term": "မစ",
+"term": "ကူညီ",
 "others": [
 "အကူအညီ",
-"ကူညီ"
+"မစ"
 ],
 "status": "rec",
 "domains": [
@@ -47985,9 +48074,9 @@
 "en": "highway",
 "zh": "交通幹線、交通要道、公路主幹道",
 "zh_cn": "",
-"term": "ပေတစ်ရာလမ်း",
+"term": "အဝေးပြေးလမ်းမကြီး",
 "others": [
-"အဝေးပြေးလမ်းမကြီး"
+"ပေတစ်ရာလမ်း"
 ],
 "status": "rec",
 "domains": [
@@ -48266,7 +48355,7 @@
 },
 {
 "id": "home",
-"en": "home",
+"en": "home (domestic)",
 "zh": "",
 "zh_cn": "",
 "term": "ပြည်တွင်း",
@@ -49234,7 +49323,7 @@
 "en": "hurt",
 "zh": "刺痛、受痛苦、疼",
 "zh_cn": "",
-"term": "တက်",
+"term": "နာ",
 "others": [],
 "status": "rec",
 "domains": [
@@ -49554,8 +49643,10 @@
 "en": "illustration",
 "zh": "例證、圖示、圖解",
 "zh_cn": "",
-"term": "ပုံ",
-"others": [],
+"term": "သရုပ်ဖော်ပုံ",
+"others": [
+"ပုံ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -49965,9 +50056,9 @@
 "en": "increase",
 "zh": "",
 "zh_cn": "",
-"term": "ကြီး",
+"term": "တိုး",
 "others": [
-"တိုး"
+"ကြီး"
 ],
 "status": "rec",
 "domains": [
@@ -50444,8 +50535,10 @@
 "en": "induce",
 "zh": "",
 "zh_cn": "",
-"term": "ပြု",
-"others": [],
+"term": "လှုံ့ဆော်",
+"others": [
+"ပြု"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -50596,8 +50689,10 @@
 "en": "initial",
 "zh": "單詞的第一個字母",
 "zh_cn": "",
-"term": "အတိုကောက်",
-"others": [],
+"term": "အမည်အစအက္ခရာ",
+"others": [
+"အတိုကောက်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -51220,9 +51315,9 @@
 "en": "intention",
 "zh": "意向、意圖",
 "zh_cn": "",
-"term": "အကြံ",
+"term": "ရည်ရွယ်ချက်",
 "others": [
-"ရည်ရွယ်ချက်"
+"အကြံ"
 ],
 "status": "rec",
 "domains": [
@@ -53215,8 +53310,10 @@
 "en": "kidney stone",
 "zh": "",
 "zh_cn": "",
-"term": "ကျောက်",
-"others": [],
+"term": "ကျောက်ကပ်ကျောက်",
+"others": [
+"ကျောက်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -56216,12 +56313,13 @@
 },
 {
 "id": "level",
-"en": "level",
+"en": "level (demolish)",
 "zh": "變為平地、夷平、拆卸",
 "zh_cn": "",
-"term": "ဖျက်",
+"term": "ဖြိုချ",
 "others": [
-"အဆင့်"
+"အဆင့်",
+"ဖျက်"
 ],
 "status": "rec",
 "domains": [
@@ -56658,11 +56756,13 @@
 },
 {
 "id": "lie",
-"en": "lie",
+"en": "lie (be located)",
 "zh": "位於",
 "zh_cn": "",
-"term": "တည်",
-"others": [],
+"term": "တည်ရှိ",
+"others": [
+"တည်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -56812,12 +56912,12 @@
 },
 {
 "id": "lift-aid",
-"en": "lift (aid)",
+"en": "lift (help)",
 "zh": "",
 "zh_cn": "",
-"term": "မ",
+"term": "အကူအညီ",
 "others": [
-"ဓာတ်လှေကား"
+"မ"
 ],
 "status": "rec",
 "domains": [
@@ -56855,11 +56955,13 @@
 },
 {
 "id": "lift-propulsion",
-"en": "lift (propulsion)",
+"en": "lift (raising)",
 "zh": "",
 "zh_cn": "",
-"term": "မ",
-"others": [],
+"term": "မတင်ခြင်း",
+"others": [
+"မ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -57757,11 +57859,13 @@
 },
 {
 "id": "little",
-"en": "little",
+"en": "little (young)",
 "zh": "",
 "zh_cn": "",
-"term": "ကလေး",
-"others": [],
+"term": "ငယ်",
+"others": [
+"ကလေး"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -58335,13 +58439,14 @@
 },
 {
 "id": "look-be",
-"en": "look (be)",
+"en": "look (seem)",
 "zh": "似乎、像是、好像",
 "zh_cn": "",
-"term": "ပေါက်",
+"term": "ပုံပေါက်",
 "others": [
 "ပုံပန်း",
-"အသွင်"
+"အသွင်",
+"ပေါက်"
 ],
 "status": "rec",
 "domains": [
@@ -59031,7 +59136,7 @@
 "en": "Luxembourg-Ville",
 "zh": "",
 "zh_cn": "",
-"term": "လူဇင်ဘတ်နိုင်ငံ",
+"term": "လူဇင်ဘတ်မြို့",
 "others": [],
 "status": "rec",
 "domains": [
@@ -59798,9 +59903,10 @@
 "en": "make (cause)",
 "zh": "",
 "zh_cn": "",
-"term": "ပြု",
+"term": "ခိုင်းစေ",
 "others": [
-"ပြုလုပ်"
+"ပြုလုပ်",
+"ပြု"
 ],
 "status": "rec",
 "domains": [
@@ -61050,9 +61156,8 @@
 "en": "medicine",
 "zh": "醫學、方劑學",
 "zh_cn": "",
-"term": "အာယုဗ္ဗေဒ",
+"term": "ဆေးပညာ",
 "others": [
-"ဆေးပညာ",
 "ဆေး"
 ],
 "status": "rec",
@@ -61563,9 +61668,9 @@
 "en": "method",
 "zh": "做法、辦法、方法",
 "zh_cn": "",
-"term": "စနစ်",
+"term": "နည်းလမ်း",
 "others": [
-"နည်းလမ်း"
+"စနစ်"
 ],
 "status": "rec",
 "domains": [
@@ -62078,9 +62183,9 @@
 "en": "middle (part)",
 "zh": "中期、中間",
 "zh_cn": "",
-"term": "မဇ္ဇိမ",
+"term": "အလယ်",
 "others": [
-"အလယ်"
+"မဇ္ဇိမ"
 ],
 "status": "rec",
 "domains": [
@@ -62125,9 +62230,9 @@
 "en": "middle (point)",
 "zh": "中、中期、中間",
 "zh_cn": "",
-"term": "မဇ္ဇိမ",
+"term": "အလယ်",
 "others": [
-"အလယ်"
+"မဇ္ဇိမ"
 ],
 "status": "rec",
 "domains": [
@@ -62172,8 +62277,10 @@
 "en": "Middle Ages",
 "zh": "中世紀、中古、中古時代",
 "zh_cn": "",
-"term": "အမှောင်ခေတ်",
-"others": [],
+"term": "အလယ်ခေတ်",
+"others": [
+"အမှောင်ခေတ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -62724,7 +62831,7 @@
 },
 {
 "id": "mind",
-"en": "mind",
+"en": "mind (intention)",
 "zh": "",
 "zh_cn": "",
 "term": "အကြံ",
@@ -63001,10 +63108,10 @@
 "en": "mist",
 "zh": "薄霧",
 "zh_cn": "",
-"term": "နှင်း",
+"term": "မြူ",
 "others": [
-"မြူ",
-"မြူခိုး"
+"မြူခိုး",
+"နှင်း"
 ],
 "status": "rec",
 "domains": [
@@ -63972,11 +64079,11 @@
 "en": "Moon",
 "zh": "",
 "zh_cn": "",
-"term": "စန္ဒါ",
+"term": "လ",
 "others": [
 "စန်း",
-"လ",
-"သော်တာ"
+"သော်တာ",
+"စန္ဒါ"
 ],
 "status": "rec",
 "domains": [
@@ -64667,8 +64774,10 @@
 "en": "mud",
 "zh": "泥、泥土、泥漿",
 "zh_cn": "",
-"term": "ဗွက်",
-"others": [],
+"term": "ရွှံ့",
+"others": [
+"ဗွက်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -65661,12 +65770,13 @@
 "en": "Myanmar",
 "zh": "",
 "zh_cn": "",
-"term": "ဗမာ",
+"term": "မြန်မာ",
 "others": [
 "မြန်မာပြည်",
 "ဗမာပြည်",
 "ပြည်ထောင်စုမြန်မာနိုင်ငံတော်",
-"မြန်မာနိုင်ငံ"
+"မြန်မာနိုင်ငံ",
+"ဗမာ"
 ],
 "status": "rec",
 "domains": [
@@ -65900,15 +66010,15 @@
 },
 {
 "id": "name",
-"en": "name",
+"en": "name (give a name)",
 "zh": "取名、叫、命名",
 "zh_cn": "",
-"term": "မှည့်",
+"term": "အမည်မှည့်",
 "others": [
 "ပညတ်",
-"အမည်မှည့်",
 "သမုတ်",
-"အမည်"
+"အမည်",
+"မှည့်"
 ],
 "status": "rec",
 "domains": [
@@ -66123,10 +66233,11 @@
 "en": "narrative",
 "zh": "敘述、故事",
 "zh_cn": "",
-"term": "ပုံ",
+"term": "ဇာတ်ကြောင်း",
 "others": [
 "ဇာတ်လမ်း",
-"ပုံပြင်"
+"ပုံပြင်",
+"ပုံ"
 ],
 "status": "rec",
 "domains": [
@@ -67699,7 +67810,7 @@
 "en": "noble",
 "zh": "崇高的、高尚的、高潔的",
 "zh_cn": "",
-"term": "မဟာ",
+"term": "မြင့်မြတ်",
 "others": [],
 "status": "rec",
 "domains": [
@@ -68266,9 +68377,9 @@
 "en": "noun",
 "zh": "名詞",
 "zh_cn": "",
-"term": "နာမ",
+"term": "နာမ်",
 "others": [
-"နာမ်"
+"နာမ"
 ],
 "status": "rec",
 "domains": [
@@ -68313,9 +68424,9 @@
 "en": "now",
 "zh": "",
 "zh_cn": "",
-"term": "ခု",
+"term": "ယခု",
 "others": [
-"ယခု"
+"ခု"
 ],
 "status": "rec",
 "domains": [
@@ -68428,8 +68539,10 @@
 "en": "number",
 "zh": "數、數字、數目",
 "zh_cn": "",
-"term": "နံပါတ်",
-"others": [],
+"term": "အရေအတွက်",
+"others": [
+"နံပါတ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -69615,12 +69728,47 @@
 "sense": 0
 },
 {
+"id": "orange-colour",
+"en": "orange (colour)",
+"zh": "橘色",
+"zh_cn": "",
+"term": "လိမ္မော်ရောင်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အနီနဲ့ အဝါကြား လိမ္မော်သီးလို အရောင်ပါ။",
+"def_en": "The colour between red and yellow, like an orange.",
+"def_zh": "介於紅和黃之間、像柳丁的顏色。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=orange"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
 "id": "orange",
-"en": "orange",
+"en": "orange (tree)",
 "zh": "柑桔、橙樹",
 "zh_cn": "",
-"term": "ကမ္ဗလာ",
-"others": [],
+"term": "လိမ္မော်ပင်",
+"others": [
+"ကမ္ဗလာ"
+],
 "status": "rec",
 "domains": [
 "agri"
@@ -69656,39 +69804,6 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
-"examples": [],
-"sense": 0
-},
-{
-"id": "orange-colour",
-"en": "orange (colour)",
-"zh": "橘色",
-"zh_cn": "",
-"term": "လိမ္မော်ရောင်",
-"others": [],
-"status": "rec",
-"domains": [
-"daily"
-],
-"wf": [
-"existing"
-],
-"sci": "",
-"form": "",
-"def_my": "အနီနဲ့ အဝါကြား လိမ္မော်သီးလို အရောင်ပါ။",
-"def_en": "The colour between red and yellow, like an orange.",
-"def_zh": "介於紅和黃之間、像柳丁的顏色。",
-"note_my": "",
-"note_en": "",
-"note_zh": "",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=orange"
-}
-],
-"reviewed": false,
-"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -70135,8 +70250,10 @@
 "en": "organization",
 "zh": "團體、機構、組織",
 "zh_cn": "",
-"term": "အဖွဲ့",
-"others": [],
+"term": "အဖွဲ့အစည်း",
+"others": [
+"အဖွဲ့"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -70276,7 +70393,7 @@
 "en": "orotund",
 "zh": "",
 "zh_cn": "",
-"term": "လုံး",
+"term": "ဩဇာရှိ",
 "others": [],
 "status": "rec",
 "domains": [
@@ -71863,11 +71980,11 @@
 "en": "path",
 "zh": "小徑、小道、旅程",
 "zh_cn": "",
-"term": "ကြောင်း",
+"term": "လမ်းကြောင်း",
 "others": [
 "လူသွားလမ်း",
 "လမ်း",
-"လမ်းကြောင်း"
+"ကြောင်း"
 ],
 "status": "rec",
 "domains": [
@@ -72950,8 +73067,10 @@
 "en": "period (punctuation)",
 "zh": "句號、句點",
 "zh_cn": "",
-"term": "။",
-"others": [],
+"term": "ပုဒ်မ",
+"others": [
+"။"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -73102,10 +73221,10 @@
 "en": "person",
 "zh": "個人、個體、凡人",
 "zh_cn": "",
-"term": "မနုဿ",
+"term": "လူ",
 "others": [
-"လူ",
-"ပုဂ္ဂိုလ်"
+"ပုဂ္ဂိုလ်",
+"မနုဿ"
 ],
 "status": "rec",
 "domains": [
@@ -73795,10 +73914,11 @@
 "en": "picture",
 "zh": "",
 "zh_cn": "",
-"term": "ရုပ်",
+"term": "ရုပ်ပုံ",
 "others": [
 "အရုပ်",
-"ပန်းချီကား"
+"ပန်းချီကား",
+"ရုပ်"
 ],
 "status": "rec",
 "domains": [
@@ -74108,10 +74228,10 @@
 "en": "pipe (cylinder)",
 "zh": "筒、管、管子",
 "zh_cn": "",
-"term": "ပြောင်း",
+"term": "ပြွန်",
 "others": [
-"ပြွန်",
-"ပိုက်"
+"ပိုက်",
+"ပြောင်း"
 ],
 "status": "rec",
 "domains": [
@@ -74153,7 +74273,7 @@
 },
 {
 "id": "pipe-tube",
-"en": "pipe (tube)",
+"en": "pipe (for smoking)",
 "zh": "",
 "zh_cn": "",
 "term": "ဆေးတံ",
@@ -74279,10 +74399,8 @@
 "en": "plan",
 "zh": "計劃、設計",
 "zh_cn": "",
-"term": "စနစ်",
-"others": [
-"အစီအစဉ်"
-],
+"term": "အစီအစဉ်",
+"others": [],
 "status": "rec",
 "domains": [
 "general"
@@ -76950,8 +77068,10 @@
 "en": "preempt (get)",
 "zh": "",
 "zh_cn": "",
-"term": "ဦး",
-"others": [],
+"term": "ဦးအောင်ယူ",
+"others": [
+"ဦး"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -76987,8 +77107,10 @@
 "en": "preempt (supplant)",
 "zh": "替換",
 "zh_cn": "",
-"term": "ဦး",
-"others": [],
+"term": "နေရာယူ",
+"others": [
+"ဦး"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -77948,11 +78070,13 @@
 },
 {
 "id": "prosecute",
-"en": "prosecute",
+"en": "prosecute (carry out)",
 "zh": "從事、從事於、實行",
 "zh_cn": "",
-"term": "ပြု",
-"others": [],
+"term": "ဆောင်ရွက်",
+"others": [
+"ပြု"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -78403,8 +78527,10 @@
 "en": "pulp",
 "zh": "果肉",
 "zh_cn": "",
-"term": "အသား",
-"others": [],
+"term": "အသီးအသား",
+"others": [
+"အသား"
+],
 "status": "rec",
 "domains": [
 "agri"
@@ -78620,9 +78746,9 @@
 "en": "purpose",
 "zh": "意圖、打算、目標",
 "zh_cn": "",
-"term": "အကြံ",
+"term": "ရည်ရွယ်ချက်",
 "others": [
-"ရည်ရွယ်ချက်"
+"အကြံ"
 ],
 "status": "rec",
 "domains": [
@@ -78693,8 +78819,10 @@
 "en": "pursue",
 "zh": "從事、實行、繼續",
 "zh_cn": "",
-"term": "ပြု",
-"others": [],
+"term": "ဆက်လက်ဆောင်ရွက်",
+"others": [
+"ပြု"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -80797,8 +80925,10 @@
 "en": "renege",
 "zh": "毀約、違約、食言",
 "zh_cn": "",
-"term": "ဖျက်",
-"others": [],
+"term": "ကတိဖျက်",
+"others": [
+"ဖျက်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -81528,9 +81658,10 @@
 "en": "resound",
 "zh": "使迴響、反響、迴響",
 "zh_cn": "",
-"term": "ထစ်ကြူး",
+"term": "ပဲ့တင်ထပ်",
 "others": [
-"ထစ်ကြိုး"
+"ထစ်ကြိုး",
+"ထစ်ကြူး"
 ],
 "status": "rec",
 "domains": [
@@ -82509,8 +82640,10 @@
 "en": "rise",
 "zh": "上升、上漲、價值增加",
 "zh_cn": "",
-"term": "ကြီး",
-"others": [],
+"term": "တက်",
+"others": [
+"ကြီး"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -82786,8 +82919,10 @@
 "en": "roll out",
 "zh": "",
 "zh_cn": "",
-"term": "ခင်း",
-"others": [],
+"term": "ဖြန့်ခင်း",
+"others": [
+"ခင်း"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -83371,8 +83506,10 @@
 "en": "rotund",
 "zh": "",
 "zh_cn": "",
-"term": "လုံး",
-"others": [],
+"term": "လုံးဝိုင်း",
+"others": [
+"လုံး"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -83598,7 +83735,7 @@
 "en": "rule",
 "zh": "準則、慣例、規則",
 "zh_cn": "",
-"term": "စနစ်",
+"term": "စည်းမျဉ်း",
 "others": [],
 "status": "rec",
 "domains": [
@@ -86064,11 +86201,13 @@
 },
 {
 "id": "seal",
-"en": "seal",
+"en": "seal (affix a seal)",
 "zh": "",
 "zh_cn": "",
-"term": "နှိပ်",
-"others": [],
+"term": "တံဆိပ်နှိပ်",
+"others": [
+"နှိပ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -87049,7 +87188,7 @@
 },
 {
 "id": "sense",
-"en": "sense",
+"en": "sense (meaning)",
 "zh": "含義、意義",
 "zh_cn": "",
 "term": "အဓိပ္ပါယ်",
@@ -87533,43 +87672,6 @@
 "sense": 0
 },
 {
-"id": "set",
-"en": "set",
-"zh": "",
-"zh_cn": "",
-"term": "သွင်း",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"existing"
-],
-"sci": "",
-"form": "",
-"def_my": "",
-"def_en": "Put into a position that will restore a normal state.",
-"def_zh": "",
-"note_my": "",
-"note_en": "",
-"note_zh": "",
-"refs": [
-{
-"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
-"url": "https://github.com/myanmaropenwordnet/mow"
-},
-{
-"text": "Princeton WordNet 3.0 (English definitions)",
-"url": "https://wordnet.princeton.edu/"
-}
-],
-"reviewed": false,
-"added": "2026-12-06",
-"examples": [],
-"sense": 0
-},
-{
 "id": "set-collection",
 "en": "set (collection)",
 "zh": "一套、一組",
@@ -87632,6 +87734,43 @@
 ],
 "reviewed": false,
 "added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "set",
+"en": "set (put back in place)",
+"zh": "",
+"zh_cn": "",
+"term": "သွင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "",
+"def_en": "Put into a position that will restore a normal state.",
+"def_zh": "",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "Princeton WordNet 3.0 (English definitions)",
+"url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
 "examples": [],
 "sense": 0
 },
@@ -87881,7 +88020,7 @@
 "en": "shininess",
 "zh": "",
 "zh_cn": "",
-"term": "ရည်",
+"term": "တောက်ပမှု",
 "others": [],
 "status": "rec",
 "domains": [
@@ -88776,8 +88915,10 @@
 "en": "sin",
 "zh": "犯罪、罪、過失",
 "zh_cn": "",
-"term": "မှားယွင်းခြင်း",
-"others": [],
+"term": "အပြစ်",
+"others": [
+"မှားယွင်းခြင်း"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -89112,10 +89253,10 @@
 "en": "skill",
 "zh": "成就、技能、技藝",
 "zh_cn": "",
-"term": "ပညာ",
+"term": "ကျွမ်းကျင်မှု",
 "others": [
 "အတတ်",
-"ကျွမ်းကျင်မှု"
+"ပညာ"
 ],
 "status": "rec",
 "domains": [
@@ -91176,8 +91317,10 @@
 "en": "solid (matter)",
 "zh": "固體",
 "zh_cn": "",
-"term": "ခဲ",
-"others": [],
+"term": "အစိုင်အခဲ",
+"others": [
+"ခဲ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -92148,9 +92291,9 @@
 "en": "species",
 "zh": "物種",
 "zh_cn": "",
-"term": "မျိုး",
+"term": "မျိုးစိတ်",
 "others": [
-"မျိုးစိတ်"
+"မျိုး"
 ],
 "status": "rec",
 "domains": [
@@ -92684,12 +92827,12 @@
 },
 {
 "id": "stamp",
-"en": "stamp",
+"en": "stamp (imprint)",
 "zh": "",
 "zh_cn": "",
-"term": "နှိပ်",
+"term": "တံဆိပ်ရိုက်",
 "others": [
-"တံဆိပ်ခေါင်း"
+"နှိပ်"
 ],
 "status": "rec",
 "domains": [
@@ -92722,6 +92865,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "stamp-postage",
+"en": "stamp (postage)",
+"zh": "郵票",
+"zh_cn": "",
+"term": "တံဆိပ်ခေါင်း",
+"others": [
+"စာအိတ်ခေါင်း"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "စာပို့ခ ပေးပြီးကြောင်း စာအိတ်ပေါ် ကပ်တဲ့ စက္ကူလေးပါ။",
+"def_en": "A small piece of paper stuck on a letter to show the postage is paid.",
+"def_zh": "貼在信封上、表示已付郵資的小紙片。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=stamp"
+}
+],
+"reviewed": false,
+"added": "2026-12-08",
 "examples": [],
 "sense": 0
 },
@@ -93869,8 +94047,10 @@
 "en": "striped",
 "zh": "",
 "zh_cn": "",
-"term": "ကျား",
-"others": [],
+"term": "အစင်းကြောင်း",
+"others": [
+"ကျား"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -93906,9 +94086,9 @@
 "en": "student",
 "zh": "學生、弟子",
 "zh_cn": "",
-"term": "ကျောင်းသူ",
+"term": "ကျောင်းသား",
 "others": [
-"ကျောင်းသား"
+"ကျောင်းသူ"
 ],
 "status": "rec",
 "domains": [
@@ -94275,10 +94455,8 @@
 "en": "sufficiently",
 "zh": "",
 "zh_cn": "",
-"term": "စို့စို့ပို့ပို့",
-"others": [
-"လုံလုံလောက်လောက်"
-],
+"term": "လုံလုံလောက်လောက်",
+"others": [],
 "status": "rec",
 "domains": [
 "general"
@@ -94589,9 +94767,9 @@
 "en": "sun",
 "zh": "太陽、日",
 "zh_cn": "",
-"term": "သူရကန်",
+"term": "နေ",
 "others": [
-"နေ"
+"သူရကန်"
 ],
 "status": "rec",
 "domains": [
@@ -94929,8 +95107,10 @@
 "en": "support (influence)",
 "zh": "",
 "zh_cn": "",
-"term": "မ",
-"others": [],
+"term": "အထောက်အပံ့",
+"others": [
+"မ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -94966,9 +95146,9 @@
 "en": "support (verb)",
 "zh": "援助、支援",
 "zh_cn": "",
-"term": "မစ",
+"term": "ထောက်ခံ",
 "others": [
-"ထောက်ခံ"
+"မစ"
 ],
 "status": "rec",
 "domains": [
@@ -96887,9 +97067,9 @@
 "en": "technique",
 "zh": "",
 "zh_cn": "",
-"term": "အတတ်",
+"term": "နည်းပညာ",
 "others": [
-"နည်းပညာ"
+"အတတ်"
 ],
 "status": "rec",
 "domains": [
@@ -97120,8 +97300,10 @@
 "en": "template",
 "zh": "",
 "zh_cn": "",
-"term": "အတိုင်း",
-"others": [],
+"term": "ပုံစံ",
+"others": [
+"အတိုင်း"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -97229,8 +97411,10 @@
 "en": "tense",
 "zh": "",
 "zh_cn": "",
-"term": "တက်",
-"others": [],
+"term": "တင်းမာ",
+"others": [
+"တက်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -97841,10 +98025,10 @@
 },
 {
 "id": "thick",
-"en": "thick",
+"en": "thick (abounding)",
 "zh": "",
 "zh_cn": "",
-"term": "မို",
+"term": "ထူထပ်",
 "others": [],
 "status": "rec",
 "domains": [
@@ -98037,7 +98221,7 @@
 "en": "thoroughly (adverb, 2)",
 "zh": "",
 "zh_cn": "",
-"term": "ဘယ်ပြန်ညာပြန်",
+"term": "လုံးဝ",
 "others": [],
 "status": "rec",
 "domains": [
@@ -98213,9 +98397,9 @@
 "en": "thunder",
 "zh": "",
 "zh_cn": "",
-"term": "မိုးကြိုး",
+"term": "မိုးချုန်းသံ",
 "others": [
-"မိုးချုန်းသံ"
+"မိုးကြိုး"
 ],
 "status": "rec",
 "domains": [
@@ -98297,8 +98481,10 @@
 "en": "thunderclap",
 "zh": "",
 "zh_cn": "",
-"term": "မိုးကြိုး",
-"others": [],
+"term": "မိုးခြိမ်းသံ",
+"others": [
+"မိုးကြိုး"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -98334,10 +98520,8 @@
 "en": "thunderstorm",
 "zh": "",
 "zh_cn": "",
-"term": "လေမုန်တိုင်း",
-"others": [
-"မိုးသက်မုန်တိုင်း"
-],
+"term": "မိုးသက်မုန်တိုင်း",
+"others": [],
 "status": "rec",
 "domains": [
 "general"
@@ -98513,8 +98697,10 @@
 "en": "time period",
 "zh": "一段時間、時代、時期",
 "zh_cn": "",
-"term": "ခေတ်",
-"others": [],
+"term": "ကာလ",
+"others": [
+"ခေတ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -99138,8 +99324,10 @@
 "en": "touch (verb)",
 "zh": "",
 "zh_cn": "",
-"term": "စပ်",
-"others": [],
+"term": "ထိ",
+"others": [
+"စပ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -99397,9 +99585,10 @@
 "en": "trade (occupation)",
 "zh": "職業",
 "zh_cn": "",
-"term": "ပညာ",
+"term": "လက်မှုပညာ",
 "others": [
-"အတတ်"
+"အတတ်",
+"ပညာ"
 ],
 "status": "rec",
 "domains": [
@@ -99587,8 +99776,10 @@
 "en": "transience",
 "zh": "",
 "zh_cn": "",
-"term": "သင်္ခါရ",
-"others": [],
+"term": "အနိစ္စ",
+"others": [
+"သင်္ခါရ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -99767,9 +99958,9 @@
 "en": "translate",
 "zh": "口譯、翻譯、轉譯",
 "zh_cn": "",
-"term": "ယောဇနာ",
+"term": "ဘာသာပြန်",
 "others": [
-"ဘာသာပြန်"
+"ယောဇနာ"
 ],
 "status": "rec",
 "domains": [
@@ -101237,8 +101428,10 @@
 "en": "undertake",
 "zh": "",
 "zh_cn": "",
-"term": "ပြု",
-"others": [],
+"term": "ဆောင်ရွက်",
+"others": [
+"ပြု"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -103198,8 +103391,10 @@
 "en": "Virgo",
 "zh": "",
 "zh_cn": "",
-"term": "ကန်",
-"others": [],
+"term": "ကန်ရာသီ",
+"others": [
+"ကန်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -104543,11 +104738,13 @@
 },
 {
 "id": "wax",
-"en": "wax",
+"en": "wax (grow)",
 "zh": "上升、上漲、升起",
 "zh_cn": "",
-"term": "ကြီး",
-"others": [],
+"term": "ကြီးထွား",
+"others": [
+"ကြီး"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -104752,8 +104949,10 @@
 "en": "wear",
 "zh": "",
 "zh_cn": "",
-"term": "စွပ်",
-"others": [],
+"term": "ဝတ်",
+"others": [
+"စွပ်"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -104789,9 +104988,9 @@
 "en": "weather",
 "zh": "天氣、天氣條件",
 "zh_cn": "",
-"term": "ဥတု",
+"term": "ရာသီဥတု",
 "others": [
-"ရာသီဥတု"
+"ဥတု"
 ],
 "status": "rec",
 "domains": [
@@ -104914,10 +105113,10 @@
 "en": "wedding",
 "zh": "婚禮、結婚儀式",
 "zh_cn": "",
-"term": "အာဝါဟဝိဝါဟ",
+"term": "မင်္ဂလာဆောင်",
 "others": [
 "ထိမ်းမြားမင်္ဂလာ",
-"မင်္ဂလာဆောင်"
+"အာဝါဟဝိဝါဟ"
 ],
 "status": "rec",
 "domains": [
@@ -105635,10 +105834,8 @@
 "en": "whole",
 "zh": "",
 "zh_cn": "",
-"term": "တစ်လွှား",
-"others": [
-"အားလုံး"
-],
+"term": "အားလုံး",
+"others": [],
 "status": "rec",
 "domains": [
 "general"
@@ -105799,8 +105996,10 @@
 "en": "wild",
 "zh": "未經馴服的、未馴服的、生長或生活在自然狀態下的",
 "zh_cn": "",
-"term": "တော",
-"others": [],
+"term": "ရိုင်း",
+"others": [
+"တော"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -106243,8 +106442,10 @@
 "en": "wisdom",
 "zh": "",
 "zh_cn": "",
-"term": "ဉာဏ",
-"others": [],
+"term": "ဉာဏ်ပညာ",
+"others": [
+"ဉာဏ"
+],
 "status": "rec",
 "domains": [
 "general"
