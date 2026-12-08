@@ -308,6 +308,7 @@ try{S.lang=localStorage.getItem("wl-lang")||"my";S.rv=localStorage.getItem("wl-r
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const num=n=>S.lang==="my"?String(n).replace(/\d/g,d=>"၀၁၂၃၄၅၆၇၈၉"[d]):String(n);
+if(!T[S.lang])S.lang="my";
 const t=k=>T[S.lang][k];
 const domName=d=>DOM[d][0]+" "+DOM[d][LI[S.lang]];
 const bi=(x,en)=>S.lang==="en"?esc(en):`<span class="bi"><span class="my">${esc(x)}</span><span class="en">${esc(en)}</span></span>`;
@@ -479,7 +480,7 @@ document.addEventListener("click",e=>{
   if(e.target.closest("#theme")){setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");return}
   if(e.target.closest("#home")){S.q="";S.dom="";S.st="";S.wf="";S.src="";S.lim=50;$("q").value="";if(location.hash==="#words")render();return}
   const r=e.target.closest(".row");if(r){location.hash="w-"+r.dataset.id;return}
-  const l=e.target.closest(".langs button");if(l){S.lang=l.dataset.l;try{localStorage.setItem("wl-lang",S.lang)}catch(x){}render();return}
+  const l=e.target.closest(".langs button[data-l]");if(l){S.lang=l.dataset.l;try{localStorage.setItem("wl-lang",S.lang)}catch(x){}render();return}
   if(e.target.closest("#moreBtn")){S.lim+=50;renderList();return}
   const d=e.target.closest("[data-dom]");if(d){S.dom=d.dataset.dom;S.lim=50;render();return}
   const un=e.target.closest("[data-un]");if(un){S.un=!S.un;S.lim=50;render();return}
