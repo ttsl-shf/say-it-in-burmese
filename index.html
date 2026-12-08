@@ -40,7 +40,12 @@
 body{background:var(--bg);color:var(--ink);font:16px/1.6 "Padauk","Noto Sans Myanmar","Myanmar Text",system-ui,"Noto Sans TC","PingFang TC",sans-serif;overflow-x:clip;margin:0}
 .wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .lat{font-family:"Literata",Georgia,serif}
-header{border-bottom:3px solid var(--ink);padding-block:22px 14px}
+header{border-bottom:3px solid var(--ink);padding-block:14px 12px;position:sticky;top:0;z-index:50;background:var(--bg)}
+.tr{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+header .search{margin-top:12px}
+#v-words>.qbx:first-child{margin-top:0}
+[id^=w-],section,#plate{scroll-margin-top:calc(var(--hh,160px) + 8px)}
+@media(max-width:720px){.top{gap:6px}.tr{flex-direction:row;justify-content:flex-start;align-items:center;flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none;gap:4px}.tr::-webkit-scrollbar{display:none}.tr .langs,.tr .nav{flex-wrap:nowrap;flex:none}.tr .nav a,.tr .langs button{white-space:nowrap}h1{font-size:22px!important}.top{align-items:flex-start}h1{font-size:26px}.sub{display:none}header{padding-block:10px 10px}.langs button,.nav a{min-height:34px;padding:4px 9px;font-size:14px}header .search{margin-top:8px}.search input{padding:7px 0;font-size:17px}}
 .top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
 h1{font-size:clamp(30px,4.6vw,48px);line-height:1.25;margin:0;font-weight:700;letter-spacing:0}
 .sub{margin:4px 0 0;color:var(--mute);font-size:16px}
@@ -52,7 +57,7 @@ h1 a{color:inherit;text-decoration:none}
 .legend2{grid-template-columns:max-content minmax(0,1fr)}
 .langs button,.nav a{font:inherit;font-size:15px;border:1px solid var(--rule);background:none;color:var(--ink);padding:6px 12px;border-radius:4px;cursor:pointer;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
 .langs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.nav{display:flex;flex-wrap:wrap;gap:6px;margin:0}
 .nav a[aria-current=page]{border-color:var(--pr);color:var(--pr);font-weight:700}
 .proto{background:color-mix(in oklab,var(--cr) 9%,var(--bg));color:var(--ink);font-size:14px;padding:6px 0}
 .proto .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
@@ -86,7 +91,7 @@ main{padding-block:22px 48px}
 .chip[aria-pressed=true]{background:var(--pr);border-color:var(--pr);color:var(--bg)}
 .chip.st[aria-pressed=true]{background:var(--ink);border-color:var(--ink)}
 .grid{display:grid;gap:28px;margin-top:16px}
-@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}.plate{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}.plate{position:sticky;top:calc(var(--hh,0px) + 16px);align-self:start;max-height:calc(100vh - var(--hh,0px) - 32px);max-height:calc(100dvh - var(--hh,0px) - 32px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}}
 .list{border-top:1px solid var(--ink)}
 .row{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;border-bottom:1px solid var(--rule);padding:11px 6px;cursor:pointer}
 a.row{text-decoration:none}
@@ -191,21 +196,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <header><div class="wrap">
   <div class="top">
     <div><h1><a id="home" href="#words">မြန်မာလို ဘယ်လိုခေါ်မလဲ</a></h1><p class="sub" id="t2"><!--seo-sub-->ဘာသာစကားဟာ အသိပညာ ရယူဖို့ အတားအဆီး မဖြစ်သင့်ပါဘူး။ Language should never be a barrier to knowledge.<!--/seo-sub--></p></div>
+    <div class="tr">
     <div class="langs" role="group" aria-label="Language">
       <button data-l="my">မြန်မာ</button><button data-l="en">English</button><button data-l="zh">中文</button>
       <button id="inst" type="button"></button><button id="theme" type="button" aria-label="Dark mode"></button>
     </div>
+    <nav class="nav"><a href="#words" data-v="words"></a><a href="#about" data-v="about"></a><a href="#join" data-v="join"></a></nav>
+    </div>
   </div>
-  <nav class="nav"><a href="#words" data-v="words"></a><a href="#about" data-v="about"></a><a href="#join" data-v="join"></a></nav>
+  <div class="search" id="sbox">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2"/></svg>
+      <input id="q" type="search" autocomplete="off">
+      <span class="count" id="count"></span>
+  </div>
 </div></header>
 
 <main class="wrap">
   <section id="v-words">
-    <div class="search">
-      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2"/></svg>
-      <input id="q" type="search" autocomplete="off">
-      <span class="count" id="count"></span>
-    </div>
     <details class="qbx" id="qbx"><summary id="qbs"></summary><div id="qbf"></div></details>
     <div id="wow"></div>
     <div class="fpanel">
@@ -495,7 +502,7 @@ document.addEventListener("click",e=>{
   const vb=e.target.closest("[data-vote]");if(vb){const w=W.find(x=>x.id===vb.dataset.vote);if(!w)return;const v=votes();if(v[w.id])return;const f=formsOf(w)[+vb.dataset.i];sendUse(w,f);v[w.id]=f;try{localStorage.setItem("wl-vote",JSON.stringify(v))}catch(x){}VOTES[w.id]=VOTES[w.id]||{};VOTES[w.id][f]=(VOTES[w.id][f]||0)+1;renderPlate();return}
   const b=e.target.closest("[data-act]");if(b){const a=b.closest(".acts");if(a&&!(a.nextElementSibling&&a.nextElementSibling.classList.contains("msg")))a.insertAdjacentHTML("afterend",`<div class="msg">${t("nolink")}</div>`);return}
 });
-$("q").addEventListener("input",e=>{S.q=e.target.value;S.lim=50;render();
+$("q").addEventListener("input",e=>{S.q=e.target.value;S.lim=50;if(S.view!=="words"){location.hash="#words";return}render();
   // Reading stats (GoatCounter, no cookies): what people search for, and searches that find nothing.
   clearTimeout(S.gt);S.gt=setTimeout(()=>{const q=S.q.trim().toLowerCase().slice(0,60);if(q.length<2)return;const n=W.filter(hit).length;gc({path:(n?"search: ":"search-none: ")+q,title:n+" results",event:true})},1500)});
 $("rv").addEventListener("change",e=>{S.rv=e.target.checked;try{localStorage.setItem("wl-rv",S.rv?"1":"0")}catch(x){}renderPlate()});
@@ -513,6 +520,7 @@ addEventListener("beforeinstallprompt",e=>{e.preventDefault();window._bip=e;$("i
 if("serviceWorker" in navigator)addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})});
 addEventListener("hashchange",route);
 if(innerWidth<900)document.querySelector(".fgroup[open]")?.removeAttribute("open");
+{const hd=document.querySelector("header"),sh=()=>document.documentElement.style.setProperty("--hh",hd.offsetHeight+"px");sh();try{new ResizeObserver(sh).observe(hd)}catch(x){addEventListener("resize",sh)}}
 try{const q=new URLSearchParams(location.search).get("w");if(q&&!location.hash)history.replaceState(null,"","#w-"+q)}catch(x){}
 fetch("words.json").then(r=>r.json()).then(d=>{W=d;const c={};W.forEach(w=>{const k=w.en.toLowerCase();c[k]=(c[k]||0)+1});DUP=new Set(Object.keys(c).filter(k=>c[k]>1));route();loadCounts();fetch("zhs.json").then(r=>r.json()).then(z=>{ZHS=z}).catch(()=>{});fetch("zg.json").then(r=>r.json()).then(z=>{ZG=z}).catch(()=>{})}).catch(()=>{$("list").innerHTML=`<div class="empty">words.json ?</div>`});
 }
