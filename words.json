@@ -25293,6 +25293,36 @@
 "sense": 0
 },
 {
+"id": "cover-letter",
+"en": "cover letter",
+"zh": "求職信",
+"term": "မိတ်ဆက်စာ",
+"others": [
+"ကာဗာလက်တာ"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "မိတ်ဆက် (introduce) + စာ (letter)",
+"note_my": "အလုပ်လျှောက်တဲ့အခါ ကိုယ်ရေးအကျဉ်းနဲ့အတူ ပို့တဲ့ ကိုယ့်ကိုယ်ကို မိတ်ဆက်စာ။",
+"note_en": "The letter you send with your CV to introduce yourself when applying for a job.",
+"note_zh": "應徵工作時和履歷一起寄出的自我介紹信。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "cow",
 "en": "cow",
 "zh": "母牛",
@@ -26608,6 +26638,38 @@
 "def_en": "Growing a new plant from a cut piece of stem.",
 "def_zh": "剪下一段枝條插入土中繁殖新株的方法（扦插法）。",
 "sense": 0
+},
+{
+"id": "cv",
+"en": "CV (curriculum vitae) / résumé",
+"zh": "履歷",
+"term": "ကိုယ်ရေးအကျဉ်း",
+"others": [
+"ကိုယ်ရေးရာဇဝင်",
+"CV",
+"Resumé"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ကိုယ်ရေး (personal matters) + အကျဉ်း (summary)",
+"note_my": "ပညာရေး၊ အလုပ်အတွေ့အကြုံနဲ့ ကျွမ်းကျင်မှုတွေကို အကျဉ်းချုပ် ရေးထားတဲ့ စာရွက်။",
+"note_en": "A short document listing your education, work experience and skills.",
+"note_zh": "簡要列出學歷、工作經驗和技能的文件。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "cyanobacteria",
@@ -56759,6 +56821,36 @@
 "sense": 0
 },
 {
+"id": "licensed-immigration-adviser",
+"en": "licensed immigration adviser",
+"zh": "持牌移民顧問",
+"term": "လိုင်စင်ရ ရွှေ့ပြောင်းနေထိုင်ရေး အကြံပေး",
+"others": [
+"Licensed Immigration Adviser (LIA)"
+],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "လိုင်စင်ရ (licensed) + ရွှေ့ပြောင်းနေထိုင်ရေး (immigration) + အကြံပေး (adviser)",
+"note_my": "နယူးဇီလန်မှာ ဗီဇာကိစ္စ အကြံပေးဖို့ ရွှေ့ပြောင်းနေထိုင်ရေး အကြံပေးများ အာဏာပိုင်အဖွဲ့ (IAA) ရဲ့ လိုင်စင် ရထားသူ။",
+"note_en": "In New Zealand, a person licensed by the Immigration Advisers Authority (IAA) to give immigration advice.",
+"note_zh": "在紐西蘭，取得移民顧問管理局（IAA）執照、可以提供移民建議的人。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "lichen",
 "en": "lichen",
 "zh": "地衣",
@@ -81673,6 +81765,36 @@
 "sense": 0
 },
 {
+"id": "resident-visa",
+"en": "resident visa",
+"zh": "居留簽證",
+"term": "နေထိုင်ခွင့်ဗီဇာ",
+"others": [
+"Resident Visa"
+],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "နေထိုင်ခွင့် (right to live) + ဗီဇာ (visa)",
+"note_my": "နိုင်ငံတစ်ခုမှာ ရေရှည် နေထိုင်ခွင့်ပေးတဲ့ ဗီဇာ။ နယူးဇီလန်မှာ Resident Visa နဲ့ Permanent Resident Visa ဆိုပြီး ခွဲထားပါတယ်။",
+"note_en": "A visa that lets you live in a country long term. New Zealand has both a Resident Visa and a Permanent Resident Visa.",
+"note_zh": "可以在一個國家長期居住的簽證。紐西蘭分為 Resident Visa 和 Permanent Resident Visa。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "resident-withholding-tax",
 "en": "resident withholding tax (RWT)",
 "zh": "利息預扣稅（RWT）",
@@ -99944,6 +100066,34 @@
 "def_zh": ""
 },
 {
+"id": "transfer-fee",
+"en": "transfer fee (money)",
+"zh": "匯款手續費",
+"term": "ငွေလွှဲခ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ငွေ (money) + လွှဲ (transfer) + ခ (fee)",
+"note_my": "ငွေလွှဲတဲ့အခါ ပေးရတဲ့ ဝန်ဆောင်ခ။",
+"note_en": "The fee charged for sending money.",
+"note_zh": "匯款時要付的手續費。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "transience",
 "en": "transience",
 "zh": "",
@@ -107167,6 +107317,36 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "work-life-balance",
+"en": "work-life balance",
+"zh": "工作與生活平衡",
+"term": "အလုပ်နဲ့ဘဝ မျှတမှု",
+"others": [
+"အလုပ်နှင့်ဘဝ မျှတမှု"
+],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "အလုပ် (work) + နဲ့ (and) + ဘဝ (life) + မျှတမှု (balance)",
+"note_my": "အလုပ်ချိန်နဲ့ ကိုယ်ပိုင်ဘဝ၊ မိသားစု၊ ကျန်းမာရေးအတွက် အချိန်ကို မျှတအောင် ထားခြင်း။",
+"note_en": "Keeping a fair balance between time at work and time for your own life, family and health.",
+"note_zh": "在工作時間與個人生活、家庭、健康之間取得平衡。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "workshop",
