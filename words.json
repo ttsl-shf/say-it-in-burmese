@@ -123,6 +123,36 @@
 "sense": 0
 },
 {
+"id": "aboriginal-australians",
+"en": "Aboriginal Australians",
+"zh": "澳洲原住民",
+"term": "သြစတြေးလျ ဌာနေတိုင်းရင်းသား",
+"others": [
+"အဘော်ရီဂျင်နီ"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "သြစတြေးလျ (Australia) + ဌာနေ (native) + တိုင်းရင်းသား (indigenous people)",
+"note_my": "သြစတြေးလျမှာ နှစ်ပေါင်း သောင်းချီ နေထိုင်ခဲ့ကြတဲ့ မူလ တိုင်းရင်းသားတွေပါ။",
+"note_en": "The first peoples of Australia, who have lived there for tens of thousands of years.",
+"note_zh": "在澳洲生活了數萬年的原住民族。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "abortion",
 "en": "abortion",
 "zh": "墮胎、流產",
@@ -24163,6 +24193,36 @@
 "sense": 0
 },
 {
+"id": "convict",
+"en": "convict",
+"zh": "囚犯；流放犯",
+"term": "အကျဉ်းသား",
+"others": [
+"ထောင်သား"
+],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "အကျဉ်း (prison) + သား (person)",
+"note_my": "ထောင်ဒဏ် ချမှတ်ခံထားရသူပါ။ ၁၇၈၈ ကစပြီး ဗြိတိန်က သြစတြေးလျကို ပို့ခဲ့ပါတယ်။",
+"note_en": "A person serving a prison sentence. Britain transported convicts to Australia from 1788.",
+"note_zh": "被判刑的人。英國自 1788 年起把囚犯流放到澳洲。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "cooking-oil",
 "en": "cooking oil",
 "zh": "食用油",
@@ -45405,6 +45465,36 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "gold-rush",
+"en": "gold rush",
+"zh": "淘金熱",
+"term": "ရွှေတူးလှိုင်း",
+"others": [
+"ဂိုးလ်ရပ်ရှ်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ရွှေ (gold) + တူး (dig) + လှိုင်း (wave)",
+"note_my": "ရွှေတွေ့လို့ လူအများအပြား အဲဒီနေရာကို အလုံးအရင်းနဲ့ ရောက်လာကြတဲ့ ကာလပါ။",
+"note_en": "A time when many people rushed to a place after gold was found.",
+"note_zh": "發現金礦後大批人湧入的時期。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "golden-shower-tree",
@@ -67716,6 +67806,35 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "new-residents-taiwan",
+"en": "new residents (Taiwan)",
+"zh": "新住民",
+"term": "နေထိုင်သူသစ်များ",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "နေထိုင်သူ (resident) + သစ် (new) + များ (plural)",
+"note_my": "ထိုင်ဝမ်မှာ အိမ်ထောင်ပြုလို့၊ အလုပ်လုပ်ဖို့ အခြားနိုင်ငံကနေ ပြောင်းလာပြီး အခြေချသူတွေကို ခေါ်တဲ့ အသုံးပါ။",
+"note_en": "Taiwan's term for people who moved there from other countries, often through marriage or work.",
+"note_zh": "台灣對因婚姻、工作等由他國移入定居者的稱呼。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "ngo",
@@ -105978,6 +106097,34 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "white-australia-policy",
+"en": "White Australia policy",
+"zh": "白澳政策",
+"term": "လူဖြူ သြစတြေးလျ မူဝါဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "လူဖြူ (white) + သြစတြေးလျ (Australia) + မူဝါဒ (policy)",
+"note_my": "၁၉၀၁ ကနေ ၁၉၇၃ ထိ လူဖြူမဟုတ်သူတွေ သြစတြေးလျကို မဝင်နိုင်အောင် ကန့်သတ်ခဲ့တဲ့ မူဝါဒပါ။",
+"note_en": "Policies from 1901 to 1973 that kept non-white people from migrating to Australia.",
+"note_zh": "1901 至 1973 年限制非白人移民澳洲的政策。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "white-bean",

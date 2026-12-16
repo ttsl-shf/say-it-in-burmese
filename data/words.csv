@@ -2,6 +2,7 @@
 abaca,abaca,馬尼拉麻,,ငှက်ပျောလျှော်,,rec,agri,,,,ခိုင်တဲ့ အမျှင်အတွက် စိုက်တဲ့ ငှက်ပျောနဲ့ တူတဲ့ အပင်။,A banana-like plant grown for strong fibre.,類似香蕉、為了強韌纖維而種的植物。,,,,0,False,2026-12-06
 abandon,abandon,丟棄、拋棄、放棄,,စွန့်ပစ်,စွန့်;ပစ်,rec,general,existing,,,,Leave someone who needs or counts on you; leave in the lurch.,,,,,0,False,2026-12-06
 abdomen,abdomen,肚子、胃、腹,,ဗိုက်,ဝမ်းဗိုက်;ဝမ်း,rec,health,existing,,,ရင်ဘတ်နဲ့ တင်ပါးကြားက ဝမ်းဗိုက် အပိုင်း။,The region of the body of a vertebrate between the thorax and the pelvis.,胸部和臀部之間的腹部。,,,,0,False,2026-12-06
+aboriginal-australians,Aboriginal Australians,澳洲原住民,,သြစတြေးလျ ဌာနေတိုင်းရင်းသား,အဘော်ရီဂျင်နီ,rec,daily,compound,,သြစတြေးလျ (Australia) + ဌာနေ (native) + တိုင်းရင်းသား (indigenous people),,,,သြစတြေးလျမှာ နှစ်ပေါင်း သောင်းချီ နေထိုင်ခဲ့ကြတဲ့ မူလ တိုင်းရင်းသားတွေပါ။,"The first peoples of Australia, who have lived there for tens of thousands of years.",在澳洲生活了數萬年的原住民族。,0,False,
 abortion,abortion,墮胎、流產,,သားပျက်,ကိုယ်ဝန်ဖျက်မှု,rec,general,existing,,,,Termination of pregnancy.,,,,,0,False,2026-12-06
 abundant,abundant,豐富的、充裕的,,များ,,rec,general,existing,,,,Present in great quantity.,,,,,0,False,2026-12-06
 ac,AC (air conditioner),,,အေစီ,အဲကွန်း,open,daily,borrowing,,,အခန်းထဲက လေကို အေးအောင် လုပ်ပေးတဲ့ လျှပ်စစ်စက်။,A machine that cools the air in a room (air conditioner).,讓室內空氣變涼的電器（冷氣機）。,,,,1,False,2026-12-06
@@ -671,6 +672,7 @@ contour-ploughing,contour ploughing,等高耕作,,ကွန်တိုတော
 cedaw,Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW),消除對婦女一切形式歧視公約,,အမျိုးသမီးများအား နည်းမျိုးစုံဖြင့်ခွဲခြားမှုပပျောက်ရေးဆိုင်ရာ ကွန်ဗင်းရှင်း,CEDAW,rec,civic,compound,,,အမျိုးသမီးတွေအပေါ် ခွဲခြားဆက်ဆံမှု အားလုံး ပပျောက်ရေး ကုလသမဂ္ဂ သဘောတူစာချုပ်။,The UN treaty to end all discrimination against women.,聯合國消除對婦女一切歧視的條約（CEDAW）。,,,,0,False,2026-12-06
 crc,Convention on the Rights of the Child (CRC),兒童權利公約,,ကလေးအခွင့်အရေးဆိုင်ရာ ကွန်ဗင်းရှင်း,CRC,rec,civic,compound,,,ကလေးတွေရဲ့ အခွင့်အရေးကို ကာကွယ်တဲ့ ကုလသမဂ္ဂ သဘောတူစာချုပ်။,The UN treaty protecting children's rights.,保障兒童權利的聯合國條約（兒童權利公約）。,,,,0,False,2026-12-06
 refugee-convention,Convention relating to the Status of Refugees,難民地位公約,,ဒုက္ခသည်များ၏အခွင့်အရေးဆိုင်ရာကွန်ဗင်းရှင်း,,rec,civic,compound,,,ဒုက္ခသည်တွေရဲ့ အခွင့်အရေးနဲ့ ကာကွယ်မှုကို သတ်မှတ်တဲ့ ၁၉၅၁ ကုလသမဂ္ဂ သဘောတူစာချုပ်။,The 1951 UN treaty setting out refugees' rights and protection.,規定難民權利與保護的 1951 年聯合國條約（難民地位公約）。,,,,0,False,2026-12-06
+convict,convict,囚犯；流放犯,,အကျဉ်းသား,ထောင်သား,rec,law,existing,,အကျဉ်း (prison) + သား (person),,,,ထောင်ဒဏ် ချမှတ်ခံထားရသူပါ။ ၁၇၈၈ ကစပြီး ဗြိတိန်က သြစတြေးလျကို ပို့ခဲ့ပါတယ်။,A person serving a prison sentence. Britain transported convicts to Australia from 1788.,被判刑的人。英國自 1788 年起把囚犯流放到澳洲。,0,False,
 cooking-oil,cooking oil,食用油,,စားသုံးဆီ,,rec,daily,,,,ဟင်းချက်ဖို့ သုံးတဲ့ ဆီ။,Oil used for cooking food.,烹飪用的油。,,,,0,False,2026-12-06
 copper,copper,銅,,ကြေးနီ,,rec,chem,,,,လျှပ်စစ်ကြိုးနဲ့ အပင်ရောဂါဆေးမှာ သုံးတဲ့ အနီရောင် သတ္တု။,A reddish metal used in wires and in plant disease sprays.,紅色金屬，用於電線和植物病害藥劑（銅）。,,,,0,False,
 copper-sulfate,copper sulfate,硫酸銅,,ဒုတ္ထာ,,rec,chem,,,,မှိုရောဂါ ကာကွယ်ဖို့ သုံးတဲ့ အပြာရောင် ကြေးနီ ဓာတ်ဆား။,A copper salt made by the action of sulfuric acid on copper oxide.,用來防治真菌病害的藍色銅鹽（硫酸銅）。,,,,0,False,
@@ -1256,6 +1258,7 @@ goa-bean,"goa bean, winged bean",翼豆,,ပဲစောင်းလျားသ
 goat,goat,山羊、羊,,ဆိတ်,,rec,general,existing,,,,Any of numerous agile ruminants related to sheep but having a beard and straight horns.,,,,,0,False,2026-12-06
 goji-berry,goji berry,枸杞,,တရုတ်ဝံပုလွေသီး,,rec,agri,,Lycium barbarum,,ဆေးနဲ့ အစားအစာမှာ သုံးတဲ့ အနီရောင် အသီးသေးလေး။,A small red berry used in food and medicine.,用於食物和藥材的小紅果（枸杞）。,,,,0,False,
 gold,gold,金、金子,,ရွှေ,,rec,general,existing,,,,A soft yellow malleable ductile (trivalent and univalent) metallic element; occurs mainly as nuggets in rocks and alluvial deposits; does not react with most chemicals but is attacked by chlorine and aqua regia.,,,,,0,False,2026-12-06
+gold-rush,gold rush,淘金熱,,ရွှေတူးလှိုင်း,ဂိုးလ်ရပ်ရှ်,rec,daily,compound,,ရွှေ (gold) + တူး (dig) + လှိုင်း (wave),,,,ရွှေတွေ့လို့ လူအများအပြား အဲဒီနေရာကို အလုံးအရင်းနဲ့ ရောက်လာကြတဲ့ ကာလပါ။,A time when many people rushed to a place after gold was found.,發現金礦後大批人湧入的時期。,0,False,
 golden-shower-tree,golden shower tree,阿勃勒,,ငုရွှေ၀ါ,,rec,agri,,Cassia fistula,,အဝါရောင် ပန်းတွေ အပြည့် တွဲလောင်း ပွင့်တဲ့ မြန်မာ့ နှစ်သစ်ကူး ပန်းပင်။,"A tree hung with long chains of yellow flowers, linked with Burmese New Year.",垂掛滿串黃花、與緬甸新年相關的樹（阿勃勒）。,,,,0,False,
 golden-thryallis,golden thryallis,金英花/金黃花,,ခိုင်ရွှေဝါ,,rec,agri,,,,အဝါရောင် ပန်းလေးတွေ အစုလိုက် ပွင့်တဲ့ ချုံပင်။,A shrub with clusters of small yellow flowers.,開成簇小黃花的灌木（金英花）。,,,,0,False,
 golden-trumpet-tree,golden trumpet tree,黃花風鈴木,,မဟော်ကနီ,သပြေဘူတ,rec,agri,,Handroanthus chrysanthus,,နွေဦးမှာ အဝါရောင် ခရာပုံ ပန်းတွေ အပြည့် ပွင့်တဲ့ သစ်ပင်။,A tree covered in yellow trumpet-shaped flowers in spring.,春天開滿黃色喇叭形花的樹（黃花風鈴木）。,,,,0,False,
@@ -1876,6 +1879,7 @@ nettle,nettle,蕁麻,,ဖက်ယားပင်,,rec,agri,,,,အရွက်�
 neural-network,neural network,神經網路,,အာရုံခံကွန်ရက်,,rec,tech,,,,ဦးနှောက်ကို အတုယူပြီး ပုံစံတွေကို သင်ယူတဲ့ ကွန်ပျူတာစနစ်။,"A computer system that learns patterns, loosely modelled on the brain.",模仿大腦、能學習規律的電腦系統。,,,,0,False,2026-12-06
 new,new,新的、新式的、最近的,,သစ်,အသစ်,rec,general,existing,,,,Not of long duration; having just (or relatively recently) come into being or been made or acquired or discovered.,,,,,0,False,2026-12-06
 new-delhi,New Delhi,,,နယူးဒေလီမြို့,,rec,general,existing,,,,The capital of India is a division of the old city of Delhi.,,,,,0,False,2026-12-06
+new-residents-taiwan,new residents (Taiwan),新住民,,နေထိုင်သူသစ်များ,,rec,daily;law,calque,,နေထိုင်သူ (resident) + သစ် (new) + များ (plural),,,,ထိုင်ဝမ်မှာ အိမ်ထောင်ပြုလို့၊ အလုပ်လုပ်ဖို့ အခြားနိုင်ငံကနေ ပြောင်းလာပြီး အခြေချသူတွေကို ခေါ်တဲ့ အသုံးပါ။,"Taiwan's term for people who moved there from other countries, often through marriage or work.",台灣對因婚姻、工作等由他國移入定居者的稱呼。,0,False,
 ngo,NGO,非政府組織,,အစိုးရမဟုတ်သောအဖွဲ့အစည်း,,rec,work,,,,အစိုးရနဲ့ မဆိုင်တဲ့ အမြတ်မယူ အဖွဲ့အစည်း။,A non-profit group that is not part of the government.,不屬於政府的非營利團體。,,,,0,False,2026-12-06
 niagara,Niagara,,,နိုင်အာဂရာ ရေတံခွန်,,rec,general,existing,,,,Waterfall in Canada is the Horseshoe Falls; in the United States it is the American Falls.,,,,,0,False,2026-12-06
 niece,niece,,,တူမ,,rec,general,existing,,,,A daughter of your brother or sister.,,,,,0,False,2026-12-06
@@ -2953,6 +2957,7 @@ wheat,wheat,小麥,,ဂျုံ,,rec,agri,,Triticum aestivum,,ဂျုံမ�
 wheat-bran,wheat bran,麩皮,,ဂျုံဖွဲနု,,rec,agri,,,,ဂျုံ ကြိတ်တဲ့အခါ ထွက်တဲ့ အပြင်လွှာ အခွံ၊ မြေဩဇာ၊ တိရစ္ဆာန်အစာ လုပ်တယ်။,"The outer layer removed when milling wheat, used in fertiliser and feed.",磨小麥時去掉的外皮，可做肥料和飼料（麩皮）。,,,,0,False,
 wheel,wheel,輪、輪子,,ဘီး,,rec,general,existing,,,,A simple machine consisting of a circular frame with spokes (or a solid disc) that can rotate on a shaft or axle (as in vehicles or other machines).,,,,,0,False,2026-12-06
 whiskey,whiskey,威士忌、威士忌酒,,ဝီစကီ,,rec,general,existing,,,,A liquor made from fermented mash of grain.,,,,,0,False,2026-12-06
+white-australia-policy,White Australia policy,白澳政策,,လူဖြူ သြစတြေးလျ မူဝါဒ,,rec,law,calque,,လူဖြူ (white) + သြစတြေးလျ (Australia) + မူဝါဒ (policy),,,,၁၉၀၁ ကနေ ၁၉၇၃ ထိ လူဖြူမဟုတ်သူတွေ သြစတြေးလျကို မဝင်နိုင်အောင် ကန့်သတ်ခဲ့တဲ့ မူဝါဒပါ။,Policies from 1901 to 1973 that kept non-white people from migrating to Australia.,1901 至 1973 年限制非白人移民澳洲的政策。,0,False,
 white-bean,"white bean, duffin bean",白豆,,ပဲဖြူကလေး,,rec,agri,,,,အဖြူရောင် ပဲစေ့ ပြားပြား။,A flat white bean.,扁平的白色豆子（白豆）。,,,,0,False,
 white-champaca,white champaca,白玉蘭,,စံကားဖြူ,,rec,agri,,Magnolia × alba,,အဖြူရောင် အနံ့ အလွန် မွှေးတဲ့ ပန်း ပွင့်တဲ့ သစ်ပင်။,A tree with very fragrant white flowers.,開香氣濃郁白花的樹（白玉蘭）。,,,,0,False,
 white-chrysanthemum,white chrysanthemum,白菊,,ကြက်လည်ဆံ,,rec,agri,,,,အဖြူရောင် ဂန္ဓမာ ပန်း၊ လက်ဖက်ရည် ဖျော်လည်း ရတယ်။,"A white chrysanthemum, also made into tea.",白色的菊花，也可泡茶（白菊）。,,,,0,False,
