@@ -1312,6 +1312,7 @@ hanker,hanker,渴望,,တောင့်တ,တ;တမ်း;မျှော်;
 hardpan,hardpan,硬盤層,,မြေမာကြော,,rec,agri,,,,အပေါ်ယံမြေအောက်က အမြစ်နဲ့ ရေ မဖောက်နိုင်တဲ့ မာကျောတဲ့ မြေလွှာ။,A hard layer under the topsoil that roots and water cannot pass.,表土下根和水都穿不過的堅硬土層。,,,,0,False,2026-12-06
 hat,hat,帽子,,ဦးထုပ်,,rec,general,existing,,,,Headdress that protects the head from bad weather; has shaped crown and usually a brim.,,,,,0,False,2026-12-06
 hatchery,hatchery,孵化場,,ငါးသားပေါက်ထုတ်လုပ်ရေး,,rec,agri,,,,ငါးသားပေါက်၊ ကြက်ပေါက် ဖောက်ပြီး ပြုစုတဲ့ နေရာ။,A place where fish or chicks are hatched and raised young.,孵化並培育魚苗或雛雞的場所。,,,,0,False,2026-12-06
+hate-crime,hate crime,仇恨犯罪,,အမုန်းစိတ်ကြောင့် ကျူးလွန်တဲ့ ရာဇဝတ်မှု,အမုန်းတရား ရာဇဝတ်မှု;ဟိတ်ခ်ရိုင်း,rec,law,phrase,,အမုန်းစိတ် (hatred) + ကြောင့် (because of) + ကျူးလွန်တဲ့ (committed) + ရာဇဝတ်မှု (crime),,,,လူမျိုး၊ ဘာသာ စတာတွေကြောင့် ပစ်မှတ်ထားပြီး ကျူးလွန်တဲ့ ရာဇဝတ်မှုပါ။,"A crime in which the victim is targeted because of race, religion or similar.",因種族、宗教等原因而針對受害者的犯罪。,0,False,
 hawksbill-turtle,hawksbill turtle,玳瑁,,လိပ်ကြက်တူရွေး,,rec,agri,,,,ကြက်တူရွေးလို နှုတ်သီးကောက်တဲ့ ပင်လယ်လိပ်။,A sea turtle with a hooked beak like a parrot.,嘴部像鸚鵡般彎鉤的海龜。,,,,0,False,2026-12-06
 headmaster,headmaster,,,ကျောင်းအုပ်ဆရာကြီး,ကျောင်းအုပ်ကြီး;ကျောင်းအုပ်ဆရာမကြီး,rec,general,existing,,,,Presiding officer of a school.,,,,,0,False,2026-12-06
 healing-and-reconciliation,healing and reconciliation,療癒與和解,,ကြေရာကြေကြောင်းနှင့်ပြန်လည်သင့်မြတ်စေခြင်း,,rec,civic,compound,,,ပဋိပက္ခ ပြီးနောက် စိတ်ဒဏ်ရာ ပျောက်ပြီး ပြန်လည် သင့်မြတ်အောင် လုပ်တာ။,Recovering from the harm of conflict and restoring relationships.,衝突後療癒創傷、修復關係（療癒與和解）。,,,,0,False,2026-12-06
@@ -1429,6 +1430,7 @@ interest,interest,利息,,အတိုး,,rec,general,existing,,,,A fixed charg
 interest-curiosity,interest (curiosity),興趣,,စိတ်ဝင်စားမှု,,rec,daily,existing,,,တစ်ခုခုကို ပိုသိချင်တာ ဒါမှမဟုတ် လုပ်ချင်တဲ့ စိတ်ပါ။,Wanting to know more about something or to do it.,想多了解或想做某件事的心情。,,,,0,False,2026-12-08
 interest-rate,interest rate,利率,,အတိုးနှုန်း,,rec,daily,existing,,အတိုး (interest) + နှုန်း (rate),,,,,,,0,False,2026-12-07
 international,international,國際的,,အပြည်ပြည်ဆိုင်ရာ,,rec,general,existing,,,,Concerning or belonging to all or at least two or more nations.,,,,,0,False,2026-12-06
+international-migrants-day,International Migrants Day,國際移民日,,နိုင်ငံတကာ ရွှေ့ပြောင်းနေထိုင်သူများနေ့,,rec,law;daily,compound,,နိုင်ငံတကာ (international) + ရွှေ့ပြောင်းနေထိုင်သူများ (migrants) + နေ့ (day),,,,ကုလသမဂ္ဂက သတ်မှတ်ထားတဲ့ ဒီဇင်ဘာ ၁၈ ရက်နေ့ပါ။,"18 December, proclaimed by the United Nations.",聯合國訂定的 12 月 18 日。,0,False,
 internet,internet,網際網路,,အင်တာနက်,,open,tech,borrowing,,,ကမ္ဘာတစ်ဝှမ်းက ကွန်ပြူတာတွေကို ချိတ်ဆက်ထားတဲ့ ကွန်ရက်ကြီး။,A computer network consisting of a worldwide network of computer networks that use the TCP/IP network protocols to facilitate data transmission and exchange.,連接全世界電腦的網際網路。,,,,0,False,2026-12-06
 interpreter,interpreter,,,စကားပြန်,,rec,general,existing,,,,Someone who mediates between speakers of different languages.,,,,,0,False,2026-12-06
 interrupt-act,interrupt (act),,,နှောင့်ယှက်,နှောင့်,rec,general,existing,,,,Destroy the peace or tranquility of.,,,,,3,False,2026-12-06
@@ -1729,6 +1731,7 @@ middle-part,middle (part),中期、中間,,အလယ်,မဇ္ဇိမ,rec,g
 middle-point,middle (point),中、中期、中間,,အလယ်,မဇ္ဇိမ,rec,general,existing,,,,Time between the beginning and the end of a temporal period.,,,,,4,False,2026-12-06
 middle-ages,Middle Ages,中世紀、中古、中古時代,,အလယ်ခေတ်,အမှောင်ခေတ်,rec,general,existing,,,,The period of history between classical antiquity and the Italian Renaissance.,,,,,0,False,2026-12-06
 midwife,midwife,,,ဝမ်းဆွဲ,,rec,general,existing,,,,A woman skilled in aiding the delivery of babies.,,,,,0,False,2026-12-06
+migrant,migrant,移民,,ရွှေ့ပြောင်းနေထိုင်သူ,ရွှေ့ပြောင်းလာသူ;မိုက်ဂရန့်,rec,law;daily,compound,,ရွှေ့ပြောင်း (move) + နေထိုင် (live) + သူ (person),,,,နေရပ်ကနေ အခြားနေရာ၊ အခြားနိုင်ငံကို ပြောင်းရွှေ့နေထိုင်သူပါ။,A person who moves to live in another place or country.,離開原居地、到其他地方或國家生活的人。,0,False,
 mile,mile,,,မိုင်,,open,transport,borrowing,,,အလျားကို တိုင်းတဲ့ ယူနစ်၊ ကီလိုမီတာ ၁.၆ ခန့်။,"A unit of distance, about 1.6 kilometres.",距離單位，約 1.6 公里（英里）。,,,,0,False,2026-12-06
 military-adjective,military (adjective),,,စစ်,,rec,general,existing,,,,Associated with or performed by members of the armed services as contrasted with civilians.,,,,,4,False,2026-12-06
 military-adjective-2,"military (adjective, 2)",軍事的、戰爭的,,စစ်,,rec,general,existing,,,,Of or relating to the study of the principles of warfare.,,,,,2,False,2026-12-06
@@ -2118,6 +2121,7 @@ political-participation,political participation,政治參與,,နိုင်င
 political-rights,political rights,政治權利,,နိုင်ငံရေးအခွင့်အရေးများ,နိုင်ငံရေးအခွင့်အရေး,rec,civic,compound,,,မဲပေးခွင့်၊ ရွေးကောက်ခံခွင့် စတဲ့ နိုင်ငံရေးမှာ ပါဝင်ခွင့်တွေ။,"Rights to take part in politics, such as voting and standing for office.",參與政治的權利，例如投票權和被選舉權（政治權利）。,,,,0,False,2026-12-06
 politician,politician,從政者、政客、政治家,,နိုင်ငံရေးသမား,,rec,general,existing,,,,A person active in party politics.,,,,,0,False,2026-12-06
 politics,politics,政治,,နိုင်ငံရေး,,rec,general,existing,,,,Social relations involving intrigue to gain authority or power.,,,,,0,False,2026-12-06
+poll-tax,poll tax,人頭稅,,ခေါင်းခွန်,ပိုးလ်တက်စ်,rec,law,existing,,ခေါင်း (head) + ခွန် (tax),,,,လူတစ်ဦးချင်းအလိုက် ကောက်တဲ့ အခွန်ပါ။ နယူးဇီလန်မှာ ၁၈၈၁ ကနေ ၁၉၄၄ ထိ တရုတ်လူမျိုး ရွှေ့ပြောင်းနေထိုင်သူတွေဆီက ကောက်ခဲ့ပါတယ်။,A fixed tax per person. New Zealand charged it on Chinese migrants from 1881 to 1944.,按人頭徵收的稅。紐西蘭 1881 至 1944 年曾向華人移民徵收。,0,False,
 pollination,pollination,授粉,,ဝတ်မှုံကူးခြင်း,,rec,agri,,,,အစေ့ဖြစ်အောင် ဝတ်မှုံ ပန်းဆီ ကူးခြင်း။,Pollen moving to a flower so it can make seed.,花粉傳到花上使其結籽。,,,,0,False,2026-12-06
 polling-areas,polling areas,投票區域,,မဲပေးရန်နေရာ,,rec,civic,compound,,,မဲဆန္ဒရှင်တွေ မဲပေးဖို့ သတ်မှတ်ထားတဲ့ နယ်မြေ။,The areas set for voters to vote in.,指定選民投票的區域（投票區域）。,,,,0,False,2026-12-06
 polling-booth,polling booth,圈票處,,ဆန္ဒပြုခန်း,မဲပေးခန်း,rec,civic,compound,,,မဲရုံထဲမှာ တစ်ယောက်တည်း လျှို့ဝှက်စွာ မဲပေးတဲ့ အခန်းငယ်။,The small private space in a polling station where you mark your ballot.,投票所內讓選民私下圈票的隔間（圈票處）。,,,,0,False,2026-12-06
@@ -2211,6 +2215,7 @@ quorum,quorum,法定人數,,အနည်းဆုံးလိုအပ်သည�
 quota,quota,配額,,ခွဲတမ်း,ကိုတာ;ဝေစု;ကန့်သတ်ပမာဏ,rec,civic,existing,,,အုပ်စု တစ်ခုအတွက် သတ်မှတ်ပေးထားတဲ့ အရေအတွက် ဒါမှမဟုတ် အချိုး။,A fixed number or share set aside for a group.,為某群體保留的固定數量或比例（配額）。,,,,0,False,2026-12-06
 race,race,人種、種族,,လူမျိုး,လူမျိုးနွယ်,rec,general;civic,existing,,,,People who are believed to belong to the same genetic stock.,,,,,0,False,2026-12-06
 race-competition,race (competition),賽跑、競賽,,ပြိုင်ပွဲ,,rec,daily,existing,,,ဘယ်သူ အမြန်ဆုံးလဲ ယှဉ်ပြိုင်တဲ့ ပွဲပါ။,A competition to see who is fastest.,比誰最快的比賽。,,,,0,False,2026-12-08
+racism,racism,種族歧視,,လူမျိုးရေးခွဲခြားမှု,လူမျိုးခွဲခြားမှု;ရေစစ်ဇင်,rec,law;daily,compound,,လူမျိုး (race) + ရေး (matter) + ခွဲခြား (separate) + မှု (-ness),,,,လူမျိုး၊ အသားအရည်ကြောင့် လူတစ်ယောက်ကို နှိမ့်ချ ဆက်ဆံခြင်းပါ။,Treating people as lesser because of their race or skin colour.,因種族或膚色而輕視、差別對待他人。,0,False,
 radicle,radicle,胚根,,အမြစ်လောင်း,,rec,agri,,,,မျိုးစေ့ကနေ ပထမဆုံး ထွက်လာတဲ့ အမြစ်။,The first root that comes out of a seed.,種子長出的第一條根。,,,,0,False,2026-12-06
 radio,radio,,,ရေဒီယို,ရေဒီယိုအသံဖမ်းစက်,open,daily,borrowing,,,လေထဲက လှိုင်းကနေ အသံ၊ သတင်း၊ သီချင်းတွေ နားထောင်တဲ့ စက်။,"A device for listening to broadcast sound, news and music.",接收廣播聲音的收音機。,တချို့က လေဒီယို လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written လေဒီယို, which does not match the pronunciation.",,0,False,2026-12-06
 railway-station,railway station,,,ဘူတာရုံ,ဘူတာ,rec,general,existing,,,,Terminal where trains load or unload passengers or goods.,,,,,0,False,2026-12-06

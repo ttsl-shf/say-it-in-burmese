@@ -47362,6 +47362,37 @@
 "sense": 0
 },
 {
+"id": "hate-crime",
+"en": "hate crime",
+"zh": "仇恨犯罪",
+"term": "အမုန်းစိတ်ကြောင့် ကျူးလွန်တဲ့ ရာဇဝတ်မှု",
+"others": [
+"အမုန်းတရား ရာဇဝတ်မှု",
+"ဟိတ်ခ်ရိုင်း"
+],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "အမုန်းစိတ် (hatred) + ကြောင့် (because of) + ကျူးလွန်တဲ့ (committed) + ရာဇဝတ်မှု (crime)",
+"note_my": "လူမျိုး၊ ဘာသာ စတာတွေကြောင့် ပစ်မှတ်ထားပြီး ကျူးလွန်တဲ့ ရာဇဝတ်မှုပါ။",
+"note_en": "A crime in which the victim is targeted because of race, religion or similar.",
+"note_zh": "因種族、宗教等原因而針對受害者的犯罪。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "hawksbill-turtle",
 "en": "hawksbill turtle",
 "zh": "玳瑁",
@@ -51648,6 +51679,35 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "international-migrants-day",
+"en": "International Migrants Day",
+"zh": "國際移民日",
+"term": "နိုင်ငံတကာ ရွှေ့ပြောင်းနေထိုင်သူများနေ့",
+"others": [],
+"status": "rec",
+"domains": [
+"law",
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "နိုင်ငံတကာ (international) + ရွှေ့ပြောင်းနေထိုင်သူများ (migrants) + နေ့ (day)",
+"note_my": "ကုလသမဂ္ဂက သတ်မှတ်ထားတဲ့ ဒီဇင်ဘာ ၁၈ ရက်နေ့ပါ။",
+"note_en": "18 December, proclaimed by the United Nations.",
+"note_zh": "聯合國訂定的 12 月 18 日。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "internet",
@@ -62499,6 +62559,38 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "migrant",
+"en": "migrant",
+"zh": "移民",
+"term": "ရွှေ့ပြောင်းနေထိုင်သူ",
+"others": [
+"ရွှေ့ပြောင်းလာသူ",
+"မိုက်ဂရန့်"
+],
+"status": "rec",
+"domains": [
+"law",
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ရွှေ့ပြောင်း (move) + နေထိုင် (live) + သူ (person)",
+"note_my": "နေရပ်ကနေ အခြားနေရာ၊ အခြားနိုင်ငံကို ပြောင်းရွှေ့နေထိုင်သူပါ။",
+"note_en": "A person who moves to live in another place or country.",
+"note_zh": "離開原居地、到其他地方或國家生活的人。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "mile",
@@ -76166,6 +76258,36 @@
 "sense": 0
 },
 {
+"id": "poll-tax",
+"en": "poll tax",
+"zh": "人頭稅",
+"term": "ခေါင်းခွန်",
+"others": [
+"ပိုးလ်တက်စ်"
+],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ခေါင်း (head) + ခွန် (tax)",
+"note_my": "လူတစ်ဦးချင်းအလိုက် ကောက်တဲ့ အခွန်ပါ။ နယူးဇီလန်မှာ ၁၈၈၁ ကနေ ၁၉၄၄ ထိ တရုတ်လူမျိုး ရွှေ့ပြောင်းနေထိုင်သူတွေဆီက ကောက်ခဲ့ပါတယ်။",
+"note_en": "A fixed tax per person. New Zealand charged it on Chinese migrants from 1881 to 1944.",
+"note_zh": "按人頭徵收的稅。紐西蘭 1881 至 1944 年曾向華人移民徵收。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "pollination",
 "en": "pollination",
 "zh": "授粉",
@@ -79475,6 +79597,38 @@
 "added": "2026-12-08",
 "examples": [],
 "sense": 0
+},
+{
+"id": "racism",
+"en": "racism",
+"zh": "種族歧視",
+"term": "လူမျိုးရေးခွဲခြားမှု",
+"others": [
+"လူမျိုးခွဲခြားမှု",
+"ရေစစ်ဇင်"
+],
+"status": "rec",
+"domains": [
+"law",
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "လူမျိုး (race) + ရေး (matter) + ခွဲခြား (separate) + မှု (-ness)",
+"note_my": "လူမျိုး၊ အသားအရည်ကြောင့် လူတစ်ယောက်ကို နှိမ့်ချ ဆက်ဆံခြင်းပါ။",
+"note_en": "Treating people as lesser because of their race or skin colour.",
+"note_zh": "因種族或膚色而輕視、差別對待他人。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "radicle",
