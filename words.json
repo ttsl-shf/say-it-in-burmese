@@ -3951,6 +3951,39 @@
 "sense": 0
 },
 {
+"id": "anaemia",
+"en": "anaemia",
+"zh": "貧血",
+"zh_cn": "",
+"term": "သွေးအားနည်းရောဂါ",
+"others": [
+"anemia"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျန်းမာတဲ့ သွေးနီဥ ဒါမှမဟုတ် ဟေမိုဂလိုဘင် နည်းနေခြင်း။",
+"def_en": "Having too few healthy red blood cells or too little haemoglobin.",
+"def_zh": "健康紅血球或血紅素過少。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွေးအားနည်းရောဂါ",
+"url": "https://hellosayarwon.com/blood-disorders/anaemia/anemia/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "anaerobic-fermentation",
 "en": "anaerobic fermentation",
 "zh": "厭氧醱酵",
@@ -4004,6 +4037,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "anaphylaxis",
+"en": "anaphylaxis",
+"zh": "過敏性休克",
+"zh_cn": "",
+"term": "ပြင်းထန်တဲ့ အစာဓာတ်မတည့်မှု",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရုတ်တရက်ဖြစ်ပြီး အသက်အန္တရာယ်ရှိနိုင်တဲ့ ပြင်းထန်တဲ့ ဓာတ်မတည့်မှု။",
+"def_en": "A sudden, severe allergic reaction that can be life-threatening.",
+"def_zh": "突然發生、可能致命的嚴重過敏反應。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ပြင်းထန်တဲ့ အစာဓာတ်မတည့်မှု",
+"url": "https://hellosayarwon.com/allergies/food-allergies/food-allergy-causes/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -4525,6 +4589,37 @@
 "def_my": "ဘက်တီးရီးယားကို သတ်တဲ့ ဒါမှမဟုတ် ကြီးထွားမှု တားဆီးတဲ့ ဆေး။",
 "def_en": "A medicine that kills bacteria or stops them growing.",
 "def_zh": "殺死細菌或抑制細菌生長的藥。",
+"sense": 0
+},
+{
+"id": "antibody",
+"en": "antibody",
+"zh": "抗體",
+"zh_cn": "",
+"term": "ပဋိပစ္စည်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရောဂါပိုးကို မှတ်မိပြီး တိုက်ဖျက်ဖို့ ကိုယ်ခံအားစနစ်က ထုတ်တဲ့ ပရိုတိန်း။",
+"def_en": "A protein the immune system makes to recognise and fight germs.",
+"def_zh": "免疫系統產生、用來辨認和對抗病菌的蛋白質。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ပဋိပစ္စည်း",
+"url": "https://hellosayarwon.com/health/general-health-knowledge/ways-to-make-sure-your-vaccine-really-works/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
 "sense": 0
 },
 {
@@ -5667,6 +5762,37 @@
 "def_my": "အုပ်လိုက် ရွှေ့ပြောင်းပြီး ကောက်ပဲသီးနှံ အရွက်တွေကို စားတဲ့ ပိုးလောင်း။",
 "def_en": "Caterpillars that move in large groups eating the leaves of crops.",
 "def_zh": "成群移動、啃食作物葉片的夜蛾幼蟲。",
+"sense": 0
+},
+{
+"id": "aromatherapy",
+"en": "aromatherapy",
+"zh": "芳香療法",
+"zh_cn": "",
+"term": "ရနံ့ကုထုံး",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်ကနေ ထုတ်တဲ့ အမွှေးဆီနဲ့ ရနံ့ကို သုံးပြီး စိတ်ကိုယ် ကျန်းမာစေတဲ့ နည်း။",
+"def_en": "Using plant essential oils and their scents for wellbeing.",
+"def_zh": "利用植物精油及其香氣促進身心健康。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ရနံ့ကုထုံး",
+"url": "https://hellosayarwon.com/herbals-alternatives/alternative-medicines/aromatherapy/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
 "sense": 0
 },
 {
@@ -6833,6 +6959,37 @@
 "def_my": "",
 "def_en": "",
 "def_zh": ""
+},
+{
+"id": "autoimmune-disease",
+"en": "autoimmune disease",
+"zh": "自體免疫疾病",
+"zh_cn": "",
+"term": "ခုခံအား ကမောက်ကမဖြစ်တဲ့ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ်ခံအားစနစ်က ကိုယ့်တစ်ရှူးကိုယ် ပြန်တိုက်ခိုက်တဲ့ ရောဂါ။",
+"def_en": "A disease in which the immune system attacks the body’s own tissues.",
+"def_zh": "免疫系統攻擊自身組織的疾病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ခုခံအား ကမောက်ကမဖြစ်တဲ့ရောဂါ",
+"url": "https://hellosayarwon.com/orthopedics-musculoskeletal/arthritis-orthopedics-musculoskeletal/what-you-should-know-about-rheumatoid-arthritis/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
 },
 {
 "id": "automatic",
@@ -10382,6 +10539,39 @@
 "sense": 0
 },
 {
+"id": "biotin",
+"en": "biotin",
+"zh": "生物素",
+"zh_cn": "",
+"term": "ဘိုင်အိုတင်",
+"others": [
+"vitamin B7"
+],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေပြား၊ ဆံပင်၊ လက်သည်းအတွက် လိုတဲ့ ဗီတာမင် B7။",
+"def_en": "A B vitamin (B7) needed for healthy skin, hair and nails.",
+"def_zh": "維生素B7，與皮膚、頭髮、指甲健康有關。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဘိုင်အိုတင်",
+"url": "https://hellosayarwon.com/healthy-eating/nutrition-facts/benefits-of-biotin/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "bird-s-eye-chili",
 "en": "bird's eye chili",
 "zh": "朝天椒",
@@ -12104,6 +12294,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "booster-dose",
+"en": "booster dose",
+"zh": "追加劑",
+"zh_cn": "",
+"term": "ထပ်ဆောင်းကာကွယ်ဆေး",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကာကွယ်မှု အားကောင်းနေအောင် နောက်မှ ထပ်ထိုးတဲ့ ကာကွယ်ဆေး။",
+"def_en": "An extra vaccine dose given later to keep protection strong.",
+"def_zh": "之後再打一劑以維持保護力的疫苗。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ထပ်ဆောင်းကာကွယ်ဆေး",
+"url": "https://hellosayarwon.com/parenting/child-health/infectious-diseases-in-children/never-underestimate-the-destroying-power-of-a-small-mosquito-bite/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -15560,6 +15781,37 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 1
+},
+{
+"id": "candida",
+"en": "candida",
+"zh": "念珠菌",
+"zh_cn": "",
+"term": "မှက္ခရုမှို",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "Candida",
+"form": "",
+"def_my": "ပါးစပ်နဲ့ မိန်းမကိုယ် ပိုးဝင်မှု ဖြစ်စေနိုင်တဲ့ တဆေးမှို။",
+"def_en": "A yeast that can cause thrush and vaginal infections.",
+"def_zh": "可引起鵝口瘡和陰道感染的酵母菌。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — မှက္ခရုမှို",
+"url": "https://hellosayarwon.com/womens-health/menstruation/pathological-white-discharge/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
 },
 {
 "id": "candyleaf",
@@ -19868,6 +20120,70 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "chronic-bronchitis",
+"en": "chronic bronchitis",
+"zh": "慢性支氣管炎",
+"zh_cn": "",
+"term": "နာတာရှည် လေပြွန်ရောင်ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လေပြွန်တွေ ကြာရှည် ရောင်ပြီး သလိပ်ပါတဲ့ ချောင်းဆိုးခြင်း။",
+"def_en": "Long-term swelling of the airways with a cough that brings up mucus.",
+"def_zh": "氣管長期發炎並咳出痰。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နာတာရှည် လေပြွန်ရောင်ရောဂါ",
+"url": "https://hellosayarwon.com/respiratory-health/chronic-bronchitis/chronic-bronchitis-causes-and-risk-factors/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
+"id": "chronic-obstructive-pulmonary-disease",
+"en": "chronic obstructive pulmonary disease (COPD)",
+"zh": "慢性阻塞性肺病",
+"zh_cn": "",
+"term": "နာတာရှည် လေပြွန်ကျဉ်းရောဂါ",
+"others": [
+"COPD"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လေပြွန်တွေ ကျဉ်းပြီး အသက်ရှူရခက်တဲ့ နာတာရှည် အဆုတ်ရောဂါ၊ ဆေးလိပ်သောက်တာကြောင့် အဖြစ်များတယ်။",
+"def_en": "A long-term lung disease that narrows the airways and makes breathing hard, often from smoking.",
+"def_zh": "氣道長期變窄、呼吸困難的慢性肺病，多與吸菸有關。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နာတာရှည် လေပြွန်ကျဉ်းရောဂါ",
+"url": "https://hellosayarwon.com/respiratory-health/other-respiratory-issues/healthy-habits-for-respiratory-system/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -25788,6 +26104,37 @@
 "sense": 0
 },
 {
+"id": "contraceptive-implant",
+"en": "contraceptive implant",
+"zh": "皮下避孕植入劑",
+"zh_cn": "",
+"term": "လက်မောင်းတွင်းထည့် သန္ဓေတားပစ္စည်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဟော်မုန်းထုတ်ပြီး ကိုယ်ဝန်တားဖို့ လက်မောင်း အရေပြားအောက် ထည့်တဲ့ ချောင်းငယ်။",
+"def_en": "A small rod placed under the skin of the upper arm that releases hormones to prevent pregnancy.",
+"def_zh": "植入上臂皮下、釋放荷爾蒙避孕的小棒。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — လက်မောင်းတွင်းထည့် သန္ဓေတားပစ္စည်း",
+"url": "https://hellosayarwon.com/sexual-wellness/contraception-sexual-wellness/implant-pros-and-cons-contraception/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "contract-farming",
 "en": "contract farming",
 "zh": "契作",
@@ -26543,6 +26890,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "cortisol",
+"en": "cortisol",
+"zh": "皮質醇",
+"zh_cn": "",
+"term": "ကော်တီစော်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျောက်ကပ်အပေါ်ဂလင်းက ထုတ်တဲ့ စိတ်ဖိစီးမှု ဟော်မုန်း။",
+"def_en": "A stress hormone made by the adrenal glands.",
+"def_zh": "腎上腺分泌的壓力荷爾蒙。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကော်တီစော်",
+"url": "https://hellosayarwon.com/health-fitness/balance-and-flexibility/yoga-is-not-for-men/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -30640,6 +31018,37 @@
 "sense": 0
 },
 {
+"id": "dental-dam",
+"en": "dental dam",
+"zh": "口交膜",
+"zh_cn": "",
+"term": "ခံတွင်းအကာ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပါးစပ်နဲ့ လိင်ဆက်ဆံရာမှာ ကူးစက်မှုလျော့ဖို့ အုပ်ထားတဲ့ ရာဘာ အပါးလွှာ။",
+"def_en": "A thin latex sheet used over the mouth area to lower the risk of infections during oral sex.",
+"def_zh": "口交時覆蓋以降低感染風險的薄乳膠片。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ခံတွင်းအကာ",
+"url": "https://hellosayarwon.com/sexual-wellness/more-stis-stds/about-sexually-transmitted-diseases/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "dentist",
 "en": "dentist",
 "zh": "牙醫、牙科醫生",
@@ -34513,6 +34922,37 @@
 "sense": 0
 },
 {
+"id": "due-date",
+"en": "due date",
+"zh": "預產期",
+"zh_cn": "",
+"term": "မွေးဖွားမယ့်ရက်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကလေး မွေးမယ်လို့ မျှော်မှန်းထားတဲ့ ရက်။",
+"def_en": "The date a baby is expected to be born.",
+"def_zh": "預計寶寶出生的日期。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — မွေးဖွားမယ့်ရက်",
+"url": "https://hellosayarwon.com/pregnancy/giving-birth/why-due-date-is-important/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "due-process",
 "en": "due process",
 "zh": "正當程序",
@@ -35519,6 +35959,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "eczema",
+"en": "eczema",
+"zh": "濕疹",
+"zh_cn": "",
+"term": "နှင်းခူ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေပြား ခြောက်၊ ယားပြီး ရောင်တဲ့ အကွက်တွေ ဖြစ်တဲ့ ရောဂါ။",
+"def_en": "A skin condition with dry, itchy, inflamed patches.",
+"def_zh": "皮膚乾燥、發癢、發炎的病症。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နှင်းခူ",
+"url": "https://hellosayarwon.com/skin-health/other-skin-diseases/heel-fissure/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -47420,6 +47891,37 @@
 "sense": 0
 },
 {
+"id": "gingivitis",
+"en": "gingivitis",
+"zh": "牙齦炎",
+"zh_cn": "",
+"term": "သွားဖုံးရောင်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွားဖုံး ရောင်ပြီး သွေးထွက်ခြင်း၊ သွားဖုံးရောဂါရဲ့ ပထမအဆင့်။",
+"def_en": "Swollen, bleeding gums, the first stage of gum disease.",
+"def_zh": "牙齦紅腫出血，是牙周病的初期。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွားဖုံးရောင်ခြင်း",
+"url": "https://hellosayarwon.com/oral-health/gum-mouth-diseases/about-dental-health/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ginseng",
 "en": "ginseng",
 "zh": "人蔘",
@@ -47780,6 +48282,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "glycemic-index",
+"en": "glycemic index",
+"zh": "升糖指數",
+"zh_cn": "",
+"term": "သကြားဓာတ်ညွှန်းကိန်း",
+"others": [
+"GI"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အစားအစာက သွေးထဲ သကြားဓာတ်ကို ဘယ်လောက်မြန်မြန် တက်စေသလဲ ပြတဲ့ ကိန်း။",
+"def_en": "A number showing how fast a food raises blood sugar.",
+"def_zh": "表示食物使血糖上升快慢的數值。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သကြားဓာတ်ညွှန်းကိန်း",
+"url": "https://hellosayarwon.com/skin-health/acne-skin-health/things-that-cause-acne-breakouts-you-dont-know-about/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -51996,6 +52531,37 @@
 "sense": 0
 },
 {
+"id": "humidifier",
+"en": "humidifier",
+"zh": "加濕器",
+"zh_cn": "",
+"term": "လေထုအစိုဓာတ်ထိန်းစက်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အခန်းထဲ လေကို စိုထိုင်းစေတဲ့ စက်။",
+"def_en": "A machine that adds moisture to the air in a room.",
+"def_zh": "增加室內空氣濕度的機器。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — လေထုအစိုဓာတ်ထိန်းစက်",
+"url": "https://hellosayarwon.com/ent/nose-conditions/nasal-congestion-at-night/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "humidity",
 "en": "humidity",
 "zh": "濕度",
@@ -52399,6 +52965,101 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hypertension",
+"en": "hypertension",
+"zh": "高血壓",
+"zh_cn": "",
+"term": "သွေးတိုးရောဂါ",
+"others": [
+"high blood pressure"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွေးပေါင်ချိန် အမြဲ မြင့်နေခြင်း။",
+"def_en": "Blood pressure that stays too high.",
+"def_zh": "血壓長期過高。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွေးတိုးရောဂါ",
+"url": "https://hellosayarwon.com/heart-health/hypertension-heart-health/all-about-hypertension/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hyperthyroidism",
+"en": "hyperthyroidism",
+"zh": "甲狀腺功能亢進",
+"zh_cn": "",
+"term": "သိုင်းရွိုက်အလွန်အကျွံ အလုပ်လုပ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သိုင်းရွိုက်ဂလင်းက ဟော်မုန်း အလွန်အကျွံ ထုတ်ခြင်း။",
+"def_en": "When the thyroid gland makes too much hormone.",
+"def_zh": "甲狀腺分泌過多荷爾蒙。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သိုင်းရွိုက်အလွန်အကျွံ အလုပ်လုပ်ခြင်း",
+"url": "https://hellosayarwon.com/health/thyroid-gland-remova/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hypothalamus",
+"en": "hypothalamus",
+"zh": "下視丘",
+"zh_cn": "",
+"term": "ဟိုက်ပိုသလမတ်စ်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဟော်မုန်း၊ ကိုယ်အပူချိန်၊ ဗိုက်ဆာမှု၊ အိပ်စက်မှုကို ထိန်းတဲ့ ဦးနှောက်ရဲ့ အစိတ်အပိုင်းငယ်။",
+"def_en": "A small part of the brain that controls hormones, body temperature, hunger and sleep.",
+"def_zh": "控制荷爾蒙、體溫、飢餓和睡眠的腦部小區域。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဟိုက်ပိုသလမတ်စ်",
+"url": "https://hellosayarwon.com/brain-ns/other-brain-ns-issues/brain-anatomy-and-common-disorders/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -54192,6 +54853,37 @@
 "sense": 0
 },
 {
+"id": "insomnia",
+"en": "insomnia",
+"zh": "失眠症",
+"zh_cn": "",
+"term": "အိပ်မပျော်တဲ့ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အိပ်မပျော် ဒါမှမဟုတ် ကြာကြာ မအိပ်နိုင်ခြင်း။",
+"def_en": "Trouble falling or staying asleep.",
+"def_zh": "難以入睡或無法持續睡眠。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အိပ်မပျော်တဲ့ရောဂါ",
+"url": "https://hellosayarwon.com/healthy-eating/nutrition-facts/durain-health-benefits/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "inspector",
 "en": "inspector",
 "zh": "",
@@ -54881,6 +55573,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "intrauterine-device",
+"en": "intrauterine device (IUD)",
+"zh": "子宮內避孕器",
+"zh_cn": "",
+"term": "သားအိမ်တွင်းထည့် သန္ဓေတားပစ္စည်း",
+"others": [
+"IUD"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ်ဝန်မရအောင် သားအိမ်ထဲ ထည့်ထားတဲ့ ပစ္စည်းငယ်။",
+"def_en": "A small device placed in the womb to prevent pregnancy.",
+"def_zh": "放入子宮內避孕的小裝置。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သားအိမ်တွင်းထည့် သန္ဓေတားပစ္စည်း",
+"url": "https://hellosayarwon.com/womens-health/menstruation/causes-of-long-periods/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -70144,6 +70869,37 @@
 "sense": 0
 },
 {
+"id": "nasal-swab",
+"en": "nasal swab",
+"zh": "鼻腔拭子",
+"zh_cn": "",
+"term": "နှာခေါင်းတို့ဖတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကိုဗစ်စစ်ဆေးတာ စတာအတွက် နှာခေါင်းထဲက တံပျော့နဲ့ ယူတဲ့ နမူနာ။",
+"def_en": "A sample taken from inside the nose with a soft stick, for example for a COVID test.",
+"def_zh": "用軟棒從鼻腔採取的檢體，例如新冠檢測。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နှာခေါင်းတို့ဖတ်",
+"url": "https://hellosayarwon.com/infectious-diseases/coronavirus-infectious-diseases/tips-to-prepare-your-child-for-easy-covid-19-testing/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "nation",
 "en": "nation",
 "zh": "國家、民族",
@@ -74571,6 +75327,39 @@
 "sense": 0
 },
 {
+"id": "over-the-counter-medicine",
+"en": "over-the-counter medicine",
+"zh": "成藥（非處方藥）",
+"zh_cn": "",
+"term": "ဆေးစာမလို ဝယ်လို့ရတဲ့ဆေး",
+"others": [
+"OTC"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆရာဝန်ဆေးစာ မလိုဘဲ ဝယ်လို့ရတဲ့ ဆေး။",
+"def_en": "Medicine you can buy without a prescription.",
+"def_zh": "不需處方即可購買的藥。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဆေးစာမလို ဝယ်လို့ရတဲ့ဆေး",
+"url": "https://hellosayarwon.com/health/general-health-knowledge/how-to-take-care-of-your-health-during-disaster/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "oxidase",
 "en": "oxidase",
 "zh": "氧化酶",
@@ -74599,6 +75388,37 @@
 "def_my": "အောက်ဆီဂျင်နဲ့ ဓာတ်ပြုမှုကို မြန်စေတဲ့ ကစော်ဒြပ်။",
 "def_en": "Any of the enzymes that catalyze biological oxidation.",
 "def_zh": "加速與氧反應的酵素。",
+"sense": 0
+},
+{
+"id": "oxidative-stress",
+"en": "oxidative stress",
+"zh": "氧化壓力",
+"zh_cn": "",
+"term": "ဓာတ်တိုးဖိစီးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆဲလ်ကို ထိခိုက်စေတဲ့ free radical တွေ ကိုယ်တွင်း ဓာတ်တိုးဆန့်ကျင်ပစ္စည်းထက် များနေခြင်း။",
+"def_en": "Damage to cells when harmful free radicals outnumber the body’s antioxidants.",
+"def_zh": "體內自由基多於抗氧化物而傷害細胞的狀態。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဓာတ်တိုးဖိစီးခြင်း",
+"url": "https://hellosayarwon.com/herbals-alternatives/herbal-medicines/ginseng-benefits/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
 "sense": 0
 },
 {
@@ -77208,6 +78028,37 @@
 "sense": 7
 },
 {
+"id": "periodontitis",
+"en": "periodontitis",
+"zh": "牙周病",
+"zh_cn": "",
+"term": "ရေစီးကမ်းပြိုရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွားကို ထိန်းထားတဲ့ အရိုးကို ပျက်စီးစေတဲ့ ပြင်းထန်တဲ့ သွားဖုံးရောဂါ။",
+"def_en": "Serious gum disease that damages the bone holding the teeth.",
+"def_zh": "破壞支撐牙齒骨頭的嚴重牙周疾病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ရေစီးကမ်းပြိုရောဂါ",
+"url": "https://hellosayarwon.com/oral-health/gum-mouth-diseases/about-dental-health/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "periscope",
 "en": "periscope",
 "zh": "",
@@ -77634,6 +78485,37 @@
 "def_my": "အရွက်က ချက်ထားတဲ့ အစာကို အပင် တစ်ကိုယ်လုံး ပို့ပေးတဲ့ တစ်ရှူး။",
 "def_en": "(botany) tissue that conducts synthesized food substances (e.g., from leaves) to parts where needed; consists primarily of sieve tubes.",
 "def_zh": "把葉子製造的養分運送到全株的組織（韌皮部）。",
+"sense": 0
+},
+{
+"id": "phobia",
+"en": "phobia",
+"zh": "恐懼症",
+"zh_cn": "",
+"term": "အကြောက်လွန်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အန္တရာယ်ထက် ပိုလွန်ပြီး ကြာရှည်ဖြစ်တဲ့ ကြောက်ရွံ့မှု။",
+"def_en": "A strong, lasting fear of a thing or situation that is out of proportion to the danger.",
+"def_zh": "對某事物或情境過度而持久的恐懼。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အကြောက်လွန်ခြင်း",
+"url": "https://hellosayarwon.com/healthy-mind/anxiety-disorder/common-effects-of-phobias/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
 "sense": 0
 },
 {
@@ -80501,6 +81383,39 @@
 "sense": 0
 },
 {
+"id": "polycystic-ovary-syndrome",
+"en": "polycystic ovary syndrome (PCOS)",
+"zh": "多囊性卵巢症候群",
+"zh_cn": "",
+"term": "သားဥအိမ်ရေအိတ်တည်တဲ့ရောဂါစု",
+"others": [
+"PCOS"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရာသီမမှန်ဘဲ သားဥအိမ်မှာ ရေအိတ်ငယ်လေးတွေ အများကြီး ဖြစ်တဲ့ ဟော်မုန်းပြဿနာ။",
+"def_en": "A hormone condition with irregular periods and many small cysts on the ovaries.",
+"def_zh": "月經不規則、卵巢有多個小囊泡的荷爾蒙失調。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သားဥအိမ်ရေအိတ်တည်တဲ့ရောဂါစု",
+"url": "https://hellosayarwon.com/womens-health/menstruation/progestrone-induced-menstruation/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "polyphagous-pest",
 "en": "polyphagous pest",
 "zh": "雜食性害蟲",
@@ -81427,6 +82342,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "prebiotics",
+"en": "prebiotics",
+"zh": "益生元",
+"zh_cn": "",
+"term": "အကျိုးပြုဘက်တီးရီးယား အာဟာရ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အူထဲက အကျိုးပြု ဘက်တီးရီးယားတွေ စားဖို့ အစာထဲက အမျှင်ဓာတ်။",
+"def_en": "Fibres in food that feed the good bacteria in the gut.",
+"def_zh": "供腸道好菌食用的食物纖維。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အကျိုးပြုဘက်တီးရီးယား အာဟာရ",
+"url": "https://hellosayarwon.com/parenting/child-health/digestive-problems/pediatric-intestinal-disorder/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -82610,6 +83556,37 @@
 "sense": 0
 },
 {
+"id": "prostate-cancer",
+"en": "prostate cancer",
+"zh": "攝護腺癌",
+"zh_cn": "",
+"term": "ဆီးကျိတ်ကင်ဆာ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အမျိုးသားတွေရဲ့ ဆီးကျိတ်မှာ ဖြစ်တဲ့ ကင်ဆာ။",
+"def_en": "Cancer of the prostate gland in men.",
+"def_zh": "男性攝護腺的癌症。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဆီးကျိတ်ကင်ဆာ",
+"url": "https://hellosayarwon.com/cancer/prostate-cancer-cancer/about-prostate-cancer/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "prostitute",
 "en": "prostitute",
 "zh": "",
@@ -82982,6 +83959,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "psoriasis",
+"en": "psoriasis",
+"zh": "乾癬（牛皮癬）",
+"zh_cn": "",
+"term": "ဆိုရီရေးစစ်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေပြားပေါ် အနီရောင် အထူ အကြေးခွံကွက်တွေ ဖြစ်တဲ့ နာတာရှည် အရေပြားရောဂါ။",
+"def_en": "A long-lasting skin disease with thick, red, scaly patches.",
+"def_zh": "皮膚出現紅色厚屑斑塊的慢性皮膚病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဆိုရီရေးစစ်",
+"url": "https://hellosayarwon.com/skin-health/psoriasis/complications-of-psoriasis/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -86519,6 +87527,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "retina",
+"en": "retina",
+"zh": "視網膜",
+"zh_cn": "",
+"term": "အမြင်လွှာ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မျက်လုံး နောက်ဘက်က အလင်းကို ခံစားသိတဲ့ အလွှာ။",
+"def_en": "The light-sensitive layer at the back of the eye.",
+"def_zh": "眼球後方感光的組織層。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အမြင်လွှာ",
+"url": "https://hellosayarwon.com/eye-health/eye-care/eye-anatomy/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -92155,6 +93194,37 @@
 "sense": 0
 },
 {
+"id": "sensitive-skin",
+"en": "sensitive skin",
+"zh": "敏感肌",
+"zh_cn": "",
+"term": "ထိခိုက်လွယ် အသားအရေ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အလွယ်တကူ နီ၊ ယား ဒါမှမဟုတ် စပ်တတ်တဲ့ အသားအရေ။",
+"def_en": "Skin that easily reacts with redness, itching or stinging.",
+"def_zh": "容易泛紅、發癢或刺痛的皮膚。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ထိခိုက်လွယ် အသားအရေ",
+"url": "https://hellosayarwon.com/skin-health/skin-care-cleansing/causes-of-dry-and-chapped-skin/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "sensor",
 "en": "sensor",
 "zh": "感測器",
@@ -92676,6 +93746,40 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အားကောင်းသော ဆိုင်ကလုန်းမုန်တိုင်း",
 "url": "https://www.greenwaymyanmar.com/articles/weather/weather_forecast_dec_11_2026"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
+"id": "sexually-transmitted-disease",
+"en": "sexually transmitted disease",
+"zh": "性傳染病",
+"zh_cn": "",
+"term": "လိင်မှတဆင့် ကူးစက်တတ်တဲ့ရောဂါ",
+"others": [
+"STD",
+"STI"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လိင်ဆက်ဆံမှုကနေ တစ်ယောက်ကနေ တစ်ယောက် ကူးတဲ့ ရောဂါ။",
+"def_en": "An infection passed from one person to another through sexual contact.",
+"def_zh": "經由性接觸傳染的疾病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — လိင်မှတဆင့် ကူးစက်တတ်တဲ့ရောဂါ",
+"url": "https://hellosayarwon.com/sexual-wellness/more-stis-stds/about-sexually-transmitted-diseases/"
 }
 ],
 "reviewed": false,
@@ -98942,6 +100046,39 @@
 "sense": 0
 },
 {
+"id": "stomach-cancer",
+"en": "stomach cancer",
+"zh": "胃癌",
+"zh_cn": "",
+"term": "အစာအိမ်ကင်ဆာ",
+"others": [
+"gastric cancer"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အစာအိမ် အတွင်းနံရံမှာ စဖြစ်တဲ့ ကင်ဆာ။",
+"def_en": "Cancer that starts in the stomach lining.",
+"def_zh": "由胃壁開始的癌症。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အစာအိမ်ကင်ဆာ",
+"url": "https://hellosayarwon.com/cancer/stomach-cancer-cancer/gastric-cancer-2/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "stop-loss",
 "en": "stop-loss",
 "zh": "停損",
@@ -99639,6 +100776,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "sudden-infant-death-syndrome",
+"en": "sudden infant death syndrome (SIDS)",
+"zh": "嬰兒猝死症",
+"zh_cn": "",
+"term": "ကလေးငယ် ရုတ်တရက် သေဆုံးမှု",
+"others": [
+"SIDS"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျန်းမာတဲ့ ကလေးငယ် အိပ်နေရင်း အကြောင်းမသိဘဲ သေဆုံးခြင်း။",
+"def_en": "The unexplained death of a healthy baby, usually during sleep.",
+"def_zh": "健康嬰兒在睡眠中原因不明地死亡。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကလေးငယ် ရုတ်တရက် သေဆုံးမှု",
+"url": "https://hellosayarwon.com/infectious-diseases/coronavirus-infectious-diseases/how-to-prevent-newborn-baby-from-covid/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -109078,6 +110248,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "viral-load",
+"en": "viral load",
+"zh": "病毒量",
+"zh_cn": "",
+"term": "ဗိုင်းရပ်စ်ကောင်ရေ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွေးထဲမှာ ရှိတဲ့ ဗိုင်းရပ်စ် ပမာဏ။",
+"def_en": "The amount of virus in a person’s blood.",
+"def_zh": "血液中的病毒數量。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဗိုင်းရပ်စ်ကောင်ရေ",
+"url": "https://hellosayarwon.com/sexual-wellness/hiv-aids-sexual-wellness/can-hiv-mom-breastfeed/"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
