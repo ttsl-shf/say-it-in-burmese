@@ -14,6 +14,8 @@ account-bank,account (bank),帳戶,账户,ဘဏ်စာရင်း,ငွေ�
 account,account (online),帳戶,,အကောင့်,,open,daily;tech,borrowing,,,ကွန်ရက်နေရာ ဒါမှမဟုတ် app ကို သုံးဖို့ ကိုယ့်နာမည်၊ စကားဝှက်နဲ့ ဖွင့်ထားတဲ့ စာရင်း။,"A personal sign-in for a website or app, with a user name and password.",用帳號名稱和密碼登入網站或應用程式的個人帳號。,,,,1,False,2026-12-06
 accountancy,accountancy,會計工作、會計職業,,စာရင်းကိုင်ပညာ,,rec,general,existing,,,,The occupation of maintaining and auditing records and preparing financial reports for a business.,,,,,0,False,2026-12-06
 acculturation,acculturation,,,ယဉ်ကျေးမှု,,rec,general,existing,,,,All the knowledge and values shared by a society.,,,,,0,False,2026-12-06
+acephate,acephate,歐殺松,,အဆီဖိတ်,,open,chem;pest,,,,စုပ်စားပိုး၊ ကိုက်စားပိုးတွေအတွက် သုံးတဲ့ အော်ဂဲနိုဖော့စဖိတ် ပိုးသတ်ဆေး။,An organophosphate insecticide for sucking and chewing pests.,有機磷殺蟲劑，用於刺吸式和咀嚼式害蟲。,,,,0,False,2026-12-18
+acetamiprid,acetamiprid,亞滅培,,အဆီတာမီပရစ်ဒ်,,open,chem;pest,,,,စုပ်စားပိုးတွေအတွက် နီယိုနီကိုတီနွိုက် ပိုးသတ်ဆေး။,A neonicotinoid insecticide against sucking insects.,類尼古丁殺蟲劑，用於刺吸式害蟲。,,,,0,False,2026-12-18
 acetic-acid,acetic acid,醋酸,,ရှလကာအချဉ်ဒြပ်,အက်ဆီးတစ်အက်စစ်,rec,chem,,,,ရှာလကာရည်ကို ချဉ်စေတဲ့ အချဉ်ဒြပ်။,A colorless pungent liquid widely used in manufacturing plastics and pharmaceuticals.,讓醋有酸味的酸。,,,,0,False,
 ache,ache (long for),想念、渴望,,လွမ်း,ဆာ;တသ,rec,general,existing,,,,Have a desire for something or someone who is not present.,,,,,0,False,2026-12-06
 acidity,acidity,酸性,,အချဉ်ဓာတ်,အက်စစ်ဓာတ်,rec,chem,,,,အရည် ဒါမှမဟုတ် မြေ ဘယ်လောက် ချဉ်သလဲ ဆိုတဲ့ အတိုင်းအတာ၊ pH နဲ့ တိုင်းပါတယ်။,"How acidic a liquid or soil is, measured as pH.",液體或土壤偏酸的程度，以 pH 值表示。,,,,0,False,
@@ -61,8 +63,11 @@ aggregate,aggregate,同分異構體、聚集,,စုစုပေါင်း,အ
 agree,agree,同意、贊成,,သဘောတူ,,rec,general,existing,,,,"Consent or assent to a condition, or agree to do something.",,,,,0,False,2026-12-06
 agreed-value,agreed value (insurance),約定價值,,သဘောတူတန်ဖိုး,,rec,transport;daily,calque,,သဘောတူ (agreed) + တန်ဖိုး (value),,,,,,,0,False,2026-12-07
 agrestic,agrestic,,,တောဆန်,တော,rec,general,existing,,,,Characteristic of the fields or country.,,,,,0,False,2026-12-06
+agricultural-biotechnology,agricultural biotechnology,農業生物技術,,စိုက်ပျိုးရေးဆိုင်ရာ ဇီဝနည်းပညာ,,rec,agri;tech,,,,သက်ရှိနဲ့ ဗီဇတွေကို သုံးပြီး သီးနှံ၊ မွေးမြူရေး တိရစ္ဆာန်တွေ တိုးတက်အောင် လုပ်တဲ့ နည်းပညာ။,Using living things and their genes to improve crops and livestock.,利用生物及其基因改良作物和家畜的技術。,,,,0,False,2026-12-18
 agricultural-economics,agricultural economics,農業經濟學,,စိုက်ပျိုးစီးပွားရေးပညာ,,rec,agri,,,,စိုက်ပျိုးရေးဆိုင်ရာ စီးပွားရေး လေ့လာတဲ့ ပညာ။,The study of the business and economics of farming.,研究農業經營與經濟的學科。,,,,0,False,2026-12-06
 agricultural-engineering,agricultural engineering,農業工程,,စိုက်ပျိုးရေးအင်ဂျင်နီယာ,,rec,agri,,,,စက်ကိရိယာ၊ ရေသွင်းစနစ် စတဲ့ စိုက်ပျိုးရေးဆိုင်ရာ အင်ဂျင်နီယာပညာ။,"Engineering for farming, such as machines and irrigation.",用於農業的工程，如農機和灌溉。,,,,0,False,2026-12-06
+agricultural-entomology,agricultural entomology,農業昆蟲學,,စိုက်ပျိုးရေးဆိုင်ရာ ကိမိလဗေဒ,,rec,agri;pest,,,,စိုက်ပျိုးရေးနဲ့ ဆိုင်တဲ့ အင်းဆက်တွေကို လေ့လာတဲ့ ပညာ။,The study of insects that matter to farming.,研究與農業有關昆蟲的學科。,,,,0,False,2026-12-18
+agricultural-extension,agricultural extension,農業推廣,,စိုက်ပျိုးပညာပေးရေး,,rec,agri,,,,တောင်သူတွေဆီ စိုက်ပျိုးရေး အသိပညာနဲ့ နည်းသစ်တွေ ရောက်အောင် လုပ်ပေးတဲ့ ဝန်ဆောင်မှု။,Services that bring farming knowledge and new methods to farmers.,把農業知識和新技術帶給農民的服務。,,,,0,False,2026-12-18
 agricultural-microbiology,agricultural microbiology,農業微生物學,,စိုက်ပျိုးရေးအဏုဇီဝဗေဒ,,rec,agri,,,,စိုက်ပျိုးရေးနဲ့ မြေထဲက အဏုဇီဝတွေ လေ့လာတဲ့ ပညာ။,The study of microbes in farming and soil.,研究農業與土壤中微生物的學科。,,,,0,False,2026-12-06
 agroecology,agroecology,農業生態學,,လယ်ယာသီးနှံဆိုင်ရာဂေဟဗေဒ,,rec,agri,,,,သဘာဝဂေဟစနစ်နဲ့ လိုက်လျောညီထွေ စိုက်ပျိုးတဲ့ နည်းနဲ့ ပညာ။,Farming that works with natural ecological processes.,順應自然生態運作的農業及其學問。,,,,0,False,2026-12-06
 agroforestry,agroforestry,農林混作,,သစ်တောရောနှောစိုက်ပျိုးရေး,သီးနှံသစ်တောရောနှောစိုက်ပျိုးရေး,rec,agri,,,,မြေတစ်ကွက်တည်းမှာ သစ်ပင်နဲ့ သီးနှံ၊ တိရစ္ဆာန် ရောနှော စိုက်ပျိုး မွေးမြူခြင်း။,Growing trees together with crops or livestock on the same land.,在同一塊地上把樹木和作物或家畜一起經營。,,,,0,False,2026-12-06
@@ -73,9 +78,11 @@ aircraft,aircraft,航空器、飛機,,လေယာဉ်ပျံ,လေယာ�
 airline,airline,航空公司,,လေယာဉ်လိုင်းကုမ္ပဏီ,,rec,general,existing,,,,A commercial enterprise that provides scheduled flights for passengers.,,,,,0,False,2026-12-06
 airport,airport,機場、飛機場,,လေဆိပ်,,rec,general,existing,,,,An airfield equipped with control tower and hangars as well as accommodations for passengers and cargo.,,,,,0,False,2026-12-06
 alarm-clock,alarm clock,鬧鐘,,နှိုးစက်,နှိုးသံ,rec,general,existing,,,,A clock that wakes a sleeper at some preset time.,,,,,0,False,2026-12-06
+alfalfa,alfalfa,苜蓿,,အယ်လဖာဖာ,,open,agri,,Medicago sativa,,တိရစ္ဆာန်အစာအဖြစ် စိုက်တဲ့ ပဲမျိုးနွယ် အပင်။,A legume grown as rich animal fodder.,作為優質牧草栽培的豆科植物。,,,,0,False,2026-12-18
 algae,algae,藻類,,ရေညှိ,မှော်ပင်,rec,agri,,,,ရေထဲမှာ ပေါက်တဲ့ ရိုးရှင်းသော အပင်တွေ၊ အသေးလေးကနေ ပင်လယ်ရေမှော်အထိ။,"Simple water plants, from tiny green cells to seaweed.",從微小綠色細胞到海藻的簡單水生植物。,,,,0,False,2026-12-06
 algebra,algebra,代數、代數學,,အက္ခရာသင်္ချာ,,rec,general,existing,,,,The mathematics of generalized arithmetical operations.,,,,,0,False,2026-12-06
 alike,alike,同樣的、相似的、相像的,,တူ,ဆင်;ဆင်တူ;အတူတူ;ညီတူညီမျှ;ထပ်တူထပ်မျှ,rec,general,existing,,,,Having the same or similar characteristics.,,,,,0,False,2026-12-06
+alkaline-soil,alkaline soil,鹼性土,,ဆားပေါက်မြေ,,rec,agri,,,,pH မြင့်ပြီး ဆားအဖြူ ပေါက်တတ်တဲ့ မြေ။,"Soil with a high pH, often with salt crusts.",酸鹼值高、常有鹽霜的土壤。,,,,0,False,2026-12-18
 alkalinity,alkalinity,鹼性,,အငံဓာတ်,,rec,chem,,,,အရည် ဒါမှမဟုတ် မြေ ဘယ်လောက် ငံသလဲ ဆိုတဲ့ အတိုင်းအတာ၊ pH ၇ ထက် များတယ်။,PH values above 7.,液體或土壤偏鹼的程度，pH 值大於 7。,,,,0,False,
 allelopathy,allelopathy,相剋作用,,အပင်ချင်းဟန့်တားမှု,အလီလိုပက်သီ,rec,agri,compound;calque,,အပင် (plant) + ချင်း (each other) + ဟန့်တား (hold back) + မှု,အပင်တစ်ပင်က ဓာတုဒြပ်ထုတ်ပြီး တခြားအပင် မကြီးအောင် တားခြင်း။,A plant releasing chemicals that stop other plants from growing.,植物釋放化學物質抑制其他植物生長。,,,,0,False,2026-12-06
 allowance,allowance,津貼、零花錢,,စရိတ်,ထောက်ပံ့ကြေး;မုန့်ဖိုး,rec,general,existing,,,,An amount allowed or granted (as during a given period).,,,,,0,False,2026-12-06
@@ -83,13 +90,16 @@ ally,ally,盟友,,မဟာမိတ်,,rec,general,existing,,,,An associate wh
 alms-giving,alms-giving,救濟、施捨、賑濟,,အလှူ,,rec,general,existing,,,,Making voluntary contributions to aid the poor.,,,,,0,False,2026-12-06
 alphabet,alphabet,字母、字母表,,အက္ခရာ,ဗျည်းသရအက္ခရာ,rec,general,existing,,,,A character set that includes letters and is used to write a language.,,,,,0,False,2026-12-06
 alter,alter,修改,,ပြင်,,rec,general,existing,,,,Make an alteration to.,,,,,0,False,2026-12-06
+alternate-wetting-and-drying,alternate wetting and drying,乾濕交替灌溉,,စိုတစ်လှည့်ခြောက်တစ်လှည့် ရေသွင်းစနစ်,AWD,rec,agri,,,,လယ်ကို ခဏ ခြောက်ခွင့်ပေးပြီးမှ ရေပြန်သွင်းတဲ့ ရေချွေတာ စပါးရေသွင်းနည်း။,"A rice watering method that lets the field dry for a while before flooding it again, saving water.",讓稻田間歇乾燥再灌水的省水灌溉法。,,,,0,False,2026-12-18
 ambarella,ambarella,菴摩羅果,,ဇီးဖြူ,,rec,agri,,Spondias dulcis,,အချဉ်အချို အရသာရှိတဲ့ အစိမ်းရောင် အသီး။,A green tropical fruit with a sweet-sour taste.,酸甜口味的綠色熱帶水果。,,,,0,False,
 amendment,amendment (law),修正案,,ပြင်ဆင်ချက်,ပြင်ဆင်ခြင်း,rec,civic,derivation,,,ဥပဒေ ဒါမှမဟုတ် စာချုပ် တစ်ခုကို ပြောင်းလဲ ဖြည့်စွက်တဲ့ အချက်။,A change made to a law or document.,對法律或文件所做的修改（修正案）。,,,,0,False,2026-12-06
 american-black-bear,American black bear,美洲黑熊,,အမေရိကန် ဝက်ဝံနက်,,rec,general,existing,,,,Brown to black North American bear; smaller and less ferocious than the brown bear.,,,,,0,False,2026-12-06
 amino-acid,amino acid,胺基酸 / 氨基酸,,အသားဓာတ်အချဉ်ဒြပ်,အမိုင်နိုအက်စစ်,rec,chem,compound;calque,,အသားဓာတ် (protein) + အချဉ်ဒြပ် (acid),အသားဓာတ် (protein) ကို ဖွဲ့စည်းတဲ့ အခြေခံ ဒြပ်။,Organic compounds containing an amino group and a carboxylic acid group.,組成蛋白質的基本單位。,အမိုင်နိုအက်စစ်တွေဟာ အသားဓာတ်ကို ဖွဲ့စည်းတဲ့ အခြေခံ အစိတ်အပိုင်း ဖြစ်လို့ အသားဓာတ် + အချဉ်ဒြပ် လို့ ဖွဲ့ထားပါတယ်။,Protein + acid: amino acids are the building blocks of protein.,蛋白質＋酸：胺基酸是組成蛋白質的單位。,0,True,
 ammonia,ammonia,氨,,ဆီးနံ့ဓာတ်ငွေ့,အမ်မိုးနီးယား;အမိုးနီးယားဓာတ်ငွေ့,rec,chem,compound,,ဆီးနံ့ (urine smell) + ဓာတ်ငွေ့ (gas),ဆီးနံ့လို စူးစူးရှရှ အနံ့ရှိတဲ့ ဓာတ်ငွေ့၊ မြေဩဇာ လုပ်ရာမှာ သုံးတယ်။,"A gas with a sharp smell like urine, used to make fertiliser.",有刺鼻尿味的氣體，用來製造肥料。,ဆီးနံ့ + ဓာတ်ငွေ့ ဖြစ်ပြီး urea (ဆီးဒြပ်) နဲ့ တစ်မျိုးတည်း ဖွဲ့ထားပါတယ်။,Urine smell + gas; same family as urea (ဆီးဒြပ်).,尿味＋氣體，與 urea（ဆီးဒြပ်）同一系列。,0,True,
 ammonium-nitrogen,ammonium nitrogen,銨態氮,,ဆီးနံ့ဒြပ် နိုက်ထရိုဂျင်,အမိုးနီးယားနိုက်ထရိုဂျင်,rec,chem,compound;calque,,ဆီးနံ့ဒြပ် (ammonium) + နိုက်ထရိုဂျင်,မြေဩဇာထဲမှာ အမိုးနီးယား ပုံစံနဲ့ ပါတဲ့ နိုက်ထရိုဂျင်၊ အပင် စုပ်ယူနိုင်တယ်။,"Nitrogen in the ammonium form, which plants can take up.",以銨的形式存在、植物可吸收的氮。,,,,0,False,
+ammonium-sulphate,ammonium sulphate,硫酸銨,,အမိုနီယမ်ဆာလဖိတ်,,open,chem;agri,,,,နိုက်ထရိုဂျင်နဲ့ ဆာလဖာ ပေးတဲ့ ဓာတ်မြေဩဇာ။,A fertiliser that supplies nitrogen and sulphur.,提供氮和硫的肥料。,,,,0,False,2026-12-18
 amnesty,amnesty,特赦,,လွတ်ငြိမ်းချမ်းသာခွင့်,,rec,civic,compound,,,အစိုးရက အကျဉ်းသားတွေကို ပြစ်ဒဏ်က လွတ်ငြိမ်းခွင့် ပေးတာ။,An official pardon releasing people from punishment.,政府赦免犯人的刑罰（特赦）。,,,,0,False,2026-12-06
+amomum,amomum,砂仁,,ချဉ်ပေါင်ဖာလာ,,rec,agri;health,,Amomum xanthioides,,အစေ့ကို ဟင်းခတ်အမွှေး၊ ဆေးအဖြစ် သုံးတဲ့ ဂျင်းမျိုးနွယ်။,A ginger-family plant whose seeds are used as spice and medicine.,種子作香料和藥用的薑科植物。,,,,0,False,2026-12-18
 amomum-corynostachym,amomum corynostachym,,,ဂုံမင်း,,rec,agri,,,,ဟင်းခတ် အမွှေးအကြိုင် အဖြစ် သုံးတဲ့ ဖာလာမျိုးနွယ် အပင်။,A cardamom-family plant used as a spice.,用作香料的豆蔻屬植物。,,,,0,False,
 anabolism,anabolism,合成代謝 同化作用,,ပူးပေါင်းအားပြောင်းခြင်း,,rec,agri,,,,အသက်ရှိ သက်ရှိထဲမှာ ရိုးရှင်းတဲ့ ဒြပ်တွေကနေ ရှုပ်ထွေးတဲ့ ဒြပ်တွေ တည်ဆောက်တာ။,"The synthesis in living organisms of more complex substances (e.g., living tissue) from simpler ones together with the storage of energy.",生物體內由簡單物質合成複雜物質的過程（合成代謝）。,,,,0,False,
 anaerobic-fermentation,anaerobic fermentation,厭氧醱酵,,အောက်ဆီဂျင်မဲ့ကစော်ဖောက်နည်း,,rec,agri,,,,အောက်ဆီဂျင် မပါဘဲ ကစော်ဖောက်တဲ့ နည်း။,Fermenting without oxygen.,在無氧條件下進行的發酵（厭氧發酵）。,,,,0,False,
@@ -122,6 +132,7 @@ appointment,appointment,,,အချိန်းအချက်,ချိန်�
 apprentice,apprentice,學徒、徒弟、見習生,,ပညာသင်,အလုပ်သင်;တပည့်လက်သား,rec,general,existing,,,,Works for an expert to learn a trade.,,,,,0,False,2026-12-06
 april,April,4月、四月、４月,,ဧပြီ,,rec,general,existing,,,,The month following March and preceding May.,,,,,0,False,2026-12-06
 aquaculture,aquaculture,水產養殖,,ငါးမွေးမြူရေး,ရေထွက်ပစ္စည်းမွေးမြူရေး,rec,agri,,,,ငါး၊ ပုစွန် စတဲ့ ရေနေသတ္တဝါ မွေးမြူခြင်း။,"Farming fish, prawns and other water animals.",養殖魚、蝦等水產動物。,,,,0,False,2026-12-06
+aramina-fibre,aramina fibre,亞拉米納纖維（毛黃葵）,,ကပ်စေးနှဲ,နွားမြီးကပ်,rec,agri,,Urena lobata,,ပင်စည်က ဂုန်လျှော်လို အမျှင်ရတဲ့ ချုံပေါင်း။,A weedy shrub whose stem gives a jute-like fibre.,莖可取類黃麻纖維的灌木狀雜草。,,,,0,False,2026-12-18
 arbitrary,arbitrary,專斷的、任意的,,စိတ်ကြိုက်ဆုံးဖြတ်နိုင်သော,ထင်ရာမြင်ရာ,rec,civic,compound,,,စည်းမျဉ်း ဒါမှမဟုတ် အကြောင်းပြချက် မရှိဘဲ စိတ်ကြိုက် ဆုံးဖြတ်တဲ့။,Decided by personal choice rather than rules or reasons.,不依規則或理由、任意決定的（專斷）。,,,,0,False,2026-12-06
 arboretum,arboretum,樹木園、植物園,,ရုက္ခဗေဒဥယျာဉ်,ရုက္ခဗေဒ ဥယျာဉ်;သစ်ပင်ဥယျာဉ်;ရုက္ခဥယျာဉ်,rec,general,existing,,,,A facility where trees and shrubs are cultivated for exhibition.,,,,,0,False,2026-12-06
 archeology,archeology,考古學,,ရှေးဟောင်းသုတေသန,,rec,general,existing,,,,The branch of anthropology that studies prehistoric people and their cultures.,,,,,0,False,2026-12-06
@@ -176,6 +187,7 @@ avoid,avoid,免除、迴避、躲開,,တိမ်း,တိမ်းရှေ�
 azalea,"azalea, rhododendron",杜鵑,,တောင်ဇလပ်ပန်း,,rec,agri,,Rhododendron,,အရောင်စုံ ပန်းအုပ်လိုက် ပွင့်တဲ့ ချုံပင်။,A shrub with clusters of colourful flowers.,開成簇彩色花朵的灌木（杜鵑）。,,,,0,False,
 azolla,azolla,滿江紅（紅萍）,,ရေကျောက်ခက်,အဇိုလာ,rec,agri,,,,စပါးခင်းမှာ မြေဩဇာအဖြစ် သုံးတဲ့ ရေပေါ်မျောတဲ့ ဖန်းပင်သေး။,A small floating water fern used in rice fields as green manure.,稻田中用作綠肥的小型浮水蕨類。,,,,0,False,2026-12-06
 azotobacter,Azotobacter,固氮菌,,နိုက်ထရိုဂျင်ဖမ်းဘက်တီးရီးယား,အဇိုတိုဘက်တာ,rec,agri,compound;calque,,နိုက်ထရိုဂျင် + ဖမ်း (catch) + ဘက်တီးရီးယား,လေထဲက နိုက်ထရိုဂျင်ကို ကိုယ်တိုင် ဖမ်းယူတဲ့ မြေထဲက ဘက်တီးရီးယား။,Soil bacteria that fix nitrogen from the air on their own.,能獨立從空氣固氮的土壤細菌。,,,,0,False,2026-12-06
+azoxystrobin,azoxystrobin,亞托敏,,အဇိုဇီစထရိုဘင်,,open,chem,,,,စထရိုဘီလူရင်အုပ်စု မှိုသတ်ဆေး။,A strobilurin fungicide.,嗜毬果傘素類殺菌劑。,,,,0,False,2026-12-18
 baby,baby,娃娃、嬰兒、嬰幼兒,,နို့စို့ကလေး,,rec,general,existing,,,,A very young child (birth to 1 year) who has not yet begun to walk or talk.,,,,,0,False,2026-12-06
 bacillus,Bacillus (genus),芽孢桿菌屬,,မျိုးမှုံနုမှိုချောင်းမျိုးနွယ်,ဗက်တီးရီးယားပိုး,rec,agri,,Bacillus,,မျိုးမှုံ ထုတ်နိုင်တဲ့ ချောင်းပုံ ဘက်တီးရီးယား မျိုးနွယ်၊ အချို့ကို အပင် ကာကွယ်ဖို့ သုံးတယ်။,"A group of rod-shaped, spore-forming bacteria; some protect plants.",會形成芽孢的桿狀細菌屬，有些可保護植物（芽孢桿菌屬）。,,,,0,False,
 bacillus-amyloliquefaciens,Bacillus amyloliquefaciens,澱粉芽孢桿菌,,ကစီဓာတ်မှိုမှုံချောင်း,,rec,agri,,Bacillus amyloliquefaciens,,အပင်ရောဂါ ကာကွယ်ပြီး ကြီးထွားမှု အားပေးတဲ့ ဘက်တီးရီးယား။,A bacterium used to protect plants from disease and help growth.,可防治植物病害、促進生長的細菌（澱粉芽孢桿菌）。,,,,0,False,
@@ -219,6 +231,7 @@ beach,beach,海灘,,ကမ်းခြေ,,rec,general,existing,,,,An area of sa
 beam,beam (of light),光束、光線、射線,,အလင်းတန်း,ခြည်,rec,general,existing,,,,A column of light (as from a beacon).,,,,,0,False,2026-12-06
 bean-calabash,bean ; calabash,豆莢；葫蘆,,ပဲသီး,,rec,agri,,,,ပဲသီး ဒါမှမဟုတ် ဘူးသီး။,"A bean pod, or a calabash gourd.",豆莢，或葫蘆瓜。,,,,0,False,
 bean-curd,bean curd,,,ပဲပြား,,rec,agri,,,,ပဲနို့ကို ခဲစေပြီး လုပ်တဲ့ အစားအစာ။,Cheeselike food made of curdled soybean milk.,用豆漿凝固製成的食物（豆腐）。,,,,0,False,
+bean-pod-borer,bean pod borer,豆莢螟,,သီးတောင့်ထိုးပိုး,ပွင့်ထွေး ရွက်ထွေးပိုး,rec,pest,,Maruca vitrata,,အပွင့်၊ အရွက်တွေကို ထွေးပြီး ပဲတောင့်ထဲ ထိုးဝင်တဲ့ ဖလံ ပိုးတုံးလုံး။,A moth caterpillar that webs flowers and leaves and bores into bean pods.,結網危害花葉並鑽入豆莢的蛾類幼蟲。,,,,0,False,2026-12-18
 bean-sprouts,bean sprouts,,,ပဲပင်ပေါက်,,rec,agri,,,,ပဲစေ့ကနေ ပေါက်လာတဲ့ အညွန့်နုလေးတွေ၊ ဟင်းသီးဟင်းရွက်အဖြစ် စားတယ်။,Any of various sprouted beans: especially mung beans or lentils or edible soybeans.,豆子發芽長出、當蔬菜吃的嫩芽（豆芽）。,,,,0,False,
 beauveria-bassiana,Beauveria bassiana,白殭菌,,ဖုတ်မှိုဖြူ,,rec,agri,,,,ပိုးကောင်တွေကို ရောဂါဖြစ်စေပြီး သတ်လို့ ဖျက်ပိုး ထိန်းဖို့ သုံးတဲ့ မှို။,"A fungus that infects and kills insects, used to control pests.",會感染並殺死昆蟲、用於防治害蟲的真菌（白殭菌）。,,,,0,False,
 bed-making,bed making (raised beds),做畦,,ဘောင်လုပ်,,rec,agri,,,,စိုက်ပျိုးဖို့ မြေကို ဘောင်မြှင့်ပြီး ပြင်ဆင်တာ။,Shaping soil into raised beds for planting.,把土壤做成高起的畦以便種植（做畦）。,,,,0,False,
@@ -233,7 +246,9 @@ belief,belief,信仰、信心、信條,,ယုံကြည်ချက်,ယု
 bell-flower,bell flower,風鈴草,,ခေါင်းလောင်းပန်း,,rec,agri,,,,ခေါင်းလောင်းပုံ ပန်းပွင့်တဲ့ အပင်။,A plant with bell-shaped flowers.,開鐘形花朵的植物（風鈴草）。,,,,0,False,
 bell-pepper,bell pepper,甜椒,甜椒、彩椒,ငရုပ်ပွ,ငရုပ်ချို,rec,agri,,Capsicum annuum,,အစပ် မရှိတဲ့ အကြီးစား ငရုတ်ပွ၊ အစိမ်း၊ အနီ၊ အဝါ ရှိတယ်။,"A large sweet pepper, not hot, in green, red or yellow.",不辣的大型甜椒，有綠、紅、黃色。,,,,0,False,
 bellflower,bellflower,風鈴草,,ခေါင်းလောင်းပန်း,,rec,agri,,Campanula,,ခေါင်းလောင်းပုံ ပန်းပွင့်တဲ့ အပင်။,A plant with bell-shaped flowers.,開鐘形花朵的植物（風鈴草）。,,,,0,False,
+benomyl,benomyl,免賴得,,ဘီနိုမိုင်း,,open,chem,,,,အပင်ထဲ ပျံ့နှံ့တဲ့ ဘင်ဇီမီဒါဇိုး မှိုသတ်ဆေး။,A benzimidazole systemic fungicide.,苯并咪唑類系統性殺菌劑。,,,,0,False,2026-12-18
 bespeak,bespeak,,,ညွှန်ပြ,ပြ,rec,general,existing,,,,Be a signal for or a symptom of.,,,,,0,False,2026-12-06
+betel-palm,betel palm,檳榔樹,,ကွမ်းသီးပင်,areca palm,rec,agri,,Areca catechu,,ကွမ်းရွက်နဲ့ ဝါးစားတဲ့ ကွမ်းသီး သီးတဲ့ ထန်းမျိုးနွယ်ပင်။,The palm that gives the areca nut chewed with betel leaf.,結檳榔果的棕櫚樹。,,,,0,False,2026-12-18
 betta-fish,betta fish,鬥魚,,ဖိုက်တာငါး,,rec,daily,,,,အိမ်မွေးအဖြစ် မွေးတဲ့ အရောင်စုံ ငါးသေးလေး။,A small colourful fighting fish kept as a pet.,作為寵物飼養的彩色小型鬥魚。,,,,0,False,2026-12-06
 bhutan,Bhutan,,,ဘူတန်,ဘူတန်နိုင်ငံ,rec,general,existing,,,,A landlocked principality in the Himalayas to the northeast of India.,,,,,0,False,2026-12-06
 bicameral-legislature,bicameral legislature,兩院制,,လွှတ်တော်နှစ်ရပ်ဖြင့်ဥပဒေပြဋ္ဌာန်းမှုပုံစံ,,rec,civic,compound,,,လွှတ်တော် နှစ်ရပ် ပါတဲ့ ဥပဒေပြု စနစ်။,A law-making body with two chambers.,由兩院組成的立法機關（兩院制）。,,,,0,False,2026-12-06
@@ -245,11 +260,13 @@ big-sister,big sister,,,အမ,,rec,general,existing,,,,An older sister.,,,,,0,F
 bike,bike,,,ဘိုက်ခ်,စက်ဘီး,open,transport,borrowing,,,စက်ဘီး ဒါမှမဟုတ် ဆိုင်ကယ်ကို အတိုခေါ်တာ။,Short for a bicycle or a motorcycle.,腳踏車或機車的簡稱。,,,,0,False,2026-12-06
 bill-of-rights,bill of rights,權利法案,,ပြည်သူ့အခြေခံအခွင့်အရေးများဥပဒေ,,rec,civic,compound,,,ပြည်သူတွေရဲ့ အခြေခံ အခွင့်အရေးတွေကို စာရင်းပြုပြီး ကာကွယ်ပေးတဲ့ ဥပဒေ။,A law that lists and protects people's basic rights.,列出並保障人民基本權利的法律（權利法案）。,,,,0,False,2026-12-06
 binding-referendum,binding referendum,有拘束力的公投,,လိုက်နာရမည့်ဆန္ဒခံယူပွဲ,,rec,civic,compound,,,ရလဒ်ကို အစိုးရက မဖြစ်မနေ လိုက်နာရတဲ့ ဆန္ဒခံယူပွဲ။,A referendum whose result the government must follow.,政府必須遵守其結果的公民投票（有拘束力的公投）。,,,,0,False,2026-12-06
+bindweed,bindweed,旋花,,ကောက်ရိုးနွယ်,,rec,agri,,Convolvulus,,ချိုင့်ပုံ ပန်းပွင့်ပြီး ရစ်တက်တဲ့ ပေါင်းနွယ်။,A twining weed with funnel-shaped flowers.,開漏斗狀花的纏繞性雜草。,,,,0,False,2026-12-18
 binoculars,binoculars,雙目望遠鏡、雙目鏡、雙眼望遠鏡,,မှန်ပြောင်း,,rec,general,existing,,,,An optical instrument designed for simultaneous use by both eyes.,,,,,0,False,2026-12-06
 bio-fertilizer,bio fertilizer,生物肥料,,ဇီဝမြေသြဇာ,ဇီဝမြေဩဇာ,rec,agri,,,,အပင် အာဟာရ ရနိုင်အောင် ကူညီတဲ့ အကျိုးပြု သက်ရှိ ပိုးမွှား ပါတဲ့ မြေဩဇာ။,Fertiliser containing helpful microbes that make nutrients available to plants.,含有有益微生物、幫助植物取得養分的肥料（生物肥料）。,,,,0,False,
 biochar,biochar,生物炭,,ဇီဝမီးသွေး,ဘိုင်အိုချား,rec,agri,,,,အပင်အကြွင်းအကျန်ကို မီးဖုတ်ပြီး လုပ်ထားတဲ့ မီးသွေး၊ မြေဆီလွှာ ကောင်းအောင် ထည့်သုံးတယ်။,"Charcoal made from plant waste, added to soil to improve it.",用植物廢料燒成的炭，加進土裡改良土壤。,,,,0,False,2026-12-06
 biochemistry,biochemistry,生物化學,,ဇီဝဓာတုဗေဒ,,rec,chem,,,,သက်ရှိတွေထဲက ဓာတုဗေဒ။,The chemistry of living things.,研究生物體內化學的學科。,,,,0,False,2026-12-06
 biodiesel,biodiesel,生質柴油,,ဇီဝဒီဇယ်,,rec,chem,,,,အပင်ဆီ၊ တိရစ္ဆာန်ဆီကနေ လုပ်ထားတဲ့ ဒီဇယ်။,Diesel fuel made from plant oils or animal fat.,用植物油或動物脂肪製成的柴油。,,,,0,False,2026-12-06
+biodiversity,biodiversity,生物多樣性,,ဇီဝမျိုးကွဲ,ဇီဝမျိုးစုံမျိုးကွဲ,rec,agri,,,,နေရာတစ်ခု ဒါမှမဟုတ် ကမ္ဘာပေါ်က သက်ရှိ အမျိုးအစား စုံလင်မှု။,The variety of living things in a place or on Earth.,某地或地球上生物種類的豐富程度。,,,,0,False,2026-12-18
 biofilm,biofilm,生物膜,,ဇီဝအမြှေးပါး,,rec,agri,,,,ပိုးမွှား အစုအဝေးက မျက်နှာပြင်ပေါ်မှာ ဖွဲ့ထားတဲ့ အစေးလို အလွှာ။,A slimy layer formed by microbes on a surface.,微生物在表面形成的黏液層（生物膜）。,,,,0,False,
 biofuel,biofuel,生質燃料,,ဇီဝလောင်စာ,,rec,chem,,,,အပင် စတဲ့ သက်ရှိကနေ လုပ်တဲ့ လောင်စာ။,Fuel made from plants or other living matter.,由植物或其他生物質製成的燃料。,,,,0,False,2026-12-06
 biological-control,biological control,生物防治,,ဇီဝနည်းဖြင့်နိုမ်နင်းခြင်း,,rec,agri,,,,ဓာတုဆေး မသုံးဘဲ သဘာဝ ရန်သူ သက်ရှိတွေကို သုံးပြီး ဖျက်ပိုး ထိန်းတာ။,Controlling pests using their natural enemies instead of chemicals.,利用天敵而非化學藥劑控制害蟲（生物防治）。,,,,0,False,
@@ -266,11 +283,13 @@ bite,bite (snack),小吃、快餐、零食,,သရေစာ,မုန့်,rec,
 bitter-gourd,bitter gourd,苦瓜,,ကြက်ဟင်းခါးသီး,,rec,agri,,Momordica charantia,,အသားအရေ ကြမ်းပြီး ခါးတဲ့ အစိမ်းရောင် ဟင်းသီး။,A bumpy green vegetable with a bitter taste.,表皮有瘤、味苦的綠色瓜類（苦瓜）。,,,,0,False,
 black,Black (person),,,အာဖရိကန်နွယ်ဖွား,ကပ္ပလီ,rec,general,existing,,,,A person with dark skin who comes from Africa (or whose ancestors came from Africa).,,ကပ္ပလီ ဆိုတာ အထင်သေးတဲ့ အသံ ပါတတ်လို့ အာဖရိကန်နွယ်ဖွား လို့ ခေါ်တာ ပိုသင့်တော်ပါတယ်။,ကပ္ပလီ usually sounds disparaging; အာဖရိကန်နွယ်ဖွား is more neutral.,ကပ္ပလီ 一般帶有輕視的意味，比較中性的說法是 အာဖရိကန်နွယ်ဖွား。,0,False,2026-12-06
 black-cumin,black cumin,,,ဇီယာစေ့ အနက်,စမုန်နက်,rec,agri,,,,ဟင်းနဲ့ ဆေးမှာ သုံးတဲ့ အနက်ရောင် အစေ့ သေးသေးလေး။,Small black seeds used as a spice and in medicine.,用作香料和藥用的小黑籽（黑種草籽）。,,,,0,False,
+black-ginger,black ginger,黑薑（泰國人參）,,ဂျင်းနက်,krachai dam,rec,agri;health,,Kaempferia parviflora,,အမြစ်ဥ ခရမ်းနက်ရောင်ရှိတဲ့ ဂျင်းမျိုးနွယ်၊ ထိုင်းဂျင်ဆင်းလို့လည်း ခေါ်တယ်။,"A ginger relative with a dark purple rhizome, sold as Thai ginseng.",根莖深紫色的薑科植物，俗稱泰國人參。,,,,0,False,2026-12-18
 black-heart,black heart,黑心病,,အလည်မည်းရောဂါ,,rec,pest,,,,အသီး ဒါမှမဟုတ် ဥ အလယ်က မည်းပုပ်သွားတဲ့ ရောဂါ။,A disorder where the centre of a fruit or tuber turns black.,果實或塊莖中心變黑腐壞的病害（黑心病）。,,,,0,False,
 black-leg,black leg,黑脛病,,ရိုးမဲ,အဆစ်ပြုတ်ရောဂါ,rec,pest,,,,ပင်ခြေ အောက်ပိုင်း မည်းပြီး ပုပ်သွားတဲ့ ရောဂါ။,A disease that blackens and rots the base of the stem.,使莖基部變黑腐爛的病害（黑脛病）。,,,,0,False,
 black-pepper,black pepper,,,ငရုတ်ကောင်းစေ့ (အနက်),,rec,agri,,,,ဟင်းခတ် အဖြစ် ကြိတ်သုံးတဲ့ ငရုတ်ကောင်း အစေ့ အနက်။,Dried black peppercorns ground as a spice.,磨碎作調味的黑胡椒粒。,,,,0,False,
 black-soybean,black soybean,黑豆,,မတ်ပဲ,,rec,agri,,,,အခွံ အနက်ရောင် ပဲပုပ်စေ့။,A soybean with a black skin.,外皮黑色的大豆（黑豆）。,,,,0,False,
 black-spot,black spot,黑斑病,,ရွက်နက်ပြောက်,,rec,pest,,,,အရွက်ပေါ်မှာ အမည်းရောင် အကွက်တွေ ပေါ်ပြီး ကြွေကျစေတဲ့ မှိုရောဂါ။,"A fungal disease that makes black spots on leaves, which then fall.",葉片出現黑色病斑並落葉的真菌病害。,,,,0,False,
+black-turmeric,black turmeric,黑薑黃,,နနွင်းနက်,ဆနွင်းနက်,rec,agri;health,,Curcuma caesia,,အမြစ်ဥ ပြာနက်ရောင် ရှိတဲ့ နနွင်းမျိုးနွယ်။,A turmeric relative with a bluish-black rhizome.,根莖呈藍黑色的薑黃近緣種。,,,,0,False,2026-12-18
 blacklist,blacklist,黑名單,,အမည်ပျက်စာရင်း,နာမည်ပျက်စာရင်း;နာမည်ဆိုးစာရင်း,rec,law,,,,ရှောင်ရမယ့်၊ အရေးယူရမယ့် လူ၊ အဖွဲ့ စာရင်း။,A list of people or groups to be avoided or punished.,要避開或受處罰的人或團體名單。,,,,0,False,2026-12-06
 blacksmith,blacksmith,,,ပန်းပဲသမား,ပန်းပဲ,rec,general,existing,,,,A smith who forges and shapes iron with a hammer and anvil.,,,,,0,False,2026-12-06
 blackstrap-molasses,blackstrap molasses,黑糖蜜,,သကာရည်,တင်လဲရည်,rec,agri,,,,သကြား ချက်ပြီး ကျန်တဲ့ အနက်ရောင် ပျစ်ပျစ် အရည်၊ မြေဩဇာ၊ ကစော်ဖောက်ရာမှာ သုံးတယ်။,"The dark, thick syrup left after making sugar, used in fertilisers and fermenting.",製糖後剩下的深色濃稠糖蜜，用於肥料和發酵（黑糖蜜）。,,,,0,False,
@@ -341,6 +360,7 @@ brevity,brevity,,,တိုတောင်းခြင်း,,rec,general,existi
 bridge-programme,"BRIDGE (Building Resources in Democracy, Governance and Elections)",BRIDGE 培訓計畫,,ရင်းမြစ်တည်ဆောက်ခြင်း,BRIDGE,rec,civic,compound,,,ဒီမိုကရေစီ၊ အုပ်ချုပ်ရေးနဲ့ ရွေးကောက်ပွဲ ဆိုင်ရာ အရည်အသွေး မြှင့်တင်ရေး သင်တန်း အစီအစဉ်။,"A training programme on democracy, governance and elections.",關於民主、治理與選舉的能力培訓計畫（BRIDGE）。,,,,0,False,2026-12-06
 bring,bring,帶、帶去、帶來,,ယူလာ,,rec,general,existing,,,,Take something or somebody with oneself somewhere.,,,,,0,False,2026-12-06
 brinjal,"brinjal (egg plant), aubergine",,,ခရမ်းသီး,,rec,agri,,,,ခရမ်းရောင် ဒါမှမဟုတ် အစိမ်းရောင် ဟင်းသီး။,A purple or green vegetable fruit (eggplant).,紫色或綠色的茄子。,,,,0,False,
+broadleaf-plantain,broadleaf plantain,大車前草,,ဆေးကျော်ကြီး,အကြောတစ်ထောင်ပင်;ဖားကြောရွက်,rec,agri;health,,Plantago major,,အကြောထင်တဲ့ အရွက်ပြားကြီးတွေ ရှိပြီး ဆေးအဖြစ် သုံးတဲ့ အပင်ငယ်။,"A low herb with broad ribbed leaves, used in folk medicine.",葉寬有脈、民間藥用的矮草本。,,,,0,False,2026-12-18
 broccoli,broccoli,綠花椰菜,西兰花,ပန်းဂေါ်ဖီစိမ်း,,rec,agri,,Brassica oleracea var. italica,,အစိမ်းရောင် ပန်းဖူးအုပ်ကို စားတဲ့ ဂေါ်ဖီ အမျိုးအစား။,A cabbage-family vegetable whose green flower heads are eaten.,吃綠色花球的甘藍類蔬菜（綠花椰菜）。,,,,0,False,
 brother,brother,親兄弟、兄弟、哥哥,,အကို,ညီ,rec,general,existing,,,,A male with the same parents as someone else.,,,,,0,False,2026-12-06
 brown-bear,brown bear,棕熊、羆,,ဝက်ဝံညို,,rec,general,existing,,,,Large ferocious bear of Eurasia.,,,,,0,False,2026-12-06
@@ -376,6 +396,7 @@ business,business (matter at hand),,,ကိစ္စ,အရေး,rec,general,ex
 businessman,businessman,商人、實業家、工商業家,,စီးပွားရေးသမား,အရောင်းအဝယ်လုပ်သူ,rec,general,existing,,,,A person engaged in commercial or industrial business (especially an owner or executive).,,,,,0,False,2026-12-06
 bust-up,bust up,,,ချိုးဖျက်,ဖျက်,rec,general,existing,,,,Smash or break forcefully.,,,,,0,False,2026-12-06
 butter-bean,butter bean,,,ထောပတ်ပဲ,,rec,agri,,,,ထောပတ်လို ပျော့ပြီး အရသာ ကောင်းတဲ့ ပဲစေ့ အကြီး။,"A large, soft, creamy bean (lima bean).",大顆、口感綿軟的豆子（皇帝豆）。,,,,0,False,
+butterfly-lily,butterfly lily,野薑花,,ငွေပန်း,ginger lily;garland flower,rec,agri,,Hedychium coronarium,,အမွှေးရနံ့ရှိတဲ့ ပန်းဖြူပွင့်တဲ့ ဂျင်းမျိုးနွယ်။,A ginger-family plant with fragrant white flowers.,開芳香白花的薑科植物。,,,,0,False,2026-12-18
 buy,buy,買、獲得、購買,,ဝယ်,,rec,general,existing,,,,Obtain by purchase; acquire by means of a financial transaction.,,,,,0,False,2026-12-06
 cabbage,cabbage,高麗菜/甘藍,卷心菜、甘蓝,ဂေါ်ဖီထုပ်,မုန်လာထုပ်;ဂော်ဖီထုပ်,rec,agri,,Brassica oleracea var. capitata,,အရွက်တွေ လုံးထုပ်ထားတဲ့ ဟင်းသီးဟင်းရွက်။,A vegetable with leaves packed into a round head.,葉片緊密包成球狀的蔬菜（高麗菜）。,,,,0,False,
 cabbage-white-caterpillar,cabbage white caterpillar,菜青蟲,,လိပ်ပြာဖြူပိုးလောင်းပေါက်ဖတ်,,rec,pest,,Pieris rapae,,ဂေါ်ဖီရွက်ကို စားတဲ့ လိပ်ပြာဖြူရဲ့ ပိုးလောင်း အစိမ်း။,The green caterpillar of the white butterfly that eats cabbage leaves.,啃食甘藍葉片的紋白蝶綠色幼蟲（菜青蟲）。,,,,0,False,
@@ -412,12 +433,15 @@ capital-money,capital (money),資本,,အရင်းငွေ,ငွေရင�
 capital-punishment,capital punishment,死刑,,သေဒဏ်,,rec,law,existing,,,ပြစ်မှုအတွက် သေစေတဲ့ ပြစ်ဒဏ်ပါ။,Punishment by death for a crime.,判處犯人死亡的刑罰。,,,,0,False,2026-12-08
 capitalist,capitalist,資本家,,အရင်းရှင်,,rec,civic,existing,,,အရင်းငွေ ပိုင်ပြီး အမြတ်ရှာဖို့ သုံးတဲ့သူပါ။,A person who owns capital and uses it to make profit.,擁有資本並用它賺取利潤的人。,,,,0,False,2026-12-08
 capsaicin,capsaicin,辣椒素,,ငရုတ်စပ်ဒြပ်,ကပ်ဆိုက်စင်,rec,chem,compound;calque,,ငရုတ် (chilli) + စပ် (hot) + ဒြပ် (substance),ငရုတ်သီး စပ်စေတဲ့ ဒြပ်။,The substance that makes chilli hot.,讓辣椒產生辣味的物質。,,,,0,False,2026-12-06
+captan,captan,蓋普丹,,ကက်ပ်တန်,,open,chem,,,,မျိုးစေ့နဲ့ သစ်သီးပင်တွေအတွက် ကာကွယ်ရေး မှိုသတ်ဆေး။,A protective fungicide for seed and fruit.,用於種子與果樹的保護性殺菌劑。,,,,0,False,2026-12-18
 car,car,,,ကား,မော်တော်ကား,open,transport,borrowing,,,ဘီး လေးလုံးပါပြီး အင်ဂျင်နဲ့ မောင်းတဲ့ ယာဉ်။,A four-wheeled vehicle driven by an engine.,四個輪子、靠引擎行駛的車輛。,,,,0,False,2026-12-06
 car-railway,car (railway),車廂,,ရထားတွဲ,တွဲ,rec,transport,existing,,,ရထားရဲ့ တွဲတစ်တွဲပါ။,One of the carriages of a train.,火車的一節車廂。,,,,0,False,2026-12-08
 car-dealer,car dealer / car yard,車行、二手車商,,ကားအရောင်းဆိုင်,,rec,transport,existing,,ကား (car) + အရောင်း (selling) + ဆိုင် (shop),,,,,,,0,False,2026-12-07
 car-malt-grass,car malt grass,貓穗草,,ကြောင်ဆေးပင်,,rec,agri,,,,ကြောင်တွေ စားဖို့ စိုက်တဲ့ မြက်နုလေး။,Young grass grown for cats to eat.,種給貓吃的嫩草（貓草）。,,,,0,False,
 caraway-seed,caraway seed,,,ကရဝေးစေ့,,rec,agri,,,,မုန့်နဲ့ ဟင်းထဲ ထည့်တဲ့ အနံ့မွှေးတဲ့ အစေ့ ကွေးကွေးလေး။,Aromatic seeds of the caraway plant; used widely as seasoning.,用來為麵包和料理調味的小彎形種子（葛縷子）。,,,,0,False,
 carbamate,carbamate,胺基甲酸鹽類（殺蟲劑）,,ကာဘာမိတ်,,open,pest,,,,အင်းဆက် အာရုံကြောကို တိုက်တဲ့ ပိုးသတ်ဆေးအုပ်စု။,A group of insecticides that act on insects' nerves.,作用於昆蟲神經的一類殺蟲劑。,,,,0,False,2026-12-06
+carbaryl,carbaryl,加保利,,ကာဘာရိုင်း,,open,chem;pest,,,,ကာဘာမိတ်အုပ်စု ပိုးသတ်ဆေး။,A carbamate insecticide.,胺基甲酸鹽類殺蟲劑。,,,,0,False,2026-12-18
+carbendazim,carbendazim,貝芬替,,ကာဘင်ဒါဇင်,,open,chem,,,,အပင်ထဲ ပျံ့နှံ့တဲ့ ဘင်ဇီမီဒါဇိုး မှိုသတ်ဆေး။,A benzimidazole systemic fungicide.,苯并咪唑類系統性殺菌劑。,,,,0,False,2026-12-18
 carbine,carbine,,,ကာဘိုင်,ကာဘိုင်သေနတ်,open,daily,borrowing,,,ပြွန်တိုတဲ့ ရိုင်ဖယ် သေနတ် အမျိုးအစား။,Light automatic rifle.,槍管較短的卡賓槍。,,,,0,False,2026-12-06
 carbohydrate,carbohydrate,碳水化合物,,ကစီ,ကာဘိုဟိုက်ဒရိတ်;ကာဗွန်နှင့်ရေဒြပ်ပေါင်း,rec,chem;health,existing,,,ဆန်၊ ဂျုံ၊ သကြား စတာတွေမှာ ပါပြီး ကိုယ်ကို စွမ်းအင် ပေးတဲ့ အာဟာရ။,An essential structural component of living cells and source of energy for animals; includes simple sugars with small molecules as well as macromolecular substances; are classified according to the number of monosaccharide groups they contain.,米、麥、糖中提供能量的營養素（碳水化合物）。,,,,0,False,
 carbon-credit,carbon credit,碳權,,ကာဗွန်ထုတ်လွှတ်ခွင့်,ကာဘွန်ခရက်ဒစ်,rec,agri,compound;calque,,ကာဗွန် + ထုတ်လွှတ် (emit) + ခွင့် (right),ကာဗွန်ဒိုင်အောက်ဆိုဒ် တစ်တန် လျှော့ချနိုင်တိုင်း ရတဲ့ အသိအမှတ်ပြုလက်မှတ်၊ ရောင်းဝယ်လို့ရတယ်။,"A certificate for one tonne of carbon dioxide kept out of the air, which can be sold.",每減少或吸收一噸二氧化碳可取得的憑證，可以買賣。,,,,0,False,2026-12-06
@@ -429,8 +453,10 @@ cardamom-seed,cardamom seed,,,ဖာလာစေ့,,rec,agri,,,,ဟင်း၊
 careen,careen,,,တိမ်း,,rec,general,existing,,,,Move sideways or in an unsteady way.,,,,,0,False,2026-12-06
 carelessly,carelessly,,,ကပြက်ကချော်,ကရော်ကမည်;ဂရုမစိုက်,rec,general,existing,,,,Without care or concern.,,,,,0,False,2026-12-06
 carnation,carnation,康乃馨,,ဇော်မွားပန်း,ဇော်မွှားပန်း;ဇော်မွှားပင်,rec,agri,,,,အနားသတ် ကွဲနေတဲ့ ပွင့်ချပ် ရှိတဲ့ ပန်း။,A flower with frilly-edged petals.,花瓣邊緣有鋸齒的花（康乃馨）。,,,,0,False,
+carnivorous,carnivorous,肉食性的,,အသားစား,,rec,agri,,,,တခြား သတ္တဝါတွေကို အဓိက စားတဲ့။,Eating mainly other animals.,主要以其他動物為食的。,,,,0,False,2026-12-18
 carotenoid,carotenoid,類胡蘿蔔素,,မုန်လာဥနီဒြပ်,ကာရိုတီးနွိုက်,rec,health,compound;calque,,မုန်လာဥနီ (carrot) + ဒြပ်,မုန်လာဥနီထဲက လို အဝါ၊ လိမ္မော်၊ အနီ အပင်အရောင်ဒြပ်။,"Yellow, orange and red plant pigments, such as those in carrots.",植物中的黃、橙、紅色素，如胡蘿蔔中的色素。,,,,0,False,2026-12-06
 carrot,carrot,紅蘿蔔,,မုန်လာဥနီ,မုန်လာဥဝါ,rec,agri,,Daucus carota subsp. sativus,,လိမ္မော်ရောင် ရှည်ရှည် အမြစ်ကို စားတဲ့ ဟင်းသီးဟင်းရွက်။,A vegetable with a long orange root that is eaten.,吃橘色長根的蔬菜（紅蘿蔔）。,,,,0,False,
+cartap-hydrochloride,cartap hydrochloride,培丹,,ကာတက်ပ်ဟိုက်ဒြိုကလိုရိုဒ်,,open,chem;pest,,,,စပါး ပင်စည်ထိုးပိုး၊ ရွက်လိပ်ပိုးတွေအတွက် သုံးတဲ့ ပိုးသတ်ဆေး။,An insecticide used against rice stem borers and leaf folders.,用於水稻螟蟲和捲葉蟲的殺蟲劑。,,,,0,False,2026-12-18
 cartoon,cartoon,,,ကာတွန်း,ကာတူးန်,open,daily,borrowing,,,ဟာသ ဒါမှမဟုတ် ပုံပြင်ကို ရုပ်ပုံ ဒါမှမဟုတ် ကာတွန်းကားနဲ့ ပြတာ။,"A funny drawing, or an animated film.",幽默漫畫，或卡通動畫。,,,,0,False,2026-12-06
 carve,carve,切成薄片、切片、切碎,,ပိုင်းဖြတ်,ပိုင်း,rec,general,existing,,,,Cut to pieces.,,,,,0,False,2026-12-06
 cash,cash,現款、硬通貨,,ငွေသား,ငွေကြေး,rec,general,existing,,,,Money in the form of bills or coins.,,,,,0,False,2026-12-06
@@ -460,8 +486,10 @@ central-bank,central bank,中央銀行,,ဗဟိုဘဏ်,,rec,daily;law,exi
 centre,centre,,,စင်တာ,ဗဟို,open,daily,borrowing,,,လုပ်ငန်း တစ်ခုခုအတွက် စုစည်းထားတဲ့ နေရာ ဒါမှမဟုတ် အဆောက်အအုံ။,A place or building where a particular activity happens.,進行某種活動的場所或中心。,တချို့က ဆင်တာ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ဆင်တာ, which does not match the pronunciation.",,0,False,2026-12-06
 centrifugal-force,centrifugal force,離心力,,ဗဟိုခွာအား,,rec,transport,,,,အကွေ့မှာ အပြင်ဘက်ကို တွန်းသလို ခံစားရတဲ့ အား။,The push outward that you feel when going round a bend.,轉彎時感覺到往外推的力。,,,,0,False,2026-12-06
 century,century,,,စင်ကျူရီ,,open,daily,borrowing,,,နှစ် တစ်ရာ။,A period of one hundred years.,一百年（世紀）。,တချို့က ဆင်ကျူရီ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ဆင်ကျူရီ, which does not match the pronunciation.",,0,False,2026-12-06
+cercospora-leaf-spot,cercospora leaf spot,尾孢葉斑病,,အရွက်ပြောက်ရောဂါ,,rec,agri;pest,,Cercospora canescens,,ပဲတီစိမ်းနဲ့ တခြား ပဲတွေမှာ ကျတဲ့ မှိုကြောင့် အရွက်ပြောက်ရောဂါ။,A fungal leaf spot disease of mung bean and other beans.,綠豆等豆類的真菌性葉斑病。,,,,0,False,2026-12-18
 cereal-crop,cereal crop,穀類作物,,နှံစားသီးနှံ,,rec,agri,,,,စပါး၊ ဂျုံ၊ ပြောင်း လို အစေ့အတွက် စိုက်တဲ့ သီးနှံ။,"A grass grown for its grain, such as rice, wheat or maize.",為了穀粒而種的禾本科作物，如稻米、小麥、玉米。,,,,0,False,2026-12-06
 certified-seed,certified seed,認證種子,,မျိုးသန့်မျိုးစေ့,စီးပွားဖြစ်မျိုးသန့်မျိုးစေ့,rec,agri,,,,သန့်စင်ပြီး အရည်အသွေးကောင်းကြောင်း စစ်ဆေး အသိအမှတ်ပြုထားတဲ့ မျိုးစေ့။,Seed tested and approved as pure and good quality.,經檢驗認可、純度和品質良好的種子。,,,,0,False,2026-12-06
+ceylon-cinnamon,ceylon cinnamon,錫蘭肉桂,,သစ်ကြံပိုး,,rec,agri;daily,,Cinnamomum verum,,အခေါက် ပါးပြီး နူးညံ့တဲ့ စစ်မှန်တဲ့ သစ်ကြံပိုး။,"True cinnamon, with thin, soft bark.",真肉桂，樹皮薄而軟。,,,,0,False,2026-12-18
 ceylon-ironwood,Ceylon ironwood,鐵力木,,ကန့်‌ကော်,,rec,agri,,Mesua ferrea,,သစ်သား အလွန် မာပြီး အဖြူရောင် ပန်း အနံ့မွှေးတဲ့ သစ်ပင်။,A tree with very hard wood and fragrant white flowers.,木材極硬、開芳香白花的樹（鐵力木）。,,,,0,False,
 chamomile,chamomile,洋甘菊,,ချာမိုမိုင်း,,open,agri,,,,လက်ဖက်ရည်လို ဖျော်သောက်တဲ့ အဖြူ၊ အဝါ ပန်းလေး။,Eurasian plant with apple-scented foliage and white-rayed flowers and feathery leaves used medicinally; in some classification systems placed in genus Anthemis.,可泡茶的小白黃花（洋甘菊）。,,,,0,False,
 change-money,change (money),零錢、找的錢,,အကြွေ,ငွေအကြွေ;ပြန်အမ်းငွေ,rec,daily,existing,,,အကြွေစေ့ ဒါမှမဟုတ် ပိုပေးမိလို့ ပြန်အမ်းတဲ့ ငွေပါ။,"Coins, or the money given back when you pay too much.",銅板，或付多了找回來的錢。,,,,0,False,2026-12-08
@@ -507,6 +535,8 @@ chitosan,chitosan,殼聚糖,,အမာခွံသကြားဒြပ်,ခ�
 chlorantraniliprole,chlorantraniliprole,氯蟲苯甲醯胺,,ကလိုရမ်ထရမ်နိလီပရိုး,,open,pest,,,,ပိုးတုံးလုံးတွေကို နှိမ်ဖို့ သုံးတဲ့ ဒိုင်အေမိုက်အုပ်စု ပိုးသတ်ဆေး။,An insecticide of the diamide group used against caterpillars.,二醯胺類殺蟲劑，用來防治鱗翅目幼蟲。,,,,0,False,2026-12-18
 chlorophyll,chlorophyll,葉綠素,,ရွက်စိမ်းဒြပ်,ကလိုရိုဖီးလ်;အရွက်စိမ်းဒြပ်,rec,chem;agri,calque,,ရွက် (leaf) + စိမ်း (green) + ဒြပ် (substance),အပင်ကို အစိမ်းရောင် ဖြစ်စေပြီး နေရောင်ကနေ အစာ ချက်ပေးတဲ့ ဒြပ်။,The green substance in plants that uses sunlight to make food.,讓植物呈綠色、利用陽光製造養分的色素（葉綠素）。,အင်္ဂလိပ် chloro- (စိမ်း) + -phyll (အရွက်) က ဂရိ စကားလုံး ဖြစ်ပါတယ်။ ရွက်စိမ်းဒြပ် က တစ်ပိုင်းချင်း ဘာသာပြန်ထားတာ ဖြစ်ပြီး တရုတ် 葉綠素 လည်း ဒီနည်းအတိုင်း ဖွဲ့ထားပါတယ်။,"chloro- (green) + -phyll (leaf) is Greek. ရွက်စိမ်းဒြပ် translates it part by part, as Chinese 葉綠素 does.",英文 chloro-(綠) + -phyll(葉) 是希臘語，緬甸文 ရွက်+စိမ်း 正好逐字仿譯，和中文「葉綠素」同一條路。,0,True,
 chloroplast,chloroplast,葉綠體,,အရွက်စိမ်းတုံး,,rec,agri,,,,အပင်ဆဲလ်ထဲမှာ အလင်းကို သုံးပြီး အစာ ချက်တဲ့ အစိမ်းရောင် အစိတ်အပိုင်း။,Plastid containing chlorophyll and other pigments; in plants that carry out photosynthesis.,植物細胞中利用光製造養分的綠色胞器（葉綠體）。,,,,0,False,
+chlorothalonil,chlorothalonil,四氯異苯腈,,ကလိုရိုသလိုနေးလ်,,open,chem,,,,ရောဂါမကျခင် ကာကွယ်ဖို့ သုံးတဲ့ မှိုသတ်ဆေး။,A broad-spectrum protective fungicide.,廣效保護性殺菌劑。,,,,0,False,2026-12-18
+chlorpyrifos,chlorpyrifos,陶斯松,,ကလိုပိုင်ရီဖော့စ်,,open,chem;pest,,,,အော်ဂဲနိုဖော့စဖိတ် ပိုးသတ်ဆေး၊ နိုင်ငံအများအပြားမှာ ပိတ်ပင် ဒါမှမဟုတ် ကန့်သတ်ထားတယ်။,An organophosphate insecticide; banned or restricted in many countries.,有機磷殺蟲劑，許多國家已禁用或限用。,,,,0,False,2026-12-18
 cholesterol,cholesterol,膽固醇,,အဆီခဲဒြပ်,ကိုလက်စထရော;ကိုလက်စတရော;ကိုလက်စထရောဓာတ်,rec,health,compound;calque,,အဆီ (fat) + ခဲ (solid) + ဒြပ်,သွေးထဲက အဆီဓာတ်၊ များရင် သွေးကြော ပိတ်စေနိုင်တယ်။,A fatty substance in blood; too much can clog blood vessels.,血液中的脂質，過多會堵塞血管。,,,,0,False,2026-12-06
 choy-sum,choy sum,菜心,,တာချီလန်,,rec,agri,,,,ပန်းဖူးလေးတွေနဲ့ အရိုးနုနုကို စားတဲ့ တရုတ် ဟင်းရွက်။,A Chinese leafy vegetable eaten with its tender stems and flower buds.,連嫩莖和花苞一起吃的中國葉菜（菜心）。,,,,0,False,
 christmas,Christmas,聖誕節,,ခရစ္စမတ်,ခရစ်စမတ်နေ့,rec,general,existing,,,,"A Christian holiday celebrating the birth of Christ; a quarter day in England, Wales, and Ireland.",,,,,0,False,2026-12-06
@@ -592,6 +622,7 @@ colloid,colloid,膠質,,ကော်ပစ္စည်း,,rec,chem,,,,အမှ
 colombia,Colombia,,,ကိုလံဘီယာနိုင်ငံ,,rec,general,existing,,,,A republic in northwestern South America with a coastline on the Pacific Ocean and the Caribbean Sea; achieved independence from Spain in 1821 under the leadership of Simon Bolivar; Spanish is the official language.,,,,,0,False,2026-12-06
 colon,colon,結腸,,အူမကြီး,အူမ,rec,health,existing,,,အူမကြီးရဲ့ အဓိက အပိုင်း။,The part of the large intestine between the cecum and the rectum; it extracts moisture from food residues before they are excreted.,大腸的主要部分（結腸）。,,,,0,False,2026-12-06
 color,color,,,အရောင်,,rec,general,existing,,,,A visual attribute of things that results from the light they emit or transmit or reflect.,,,,,0,False,2026-12-06
+colostrum,colostrum,初乳,,နို့ဦးရည်,,rec,agri;health,,,,မွေးပြီးစ ထွက်တဲ့ ကိုယ်ခံအားဓာတ် များတဲ့ ပထမနို့။,"The first milk after giving birth, rich in antibodies.",產後最初的乳汁，富含抗體。,,,,0,False,2026-12-18
 combine-harvester,combine harvester,聯合收割機,,ရိတ်သိမ်းခြွေလှေ့စက်,,rec,agri,,,,ရိတ်တာနဲ့ ခြွေတာ တစ်ခါတည်း လုပ်တဲ့ စက်။,A machine that cuts and threshes grain in one go.,一次完成收割和脫粒的機器。,,,,0,False,2026-12-06
 come,come,,,လာ,,rec,general,existing,,,,"Move toward, travel toward something or somebody or approach something or somebody.",,,,,0,False,2026-12-06
 comment,comment,留言,评论,ထင်မြင်ချက်,ကွန်မန့်;သုံးသပ်ချက်,rec,tech,derivation,,"ထင်မြင် (think, view) + ချက်",တစ်ခုခုအပေါ် ကိုယ့် အမြင်ကို ပြောတာ ဒါမှမဟုတ် ရေးတာ၊ အထူးသဖြင့် တင်စာ (post) အောက်မှာ ရေးတာ။,"An opinion you say or write about something, especially under a post.",對某事發表的看法，特別是貼文下的留言。,,,,0,True,
@@ -602,6 +633,7 @@ commit,commit,,,ကျူးလွန်,ပြု,rec,general,existing,,,,Engag
 commit-suicide,commit suicide,,,ကိုယ့်ကိုယ်ကိုသတ်သေ,,rec,general,existing,,,,Kill oneself.,,,,,0,False,2026-12-06
 committee,committee,委員會、考察團、調查團,,အဖွဲ့,ကော်မတီ,rec,general,existing,,,,A special group delegated to consider some matter;  - Milton Berle.,,,,,0,False,2026-12-06
 commodity,commodity,商品、貨物,,ကုန်,လူသုံးကုန်,rec,general,existing,,,,Articles of commerce.,,,,,0,False,2026-12-06
+common-bacterial-blight-bean,common bacterial blight (bean),豆類細菌性葉枯病,,ဘက်တီးရီးယားရွက်ခြောက်ရောဂါ,,rec,agri;pest,,Xanthomonas phaseoli,,အနားဝါပါတဲ့ ရွက်ခြောက်အကွက်တွေ ဖြစ်စေတဲ့ ပဲ ဘက်တီးရီးယားရောဂါ။,A bacterial disease of beans that causes dead leaf patches with yellow edges.,豆類細菌病害，造成帶黃邊的葉枯斑。,,,,0,False,2026-12-18
 communal-violence,communal violence,族群暴力,,ရပ်ရွာအသိုက်အဝန်းအလိုက် ကြမ်းရမ်းမှု,,rec,civic,compound,,,လူမျိုး ဒါမှမဟုတ် ဘာသာ မတူတဲ့ အုပ်စုတွေကြား အကြမ်းဖက်မှု။,Violence between ethnic or religious communities.,不同族群或宗教群體之間的暴力衝突（族群暴力）。,,,,0,False,2026-12-06
 communist,communist,,,ကွန်မြူနစ်,ကွန်မျူနစ်,open,law,borrowing,,,ကွန်မြူနစ်ဝါဒကို ယုံကြည်သူ ဒါမှမဟုတ် ကွန်မြူနစ်ပါတီဝင်။,A person who believes in communism or belongs to a communist party.,信仰共產主義或屬於共產黨的人。,,,,0,False,2026-12-06
 communist-party,communist party,共產黨,,ကွန်မြူနစ်ပါတီ,,rec,civic,existing,,,ကွန်မြူနစ်ဝါဒကို လိုက်တဲ့ နိုင်ငံရေးပါတီပါ။,A political party that follows communism.,信奉共產主義的政黨。,,,,0,False,2026-12-08
@@ -644,6 +676,7 @@ connotation,connotation,,,အဓိပ္ပါယ်,,rec,general,existing,,,,A
 consensual-democracy,consensual democracy,共識民主,,သဘောတူညီမှုအခြေခံသောဒီမိုကရေစီ,,rec,civic,compound,,,အများစု ဆုံးဖြတ်ရုံ မဟုတ်ဘဲ အုပ်စု အမျိုးမျိုး သဘောတူညီမှုကို အခြေခံတဲ့ ဒီမိုကရေစီ။,A democracy based on broad agreement among groups rather than simple majority.,以各群體廣泛共識而非簡單多數為基礎的民主（共識民主）。,,,,0,False,2026-12-06
 consensus,consensus,共識,,သဘောတူမျှမှု,သဘောတူညီမှု,rec,civic,derivation,,,အဖွဲ့ထဲက လူအားလုံး ဒါမှမဟုတ် အများစု သဘောတူကြတာ။,General agreement among a group.,群體中大家普遍同意（共識）。,,,,0,False,2026-12-06
 consensus-building,consensus building,建立共識,,သဘောမျှမှုတည်ဆောက်ခြင်း,,rec,civic,compound,,,ဘက်အားလုံး သဘောတူညီမှု ရအောင် ဆွေးနွေး ညှိနှိုင်းတာ။,Discussing until all sides can agree.,透過討論協商使各方達成共識（建立共識）。,,,,0,False,2026-12-06
+conservation-agriculture,conservation agriculture,保育農業,,သဘာဝမပျက်စိုက်ပျိုးရေး,,rec,agri,,,,ထွန်ရေးနည်း၊ မြေကို အမြဲ ဖုံးထား၊ သီးနှံ လှည့်စိုက်တဲ့ စိုက်ပျိုးနည်း။,"Farming with little tillage, permanent soil cover and crop rotation.",少耕、長期覆蓋土壤並輪作的農法。,,,,0,False,2026-12-18
 consociational-democracy,consociational democracy,協和式民主,,သဘောမျှမှုညှိနှိုင်းဒီမိုကရေစီ,,rec,civic,compound,,,လူမျိုး၊ ဘာသာ အုပ်စု အမျိုးမျိုး အာဏာ ခွဲဝေ ကျင့်သုံးတဲ့ ဒီမိုကရေစီ။,A democracy where different ethnic or religious groups share power.,不同族群或宗教群體分享權力的民主（協和式民主）。,,,,0,False,2026-12-06
 consolidated,consolidated,鞏固的、合併的,,ပေါင်းစုထားသော,,rec,civic,compound,,,ပေါင်းစည်းပြီး ခိုင်မာနေတဲ့။,"Combined into one, or made firm and stable.",合併為一或穩固的（鞏固的）。,,,,0,False,2026-12-06
 consolidated-fund,consolidated fund,統一基金,,သီးသန့်လျာထားသော ရန်ပုံငွေ,,rec,civic,compound,,,အစိုးရ ဝင်ငွေ အများစုကို စုထားတဲ့ အဓိက ရန်ပုံငွေ။,The main government fund into which most revenue is paid.,收納大部分政府收入的主要基金（統一基金）。,,,,0,False,2026-12-06
@@ -672,12 +705,15 @@ contend,contend,奮鬥、戰、戰鬥,,ရန်ဖြစ်,,rec,general,existi
 contiguous-district,contiguous district,相連選區,,ဆက်စပ်နေသောမဲဆန္ဒနယ်,,rec,civic,compound,,,နယ်မြေ အားလုံး တစ်ဆက်တည်း ဆက်နေတဲ့ မဲဆန္ဒနယ်။,An electoral district whose parts are all connected.,各部分彼此相連的選區（相連選區）。,,,,0,False,2026-12-06
 continent,continent,,,တိုက်,တိုက်ကြီး,rec,general,existing,,,,One of the large landmasses of the earth.,,,,,0,False,2026-12-06
 contour-ploughing,contour ploughing,等高耕作,,ကွန်တိုတောင်လိုက် ထွန်ယက်ခြင်း,,rec,agri,,,,မြေမတိုက်စားအောင် တောင်စောင်းကို အမြင့်တူ မျဉ်းအတိုင်း ဖြတ်ထွန်ခြင်း။,Ploughing across a slope along the same height to stop soil washing away.,沿著等高線橫向耕作，防止土壤流失。,,,,0,False,2026-12-06
+contract-farming,contract farming,契作,,ကန်ထရိုက်လယ်ယာစနစ်,,rec,agri;work,,,,ဝယ်သူက သီးနှံကို ကြိုတင် သဘောတူ ဝယ်ယူမယ့် စာချုပ်နဲ့ စိုက်ပျိုးခြင်း။,Farming under an agreement in which a buyer agrees in advance to buy the crop.,買方事先約定收購作物的耕作方式。,,,,0,False,2026-12-18
 cedaw,Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW),消除對婦女一切形式歧視公約,,အမျိုးသမီးများအား နည်းမျိုးစုံဖြင့်ခွဲခြားမှုပပျောက်ရေးဆိုင်ရာ ကွန်ဗင်းရှင်း,CEDAW,rec,civic,compound,,,အမျိုးသမီးတွေအပေါ် ခွဲခြားဆက်ဆံမှု အားလုံး ပပျောက်ရေး ကုလသမဂ္ဂ သဘောတူစာချုပ်။,The UN treaty to end all discrimination against women.,聯合國消除對婦女一切歧視的條約（CEDAW）。,,,,0,False,2026-12-06
 crc,Convention on the Rights of the Child (CRC),兒童權利公約,,ကလေးအခွင့်အရေးဆိုင်ရာ ကွန်ဗင်းရှင်း,CRC,rec,civic,compound,,,ကလေးတွေရဲ့ အခွင့်အရေးကို ကာကွယ်တဲ့ ကုလသမဂ္ဂ သဘောတူစာချုပ်။,The UN treaty protecting children's rights.,保障兒童權利的聯合國條約（兒童權利公約）。,,,,0,False,2026-12-06
 refugee-convention,Convention relating to the Status of Refugees,難民地位公約,,ဒုက္ခသည်များ၏အခွင့်အရေးဆိုင်ရာကွန်ဗင်းရှင်း,,rec,civic,compound,,,ဒုက္ခသည်တွေရဲ့ အခွင့်အရေးနဲ့ ကာကွယ်မှုကို သတ်မှတ်တဲ့ ၁၉၅၁ ကုလသမဂ္ဂ သဘောတူစာချုပ်။,The 1951 UN treaty setting out refugees' rights and protection.,規定難民權利與保護的 1951 年聯合國條約（難民地位公約）。,,,,0,False,2026-12-06
+conventional-tillage,conventional tillage,傳統耕作,,ပုံမှန်ထွန်ရေးပြုပြင်စိုက်ပျိုးခြင်း,,rec,agri,,,,မစိုက်ခင် မြေကို အပြည့်အဝ ထွန်ယက် ပြုပြင်ခြင်း။,Full ploughing and harrowing of the soil before sowing.,播種前完整翻耕整地。,,,,0,False,2026-12-18
 convict,convict,囚犯；流放犯,,အကျဉ်းသား,ထောင်သား,rec,law,existing,,အကျဉ်း (prison) + သား (person),,,,ထောင်ဒဏ် ချမှတ်ခံထားရသူပါ။ ၁၇၈၈ ကစပြီး ဗြိတိန်က သြစတြေးလျကို ပို့ခဲ့ပါတယ်။,A person serving a prison sentence. Britain transported convicts to Australia from 1788.,被判刑的人。英國自 1788 年起把囚犯流放到澳洲。,0,False,
 cooking-oil,cooking oil,食用油,,စားသုံးဆီ,,rec,daily,,,,ဟင်းချက်ဖို့ သုံးတဲ့ ဆီ။,Oil used for cooking food.,烹飪用的油。,,,,0,False,2026-12-06
 copper,copper,銅,,ကြေးနီ,,rec,chem,,,,လျှပ်စစ်ကြိုးနဲ့ အပင်ရောဂါဆေးမှာ သုံးတဲ့ အနီရောင် သတ္တု။,A reddish metal used in wires and in plant disease sprays.,紅色金屬，用於電線和植物病害藥劑（銅）。,,,,0,False,
+copper-oxychloride,copper oxychloride,氧氯化銅,,ကော့ပါးအော်ဇီကလိုရိုဒ်,,open,chem,,,,အပင်မျက်နှာပြင်ကို ကာကွယ်ပေးတဲ့ ကြေးနီ မှိုသတ်ဆေး။,A copper fungicide and bactericide that protects the plant surface.,保護植物表面的銅劑殺菌劑。,,,,0,False,2026-12-18
 copper-sulfate,copper sulfate,硫酸銅,,ဒုတ္ထာ,,rec,chem,,,,မှိုရောဂါ ကာကွယ်ဖို့ သုံးတဲ့ အပြာရောင် ကြေးနီ ဓာတ်ဆား။,A copper salt made by the action of sulfuric acid on copper oxide.,用來防治真菌病害的藍色銅鹽（硫酸銅）。,,,,0,False,
 cord,cord,索、繩、繩子,,ကြိုး,,rec,general,existing,,,,A line made of twisted fibers or threads.,,,,,0,False,2026-12-06
 coriander-leaf,"coriander leaf, fresh coriander green",香菜葉,,နံနံပင်,,rec,agri,,,,ဟင်းပေါ် အမွှေး ဖြူးတဲ့ နံနံပင် အရွက်စိမ်း။,"The fresh green leaves of coriander, sprinkled on food.",撒在料理上的新鮮香菜葉。,,,,0,False,
@@ -761,7 +797,7 @@ dhondt-formula,D'Hondt formula,頓特最高平均數法,,ဒီဟွန့် �
 dahlia,dahlia,大理花,,ဒေလီယာပန်း,ဒေလီယာ,rec,agri,,,,အရောင်စုံ ပွင့်ချပ် အထပ်ထပ် ပါတဲ့ ပန်းကြီး။,Any of several plants of or developed from the species Dahlia pinnata having tuberous roots and showy rayed variously colored flower heads; native to the mountains of Mexico and Central America and Colombia.,花瓣多層、顏色豐富的大型花（大理花）。,,,,0,False,
 daikon-radish,daikon radish,白蘿蔔,,မုန်လာဥ,,rec,agri,,Raphanus sativus var. longipinnatus,,အဖြူရောင် ရှည်ရှည် အမြစ်ဥကို စားတဲ့ ဟင်းသီးဟင်းရွက်။,A vegetable with a long white root that is eaten.,吃白色長根的蔬菜（白蘿蔔）。,,,,0,False,
 daisy,daisy,雛菊,,ဒေစီပန်း,,rec,agri,,,,အလယ် အဝါ၊ ပွင့်ချပ် အဖြူ ပန်းလေး။,Any of numerous composite plants having flower heads with well-developed ray flowers usually arranged in a single whorl.,白色花瓣、黃色花心的小花（雛菊）。,,,,0,False,
-damping-off,damping-off,猝倒病,,ခါးရိရောဂါ,,rec,pest,,,,ပျိုးပင်ငယ်တွေ ခြေရင်းပုပ်ပြီး လဲကျစေတဲ့ ရောဂါ။,A disease that makes young seedlings rot at the base and fall over.,讓幼苗基部腐爛倒伏的病害。,,,,0,False,2026-12-06
+damping-off,damping-off,猝倒病,,ခါးရိရောဂါ,ညှိုးသေရောဂါ,rec,pest,,,,ပျိုးပင်ငယ်တွေ ခြေရင်းပုပ်ပြီး လဲကျစေတဲ့ ရောဂါ။,A disease that makes young seedlings rot at the base and fall over.,讓幼苗基部腐爛倒伏的病害。,,,,0,False,2026-12-06
 dance,dance,,,က,အက;အကအခုန်,rec,general,existing,,,,Move in a graceful and rhythmical way.,,,,,0,False,2026-12-06
 dance-party,dance (party),舞會,,ကပွဲ,,rec,daily,existing,,,လူတွေ ကကြတဲ့ ပွဲပါ။,A party where people dance.,大家跳舞的聚會。,,,,0,False,2026-12-08
 dancing,dancing,舞蹈、跳舞,,အက,အကအခုန်;ကခုန်,rec,general,existing,,,,Taking a series of rhythmical steps (and movements) in time to music.,,,,,0,False,2026-12-06
@@ -783,12 +819,15 @@ deck,deck (adorn),使增色、使生色、修飾,,ဆင်ယင်,ဆင်,r
 decomposition,decomposition,分解,,ဖြိုခွဲခြင်း,ပျက်ပြားခြင်း;ပုပ်သိုးခြင်း;ဆွေးမြည့်ပျက်စီးခြင်း,rec,agri,,,,အပင်၊ တိရစ္ဆာန် အကြွင်းအကျန်တွေ ပိုးမွှားကြောင့် ရိုးရှင်းတဲ့ ဒြပ်တွေ ဖြစ်အောင် ပြိုကွဲတာ။,Dead plants and animals being broken down by microbes into simpler substances.,動植物殘體被微生物分解成簡單物質的過程（分解）。,,,,0,False,
 deconcentration,deconcentration,權限下移,,အောက်ခြေအထိလုပ်ပိုင်ခွင့်ချပေးခြင်း,,rec,civic,compound,,,ဗဟိုဌာနက ဒေသ ရုံးခွဲတွေကို လုပ်ပိုင်ခွင့် လွှဲပေးတာ။,Central agencies passing tasks to their own local offices.,中央機關把職權交給其地方分支單位（權限下移）。,,,,0,False,2026-12-06
 decorate,decorate,,,ဆင်,တန်ဆာဆင်,rec,general,existing,,,,"Make more attractive by adding ornament, colour, etc..",,,,,0,False,2026-12-06
+deep-depression,deep depression,強烈低氣壓,,အားကောင်းသော မုန်တိုင်းငယ်,,rec,general,,,,လေဖိအားနိမ့်ထက် အားကောင်းပြီး ဆိုင်ကလုန်းမုန်တိုင်းထက် အားနည်းတဲ့ အပူပိုင်းမုန်တိုင်းငယ်။,A tropical low with winds stronger than a depression but weaker than a cyclonic storm.,風力強於低氣壓、弱於氣旋風暴的熱帶低壓。,,,,0,False,2026-12-18
+deep-percolation,deep percolation,深層滲漏,,မြေအောက်သို့ အလွန်အကျွံစိမ့်ဝင်ခြင်း,,rec,agri,,,,ရေက အမြစ်ရောက်တဲ့ အလွှာအောက်ကို စိမ့်ဆင်းသွားပြီး အပင် မသုံးနိုင်တော့ခြင်း။,"Water soaking down below the root zone, where plants cannot use it.",水分向下滲到根層以下，植物無法利用。,,,,0,False,2026-12-18
 deepfake,deepfake,深偽,,လွန်အမင်းပြုပြင်ထားခြင်း,,rec,tech,,,,ဉာဏ်ရည်တုနဲ့ အစစ်လို ဖန်တီးထားတဲ့ ဗီဒီယို၊ ပုံ၊ အသံ အတု။,"A fake video, picture or voice made with AI to look real.",用人工智慧做出、看起來像真的假影片、圖片或聲音。,,,,0,False,2026-12-06
 definition,definition,定義、釋義,,အဓိပ္ပာယ်ဖွင့်ဆိုချက်,အဓိပ္ပါယ်;အဓိပ္ပါယ်ဖွင့်ဆိုချက်;အနက်,rec,general,existing,,,,A concise explanation of the meaning of a word or phrase or symbol.,,,,,0,False,2026-12-06
 delegated-jurisdiction,delegated jurisdiction and responsibilities,授權管轄與職責,,အောက်ခြေသို့လုပ်ပိုင်ခွင့်ပေးခြင်း,,rec,civic,compound,,,အထက်အဆင့်က အောက်အဆင့်ကို လုပ်ပိုင်ခွင့်နဲ့ တာဝန် ခွဲပေးတာ။,Powers and duties handed from a higher level to a lower one.,上級把管轄權和職責交給下級（授權）。,,,,0,False,2026-12-06
 delegated-legislation,delegated legislation,委任立法,,ဥပဒေပြုခွင့်လွှဲပေးခြင်း,,rec,civic,compound,,,လွှတ်တော်က အစိုးရ ဌာနတွေကို နည်းဥပဒေ ထုတ်ခွင့် ပေးတာ။,Rules made by government bodies under power given by parliament.,國會授權行政機關制定的法規（委任立法）。,,,,0,False,2026-12-06
 delegated-powers,delegated powers,委任權力,,ထပ်ဆင့်ခွဲဝေပေးထားသော အာဏာများ,,rec,civic,compound,,,အထက်အဖွဲ့က ခွဲဝေ လွှဲပေးထားတဲ့ အာဏာတွေ။,Powers handed down by a higher authority.,由上級機關授予的權力（委任權力）。,,,,0,False,2026-12-06
 deluge,deluge,氾濫、浸水、淹沒,,ရေကြီး,ရေလွှမ်းမိုးခြင်း,rec,general,existing,,,,Fill quickly beyond capacity; as with a liquid.,,,,,0,False,2026-12-06
+demersal-fish,demersal fish,底棲魚類,,ရေအောက်ကြမ်းပြင်နေငါး,,rec,agri,,,,ပင်လယ် ဒါမှမဟုတ် ကန်ရဲ့ ကြမ်းပြင်နားမှာ နေပြီး အစာရှာတဲ့ ငါး။,Fish that live and feed near the sea or lake bottom.,生活和覓食於海底或湖底附近的魚。,,,,0,False,2026-12-18
 democracy,democracy,,,ဒီမိုကရေစီ,ဒီမိုကရေစီစနစ်,open,law;civic,borrowing,,,ပြည်သူတွေ ရွေးကောက်တင်မြှောက်တဲ့ ကိုယ်စားလှယ်တွေက အုပ်ချုပ်တဲ့ စနစ်။,A system of government by representatives the people elect.,由人民選出的代表治理的制度（民主）。,,,,0,False,2026-12-06
 democratic-consolidation,democratic consolidation,民主鞏固,,ဒီမိုကရေစီကြံ့ခိုင်လာခြင်း,,rec,civic,compound,,,ဒီမိုကရေစီ စနစ် ခိုင်မာပြီး ပြန်လှည့် မသွားနိုင်တော့တဲ့ အဆင့် ရောက်လာတာ။,Democracy becoming stable and unlikely to fall back.,民主制度穩固、不易倒退（民主鞏固）。,,,,0,False,2026-12-06
 democratic-development,democratic development,民主發展,,ဒီမိုကရေစီတိုးတက်ဖွံ့ဖြိုးမှု,,rec,civic,compound,,,ဒီမိုကရေစီ စနစ်နဲ့ အလေ့အထ တိုးတက်လာတာ။,The growth of democratic systems and practices.,民主制度和實踐的成長（民主發展）。,,,,0,False,2026-12-06
@@ -833,6 +872,8 @@ dig-hollow,dig (hollow),,,တူး,တူးဆွ,rec,general,existing,,,,Crea
 dig-remove,dig (remove),挖、挖掘、掘,,တူး,တူးဆွ,rec,general,existing,,,,"Turn up, loosen, or remove earth.",,,,,6,False,2026-12-06
 digital-agriculture,digital agriculture,數位農業,,ဒီဂျစ်တယ်စိုက်ပျိုးမွေးမြူရေး,,rec,agri,,,,အက်ပ်၊ အာရုံခံကိရိယာ၊ ဒေတာ သုံးတဲ့ စိုက်ပျိုးမွေးမြူရေး။,"Farming that uses digital tools such as apps, sensors and data.",使用應用程式、感測器和數據等數位工具的農業。,,,,0,False,2026-12-06
 dill,dill,蒔蘿,莳萝,စမုံစပါး,စမုန်စပါး,rec,agri,,Anethum graveolens,,အရွက် နုနုနဲ့ အစေ့ကို ဟင်းခတ်အဖြစ် သုံးတဲ့ အနံ့မွှေးတဲ့ အပင်။,A herb with feathery leaves and seeds used in cooking.,葉細如羽毛、葉和籽都可調味的香草（蒔蘿）。,မြန်မာလို aniseed၊ dill၊ fennel သုံးမျိုးလုံးကို စမုန်စပါး လို့ ခေါ်လေ့ရှိပါတယ်။ အပင်မျိုး မတူပါဘူး။,"In Burmese, aniseed, dill and fennel are often all called စမုန်စပါး, though they are different plants.",緬甸文常把茴芹、蒔蘿、茴香都叫做 စမုန်စပါး，但它們是不同的植物。,0,False,2026-12-06
+dimethoate,dimethoate,大滅松,,ဒိုင်မီသိုအိတ်,,open,chem;pest,,,,အပင်ရည်ထဲ ဝင်ပြီး အလုပ်လုပ်တဲ့ အော်ဂဲနိုဖော့စဖိတ် ပိုးသတ်ဆေး။,An organophosphate insecticide that works through the plant sap.,經由植物汁液作用的有機磷殺蟲劑。,,,,0,False,2026-12-18
+dinotefuran,dinotefuran,達特南,,ဒိုင်နိုတီဖူရမ်,,open,chem;pest,,,,လှေးပိုး၊ ပိုးအဖြူ စတဲ့ စုပ်စားပိုးတွေအတွက် ပိုးသတ်ဆေး။,"A neonicotinoid insecticide against thrips, aphids and other sucking pests.",類尼古丁殺蟲劑，用於薊馬、蚜蟲等。,,,,0,False,2026-12-18
 direct-democracy,direct democracy,直接民主,,တိုက်ရိုက်ဒီမိုကရေစီ,,rec,civic,compound,,,ပြည်သူတွေ ကိုယ်တိုင် မဲပေးပြီး ဥပဒေ၊ မူဝါဒကို တိုက်ရိုက် ဆုံးဖြတ်တဲ့ စနစ်။,A system where citizens vote directly on laws and policies.,人民直接投票決定法律和政策的制度（直接民主）。,,,,0,False,2026-12-06
 direct-democracy-instrument,direct democracy instrument,直接民主工具,,တိုက်ရိုက်ဒီမိုကရေစီကျင့်သုံးစေသောစနစ်,,rec,civic,compound,,,ဆန္ဒခံယူပွဲ၊ ပြည်သူ့ အဆိုပြုချက် စတဲ့ ပြည်သူ တိုက်ရိုက် ဆုံးဖြတ်နိုင်တဲ့ နည်းလမ်း။,"A way for citizens to decide directly, such as a referendum or initiative.",讓人民直接決定的方式，例如公投或創制（直接民主工具）。,,,,0,False,2026-12-06
 direct-election,direct election,直接選舉,,တိုက်ရိုက်ရွေးကောက်ခြင်း,,rec,civic,compound,,,ပြည်သူတွေက ကိုယ်စားလှယ်ကို တိုက်ရိုက် မဲပေး ရွေးချယ်တာ။,Voters choosing an office-holder directly.,由選民直接投票選出（直接選舉）。,,,,0,False,2026-12-06
@@ -863,6 +904,7 @@ ditch,ditch,,,မြောင်း,ရေသွန်မြောင်း;ရ�
 diversification,diversification (investment),分散投資,,ခွဲဝေ ရင်းနှီးခြင်း,ကွဲပြားခြားနားစေခြင်း,rec,daily,phrase,,ခွဲဝေ (spread) + ရင်းနှီးခြင်း (investing),,,,,,,0,True,2026-12-07
 dividend,dividend,股利、股息,,အမြတ်ဝေစု,အမြတ်ခွဲဝေငွေ;အစုပေါ်အမြတ်,rec,daily,existing,,အမြတ် (profit) + ဝေစု (share given out),,,,,,,0,True,2026-12-07
 djankol-bean,"djankol bean, danyia",臭豆,,တညင်းသီး,,rec,agri,,,,အနံ့ ပြင်းပြီး မြန်မာ အစားအစာမှာ စားလေ့ရှိတဲ့ ပဲစေ့ အကြီး။,"A large, strong-smelling bean eaten in Burmese food.",氣味強烈、緬甸常吃的大顆豆子（臭豆）。,,,,0,False,
+djenkol-bean,djenkol bean,臭豆（印尼臭豆）,,တညင်း,,rec,agri,,Archidendron jiringa,,အရှေ့တောင်အာရှမှာ စားကြတဲ့ အနံ့ပြင်းတဲ့ ပဲစေ့ကြီး။,"A large bean with a strong smell, eaten in Southeast Asia.",東南亞食用、氣味濃烈的大型豆子。,,,,0,False,2026-12-18
 doctor,doctor,,,ဆရာဝန်,ဒေါက်တာ,rec,health,,,,ရောဂါကို စစ်ဆေး၊ ကုသပေးတဲ့သူ။,A person trained to examine and treat sick people.,診斷和治療病人的醫生。,,,,0,False,2026-12-06
 doctor-phd,doctor (PhD),博士,,ပါရဂူ,,rec,work,existing,,,တက္ကသိုလ်ရဲ့ အမြင့်ဆုံး ဘွဲ့ရထားသူပါ။,A person with the highest university degree.,擁有大學最高學位的人。,,,,0,False,2026-12-08
 doctor-s-degree,doctor's degree,,,ပါရဂူဘွဲ့,,rec,general,existing,,,,One of the highest earned academic degrees conferred by a university.,,,,,0,False,2026-12-06
@@ -898,9 +940,10 @@ drug-tolerance,drug tolerance,耐藥性,,ဆေးယဉ်ပါးမှု,,r
 drugstore,drugstore,藥店、藥房,,ဆေးဆိုင်,,rec,general,existing,,,,A retail shop where medicine and other articles are sold.,,,,,0,False,2026-12-06
 drum-seeder,drum seeder,滾筒播種機,,စပါးမျိုးစေ့ချကိရိယာ,,rec,agri,,,,စပါးမျိုးစေ့ကို တန်းလိုက် ချပေးတဲ့ လက်ဆွဲ ဒရမ်ကိရိယာ။,A hand-pulled drum that sows rice seed in rows.,手拉、把稻種成行播下的滾筒器具。,,,,0,False,2026-12-06
 drum-stick,drum stick,辣木莢,,ဒန့်သလွန်သီး,ဒန့်သလွန်သီး;ဒန့်ဒလွန်သီး,rec,agri,,,,ဒန့်သလွန်ပင်ရဲ့ ရှည်ရှည် အတောင့်၊ ဟင်းချက်စားတယ်။,"The long pod of the moringa tree, cooked in curries and soups.",辣木的長條豆莢，可煮湯和咖哩（辣木莢）。,,,,0,False,
+dry-direct-seeded-rice,dry direct-seeded rice,乾直播稻,,အခြောက်တိုက်ရိုက်စိုက်စပါး,DSR,rec,agri,,,,ပျိုးမထောင်၊ ကောက်မစိုက်ဘဲ မျိုးစေ့ခြောက်ကို လယ်ထဲ တိုက်ရိုက်ချ စိုက်တဲ့ စပါး။,"Rice sown as dry seed straight into the field, without a nursery or transplanting.",不育苗、不插秧，直接把乾種子播入田中的稻作。,,,,0,False,2026-12-18
 dry-zone,dry zone,乾燥地帶,,ပူပြင်းခြောက်သွေ့ဇုန်,အလယ်ပိုင်းခြောက်သွေ့ဒေသ,rec,agri,,,,မြန်မာနိုင်ငံ အလယ်ပိုင်းက ပူပြင်းပြီး မိုးနည်းတဲ့ ဒေသ။,"The hot, low-rainfall central region of Myanmar.",緬甸中部炎熱少雨的地區。,,,,0,False,2026-12-06
 due-process,due process,正當程序,,အစိုးရအနေဖြင့်ပြည်သူ့အခွင့်အရေးပြဋ္ဌာန်း ဥပဒေများကိုလိုက်နာလေးစားခြင်း,,rec,civic,compound,,,အစိုးရက လူ တစ်ယောက်ကို အရေးယူရာမှာ ဥပဒေ လုပ်ထုံးနဲ့ အခွင့်အရေးတွေကို လိုက်နာရခြင်း။,Government following fair legal procedures and respecting rights when it acts against someone.,政府對人民採取行動時須遵守法定程序和權利（正當程序）。,,,,0,False,2026-12-06
-durian,durian,榴槤,,ဒူရင်းသီး,ဒူးရင်း;ဒူရင်း,rec,agri,existing,,,ဆူးတွေ ပါပြီး အနံ့ ပြင်းတဲ့ အသီးကြီး။,Tree of southeastern Asia having edible oval fruit with a hard spiny rind.,外殼有刺、氣味濃烈的大型水果（榴槤）。,,,,0,False,2026-12-06
+durian,durian,榴槤,,ဒူရင်းသီး,ဒူးရင်း;ဒူရင်း,rec,agri,existing,Durio zibethinus,,ဆူးတွေ ပါပြီး အနံ့ ပြင်းတဲ့ အသီးကြီး။,Tree of southeastern Asia having edible oval fruit with a hard spiny rind.,外殼有刺、氣味濃烈的大型水果（榴槤）。,,,,0,False,2026-12-06
 dwelling,dwelling,住處、住宅、住所,,အိမ်,နေအိမ်,rec,general,existing,,,,Housing that someone is living in.,,,,,0,False,2026-12-06
 dysprosium,dysprosium,鏑,,ဒစ်စပရိုဆီယမ်,,open,chem,,,,မော်တာ၊ အီလက်ထရောနစ် သံလိုက်တွေမှာ သုံးတဲ့ ရှားပါးမြေသတ္တု။,A rare earth metal used in magnets for motors and electronics.,用於馬達和電子產品磁鐵的稀土金屬。,,,,0,False,2026-12-06
 e-coli,E. coli,大腸桿菌,,အီးကိုလိုင်ဘက်တီးရီးယား,,rec,health,,,,အူထဲမှာ ရှိတဲ့ ဘက်တီးရီးယား၊ တချို့အမျိုးက ညစ်ပတ်တဲ့ အစာ၊ ရေကနေ ရောဂါဖြစ်စေတယ်။,Gut bacteria; some kinds cause food poisoning from dirty food or water.,腸道細菌，部分種類會經不潔食物或水造成中毒。,,,,0,False,2026-12-06
@@ -997,6 +1040,7 @@ ensign,ensign,軍艦旗,,အလံ,,rec,general,existing,,,,Colors flown by a sh
 entomology,entomology,昆蟲學,,ပိုးမွားဗေဒ,ပိုးမွှားဗေဒ;ကိမိလဗေဒ,rec,pest,,,,အင်းဆက်ပိုးမွှားတွေကို လေ့လာတဲ့ ပညာ။,The study of insects.,研究昆蟲的學科。,,,,0,False,2026-12-06
 envelope,envelope,信封,,စာအိတ်,,rec,general,existing,,,,"A flat (usually rectangular) container for a letter, thin package, etc..",,,,,0,False,2026-12-06
 environmental-protection,environmental protection,環保,,သဘာ၀ပတ်၀န်းကျင်ကာကွယ်ရေး,,rec,agri,,,,သဘာဝ ပတ်ဝန်းကျင် မပျက်စီး မညစ်ညမ်းအောင် ထိန်းသိမ်းတာ။,Protecting nature from damage and pollution.,保護自然環境不受破壞和污染（環保）。,,,,0,False,
+environmental-science,environmental science,環境科學,,ပတ်ဝန်းကျင်သိပ္ပံ,,rec,agri,,,,ပတ်ဝန်းကျင်နဲ့ လူတွေက ဘယ်လို သက်ရောက်သလဲ လေ့လာတဲ့ ပညာ။,The study of the environment and how people affect it.,研究環境以及人類如何影響環境的學科。,,,,0,False,2026-12-18
 enzyme,enzyme,酵素、酶,,ကစော်ဒြပ်,အင်ဇိုင်း,rec,chem,compound,,ကစော် + ဒြပ် (substance),ကိုယ်ခန္ဓာ ဒါမှမဟုတ် အပင်ထဲက ဓာတ်ပြုမှုတွေကို မြန်အောင် လုပ်ပေးတဲ့ အသားဓာတ် ဒြပ်။,Any of several complex proteins that are produced by cells and act as catalysts in specific biochemical reactions.,在生物體內加速化學反應的蛋白質（酵素）。,,,,0,False,
 eon,eon,萬古、無數的年代、極長時期,,ကပ်ကမ္ဘာ,ကပ်;ကမ္ဘာ,rec,general,existing,,,,An immeasurably long period of time.,,,,,0,False,2026-12-06
 epoch,epoch,時期、紀元,,ကပ်,အဏုယုဂ်;ခေတ်,rec,general,existing,,,,A unit of geological time that is a subdivision of a period and is itself divided into ages.,,,,,0,False,2026-12-06
@@ -1035,6 +1079,7 @@ expense-outgo,expense (outgo),業務費用、開銷,,ငွေကုန်ကြ
 expose,expose,呈現、展出、展現,,ဖော်ပြ,မြင်သာအောင်ပြ;ပြ,rec,general,existing,,,,"To show, make visible or apparent.",,,,,0,False,2026-12-06
 extort-overcharge,extort (overcharge),勒索、敲詐,,ညှစ်,မိုက်ကြေးခွဲ,rec,general,existing,,,,Obtain by coercion or intimidation.,,,,,2,False,2026-12-06
 extort-take,extort (take),勒索、強要、逼取,,မိုက်ကြေးခွဲ,,rec,general,existing,,,,Obtain through intimidation.,,,,,1,False,2026-12-06
+extremely-severe-cyclonic-storm,extremely severe cyclonic storm,極強烈氣旋風暴,,အလွန်အားကောင်းသော ဆိုင်ကလုန်းမုန်တိုင်း,,rec,general,,,,လေတိုက်နှုန်း တစ်နာရီ ကီလိုမီတာ ၁၆၇ မှ ၂၂၁ ခန့်ရှိတဲ့ မုန်တိုင်းအဆင့်။,A cyclone grade with winds of about 167 to 221 km/h.,氣旋分級之一，風速約每小時167至221公里。,,,,0,False,2026-12-18
 eye,eye,眼、眼睛,,မျက်စိ,မျက်လုံး,rec,health,existing,,,မြင်ဖို့ သုံးတဲ့ မျက်လုံး။,The organ of sight.,用來看東西的眼睛。,,,,0,False,2026-12-06
 eyebrow,eyebrow,眉毛、眼眉,,မျက်ခုံး,,rec,health,existing,,,မျက်လုံး အပေါ်က အမွေးတန်း မျက်ခုံး။,The arch of hair above each eye.,眼睛上方的一排毛（眉毛）。,,,,0,False,2026-12-06
 fable,fable,,,ပုံပြင်,ရှေးစကား,rec,general,existing,,,,A short moral story (often with animal characters).,,,,,0,False,2026-12-06
@@ -1148,7 +1193,10 @@ foam,foam,,,အမြှုပ်ထ,ဆူ,rec,general,existing,,,,Become bubbl
 fodder,fodder,,,ကျွဲစာ,နွားစာ;စာ;ကျွဲစာနွားစာ,rec,general,existing,,,,Coarse food (especially for livestock) composed of entire plants or the leaves and stalks of a cereal crop.,,,,,0,False,2026-12-06
 foliar-fertilizer,foliar fertilizer,葉面肥,,အရွက်မျက်နှာပြင်မြေသြဇာ,,rec,agri,,,,မြေထဲ မထည့်ဘဲ အရွက်ပေါ် ဖျန်းပေးတဲ့ မြေဩဇာ။,Fertiliser sprayed onto leaves instead of put in the soil.,噴在葉面而非施入土中的肥料（葉面肥）。,,,,0,False,
 food,food,滋養物、營養物、食品,,စာ,အစာ;အစားအစာ,rec,general,existing,,,,Any substance that can be metabolized by an animal to give energy and build tissue.,,,,,0,False,2026-12-06
+food-chain,food chain,食物鏈,,အစာကွင်းဆက်,,rec,agri,,,,သဘာဝမှာ ဘယ်သူက ဘယ်သူ့ကို စားသလဲဆိုတဲ့ ကွင်းဆက်။,The chain of who eats whom in nature.,自然界中誰吃誰的連鎖關係。,,,,0,False,2026-12-18
+food-microbiology,food microbiology,食品微生物學,,အစားအစာဆိုင်ရာ အဏုဇီဝဗေဒ,,rec,agri;health,,,,အစားအစာ ပုပ်စေ၊ ရောဂါဖြစ်စေ ဒါမှမဟုတ် ချဉ်ဖောက်ရာမှာ ကူညီတဲ့ အဏုဇီဝတွေကို လေ့လာတဲ့ ပညာ။,"The study of microbes that spoil food, make it unsafe or help make it, such as in fermentation.",研究使食物腐敗、致病或參與發酵等的微生物的學科。,,,,0,False,2026-12-18
 food-safety,food safety,食品安全,,အစားအစာဘေးကင်းလုံခြုံရေး,,rec,health,,,,လူတွေ မဖျားနာအောင် အစားအစာကို ကိုင်တွယ် သိမ်းဆည်းခြင်း။,Handling and storing food so it does not make people ill.,正確處理和保存食物，避免讓人生病。,,,,0,False,2026-12-06
+food-science,food science,食品科學,,အစားအစာသိပ္ပံ,,rec,agri;health,,,,အစားအစာရဲ့ ဖွဲ့စည်းပုံ၊ ပြုပြင်ထုတ်လုပ်မှု၊ ဘေးကင်းမှုကို လေ့လာတဲ့ ပညာ။,"The study of food, its make-up, processing and safety.",研究食物成分、加工和安全的學科。,,,,0,False,2026-12-18
 food-security,food security,糧食安全,,စားနပ်ရိက္ခာဖူလုံရေး,,rec,agri,,,,လူတိုင်း အမြဲ လုံလောက်ပြီး ဘေးကင်း အာဟာရပြည့်တဲ့ အစားအစာ ရနိုင်ခြင်း။,When everyone always has enough safe and nutritious food.,每個人隨時都能取得足夠、安全又營養的食物。,,,,0,False,2026-12-06
 food-system,food system,糧食體系,,အစားအစာစနစ်,,rec,agri,,,,အစားအစာ ထုတ်လုပ်၊ ပို့ဆောင်၊ စားသုံးတဲ့ အရာအားလုံး။,"Everything involved in producing, moving and eating food.",食物從生產、運送到食用的整個體系。,,,,0,False,2026-12-06
 food-waste,food waste,廚餘,,စားကျွင်းစားကျန်,,rec,agri,,,,စားပြီး ကျန်တဲ့၊ မစားဘဲ ပစ်တဲ့ အစားအစာ။,Food that is discarded (as from a kitchen).,吃剩或丟棄的食物（廚餘）。,,,,0,False,
@@ -1253,6 +1301,7 @@ giraffe,giraffe,長頸鹿,,သစ်ကုလားအုတ်,,rec,general,exi
 give,give,交付、交給、付出,,ပေး,,rec,general,existing,,,,Transfer possession of something concrete or abstract to somebody.,,,,,0,False,2026-12-06
 give-way,give way,讓路,让行,လမ်းဖယ်ပေး,,rec,transport,calque,,လမ်း (road) + ဖယ် (move aside) + ပေး (give),လမ်းဆုံမှာ တခြား ယာဉ်ကို အရင် သွားခွင့်ပေးရတဲ့ စည်းကမ်း။,A road rule: let other traffic go first.,在路口讓其他車輛先行的交通規則。,,,,0,True,
 glacier,glacier,冰川、冰河,,ရေခဲမြစ်,,rec,general,existing,,,,A slowly moving mass of ice.,,,,,0,False,2026-12-06
+gladiolus,gladiolus,唐菖蒲（劍蘭）,,သစ္စာပန်း,,rec,agri,,Gladiolus,,ပန်းတံရှည်ပေါ် ပွင့်ပြီး ပန်းခူးရောင်းဖို့ စိုက်တဲ့ ပန်း။,"A flower on a tall spike, grown for cut flowers.",花生於高花穗上、作切花栽培的植物。,,,,0,False,2026-12-18
 glass-ceiling,glass ceiling,玻璃天花板,,မမြင်နိုင်သောအတားအဆီးများ,မမြင်ရသောအတားအဆီး,rec,civic,calque,,,အမျိုးသမီး ဒါမှမဟုတ် လူနည်းစုတွေကို ရာထူး အမြင့် မရောက်အောင် တားထားတဲ့ မမြင်ရတဲ့ အတားအဆီး။,An invisible barrier that stops women or minorities reaching top positions.,阻止女性或少數群體升上高位的無形障礙（玻璃天花板）。,,,,0,False,2026-12-06
 global-warming,global warming,全球暖化,,ကမ္ဘာကြီးပူနွေးမှု,,rec,agri,,,,ကမ္ဘာ့ပျမ်းမျှ အပူချိန် မြင့်တက်လာခြင်း။,The rise in the Earth's average temperature.,地球平均溫度上升。,,,,0,False,2026-12-06
 glucose,glucose,葡萄糖,,စပျစ်သကြား,ဂလူးကို့စ်,rec,chem,compound;calque,,စပျစ် (grape) + သကြား (sugar),ကိုယ်ခန္ဓာနဲ့ အပင်တွေရဲ့ အဓိက စွမ်းအင်ဖြစ်တဲ့ သကြားဓာတ်။,A simple sugar that is the body's and plants' main fuel.,單醣，是人體和植物主要的能量來源。,,,,0,False,2026-12-06
@@ -1317,7 +1366,7 @@ hall,hall,,,ခန်းမ,ဟော;ဟောလ်,rec,daily,,,,လူအမ�
 hammer,hammer,榔頭、錘子,,တူ,,rec,general,existing,,,,A hand tool with a heavy rigid head and a handle; used to deliver an impulsive force by striking.,,,,,0,False,2026-12-06
 hand-glass,hand glass,放大鏡,,မှန်ဘီလူး,,rec,general,existing,,,,Light microscope consisting of a single convex lens that is used to produce an enlarged image.,,,,,0,False,2026-12-06
 hanker,hanker,渴望,,တောင့်တ,တ;တမ်း;မျှော်;လွမ်း;သတိရ;လင့်စား;အောက်မေ့,rec,general,existing,,,,Desire strongly or persistently.,,,,,0,False,2026-12-06
-hardpan,hardpan,硬盤層,,မြေမာကြော,,rec,agri,,,,အပေါ်ယံမြေအောက်က အမြစ်နဲ့ ရေ မဖောက်နိုင်တဲ့ မာကျောတဲ့ မြေလွှာ။,A hard layer under the topsoil that roots and water cannot pass.,表土下根和水都穿不過的堅硬土層。,,,,0,False,2026-12-06
+hardpan,hardpan,硬盤層,,မြေမာကြော,မာကြောလွှာ,rec,agri,,,,အပေါ်ယံမြေအောက်က အမြစ်နဲ့ ရေ မဖောက်နိုင်တဲ့ မာကျောတဲ့ မြေလွှာ။,A hard layer under the topsoil that roots and water cannot pass.,表土下根和水都穿不過的堅硬土層。,,,,0,False,2026-12-06
 hat,hat,帽子,,ဦးထုပ်,,rec,general,existing,,,,Headdress that protects the head from bad weather; has shaped crown and usually a brim.,,,,,0,False,2026-12-06
 hatchery,hatchery,孵化場,,ငါးသားပေါက်ထုတ်လုပ်ရေး,,rec,agri,,,,ငါးသားပေါက်၊ ကြက်ပေါက် ဖောက်ပြီး ပြုစုတဲ့ နေရာ။,A place where fish or chicks are hatched and raised young.,孵化並培育魚苗或雛雞的場所。,,,,0,False,2026-12-06
 hate-crime,hate crime,仇恨犯罪,,အမုန်းစိတ်ကြောင့် ကျူးလွန်တဲ့ ရာဇဝတ်မှု,အမုန်းတရား ရာဇဝတ်မှု;ဟိတ်ခ်ရိုင်း,rec,law,phrase,,အမုန်းစိတ် (hatred) + ကြောင့် (because of) + ကျူးလွန်တဲ့ (committed) + ရာဇဝတ်မှု (crime),,,,လူမျိုး၊ ဘာသာ စတာတွေကြောင့် ပစ်မှတ်ထားပြီး ကျူးလွန်တဲ့ ရာဇဝတ်မှုပါ။,"A crime in which the victim is targeted because of race, religion or similar.",因種族、宗教等原因而針對受害者的犯罪。,0,False,
@@ -1335,8 +1384,10 @@ heel,heel,踵、鞋後跟,,ရှူးဖိနပ်တို့၏ခွာ,�
 help,help,協助、幫、幫助,,ကူညီ,အကူအညီ;မစ,rec,general,existing,,,,Give help or assistance; be of service.,,,,,0,False,2026-12-06
 hemoglobin,hemoglobin,血紅素,,သွေးနီဒြပ်,ဟေမိုဂလိုဘင်,rec,chem;health,calque,,သွေး (blood) + နီ (red) + ဒြပ် (substance),သွေးနီဥထဲမှာ ရှိပြီး အောက်ဆီဂျင်ကို သယ်ဆောင်ပေးတဲ့ ဒြပ်။,A hemoprotein composed of globin and heme that gives red blood cells their characteristic color; function primarily to transport oxygen from the lungs to the body tissues.,紅血球中負責運送氧氣的物質（血紅素）。,,,,0,False,
 herb,"herb, herbaceous plant",草本,,ပင်ပျော့,ဆေးဘက်ဝင်အပင်,rec,agri,,,,ပင်စည် မမာဘဲ ပျော့တဲ့ အပင်၊ ဒါမှမဟုတ် ဟင်းခတ်၊ ဆေး လုပ်တဲ့ အပင်။,"A plant with a soft, non-woody stem, or a plant used for flavour or medicine.",莖不木質化的植物，或用於調味、藥用的植物（草本、香草）。,,,,0,False,
+herbivore,herbivore,草食動物,,အပင်စားသတ္တဝါ,,rec,agri,,,,အပင်ကို စားတဲ့ သတ္တဝါ။,An animal that eats plants.,以植物為食的動物。,,,,0,False,2026-12-18
 hero,hero,勇士、英雄,,လူစွမ်းကောင်း,သူရကောင်း;အာဇာနည်,rec,general,existing,,,,A man distinguished by exceptional courage and nobility and strength.,,,,,0,False,2026-12-06
 hero-protagonist,hero (protagonist),男主角,,ဇာတ်လိုက်,ဇာတ်လိုက်မင်းသား,rec,daily,existing,,,ဇာတ်လမ်း ဒါမှမဟုတ် ရုပ်ရှင်ထဲက အဓိက အမျိုးသား ဇာတ်ကောင်ပါ။,The main male character in a story or film.,故事或電影裡的男主角。,,,,0,False,2026-12-08
+hexaconazole,hexaconazole,菲克利,,ဟက်ဇာကိုနာဇိုးလ်,,open,chem,,,,စပါး ရွက်အုံးပုပ်ရောဂါ စတာတွေအတွက် သုံးတဲ့ မှိုသတ်ဆေး။,"A triazole fungicide, used for rice sheath blight among others.",三唑類殺菌劑，用於水稻紋枯病等。,,,,0,False,2026-12-18
 hibiscus,hibiscus,木槿,,ခေါင်ရန်းပန်း,ခေါင်ရန်း,rec,agri,,,,အရောင်တောက်တောက် ပန်းကြီး ပွင့်တဲ့ ချုံပင်။,Any plant of the genus Hibiscus.,開鮮豔大花的灌木（木槿、扶桑）。,,,,0,False,
 hide-body-covering,hide (body covering),毛皮、皮、皮膚,,အရေ,သားရေ;လူ့အရေခွံ,rec,general,existing,,,,Body covering of a living animal.,,,,,2,False,2026-12-06
 hide-verb,hide (verb),藏、躲藏、隱匿,,မြှုပ်,ပုန်း,rec,general,existing,,,,Prevent from being seen or discovered.,,,,,3,False,2026-12-06
@@ -1387,6 +1438,7 @@ iceland,Iceland,,,အိုက်စလန်နိုင်ငံ,,rec,general,
 idol,idol,,,အိုင်ဒိုးလ်,,open,daily,borrowing,,,လူအများ အလွန် ချစ်ကြိုက်၊ အားကျတဲ့ နာမည်ကျော် အဆိုတော် စသူ။,"A famous person, such as a singer, whom many people love and admire.",受大眾喜愛崇拜的明星、偶像。,,,,0,False,2026-12-06
 idol-statue,idol (statue),神像、偶像,,ရုပ်တု,ဆင်းတု,rec,daily,existing,,,လူတွေ ကိုးကွယ်တဲ့ ရုပ်တုပါ။,A statue that people worship.,被人崇拜的雕像。,,,,0,False,2026-12-08
 illustration,illustration,例證、圖示、圖解,,သရုပ်ဖော်ပုံ,ပုံ,rec,general,existing,,,,A visual representation (a picture or diagram) that is used make some subject more pleasing or easier to understand.,,,,,0,False,2026-12-06
+imidacloprid,imidacloprid,益達胺,,အင်မီဒါကလိုပရစ်ဒ်,,open,chem;pest,,,,ပိုးအဖြူ၊ ယင်ဖြူ စတဲ့ စုပ်စားပိုးတွေအတွက် နီယိုနီကိုတီနွိုက် ပိုးသတ်ဆေး။,A neonicotinoid insecticide against sucking insects such as aphids and whitefly.,類尼古丁殺蟲劑，用於蚜蟲、粉蝨等刺吸式害蟲。,,,,0,False,2026-12-18
 immediately,immediately,,,ရုတ်ခြည်း,ဒက်ခနဲ;ချက်ခနဲ;ချက်ချင်း,rec,general,existing,,,,Without delay or hesitation; with no time intervening.,,,,,0,False,2026-12-06
 immigration-control,immigration (border control),入出境管理、移民署,出入境管理、移民局,လူဝင်မှုကြီးကြပ်ရေး,လူဝင်မှုကြီးကြပ်ရေးဌာန,rec,law,,,,နိုင်ငံ ဝင်ထွက်သူတွေကို စစ်ဆေး ကြီးကြပ်တဲ့ အစိုးရ လုပ်ငန်း။,The government checks on people entering and leaving a country.,政府對出入境人員的查驗與管理。,,,,2,False,2026-12-06
 immigration,immigration (moving to another country),移民,,ရွှေ့ပြောင်းနေထိုင်ခြင်း,အင်မီဂရေးရှင်း,rec,law,compound;derivation,,ရွှေ့ပြောင်း (move) + နေထိုင် (reside) + ခြင်း,အခြားနိုင်ငံကို ပြောင်းရွှေ့ အခြေချ နေထိုင်ခြင်း။,Moving to another country to live there.,移居到其他國家生活（移民）。,,,,1,True,
@@ -1401,6 +1453,7 @@ increase,increase,,,တိုး,ကြီး,rec,general,existing,,,,Make bigge
 independence,independence,獨立、自主,,လွတ်လပ်ရေး,လွတ်လပ်ခြင်း,rec,general,existing,,,,Freedom from control or influence of another or others.,,,,,0,False,2026-12-06
 index-fund,index fund,指數基金,,ညွှန်းကိန်း ရန်ပုံငွေ,,rec,daily,calque,,ညွှန်းကိန်း (index) + ရန်ပုံငွေ (fund),,,,,,,0,True,2026-12-07
 india,India,,,အိန္ဒိယနိုင်ငံ,အိန္ဒိယ,rec,general,existing,,,,A republic in the Asian subcontinent in southern Asia; second most populous country in the world; achieved independence from the United Kingdom in 1947.,,,,,0,False,2026-12-06
+indian-acalypha,indian acalypha,印度鐵莧,,ကြောင်ရိုသေပင်,,rec,agri;health,,Acalypha indica,,အမြစ်ကို ကြောင်တွေ ကြိုက်ပြီး ဆေးအဖြစ် သုံးတဲ့ ပေါင်းပင်ငယ်။,A small weedy herb whose roots attract cats; used in folk medicine.,根部會吸引貓、民間藥用的小雜草。,,,,0,False,2026-12-18
 indian-leek,Indian leek,韭菜根,,ဂျူးမြစ်,,rec,agri,,,,ဂျူးပင်ရဲ့ အမြစ် ဒါမှမဟုတ် အောက်ပိုင်း၊ ဟင်းချက်စားတယ်။,"The root or lower part of the garlic chive plant, eaten cooked.",韭菜的根或下部，可煮食。,,,,0,False,
 indian-nightshade,Indian nightshade,,,ခရမ်းကစော့သီး,,rec,agri,,,,ခရမ်းမျိုးနွယ်ဝင် အသီးသေးလေး သီးတဲ့ ဆူးပါ အပင်၊ ဆေးဖက်ဝင်တယ်။,"A spiny eggplant-family plant with small fruit, used in medicine.",結小果、有刺、可入藥的茄科植物。,,,,0,False,
 indian-rhinoceros,Indian rhinoceros,印度犀,,အိန္ဒိယကြံ့,,rec,general,existing,,,,Having one horn.,,,,,0,False,2026-12-06
@@ -1447,6 +1500,7 @@ interrupt-act,interrupt (act),,,နှောင့်ယှက်,နှော�
 interrupt-chime-in,interrupt (chime in),中斷、干擾、打斷,,နှောင့်ယှက်,နှောင့်,rec,general,existing,,,,Interfere in someone else's activity.,,,,,4,False,2026-12-06
 intertwine,intertwine,,,ရောယှက်,ယှက်;ပေါင်းယှက်,rec,general,existing,,,,"Spin,wind, or twist together.",,,,,0,False,2026-12-06
 intestine,intestine,腸、腸管,,အူ,,rec,health,existing,,,အစာအိမ်ကနေ အစာ ဆက်ပြီး ချေဖျက်၊ စုပ်ယူတဲ့ အူ။,The part of the alimentary canal between the stomach and the anus.,接在胃之後、消化吸收食物的腸。,,,,0,False,2026-12-06
+invertebrate,invertebrate,無脊椎動物,,ကျောရိုးမဲ့သတ္တဝါ,,rec,agri,,,,ကျောရိုး မရှိတဲ့ သတ္တဝါ။,An animal without a backbone.,沒有脊椎的動物。,,,,0,False,2026-12-18
 invest,invest,買進、投資,,အရင်းမြှုပ်,ရင်း,rec,general,existing,,,,Make an investment.,,,,,0,False,2026-12-06
 invite,invite,約請、請、邀請,,ဖိတ်,ဖိတ်ကြား;ဖိတ်ခေါ်;ပင့်ဖိတ်,rec,general,existing,,,,Invite someone to one's house.,,,,,0,False,2026-12-06
 iodine,iodine,碘,,အိုင်အိုဒင်း,,open,chem,,,,လည်ပင်းကြီးရောဂါ မဖြစ်အောင် လိုအပ်တဲ့ ဒြပ်စင်၊ ဆားထဲ ထည့်လေ့ရှိတယ်။,An element the body needs for the thyroid; added to salt.,甲狀腺所需的元素，常加在食鹽裡。,,,,0,False,2026-12-06
@@ -1499,6 +1553,7 @@ knee,knee,膝、膝關節、膝蓋,,ဒူး,ဒူးခေါင်း,rec,he
 knife,knife,刀、刀子,,ဓား,,rec,general,existing,,,,Edge tool used as a cutting instrument; has a pointed blade with a sharp edge and a handle.,,,,,0,False,2026-12-06
 knol-kohl,knol-kohl,球莖甘藍（大頭菜）,,နိုကိုဥ,,rec,agri,,,,ပင်စည် ဖောင်းကားနေတဲ့ အလုံးကို စားတဲ့ ဂေါ်ဖီ အမျိုးအစား။,A cabbage-family vegetable grown for its swollen round stem (kohlrabi).,吃膨大圓球莖的甘藍類蔬菜（大頭菜、球莖甘藍）。,,,,0,False,
 knotgrass,knotgrass,萹蓄,,ပုစွန်စာရွက်,,rec,agri,,,,မြေပြင်မှာ ဖြန့်ကြီးတဲ့ အဆစ်ပါ ပေါင်းပင်။,Low-growing weedy grass with spikelets along the leaf stems.,匍匐生長、莖有節的雜草（萹蓄）。,,,,0,False,
+kohlrabi,kohlrabi,球莖甘藍（大頭菜）,,နိုကို,knol-khol,rec,agri,,Brassica oleracea var. gongylodes,,ပင်စည် ဖောင်းပြီး လုံးလာတာကို စားတဲ့ ဂေါ်ဖီမျိုး။,A cabbage with a swollen round stem that is eaten.,莖部膨大成球、可食用的甘藍類。,,,,0,False,2026-12-18
 konjac,konjac,蒟蒻,,ဝဥ,,rec,agri,,Amorphophallus konjac,,ဂျယ်လီ၊ ခေါက်ဆွဲ လုပ်တဲ့ ကြီးမားတဲ့ ဥ ရှိတဲ့ အပင်။,A plant with a large corm used to make jelly and noodles.,球莖巨大、可做蒟蒻凍和麵條的植物（蒟蒻）。,,,,0,False,
 korea,Korea,,,ကိုရီးယား,ကိုရီးယားနိုင်ငံ,rec,general,existing,,,,An Asian peninsula (off Manchuria) separating the Yellow Sea and the Sea of Japan; the Korean name is Dae-Han-Min-Gook or Han-Gook.,,,,,0,False,2026-12-06
 kudzu-root,kudzu root,葛根,,ကုဇုမြစ်,,rec,agri,,Pueraria lobata,,အစားအစာနဲ့ ဆေးမှာ သုံးတဲ့ နွယ်ပင်ရဲ့ ကစီဓာတ် များတဲ့ အမြစ်။,"The starchy root of a vine, used in food and medicine.",攀緣植物富含澱粉的根，可食用和入藥（葛根）。,,,,0,False,
@@ -1626,6 +1681,7 @@ loanword,loanword,外來語、借詞,,ချေးငှားစကားလု
 local-democracy,local democracy,地方民主,,ဒေသန္တရဒီမိုကရေစီ,,rec,civic,compound,,,ဒေသ အဆင့်မှာ ပြည်သူ ပါဝင် ဆုံးဖြတ်တဲ့ ဒီမိုကရေစီ။,"Democracy at the local level, with citizens taking part in local decisions.",人民參與地方決策的民主（地方民主）。,,,,0,False,2026-12-06
 local-government,local government,地方政府,,ဒေသန္တရအစိုးရ,,rec,civic,compound,,,မြို့၊ ခရိုင် စတဲ့ ဒေသ အဆင့်မှာ အုပ်ချုပ်တဲ့ အစိုးရ။,"Government at the level of a city, district or region.",在城市、縣市等地方層級施政的政府（地方政府）。,,,,0,False,2026-12-06
 local-self-government,local self-government,地方自治,,ဒေသန္တရကိုယ်ပိုင်အုပ်ချုပ်ရေး,,rec,civic,compound,,,ဒေသ တစ်ခုက ကိုယ့် ကိစ္စကို ကိုယ်တိုင် အုပ်ချုပ်တာ။,A local area governing its own affairs.,地方自行管理本地事務（地方自治）。,,,,0,False,2026-12-06
+local-variety,local variety,地方品種,,ဒေသမျိုး,,rec,agri,,,,ဒေသတစ်ခုမှာ ကြာကြာ စိုက်လာပြီး ဒေသနဲ့ လိုက်လျောညီထွေ ဖြစ်နေတဲ့ မျိုး။,A crop variety long grown and adapted in one area.,在某地長期栽培並已適應當地的品種。,,,,0,False,2026-12-18
 loggerhead-turtle,loggerhead turtle,赤蠵龜,,လိပ်ခွေး,,rec,agri,,,,ခေါင်းကြီးတဲ့ ပင်လယ်လိပ်။,A sea turtle with a very large head.,頭部特別大的海龜。,,,,0,False,2026-12-06
 logic-common-sense,logic (common sense),,,ယုတ္တိ,,rec,general,existing,,,,Reasoned and reasonable judgment.,,,,,2,False,2026-12-06
 logic-philosophy,logic (philosophy),,,ယုတ္တိဗေဒ,တက္ကဗေဒ,rec,general,existing,,,,The branch of philosophy that analyzes inference.,,,,,1,False,2026-12-06
@@ -1665,6 +1721,7 @@ magnesium,magnesium,鎂,,မဂ္ဂနီစီယမ်,မဂ္ဂနီဆ
 magnitude,magnitude,大小、尺度,,အတိုင်းအတာ,ပမာဏ,rec,general,existing,,,,The property of relative size or extent (whether large or small).,,,,,0,False,2026-12-06
 mah-jongg,Mah-Jongg,,,မာကျောက်,,rec,general,existing,,,,Chinese game played by 4 people with 144 tiles.,,,,,0,False,2026-12-06
 mahogany,mahogany,桃花心木,,ရေသင်ဝံ,သင်းဝံ;မဟော်ဂနီပင်,rec,agri,,Swietenia,,အနီညို သစ်သား ကောင်းကောင်း ရတဲ့ သစ်ပင်။,A tree with fine reddish-brown timber.,可產優質紅褐色木材的樹（桃花心木）。,,,,0,False,
+mahua-tree,mahua tree,馬胡卡樹,,ကမ်းဇော်,ရေမယ်ဇယ်,rec,agri,,Madhuca longifolia,,ပန်းပွင့် ချိုပြီး အစေ့က ဆီ ရတဲ့ အပင်။,A tree whose sweet flowers and seed oil are used in South Asia.,花朵甜美、種子可榨油的南亞樹種。,,,,0,False,2026-12-18
 maize,"maize, corn",玉米,,ပြောင်းဖူး,,rec,agri,,Zea mays,,အဖူးလိုက် အစေ့တွေကို စားတဲ့ ကောက်ပဲသီးနှံ။,A cereal crop whose kernels grow on cobs.,籽粒長在穗軸上的穀物（玉米）。,,,,0,False,
 majoritarian,majoritarian,多數主義的,,အများစုဖော်ဆောင်စနစ်,,rec,civic,compound,,,အများစုရဲ့ ဆန္ဒကို အဓိက ထားတဲ့။,Based on the will of the majority.,以多數人意願為主的（多數主義的）。,,,,0,False,2026-12-06
 majoritarianism,majoritarianism,多數主義,,လူအများစုက အရာအားလုံးကို ဆုံးဖြတ်နိုင်သည့် အယူဝါဒ,အများစုအမြဲမှန်ဝါဒ,rec,civic,compound,,,အများစုက ဘာမဆို ဆုံးဖြတ်နိုင်ရမယ်ဆိုတဲ့ အယူဝါဒ။,The view that the majority should decide everything.,主張多數可以決定一切的理念（多數主義）。,,,,0,False,2026-12-06
@@ -1679,6 +1736,7 @@ make-verb,make (verb),作、做,,ပြု,ပြုလုပ်,rec,general,exi
 makeup,makeup,,,မိတ်ကပ်,,open,daily,borrowing,,,မျက်နှာ လှအောင် လိမ်းခြယ်တဲ့ အလှကုန်။,Cosmetics put on the face to change how it looks.,塗在臉上的化妝品。,,,,0,False,2026-12-06
 malabar-plum,Malabar plum,大蒲桃,,သပြေကြီးပင်,,rec,agri,,Syzygium jambos,,နှင်းဆီ အနံ့ ရတဲ့ အသီး သီးတဲ့ သစ်ပင်။,A tree with rose-scented fruit (rose apple).,果實帶玫瑰香的樹（蒲桃）。,,,,0,False,
 malapportionment,malapportionment,選區人口不均,,မဲဆန္ဒရှင်ပြန့်နှံ့မှုမညီမျှခြင်း,,rec,civic,compound,,,မဲဆန္ဒနယ်တွေမှာ လူဦးရေ မညီမျှလို့ မဲ တစ်မဲရဲ့ တန်ဖိုး မတူတော့တာ။,"Unequal numbers of voters across districts, so votes count unequally.",各選區選民人數不均，使每票價值不等（選區人口不均）。,,,,0,False,2026-12-06
+malathion,malathion,馬拉松,,မလသီရွမ်,,open,chem;pest,,,,နို့တိုက်သတ္တဝါတွေအတွက် အဆိပ်နည်းတဲ့ အော်ဂဲနိုဖော့စဖိတ် ပိုးသတ်ဆေး။,An organophosphate insecticide of low toxicity to mammals.,對哺乳動物毒性較低的有機磷殺蟲劑。,,,,0,False,2026-12-18
 malay,Malay,,,မလေး,မလေးလူမျိုး;ပသျှူး;ပသျှူးလူမျိုး,rec,general,existing,,,,A member of a people inhabiting the northern Malay Peninsula and Malaysia and parts of the western Malay Archipelago.,,,,,0,False,2026-12-06
 malay-peninsula,Malay Peninsula,,,မလေး ကျွန်းဆွယ်,,rec,general,existing,,,,A peninsula in southeastern Asia occupied by parts of Malaysia and Thailand and Myanmar.,,,,,0,False,2026-12-06
 malaysian,Malaysian (person),馬來西亞人,,မလေးရှားနိုင်ငံသား,,rec,civic,existing,,,မလေးရှားနိုင်ငံက လူပါ။,A person from Malaysia.,來自馬來西亞的人。,,,,0,False,2026-12-08
@@ -1690,6 +1748,7 @@ mandolin,mandolin,,,မယ်ဒလင်,မယ်ဒိုလင်,open,daily
 manfully,manfully,男子氣概地、雄偉地,,ကျားကျားလျားလျား,,rec,general,existing,,,,In a manful manner; with qualities thought to befit a man.,,,,,0,False,2026-12-06
 manganese,manganese,錳,,မင်းဂနီးစ်,မဂ္ဂနီးစ်,open,chem,,,,အရွက်ကျန်းမာဖို့ အပင်တွေ နည်းနည်းလိုတဲ့ သတ္တုဒြပ်စင်။,A metal element plants need in small amounts for healthy leaves.,植物需要少量、讓葉子健康的金屬元素。,,,,0,False,2026-12-06
 mango,mango,芒果,,သရက်သီး,,rec,agri,,Mangifera indica,,မှည့်ရင် အဝါ၊ အချို ဖြစ်တဲ့ အစေ့ ကြီးကြီး ပါတဲ့ အသီး။,"A fruit that turns yellow and sweet when ripe, with one large seed.",成熟後變黃變甜、有一顆大核的水果（芒果）。,,,,0,False,
+mango-flower-gall-midge,mango flower gall midge,芒果花癭蚋,,သရက်ဖူးလုံးပိုး,သရက်ဖုမှက်,rec,pest,,Erosomyia mangiferae,,သားလောင်းက သရက်ပွင့်ရိုးပေါ် အဖုတွေ ဖြစ်စေတဲ့ ယင်ကောင်ငယ်။,A tiny fly whose larvae make galls on mango flower stalks.,幼蟲在芒果花梗上造癭的小型蚋。,,,,0,False,2026-12-18
 mangosteen,mangosteen,,,မင်းကွတ်,,rec,general,existing,,,,Two- to three-inch tropical fruit with juicy flesh suggestive of both peaches and pineapples.,,,,,0,False,2026-12-06
 mangrove,mangrove,紅樹林,,ဒီရေတော,,rec,agri,,,,ဒီရေ ဆားငန်ရေထဲ ပေါက်တဲ့ ကမ်းခြေ သစ်တော။,Coastal forest of trees that grow in salty tidal water.,生長在潮間帶鹹水中的海岸森林。,,,,0,False,2026-12-06
 manuka,manuka,松紅梅,,မနူကာ,နှင်းပုလဲချယ်ရီ;နှင်းသလဲချယ်ရီ,rec,agri,,Leptospermum scoparium,,နယူးဇီလန်မှာ ပေါက်ပြီး ပျားရည်နဲ့ ဆေးဆီ ထုတ်တဲ့ ချုံပင်။,A New Zealand shrub known for its honey and oil.,紐西蘭原生、以蜂蜜和精油聞名的灌木（麥蘆卡）。,,,,0,False,
@@ -1733,6 +1792,7 @@ microbial-activation-method,microbial activation method,微生物活化法,,အ�
 microbial-fertilizer,microbial fertilizer,菌肥,,မှိုမြေဆွေး,ပိုးမြေဆွေး,rec,agri,,,,အကျိုးပြု ပိုးမွှား ပါတဲ့ မြေဩဇာ။,Fertiliser containing helpful microbes.,含有有益微生物的肥料（菌肥）。,,,,0,False,
 microbial-inoculant-fertilizer,microbial inoculant fertilizer,微生物菌肥,,စပါးခွံမြေဆွေး,,rec,agri,,,,မြေထဲ ထည့်ဖို့ အကျိုးပြု ပိုးမွှား မျိုးစေ့ ရောထားတဲ့ မြေဩဇာ။,Fertiliser mixed with helpful microbes to add to soil.,接種了有益微生物的肥料（微生物菌肥）。,,,,0,False,
 microbial-solution,microbial solution,微生物菌水,,အဏုဇီဝမှိုရည်,,rec,agri,,,,အကျိုးပြု ပိုးမွှား ပါတဲ့ အရည်။,A liquid containing helpful microbes.,含有有益微生物的液體（微生物菌水）。,,,,0,False,
+microbiology,microbiology,微生物學,,အဏုဇီဝဗေဒ,,rec,agri;health,,,,ဘက်တီးရီးယား၊ မှို၊ ဗိုင်းရပ်စ် စတဲ့ အဏုဇီဝတွေကို လေ့လာတဲ့ ပညာ။,"The study of microbes such as bacteria, fungi and viruses.",研究細菌、真菌、病毒等微生物的學科。,,,,0,False,2026-12-18
 microchip,microchip,晶片,,ချပ်စ်ပြား,,open,tech,,,,ကွန်ပျူတာ၊ ဖုန်း အလုပ်လုပ်စေတဲ့ အီလက်ထရောနစ် အစိတ်အပိုင်းသေးလေး။,A tiny electronic part that makes computers and phones work.,讓電腦、手機運作的微小電子零件。,,,,0,False,2026-12-06
 micron,micron,微米,,အဏုမီတာ,မိုက်ခရွန်,rec,chem,compound;calque,,အဏု (micro) + မီတာ (metre),မီလီမီတာ တစ်ထောင်ပုံ တစ်ပုံ။,One thousandth of a millimetre.,千分之一毫米。,,,,0,False,2026-12-06
 micronutrient,micronutrient,微量元素,,အနည်းလိုအာဟာရဓာတ်,,rec,agri,,,,သွပ်၊ ဘိုရွန် လို နည်းနည်းလေးသာ လိုအပ်တဲ့ အာဟာရဓာတ်။,"A nutrient needed only in very small amounts, such as zinc or boron.",只需要極少量的養分，如鋅、硼。,,,,0,False,2026-12-06
@@ -1760,6 +1820,7 @@ millipede,millipede,千足蟲,,ကင်းနားသန်,ပိုးနာ
 mind,mind (intention),,,အကြံ,,rec,general,existing,,,,Your intention; what you intend to do.,,,,,0,False,2026-12-06
 mine-explosive,mine (explosive),,,မိုင်း,,open,daily,borrowing,,,မြေကြီးထဲ မြှုပ်ထားပြီး နင်းမိရင် ပေါက်ကွဲတဲ့ လက်နက်။,A bomb hidden in the ground that explodes when stepped on.,埋在地下、被踩到就會爆炸的地雷。,,,,0,False,2026-12-06
 mine-pit,mine (pit),礦坑,,သတ္တုတွင်း,,rec,work,existing,,,ကျောက်မီးသွေး၊ သတ္တု ဒါမှမဟုတ် ကျောက်မျက်တွေ တူးယူတဲ့ နေရာပါ။,"A place dug in the ground to take out coal, metal or gems.",挖地取煤、金屬或寶石的地方。,,,,0,False,2026-12-08
+minimum-tillage,minimum tillage,少耕,,ထွန်ရေးအနည်းငယ်သာ ပြုပြင်စိုက်ပျိုးခြင်း,,rec,agri,,,,မစိုက်ခင် မြေကို လိုသလောက်သာ နည်းနည်း ထွန်ခြင်း။,Disturbing the soil as little as needed before sowing.,播種前盡量減少翻動土壤。,,,,0,False,2026-12-18
 minority-community,minority community,少數群體,,လူနည်းစုအသိုက်အဝန်း,,rec,civic,compound,,,နိုင်ငံ ဒါမှမဟုတ် ဒေသ တစ်ခုမှာ အရေအတွက် နည်းတဲ့ လူမျိုး ဒါမှမဟုတ် ဘာသာ အုပ်စု။,A smaller ethnic or religious group in a country or area.,在某國或某地人數較少的族群或宗教群體（少數群體）。,,,,0,False,2026-12-06
 minority-rights,minority rights,少數群體權利,,လူနည်းစုအခွင့်အရေး,,rec,civic,compound,,,လူမျိုး၊ ဘာသာ၊ ဘာသာစကား လူနည်းစုတွေရဲ့ အခွင့်အရေး။,"The rights of ethnic, religious or language minorities.",民族、宗教或語言少數群體的權利。,,,,0,False,2026-12-06
 mint,mint,薄荷,,ပူစီနံ,,rec,agri,,,,အအေး အနံ့ ရတဲ့ အရွက် ရှိတဲ့ ဟင်းခတ် အပင်။,"A herb with cool-tasting, fragrant leaves.",葉子帶清涼香氣的香草（薄荷）。,,,,0,False,
@@ -1772,6 +1833,7 @@ mixed-system,mixed system,混合制,,အရောစနစ်,,rec,civic,compoun
 mizuna,mizuna,京水菜,,ဂျပန်ဆလပ်,,rec,agri,,Brassica rapa var. nipposinica,,အနားသတ် ကွဲနေတဲ့ အရွက် ရှိတဲ့ ဂျပန် ဟင်းရွက်။,A Japanese leafy green with jagged leaves.,葉緣鋸齒狀的日本葉菜（京水菜）。,,,,0,False,
 mobile-voting,mobile voting,流動投票,,ရွေ့လျားမဲရုံဖြင့်မဲပေးခြင်း,,rec,civic,compound,,,မဲရုံ မလာနိုင်သူတွေဆီ မဲပုံး သယ်သွားပြီး မဲပေးစေတာ။,Taking ballot boxes to voters who cannot reach a polling station.,把票匭帶到無法前往投票所的選民處投票（流動投票）。,,,,0,False,2026-12-06
 mock-election,mock election,模擬選舉,,အစမ်းရွေးကောက်ပွဲ,,rec,civic,compound,,,လေ့ကျင့်ဖို့ ဒါမှမဟုတ် သင်ကြားဖို့ ကျင်းပတဲ့ အစမ်း ရွေးကောက်ပွဲ။,A practice election held for training or teaching.,為練習或教學舉辦的模擬選舉。,,,,0,False,2026-12-06
+mode-of-action,mode of action,作用機制,,အဆိပ်သင့်လမ်းကြောင်း,,rec,chem;pest,,,,ပိုးသတ်ဆေးက ပိုးကို ဘယ်လို ထိခိုက်စေသလဲဆိုတဲ့ နည်း၊ ဆေးမခံနိုင်အောင် လှည့်သုံးဖို့ သိထားရတယ်။,"The way a pesticide harms the target pest, used to rotate products against resistance.",農藥傷害目標害物的方式，用於輪用藥劑以防抗藥性。,,,,0,False,2026-12-18
 model-fashion-product,"model (fashion, product)",,,မော်ဒယ်,,open,work,borrowing,,,အဝတ်အစား ပြသတဲ့သူ ဒါမှမဟုတ် ကုန်ပစ္စည်းရဲ့ အမျိုးအစား ပုံစံ။,"A person who shows clothes, or a particular version of a product.",展示服裝的模特兒，或產品的型號。,,,,0,False,2026-12-06
 modifier,modifier,,,ဝိသေသန,,rec,general,existing,,,,A content word that qualifies the meaning of a noun or verb.,,,,,0,False,2026-12-06
 mohammed,Mohammed,,,မိုဟာမက်,,rec,general,existing,,,,"The Arab prophet who, according to Islam, was the last messenger of Allah (570-632).",,,,,0,False,2026-12-06
@@ -1815,6 +1877,7 @@ much,much,,,များ,များများ;အများကြီး,re
 mud,mud,泥、泥土、泥漿,,ရွှံ့,ဗွက်,rec,general,existing,,,,Water soaked soil; soft wet earth.,,,,,0,False,2026-12-06
 mud-crab,mud crab,青蟹,,ရွှံ့ကဏန်း,,rec,agri,,,,ဒီရေတော ရွှံ့ထဲ နေတဲ့ ကဏန်းကြီး၊ စားဖို့ မွေးတယ်။,"A large crab of mangrove mud, farmed for food.",生活在紅樹林泥灘、可養殖食用的大型蟹。,,,,0,False,2026-12-06
 mulberry,mulberry,桑葚,,ပိုးစာပင်,,rec,agri,,Morus,,အရွက်ကို ပိုးချည်ပိုး ကျွေးပြီး အသီးကို စားလို့ရတဲ့ သစ်ပင်။,A tree whose leaves feed silkworms and whose berries are eaten.,葉子餵蠶、果實可食的樹（桑樹、桑葚）。,,,,0,False,
+mulch,mulch,覆蓋物,,မြေဖုံးပစ္စည်း,,rec,agri,,,,ရေထိန်းဖို့၊ ပေါင်းမပေါက်ဖို့ မြေပေါ် ဖုံးထားတဲ့ ကောက်ရိုး၊ ပလတ်စတစ် စတဲ့ ပစ္စည်း။,Material such as straw or plastic laid on the soil to keep in water and stop weeds.,鋪在土面以保水、抑草的稻草或塑膠等材料。,,,,0,False,2026-12-18
 mulching,mulching,覆蓋（敷蓋）,,ဖုံးအုပ်စိုက်ပျိုးခြင်း,ကောက်ရိုးဖုံးအုပ်စိုက်ပျိုးခြင်း,rec,agri,,,,အစိုဓာတ် မပျောက်အောင် အပင်ပတ်လည် မြေပေါ်ကို ကောက်ရိုး စသည်နဲ့ ဖုံးပေးခြင်း။,Covering the soil around plants with straw or other material to keep moisture in.,用稻草等材料覆蓋植物周圍的土壤，保持濕度。,,,,0,False,2026-12-06
 mule,mule,馬騾、騾,,လား,,rec,general,existing,,,,Hybrid offspring of a male donkey and a female horse; usually sterile.,,,,,0,False,2026-12-06
 multi-member-district,multi-member district,複數選區,,တစ်ဦးထက်ပိုသောအမတ်များရွေးချယ်ခွင့် ရှိသောမဲဆန္ဒနယ်,,rec,civic,compound,,,အမတ် တစ်ဦးထက် ပို ရွေးတဲ့ မဲဆန္ဒနယ်။,An electoral district that elects more than one representative.,選出一名以上代表的選區（複數選區）。,,,,0,False,2026-12-06
@@ -1913,6 +1976,7 @@ noon,noon,中午、日中、正午,,မွန်းတည့်,နေ့လည�
 north,north,北、北方,,မြောက်,မြောက်အရပ်,rec,general,existing,,,,The cardinal compass point that is at 0 or 360 degrees.,,,,,0,False,2026-12-06
 north-america,North America,,,မြောက်အမေရိက,,rec,general,existing,,,,A continent (the third largest) in the western hemisphere connected to South America by the Isthmus of Panama.,,,,,0,False,2026-12-06
 north-china-red-elder,North China red elder,接骨木,,တရုတ်ပုလဲပန်း,,rec,agri,,Sambucus williamsii,,ဆေးဖက်ဝင်တဲ့ အနီရောင် အသီးလေး သီးတဲ့ ချုံပင်။,"A shrub with small red berries, used in medicine.",結小紅果、可入藥的灌木（接骨木）。,,,,0,False,
+northern-corn-leaf-blight,northern corn leaf blight,玉米大斑病,,ပြောင်းဖူး ရွက်ခြောက်ရောဂါ,,rec,agri;pest,,Exserohilum turcicum,,ပြောင်းရွက်ပေါ် မီးခိုးညိုရောင် အကွက်ရှည်တွေ ဖြစ်စေတဲ့ မှိုရောဂါ။,A fungal disease that makes long grey-brown lesions on maize leaves.,在玉米葉上造成長條灰褐斑的真菌病害。,,,,0,False,2026-12-18
 norway,Norway,,,နော်ဝေနိုင်ငံ,,rec,general,existing,,,,A constitutional monarchy in northern Europe on the western side of the Scandinavian Peninsula; achieved independence from Sweden in 1905.,,,,,0,False,2026-12-06
 nose,nose,鼻子,,နှာခေါင်း,,rec,health,existing,,,အသက်ရှူ၊ အနံ့ ခံတဲ့ နှာခေါင်း။,The organ of smell and entrance to the respiratory tract; the prominent part of the face of man or other mammals.,用來呼吸和聞味道的鼻子。,,,,0,False,2026-12-06
 not,not,,,ဘူး,,rec,general,existing,,,,Negation of a word or group of words.,,,,,0,False,2026-12-06
@@ -1938,18 +2002,20 @@ ogre,ogre,,,ဘီလူး,,rec,general,existing,,,,(folklore) a giant who like
 oil,oil,油、油性物、油狀物,,ဆီ,,rec,general,existing,,,,A slippery or viscous liquid or liquefiable substance not miscible with water.,,,,,0,False,2026-12-06
 oil-seal,oil seal,油封,,ဝိုက်စီး,,rec,transport,,,,စက်ထဲက ဆီ မယိုအောင် ပိတ်ထားတဲ့ ရော်ဘာ ကွင်း။,A rubber ring that stops oil leaking from a machine.,防止機器漏油的橡膠環（油封）。,,,,0,False,
 oilseed-crop,oilseed crop,油料作物,,ဆီထွက်သီးနှံ,,rec,agri,,,,နှမ်း၊ မြေပဲ လို ဆီအတွက် စိုက်တဲ့ သီးနှံ။,"A crop grown for oil, such as sesame or groundnut.",為了榨油而種的作物，如芝麻、花生。,,,,0,False,2026-12-06
-okra,okra,秋葵,,ရုံးပတီသီး,,rec,agri,,Abelmoschus esculentus,,အထဲမှာ အစေး ပါတဲ့ အစိမ်းရောင် ရှည်ရှည် ဟင်းသီး။,A long green vegetable pod with a slimy inside.,細長、裡面有黏液的綠色蔬菜（秋葵）。,,,,0,False,
+okra,okra,秋葵,,ရုံးပတီသီး,ရုံးပတီ,rec,agri,,Abelmoschus esculentus,,အထဲမှာ အစေး ပါတဲ့ အစိမ်းရောင် ရှည်ရှည် ဟင်းသီး။,A long green vegetable pod with a slimy inside.,細長、裡面有黏液的綠色蔬菜（秋葵）。,,,,0,False,
 old,old,,,ဟောင်း,,rec,general,existing,,,,Of long duration; not new.,,,,,0,False,2026-12-06
 olive-oil,olive oil,橄欖油,,သံလွင်ဆီ,,rec,agri,,,,သံလွင်သီးကနေ ကြိတ်ယူတဲ့ ဆီ။,Oil from olives.,由橄欖榨出的油（橄欖油）。,,,,0,False,
 olive-ridley-turtle,olive ridley turtle,欖蠵龜,,လိပ်လှောင်း,,rec,agri,,,,အုပ်လိုက် ဥချတဲ့ သံလွင်ရောင် ပင်လယ်လိပ်ငယ်။,A small olive-coloured sea turtle that nests in large groups.,成群上岸產卵的橄欖色小型海龜。,,,,0,False,2026-12-06
 olympic,olympic,,,အိုလံပစ်,အိုလန်ပစ်,open,daily,borrowing,,,လေးနှစ်တစ်ကြိမ် ကျင်းပတဲ့ ကမ္ဘာ့ အားကစား ပြိုင်ပွဲကြီး။,The world sports competition held every four years.,每四年舉辦一次的國際運動大會（奧運）。,,,,0,False,2026-12-06
 olympic-games,Olympic Games,,,အိုလံပစ်,,rec,general,existing,,,,The modern revival of the ancient games held once every 4 years in a selected country.,,,,,0,False,2026-12-06
 omen,omen,,,နိမိတ်,,rec,general,existing,,,,A sign of something about to happen.,,,,,0,False,2026-12-06
+omnivorous,omnivorous,雜食性的,,အစုံစား,,rec,agri,,,,အပင်ရော သတ္တဝါရော စားတဲ့။,Eating both plants and animals.,植物和動物都吃的。,,,,0,False,2026-12-18
 one,one,數目1,,တစ်,,rec,general,existing,,,,The smallest whole number or a numeral representing this number.,,,,,0,False,2026-12-06
 opovov,"one person, one vote, one value (OPOVOV)",一人一票、票票等值,,လူတစ်ဦး မဲတစ်ပြား တန်ဖိုးတစ်ခု,,rec,civic,compound,,,လူ တိုင်း မဲ တစ်မဲစီ ရပြီး မဲ တိုင်း တန်ဖိုး တူရမယ်ဆိုတဲ့ မူ။,The principle that each person has one vote and every vote counts equally.,每人一票、每票價值相等的原則。,,,,0,False,2026-12-06
 onion,onion,洋蔥,,ကြက်သွန်နီ,,rec,agri,,,,အလွှာလိုက် ဥကို ဟင်းချက်စားတဲ့ အနံ့ပြင်းတဲ့ အပင်။,A strong-smelling plant whose layered bulb is eaten.,吃層層包裹的鱗莖、氣味強烈的植物（洋蔥）。,,,,0,False,
 online,online,線上,,လိုင်းပေါ်,အွန်လိုင်း,rec,tech,borrowing;compound,,လိုင်း (line) + ပေါ် (on),အင်တာနက်နဲ့ ချိတ်ဆက်ထားတဲ့ ဒါမှမဟုတ် အင်တာနက်ပေါ်မှာ လုပ်တဲ့။,Connected to or done on the internet.,連上網路的，或在網路上進行的（線上）。,,,,0,False,2026-12-06
 oocyst,oocyst,卵囊,,ဥအိတ်,,rec,agri,,,,ကပ်ပါးပိုးရဲ့ ဥတွေ ပါတဲ့ အခွံ ထူထူ အိတ်။,A thick-walled capsule holding the eggs or spores of a parasite.,寄生蟲包含卵或孢子的厚壁囊（卵囊）。,,,,0,False,
+oomycetes,oomycetes,卵菌,,အူးမိုက်ဆိ,,open,agri;pest,,,,မှိုနဲ့ တူတဲ့ ရေမှို အုပ်စု၊ ဒေါင်းနီး ရောဂါ၊ မိုးကျရောဂါ စတာတွေ ဖြစ်စေတယ်။,"Fungus-like water moulds, such as those causing downy mildew and late blight.",類似真菌的水黴，如引起露菌病、晚疫病者。,,,,0,False,2026-12-18
 open-list,open list,開放式名單,,ကိုယ်စားလှယ်စာရင်းဖွင့်စနစ်,,rec,civic,compound,,,မဲဆန္ဒရှင်က ပါတီ စာရင်းထဲက ကိုယ်စားလှယ်လောင်းကို ရွေးချယ်နိုင်တဲ့ စနစ်။,A list system where voters can choose candidates within a party list.,選民可在政黨名單內挑選候選人的制度（開放式名單）。,,,,0,False,2026-12-06
 opinion-poll,opinion poll,民意調查,,သဘောထားစစ်တမ်း,,rec,civic,compound,,,လူတွေရဲ့ အမြင်ကို သိရဖို့ မေးခွန်းမေးပြီး ကောက်ယူတဲ့ စစ်တမ်း။,A survey asking people their views.,詢問民眾意見的調查（民調）。,,,,0,False,2026-12-06
 opposition,opposition (political),反對派、在野黨,,အတိုက်အခံ,အတိုက်အခံပြုခြင်း;ဆန့်ကျင်ခြင်း,rec,civic,existing,,,အစိုးရ မဖွဲ့ထားဘဲ အစိုးရကို စစ်ဆေး ဝေဖန်တဲ့ ပါတီ ဒါမှမဟုတ် အုပ်စု။,Parties or groups not in government that check and criticise it.,不在政府中、負責監督批評政府的政黨或團體（在野黨、反對派）。,,,,0,False,2026-12-06
@@ -1983,6 +2049,7 @@ p2o5,P2O5,磷酐,,ဖော့စဖရပ်အိုက်ရိုက်,,ope
 paddle-wheel-aerator,paddle wheel aerator,水車式增氧機,,ရေဒလက်,,rec,agri,,,,ငါးကန်ထဲ အောက်ဆီဂျင်ဝင်အောင် ရေကို ပက်ပေးတဲ့ လှည့်ဘီး။,A turning wheel that splashes water to add oxygen to fish ponds.,轉動拍打水面、為魚池增氧的水車。,,,,0,False,2026-12-06
 paddy,paddy,稻穀、稻田,,စပါး,,rec,agri,,,,အခွံ မချွတ်ရသေးတဲ့ စပါး၊ ဒါမှမဟုတ် စပါးစိုက်တဲ့ လယ်။,"Rice still in its husk, or a rice field.",尚未去殼的稻穀，或稻田。,,,,0,False,
 page,page,面、頁,,စာမျက်နှာ,,rec,general,existing,,,,One side of one leaf (of a book or magazine or newspaper or letter etc.) or the written or pictorial matter it contains.,,,,,0,False,2026-12-06
+pagoda-tree,pagoda tree,槐樹,,တရုတ်စံကား,,rec,agri,,Styphnolobium japonicum,,အရှေ့အာရှ ဘုရားကျောင်းတွေမှာ စိုက်လေ့ရှိတဲ့ ပဲမျိုးနွယ် အပင်ကြီး။,"A tree of the bean family, planted at temples in East Asia.",豆科喬木，東亞常植於寺廟。,,,,0,False,2026-12-18
 pain,pain,疼、疼痛、痛,,ဝေဒနာ,,rec,general,existing,,,,A symptom of some physical hurt or disorder.,,,,,0,False,2026-12-06
 palace,palace,宮、宮殿,,နန်းတော်,,rec,general,existing,,,,Official residence of an exalted person (as a sovereign).,,,,,0,False,2026-12-06
 pali,Pali,,,ပါဠိ,,rec,general,existing,,,,An ancient Prakrit language (derived from Sanskrit) that is the scriptural and liturgical language of Theravada Buddhism.,,,,,0,False,2026-12-06
@@ -2071,8 +2138,10 @@ phosphorescence,phosphorescence,,,မီးစုန်း,,rec,general,existing
 phosphorus,phosphorus,磷,,ဖော့စဖရပ်,ဖော့စဖရတ်;ဖော့စဖောရပ်စ်,open,chem,,,,အမြစ် ကြီးထွားမှုနဲ့ အပွင့်၊ အသီးအတွက် လိုအပ်တဲ့ ဒြပ်စင်။,"An element plants need for roots, flowers and fruit.",植物根、花、果生長所需的元素（磷）。,,,,0,False,
 phosphorylation,phosphorylation,光合磷酸化,,အလင်းဖြင့်ဖော့စဖရပ်အက်ဆစ်ဖွဲ့စည်းခြင်း,,rec,agri,,,,အလင်းစွမ်းအင်ကို သုံးပြီး ဆဲလ်ရဲ့ စွမ်းအင် ဒြပ် (ATP) ဖွဲ့စည်းတာ။,Using light energy to make the cell's energy carrier (ATP).,利用光能合成細胞能量分子 ATP 的過程（光合磷酸化）。,,,,0,False,
 photo,photo,照片,,ဓာတ်ပုံ,ဖိုတို,rec,daily,existing,,ဓာတ် (element) + ပုံ (picture),ကင်မရာနဲ့ ရိုက်ထားတဲ့ ဓာတ်ပုံ။,A representation of a person or scene in the form of a print or transparent slide; recorded by a camera on light-sensitive material.,用相機拍下的照片。,,,,0,False,2026-12-06
+photoperiod-sensitive,photoperiod-sensitive,感光性的,,အလင်းရောင်တုံ့ပြန်မှုရှိသော,,rec,agri,,,,နေ့တာ အချိန်ကိုက်မှသာ ပွင့်တဲ့၊ ရိုးရာ စပါးမျိုး အများအပြားလို။,"Flowering only when the day length is right, as in many traditional rice varieties.",須在合適日照長度下才開花的，如許多傳統稻種。,,,,0,False,2026-12-18
 photosynthesis,photosynthesis,光合作用,,အလင်းဖြင့်အစာဖွဲ့စည်းခြင်း,,rec,agri,,,,အပင်တွေ နေရောင်၊ ရေ၊ ကာဗွန်ဒိုင်အောက်ဆိုဒ်ကို သုံးပြီး အစာ ချက်တာ။,Synthesis of compounds with the aid of radiant energy (especially in plants).,植物利用陽光、水和二氧化碳製造養分（光合作用）。,,,,0,False,
 photosynthetic-bacteria,photosynthetic bacteria,光合菌,,အလင်းဖွဲ့စည်းမှို,,rec,agri,,,,အလင်းကို သုံးပြီး စွမ်းအင် ရတဲ့ ဘက်တီးရီးယား၊ မြေနဲ့ ရေ ကောင်းအောင် သုံးတယ်။,"Bacteria that get energy from light, used to improve soil and water.",利用光獲取能量的細菌，用來改善土壤和水質（光合菌）。,,,,0,False,
+phylum,phylum,門（生物分類）,,မျိုးပေါင်းစု,,rec,agri,,,,သက်ရှိ အမျိုးအစားခွဲရာမှာ နိုင်ငံ (kingdom) အောက်က အဆင့်။,"A main rank in biological classification, below kingdom.",生物分類中界以下的主要階層。,,,,0,False,2026-12-18
 physiological-process,physiological process,生理作用,,ဇီဝအတွင်းဖြစ်စဉ်,ဇီဝကမ္မ,rec,agri,,,,သက်ရှိ ခန္ဓာထဲမှာ ဖြစ်ပျက်နေတဲ့ ဖြစ်စဉ်။,A process that goes on inside a living thing.,生物體內進行的作用或過程（生理作用）。,,,,0,False,
 physiotherapy,physiotherapy,物理治療,,ရုပ်ပိုင်းဆိုင်ရာကုထုံး,,rec,health,,,,လေ့ကျင့်ခန်း၊ နှိပ်နယ်ခြင်းနဲ့ လှုပ်ရှားနိုင်အောင် ပြန်ကုတဲ့ နည်း။,Treatment using exercise and massage to restore movement.,用運動和按摩恢復活動能力的治療。,,,,0,False,2026-12-06
 phytophthora-leaf-sport,Phytophthora leaf spot,疫病（葉斑）,,ပင်ခြေပုပ်ဒေါင်းမြီးကွက်ရောဂါ,,rec,pest,,,,Phytophthora မှိုကြောင့် အရွက်ပေါ်မှာ ရေစိုသလို အညိုကွက် ဖြစ်တဲ့ ရောဂါ။,Water-soaked brown leaf spots caused by Phytophthora.,由疫黴菌引起、葉片出現水浸狀褐斑的病害。,,,,0,False,
@@ -2144,6 +2213,7 @@ polling-booth,polling booth,圈票處,,ဆန္ဒပြုခန်း,မဲ�
 polling-official,polling official,投開票所工作人員,,မဲရုံမှူး,,rec,civic,compound,,,မဲရုံမှာ မဲပေးမှုကို စီမံတဲ့ အရာရှိ။,An official who runs voting at a polling station.,在投票所負責投票作業的人員。,,,,0,False,2026-12-06
 polling-period,polling period,投票期間,,မဲပေးချိန်ကာလ,,rec,civic,compound,,,မဲပေးခွင့် ပြုထားတဲ့ ရက် ဒါမှမဟုတ် အချိန်။,The days or hours during which voting is allowed.,允許投票的日期或時段（投票期間）。,,,,0,False,2026-12-06
 polling-station,"polling station, polling centre, polling place, polling site",投票所,,မဲရုံ,,rec,civic,compound,,,ရွေးကောက်ပွဲ နေ့မှာ မဲပေးတဲ့ နေရာ။,The place where people vote on election day.,選舉日投票的地點（投票所）。,,,,0,False,2026-12-06
+polyculture,polyculture,混作,,သီးနှံစုံစိုက်ပျိုးခြင်း,,rec,agri,,,,နေရာတစ်ခုတည်းမှာ သီးနှံ အမျိုးမျိုး အတူ စိုက်ခြင်း။,Growing several crops or species together in one place.,同一地點同時種植多種作物或物種。,,,,0,False,2026-12-18
 polyphagous-pest,polyphagous pest,雜食性害蟲,,အစုံစားဖျက်ပိုး,,rec,pest,,,,သီးနှံ အမျိုးအစား အများကြီးကို စားတဲ့ ဖျက်ပိုး။,A pest that feeds on many different kinds of crops.,取食多種作物的害蟲。,,,,0,False,2026-12-18
 polyphenol,polyphenol,多酚,,ဖီနောစုဒြပ်,ပိုလီဖီနော,rec,health,compound;calque,,"ဖီနော (phenol) + စု (many, group) + ဒြပ်",လက်ဖက်၊ သစ်သီး၊ ဟင်းသီးဟင်းရွက်ထဲက ဓာတ်တိုးဆန့်ကျင် အပင်ဒြပ်။,"Plant compounds in tea, fruit and vegetables that act as antioxidants.",茶、水果和蔬菜中具抗氧化作用的植物化合物。,,,,0,False,2026-12-06
 polysaccharide,polysaccharide,多醣,,သကြားစုဒြပ်,ပိုလီဆက္ကရိုက်,rec,chem,compound;calque,,သကြား (sugar) + စု (many) + ဒြပ်,ကစီဓာတ်၊ ဆဲလူလို့စ် လို သကြားတွေ ဆက်ထားတဲ့ ကွင်းဆက်ရှည်။,"A long chain of sugars, such as starch or cellulose.",由許多糖連成的長鏈，如澱粉、纖維素。,,,,0,False,2026-12-06
@@ -2157,6 +2227,7 @@ positive-discrimination,positive discrimination,積極平權措施,,အနှိ
 post-job,post (job),職位,,ရာထူး,တာဝန်;တာဝန်ကျရာ,rec,work,,,,အလုပ်မှာ တစ်ယောက်ရဲ့ ရာထူး ဒါမှမဟုတ် တာဝန်။,A job or position in an organization.,職務、職位。,,,,2,False,2026-12-06
 post-mail,post (mail),郵件；郵局,邮件；邮局,စာ,စာတိုက်,rec,daily,,,,စာတိုက်ကနေ ပို့တဲ့ စာနဲ့ ပါဆယ်။,Letters and parcels sent by mail.,透過郵局寄送的信件與包裹。,,,,3,False,2026-12-06
 post,"post (social media, blog)",貼文,帖子、动态,တင်စာ,ပို့စ်;ကပ်စာ,rec,tech,compound,,တင် (put up) + စာ (writing),Facebook လို လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ် တင်လိုက်တဲ့ စာ၊ ဓာတ်ပုံ ဒါမှမဟုတ် ဗီဒီယို တစ်ခု။,"A single item of text, photo or video published on social media or a blog.",在社群網站或部落格上發布的一則文字、照片或影片。,post ဆိုတာ လူမှုကွန်ရက် ဒါမှမဟုတ် ဘလော့ဂ်ပေါ်မှာ တင်လိုက်တဲ့ အကြောင်းအရာ တစ်ခု ဖြစ်ပြီး ဆောင်းပါး နဲ့ မတူပါ။ post တင်တယ် ဆိုတဲ့ အသုံးကနေ တင်စာ လို့ ဖွဲ့ထားပါတယ်။,"A post is a single item put up on social media or a blog, not the same as ဆောင်းပါး (article). တင်စာ builds on the everyday phrase 'post တင်တယ်'.",post 是發布在社群媒體或部落格上的一則內容，和 ဆောင်းပါး（文章）不同。တင်စာ 接續大家已經在說的「post တင်တယ်」。,1,True,2026-12-05
+post-emergence-herbicide,post-emergence herbicide,萌後除草劑,,ပေါင်းပေါက်ပြီးမှ သုံးသော ပေါင်းသတ်ဆေး,,rec,chem;agri,,,,ပေါင်းပင် ပေါက်ပြီးမှ ဖြန်းတဲ့ ပေါင်းသတ်ဆေး။,A weedkiller sprayed after the weeds have come up.,雜草長出後才噴施的除草劑。,,,,0,False,2026-12-18
 pot-marigold,"pot marigold, calendula",金盞花,,ထပ်တစ်ရာပန်း,,rec,agri,,Calendula officinalis,,အဝါ၊ လိမ္မော်ရောင် ပန်းပွင့်ပြီး အသားအရေ လိမ်းဆေးမှာ သုံးတဲ့ ပန်းပင်။,A plant with yellow-orange flowers used in skin creams.,開黃橙色花、用於護膚品的植物（金盞花）。,,,,0,False,
 potassium,potassium,鉀,,ပိုတက်စီယမ်,,open,chem,,,,အသီးကြီးဖို့နဲ့ အပင်သန်ဖို့ အဓိက လိုအပ်တဲ့ အာဟာရဓာတ်။,A main plant nutrient that helps fruit size and plant strength.,植物主要養分之一，有助果實長大和植株強壯。,,,,0,False,2026-12-06
 potassium-manganate,potassium permanganate,高錳酸鉀,,ပိုတက်ဆီယမ် ပါမန်ဂနိတ်,ကောင်းမုံစွမ်းကျာ,open,agri,,,,ခရမ်းရောင် ပုံဆောင်ခဲ၊ ရေထဲ ဖျော်ပြီး ပိုးသတ်ဖို့ သုံးတယ်။,A poisonous salt that forms dark purple crystals and is purple-red when dissolved in water; used as an oxidizing and bleaching agent and as a disinfectant and antiseptic.,紫色晶體，溶於水中用來消毒（高錳酸鉀）。,,,,0,False,
@@ -2171,6 +2242,7 @@ pre-emergence-herbicide,pre-emergence herbicide,萌前除草劑,,မျိုး
 pre-purchase-inspection,pre-purchase inspection,購車前檢查,,မဝယ်ခင် ကျွမ်းကျင်သူ စစ်ဆေးချက်,ဝယ်ခင် ကျွမ်းကျင်သူ စစ်ဆေးချက်,rec,transport,phrase,,မဝယ်ခင် (before buying) + ကျွမ်းကျင်သူ (expert) + စစ်ဆေးချက် (inspection),,,,,,,0,False,2026-12-07
 preamble,preamble,序言,,နိဒါန်း,,rec,civic,existing,,,ဥပဒေ၊ ဖွဲ့စည်းပုံ စတာတွေရဲ့ အစမှာ ရည်ရွယ်ချက်ကို ဖော်ပြတဲ့ အပိုင်း။,The opening part of a law or constitution that states its purpose.,法律或憲法開頭說明宗旨的部分（序言）。,,,,0,False,2026-12-06
 precision-farming,precision farming,精準農業,,တိကျသောစိုက်ပျိုးရေးစနစ်,,rec,agri,,,,ဒေတာနဲ့ နည်းပညာသုံးပြီး လယ်ကွက်ရဲ့ နေရာတိုင်းကို လိုသလောက် တိတိကျကျ ပေးတဲ့ စိုက်ပျိုးနည်း။,Farming that uses data and technology to give each part of a field exactly what it needs.,用數據和科技，讓田地每一處得到剛好需要的照顧。,,,,0,False,2026-12-06
+predator,predator,捕食者,,သားရဲသတ္တဝါ,ဖမ်းစားသတ္တဝါ,rec,agri;pest,,,,တခြား သတ္တဝါကို ဖမ်းစားတဲ့ သတ္တဝါ။,An animal that hunts and eats other animals.,捕捉並吃掉其他動物的動物。,,,,0,False,2026-12-18
 preempt-get,preempt (get),,,ဦးအောင်ယူ,ဦး,rec,general,existing,,,,Acquire for oneself before others can do so.,,,,,2,False,2026-12-06
 preempt-supplant,preempt (supplant),替換,,နေရာယူ,ဦး,rec,general,existing,,,,Take the place of or have precedence over.,,,,,3,False,2026-12-06
 preferential-distribution,preferential distribution,偏好分配,,ဦးစားပေးခွဲဝေခြင်း,,rec,civic,compound,,,ဦးစားပေး မဲတွေကို ရွေးချယ်မှု အစဉ်အတိုင်း ခွဲဝေ ရေတွက်တာ။,Sharing out votes according to voters' ranked preferences.,依選民偏好順序分配計算選票（偏好分配）。,,,,0,False,2026-12-06
@@ -2197,6 +2269,7 @@ pronoun,pronoun,,,နာမ်စား,,rec,general,existing,,,,A function word
 proof,proof,證據,,အထောက်အထား,သက်သေခံ;သက်သေ,rec,general,existing,,,,Any factual evidence that helps to establish the truth of something.,,,,,0,False,2026-12-06
 proper-noun,proper noun,,,တစ်ဦးဆိုင်နာမ်,ဧကဝိဓနာမ်,rec,general,existing,,,,A noun that denotes a particular thing; usually capitalized.,,,,,0,False,2026-12-06
 property-manager,property manager,物業管理人（房屋仲介）,,အိမ်ငှားကိုယ်စားလှယ်,အိမ်ပွဲစား,rec,daily;work,compound,,အိမ်ငှား (renting) + ကိုယ်စားလှယ် (agent),,,,,,,0,False,2026-12-08
+propiconazole,propiconazole,普克利,,ပရိုပီကိုနာဇိုးလ်,,open,chem,,,,အပင်ထဲ ပျံ့နှံ့တဲ့ ထရိုင်ယာဇိုး မှိုသတ်ဆေး။,A triazole fungicide that moves inside the plant.,可在植物體內移行的三唑類殺菌劑。,,,,0,False,2026-12-18
 proportional-electoral-system,proportional electoral system,比例選舉制度,,အချိုးကျမဲခွဲသောစနစ်,,rec,civic,compound,,,ပါတီ ရတဲ့ မဲ အချိုးအတိုင်း နေရာ ခွဲပေးတဲ့ စနစ်။,A system that gives seats in proportion to votes.,依得票比例分配席次的選舉制度（比例選舉制）。,,,,0,False,2026-12-06
 proportional-representation,proportional representation,比例代表制,,အချိုးကျကိုယ်စားလှယ်ရွေးကောက်ခြင်း,အချိုးကျကိုယ်စားပြုစနစ်,rec,civic,compound,,,ပါတီ တစ်ခု ရတဲ့ မဲ ရာခိုင်နှုန်း အလိုက် လွှတ်တော် နေရာ ခွဲပေးတဲ့ စနစ်။,A system that gives parties seats in proportion to their share of the vote.,依各政黨得票比例分配議席的制度（比例代表制）。,,,,0,False,2026-12-06
 prosecute,prosecute (carry out),從事、從事於、實行,,ဆောင်ရွက်,ပြု,rec,general,existing,,,,Carry out or participate in an activity; be involved in.,,,,,0,False,2026-12-06
@@ -2375,6 +2448,7 @@ russia,Russia,,,ရုရှားနိုင်ငံ,,rec,general,existing,,,
 russian,Russian,,,ရုရှားဘာသာ,,rec,general,existing,,,,The Slavic language that is the official language of Russia.,,,,,0,False,2026-12-06
 rust,rust,鏽病,,သံချေးမှိုရောဂါ,,rec,pest,,,,အရွက်ပေါ်မှာ သံချေးရောင် အမှုန့်ကွက်တွေ ပေါ်တဲ့ မှိုရောဂါ။,A fungal disease with rust-coloured powdery spots on leaves.,葉片出現鐵鏽色粉狀斑點的真菌病害（鏽病）。,,,,0,False,
 rust-ferric-oxide,rust (ferric oxide),生鏽、類似鐵鏽的斑痕或外層、鏽,,သံချေး,,rec,general,existing,,,,A red or brown oxide coating on iron or steel caused by the action of oxygen and moisture.,,,,,1,False,2026-12-06
+rust-plant-disease,rust (plant disease),銹病,,သံချေးရောဂါ,,rec,agri;pest,,,,အရွက်ပေါ် သံချေးရောင် အဖုတွေ ဖြစ်စေတဲ့ မှိုရောဂါ။,A fungal disease that makes rust-coloured pustules on leaves.,在葉上形成鐵鏽色孢子堆的真菌病害。,,,,0,False,2026-12-18
 rye,rye,裸麥,,ရိုင်းစပါး,ကောက်,rec,agri,,Secale cereale,,မုန့်နဲ့ အရက် လုပ်တဲ့ အအေးဒဏ် ခံနိုင်တဲ့ ကောက်ပဲသီးနှံ။,A hardy cereal grain used for bread and whisky.,耐寒、用來做麵包和釀酒的穀物（黑麥、裸麥）。,,,,0,False,
 sacha-inchi,sacha inchi,印加果,,ကြယ်ပဲ,,rec,agri,,Plukenetia volubilis,,ကြယ်ပုံ အတောင့်ထဲမှာ ဆီ များတဲ့ အစေ့ ရှိတဲ့ နွယ်ပင်။,A vine with star-shaped pods holding oil-rich seeds.,結星形果莢、種子富含油脂的藤本（印加果）。,,,,0,False,
 safety-rating,safety rating,安全評等,安全评级,ဘေးကင်းရေး အဆင့်,,rec,transport,calque,,ဘေးကင်း (safe) + ရေး + အဆင့် (grade),ကားက တိုက်မိရင် စီးသူကို ဘယ်လောက် ကာကွယ်နိုင်သလဲ စစ်ဆေးပြီး ပေးတဲ့ အဆင့်။,A score showing how well a car protects people in a crash.,評估汽車碰撞時保護乘員能力的評等。,,,,0,True,
@@ -2421,6 +2495,7 @@ schoolboy,schoolboy,,,ကျောင်းသား,,rec,general,existing,,,,A 
 schoolchild,schoolchild,學生、弟子,,ကျောင်းသား,ကျောင်းသူ;ကျောင်းသားသူငယ်,rec,general,existing,,,,A young person attending school (up through senior high school).,,,,,0,False,2026-12-06
 schoolgirl,schoolgirl,,,ကျောင်းသူ,,rec,general,existing,,,,A girl attending school.,,,,,0,False,2026-12-06
 science,science,科學,,သိပ္ပံ,,rec,general,existing,,,,A particular branch of scientific knowledge.,,,,,0,False,2026-12-06
+scion,scion,接穗,,အဖူးကိုင်း,,rec,agri,,,,ကိုင်းဆက်ရာမှာ အမြစ်ပင်ပေါ် ဆက်တဲ့ အကိုင်း ဒါမှမဟုတ် အဖူး။,The shoot or bud joined onto a rootstock in grafting.,嫁接時接到砧木上的枝條或芽。,,,,0,False,2026-12-18
 scissors,scissors,,,ကတ်ကြေး,,rec,general,existing,,,,An edge tool having two crossed pivoting blades.,,,,,0,False,2026-12-06
 sclerotinia-drop,Sclerotinia drop,菌核病,,မှိုကွက်ရောဂါ,,rec,pest,,,,မှိုဖြူ ဖုံးပြီး အမည်းရောင် အလုံးလေးတွေ ပေါ်ကာ အပင် ပြိုကျတဲ့ ရောဂါ။,A disease with white mould and black pellets that makes plants collapse.,長白黴和黑色菌核、使植株倒伏的病害（菌核病）。,,,,0,False,
 sclerotium-wilt,Sclerotium wilt,白絹病,,ပင်ရင်းပုပ်ရောဂါ,,rec,pest,,,,ပင်ခြေမှာ အဖြူရောင် မှိုချည်မျှင်နဲ့ အလုံးလေးတွေ ပေါ်ပြီး ညိုးသွားတဲ့ ရောဂါ။,A disease with white threads and small balls at the stem base that makes plants wilt.,莖基部長白色菌絲和小菌核、使植株萎凋的病害（白絹病）。,,,,0,False,
@@ -2448,8 +2523,10 @@ seed-fertilizer,seed fertilizer,種肥,,မျိုးချမြေသြဇ�
 seed-production-field,seed production field,採種田,,မျိုးစေ့ထုတ်စိုက်ခင်း,,rec,agri,,,,အစားအစာအတွက် မဟုတ်ဘဲ မျိုးစေ့ထုတ်ဖို့ စိုက်တဲ့ ကွင်း။,A field grown to produce seed rather than food.,為了生產種子而非糧食所種的田。,,,,0,False,2026-12-06
 seed-rot,seed rot,種子腐爛,,မျိုးစေ့ပုပ်ခြင်း,,rec,pest,,,,စိုစွတ်တဲ့ မြေထဲမှာ အပင်မပေါက်ခင် မျိုးစေ့ ပုပ်သွားခြင်း။,Seeds rotting in wet soil before they can sprout.,種子在潮濕土壤中發芽前就腐爛。,,,,0,False,2026-12-06
 seed-scarification,seed scarification (cracking the shell),破殼育苗法,,အခွံဖေါက်ပျိုးနည်း,,rec,agri,,,,အစေ့ ပေါက်လွယ်အောင် အခွံ မာမာကို ခြစ် ဒါမှမဟုတ် ဖောက်တာ။,Scratching or cracking a hard seed coat so it sprouts more easily.,把堅硬種皮刮傷或敲裂，讓種子容易發芽（破殼育苗法）。,,,,0,False,
+seed-science,seed science,種子學,,မျိုးစေ့သိပ္ပံ,,rec,agri,,,,မျိုးစေ့ အရည်အသွေး၊ သိုလှောင်မှု၊ အပင်ပေါက်မှုကို လေ့လာတဲ့ ပညာ။,"The study of seeds, their quality, storage and germination.",研究種子品質、貯藏與發芽的學科。,,,,0,False,2026-12-18
 seedling-pot,seedling pot,苗盆,,ပျိုးခွက်,,rec,agri,,,,ပျိုးပင် ပျိုးဖို့ အိုး သေးသေး။,A small pot for raising seedlings.,育苗用的小盆（苗盆）。,,,,0,False,
 seedling-stage,seedling stage,幼苗期,,အပင်ငယ်အဆင့်,,rec,agri,,,,အပင် သေးငယ်နေသေးတဲ့ အစောပိုင်းအဆင့်။,The early stage when a plant is still small and young.,植物仍小而幼嫩的早期階段。,,,,0,False,2026-12-06
+seedling-vigour,seedling vigour,幼苗活力,,အပင်ပေါက်သန်စွမ်းမှု,,rec,agri,,,,မျိုးစေ့ အပင်ပေါက်ပြီး ပျိုးပင် ကြီးထွားတဲ့ မြန်နှုန်းနဲ့ သန်စွမ်းမှု။,How fast and strongly seeds sprout and young plants grow.,種子發芽與幼苗生長的快慢和強弱。,,,,0,False,2026-12-18
 seep,seep,洩漏、滲、滲出,,စိမ့်,,rec,general,existing,,,,Pass gradually or leak through or as if through small openings.,,,,,0,False,2026-12-06
 selenium,selenium,硒,,ဆီလီနီယမ်,,open,chem,,,,ကိုယ်ခန္ဓာ နည်းနည်းလေး လိုအပ်တဲ့ ဒြပ်စင်။,A trace element the body needs in small amounts.,人體需要少量的微量元素。,,,,0,False,2026-12-06
 self-determination,self-determination,自決權,,ကိုယ်ပိုင်ပြဋ္ဌာန်းခွင့်,,rec,civic,compound,,,လူမျိုး တစ်မျိုးက ကိုယ့် နိုင်ငံရေး အနာဂတ်ကို ကိုယ်တိုင် ဆုံးဖြတ်ခွင့်။,The right of a people to decide their own political future.,一個民族自行決定其政治前途的權利（自決權）。,,,,0,False,2026-12-06
@@ -2477,6 +2554,7 @@ sesbania-grandiflora,sesbania grandiflora,大花田菁,,ပေါက်ပန်
 set-collection,set (collection),一套、一組,,အစုံ,,rec,daily,existing,,,အတူတကွ ပါဝင်တဲ့ ပစ္စည်းအစုပါ။,A group of things that belong together.,配成一組的東西。,,,,0,False,2026-12-08
 set-film,set (film),片場,,ရုပ်ရှင်ရိုက်ကွင်း,,rec,daily,existing,,,ရုပ်ရှင် ဒါမှမဟုတ် တီဗီ ရိုက်တဲ့ နေရာပါ။,The place where a film or TV show is recorded.,拍電影或電視的地方。,,,,0,False,2026-12-08
 set,set (put back in place),,,သွင်း,,rec,general,existing,,,,Put into a position that will restore a normal state.,,,,,0,False,2026-12-06
+severe-cyclonic-storm,severe cyclonic storm,強烈氣旋風暴,,အားကောင်းသော ဆိုင်ကလုန်းမုန်တိုင်း,,rec,general,,,,ဘင်္ဂလားပင်လယ်အော် မုန်တိုင်းအဆင့်တစ်ခု၊ လေတိုက်နှုန်း တစ်နာရီ ကီလိုမီတာ ၈၉ မှ ၁၁၇ ခန့်။,"A cyclone grade in the Bay of Bengal, with winds of about 89 to 117 km/h.",孟加拉灣氣旋分級之一，風速約每小時89至117公里。,,,,0,False,2026-12-18
 shanghai-bok-choy,Shanghai bok choy,青江菜,,ထိုင်ဝမ်မုန်ညှင်း,,rec,agri,,Brassica rapa subsp. chinensis,,အရိုး အစိမ်းနုရောင်ရှိတဲ့ တရုတ် မုန်ညှင်း အမျိုးအစား။,A Chinese cabbage with pale green stalks.,梗呈淡綠色的中國小白菜（青江菜）。,,,,0,False,
 shape,shape,,,ပုံ,သဏ္ဌာန်,rec,general,existing,,,,Any spatial attributes (especially as defined by outline).,,,,,0,False,2026-12-06
 share-stock,share (stock),股票、股份,,အစုရှယ်ယာ,ရှယ်ယာ;စတော့ရှယ်ယာ;အစု,rec,daily,existing;compound,,"အစု (portion, share) + ရှယ်ယာ (share, from English)",,,,,,,0,True,2026-12-07
@@ -2553,6 +2631,7 @@ soap,soap,肥皂,,ဆပ်ပြာ,,rec,general,existing,,,,A cleansing agent 
 soap-acacia-leaves,soap acacia leaves,,,ကင်ပွန်းရွက်,,rec,agri,,,,ခေါင်းလျှော်ဖို့ သုံးတဲ့ ကင်ပွန်းပင်ရဲ့ အရွက်။,"Leaves of the soap pod plant, used for washing hair.",可用來洗頭的皂莢類植物葉子。,,,,0,False,
 soap-nut,soap nut,,,ကင်ပွန်းသီး,,rec,agri,,,,ရေနဲ့ ပွတ်ရင် အမြှုပ် ထွက်လို့ ခေါင်းလျှော်ရာမှာ သုံးတဲ့ အသီး။,A fruit that lathers in water and is used for washing hair.,遇水搓揉會起泡、可洗頭的果實。,,,,0,False,
 soapberry,soapberry,無患子,,ဆပ်ပြာပင်,ကုလားကင်ပွန်းသီး,rec,agri,,Sapindus saponaria,,အသီးကို ဆပ်ပြာ အစား သုံးလို့ရတဲ့ သစ်ပင်။,A tree whose fruit can be used as soap.,果實可代替肥皂使用的樹（無患子）。,,,,0,False,
+social-business,social business,社會企業,,လူမှုအကျိုးပြုစီးပွားရေး,,rec,work,,,,အမြတ်ထက် လူမှုပြဿနာ ဖြေရှင်းဖို့ အဓိက ရည်ရွယ်တဲ့ စီးပွားရေး။,A business set up mainly to solve a social problem rather than to make profit.,以解決社會問題為主要目的、而非追求利潤的事業。,,,,0,False,2026-12-18
 social-contract,social contract,社會契約,,လူမှုပဋိညာဉ်,,rec,civic,compound,,,ပြည်သူနဲ့ အစိုးရကြား အခွင့်အရေးနဲ့ တာဝန် အပြန်အလှန် သဘောတူညီမှု ဆိုတဲ့ အယူအဆ။,The idea of an agreement between people and government on rights and duties.,人民與政府之間就權利與義務達成協議的概念（社會契約）。,,,,0,False,2026-12-06
 social-media,social media,社群媒體,,လူမှုကွန်ယက်,လူမှုကွန်ရက်,rec,tech,,,,တခြားသူတွေနဲ့ တင်စာ၊ စာ မျှဝေတဲ့ ဝက်ဘ်ဆိုက်နဲ့ အက်ပ်တွေ။,Websites and apps for sharing posts and messages with others.,與他人分享貼文和訊息的網站和應用程式。,,,,0,False,2026-12-06
 socialist,socialist,,,ဆိုရှယ်လစ်,,open,law,borrowing,,,လူမှုဝါဒကို ယုံကြည်သူ။,A person who believes in socialism.,信仰社會主義的人。,,,,0,False,2026-12-06
@@ -2567,6 +2646,7 @@ soil-fertility,soil fertility,土壤肥力,,မြေဆီဩဇာ,,rec,agri,,
 soil-moisture,soil moisture,土壤水分,,မြေတွင်းအစိုဓာတ်,,rec,agri,,,,မြေထဲမှာ ရှိနေတဲ့ ရေ။,The water held in the soil.,土壤中含有的水分。,,,,0,False,2026-12-06
 soil-organic-matter,soil organic matter,土壤有機質,,မြေဆီလွှာ အော်ဂဲနစ်ပစ္စည်း,,rec,agri,,,,ဆွေးမြည့်တဲ့ အပင်၊ သတ္တဝါ အကြွင်းအကျန်တွေကနေ ဖြစ်လာတဲ့ မြေဆီလွှာအစိတ်အပိုင်း။,The part of soil made from decayed plants and animals.,土壤中由腐爛的動植物形成的部分。,,,,0,False,2026-12-06
 soil-ph,soil pH,土壤酸鹼值,,မြေဆီလွှာချဉ်ငန်ဓာတ်,,rec,agri,,,,မြေဆီလွှာ ဘယ်လောက် ချဉ်သလဲ ငန်သလဲ။,How acid or alkaline a soil is.,土壤偏酸或偏鹼的程度。,,,,0,False,2026-12-06
+soil-physics,soil physics,土壤物理學,,မြေဆီလွှာရူပဗေဒ,,rec,agri,,,,မြေဆီလွှာရဲ့ ရေ၊ လေ၊ ဖွဲ့စည်းပုံ စတဲ့ ရုပ်ဂုဏ်သတ္တိတွေကို လေ့လာတဲ့ ပညာ။,"The study of the physical properties of soil, such as water, air and structure.",研究土壤水分、空氣、結構等物理性質的學科。,,,,0,False,2026-12-18
 soil-science,soil science,土壤學,,မြေဆီလွှာပညာ,,rec,agri,,,,မြေဆီလွှာအကြောင်း လေ့လာတဲ့ ပညာ။,The study of soil.,研究土壤的學科。,,,,0,False,2026-12-06
 soil-structure,soil structure,土壤結構,,မြေဆီလွှာဖွဲ့စည်းပုံ,,rec,agri,,,,မြေအမှုန်တွေ စုစည်းပုံနဲ့ လေ၊ ရေ ဝင်နိုင်တဲ့ ကြားနေရာ။,"How soil particles clump together, leaving spaces for air and water.",土粒聚合的方式，以及留給空氣和水的空隙。,,,,0,False,2026-12-06
 soil-temperature,soil temperature,土壤溫度,,မြေဆီလွှာ အပူချိန်,,rec,agri,,,,မြေဆီလွှာ ဘယ်လောက် ပူသလဲ အေးသလဲ။,How warm or cold the soil is.,土壤的冷熱程度。,,,,0,False,2026-12-06
@@ -2609,6 +2689,7 @@ sphagnum-moss,sphagnum moss,水苔,,စပါဂနမ်ရေညှိခြ�
 spherical,spherical,球的、球體的、球形的,,လုံး,,rec,general,existing,,,,Of or relating to spheres or resembling a sphere.,,,,,0,False,2026-12-06
 spices,spices,香料,,ဟင်းခတ်အမွေးအကြိုင်,,rec,daily,,,,အစားအစာ အရသာထည့်ဖို့ သုံးတဲ့ အခြောက်ခံ အစေ့၊ အခေါက်၊ အမြစ်။,"Dried seeds, bark or roots used to flavour food.",用來調味的乾燥種子、樹皮或根。,,,,0,False,2026-12-06
 spider-mite,spider mite,葉蟎,,ကမျဉ်းနီကောင်,,rec,pest,,,,အရွက်ကို အရည်စုပ်ပြီး ပင့်ကူအိမ်လို ချည်မျှင် ယက်တဲ့ ပိုးမွှား သေးသေးလေး။,A tiny mite that sucks leaves and spins fine webs.,吸食葉片汁液並結細網的小蟎（葉蟎）。,,,,0,False,
+spider-plant,spider plant,吊蘭,,ပင့်ကူဂမုန်း,,rec,agri,,Chlorophytum comosum,,အရွက်ရှည် အစင်းပါပြီး ပင်ငယ်လေးတွေ တွဲလောင်းကျတဲ့ အိမ်တွင်းပင်။,A houseplant with long striped leaves and hanging plantlets.,葉片細長有條紋、會長出垂吊小苗的室內植物。,,,,0,False,2026-12-18
 spinach,spinach,菠菜,,ဒေါက်ခွပင်,ဟင်းနုနွယ်,rec,agri,,Spinacia oleracea,,အရွက် စိမ်းရင့် နုနုကို စားတဲ့ ဟင်းရွက်။,A leafy green vegetable with soft dark leaves.,吃深綠嫩葉的蔬菜（菠菜）。,,,,0,False,
 spinetoram,spinetoram,賜諾特,,စပိုင်နီတိုရမ်,,open,pest,,,,မြေဘက်တီးရီးယားကနေ ထုတ်ပြီး ပိုးတုံးလုံး၊ လှေးပိုးတွေအတွက် သုံးတဲ့ ပိုးသတ်ဆေး။,"An insecticide made from a soil bacterium, used on caterpillars and thrips.",源自土壤細菌，用於毛蟲和薊馬的殺蟲劑。,,,,0,False,2026-12-18
 spit,spit,吐、吐出、吐口,,ထွေး,တံတွေး,rec,general,existing,,,,Expel or eject (saliva or phlegm or sputum) from the mouth.,,,,,0,False,2026-12-06
@@ -2664,10 +2745,12 @@ subsidiarity,subsidiarity,輔助原則,,အနိမ့်ဆုံးအဆင�
 subsidiary-emb,subsidiary or subordinate electoral management body,下級選舉管理機關,,ဖြည့်ဘက်ရွေးကောက်ပွဲစီမံခန့်ခွဲမှုအဖွဲ့,,rec,civic,compound,,,ဗဟို ရွေးကောက်ပွဲ အဖွဲ့ အောက်က ဒေသ အဆင့် ရွေးကောက်ပွဲ အဖွဲ့။,A lower-level election body under the national one.,中央選舉機關之下的地方選舉機關。,,,,0,False,2026-12-06
 substance,substance,實質、本旨、物質,,ဒြပ်,,rec,general,existing,,,,The real physical matter of which a person or thing consists.,,,,,0,False,2026-12-06
 suck,suck,,,စုပ်,,rec,general,existing,,,,Draw into the mouth by creating a practical vacuum in the mouth.,,,,,0,False,2026-12-06
+sucker-parasite,sucker (parasite),吸盤（寄生蟲）,,စုပ်ခွက်,,rec,agri,,,,သန်ကောင် ဒါမှမဟုတ် ကပ်ပါးက ကပ်ထားဖို့ သုံးတဲ့ ခွက်ပုံ အင်္ဂါ။,A cup-shaped organ that a worm or parasite uses to hold on.,蠕蟲或寄生蟲用來附著的杯狀器官。,,,,0,False,2026-12-18
 sucrose,sucrose,蔗糖,,ကြံသကြား,ဆူးခရို့စ်,rec,chem,compound;calque,,ကြံ (sugarcane) + သကြား (sugar),ကြံ၊ ချဉ်ဥနီကနေ ရတဲ့ သာမန် သကြား။,"Ordinary table sugar, from cane or beet.",一般食用糖，來自甘蔗或甜菜。,,,,0,False,2026-12-06
 sufficiently,sufficiently,,,လုံလုံလောက်လောက်,,rec,general,existing,,,,To a sufficient degree.,,,,,0,False,2026-12-06
 suffrage,suffrage,選舉權,,မဲပေးခွင့်,,rec,civic,compound,,,ရွေးကောက်ပွဲမှာ မဲပေးခွင့်။,The right to vote in elections.,在選舉中投票的權利（選舉權）。,,,,0,False,2026-12-06
 sugar,sugar,糖,,သကြား,,rec,general,existing,,,,A white crystalline carbohydrate used as a sweetener and preservative.,,,,,0,False,2026-12-06
+sugar-beet,sugar beet,甜菜,,သကြားမုံလာ,,rec,agri,,Beta vulgaris,,သကြားများတဲ့ ဥအတွက် စိုက်တဲ့ မုံလာ။,A beet grown for its sugar-rich root.,以含糖根部為收成的甜菜。,,,,0,False,2026-12-18
 sugar-crop,sugar crop,糖料作物,,သကြားထွက်သီးနှံ,,rec,agri,,,,ကြံလို သကြားလုပ်ဖို့ စိုက်တဲ့ သီးနှံ။,"A crop grown to make sugar, such as sugarcane.",用來製糖的作物，如甘蔗。,,,,0,False,2026-12-06
 sugarcane,sugarcane,甘蔗,,ကြံ,,rec,agri,,,,ပင်စည်ထဲက သကြားအတွက် စိုက်တဲ့ မြက်ပင်ရှည်။,A tall grass grown for the sugar in its stem.,為了莖中糖分而種的高大禾草。,,,,0,False,2026-12-06
 sulfur,sulfur,硫,,ကန့်,ဆာလဖာ,rec,chem;agri,existing,,,မှိုရောဂါ ကာကွယ်ဖို့နဲ့ မြေဩဇာမှာ သုံးတဲ့ အဝါရောင် ဒြပ်စင်။,A yellow element used in fertilisers and against fungal disease.,黃色元素，用於肥料和防治真菌病害（硫）。,မြန်မာ မူလ ဒြပ်စင်အမည် ဖြစ်ပါတယ်။,The traditional Burmese name of the element.,緬甸文原有的元素名稱。,0,False,
@@ -2693,6 +2776,7 @@ sushi,sushi,壽司,,ဆူရှီ,,open,daily,,,,ရှာလကာရည်�
 sustainability,sustainability,永續性,,ရေရှည်တည်တံ့ခိုင်မြဲမှု,,rec,agri,,,,အနာဂတ်ကို မထိခိုက်ဘဲ ယနေ့လိုအပ်ချက်ကို ဖြည့်ဆည်းနိုင်ခြင်း။,Meeting today's needs without harming the future.,滿足今日需要又不損害未來。,,,,0,False,2026-12-06
 swan,swan,,,ငန်း,,rec,general,existing,,,,Stately heavy-bodied aquatic bird with very long neck and usually white plumage as adult.,,,,,0,False,2026-12-06
 sweet-basil,sweet basil,九層塔,罗勒,ပင်စိမ်း,ပင်စိမ်းချို,rec,agri,,Ocimum basilicum,,ဟင်းခတ်ဖို့ အနံ့မွှေးတဲ့ အရွက် ရှိတဲ့ ပင်စိမ်း။,Basil with fragrant leaves used in cooking.,葉子芳香、用於料理的羅勒（九層塔、甜羅勒）。,,,,0,False,
+sweet-broomweed,sweet broomweed,野甘草,,ဒန္တသုခ,,rec,health;agri,,Scoparia dulcis,,တိုင်းရင်းဆေးမှာ သုံးတဲ့ ပေါင်းပင်ငယ်။,A small weedy herb used in traditional medicine.,傳統醫藥使用的小型草本雜草。,,,,0,False,2026-12-18
 sweet-potato,sweet potato,地瓜,红薯,ကန်စွန်းဥ,,rec,agri,,,,မြေအောက်မှာ ချိုတဲ့ ဥ သီးတဲ့ နွယ်ပင်။,A vine with sweet underground tubers.,地下結甜味塊根的藤本植物（地瓜）。,,,,0,False,
 sweet-potato-weevil,sweet potato weevil,甘藷蟻象,,ကန်စွန်းဥပိုး,,rec,pest,,Cylas formicarius,,ကန်စွန်းဥထဲ ထိုးဝင်စားပြီး ခါးစေတဲ့ နှာမောင်းပိုး။,A weevil that bores into sweet potatoes and makes them bitter.,鑽入甘藷使其變苦的蟻象。,,,,0,False,
 sweet-scented-geranium,sweet scented geranium,玫瑰天竺葵,,ချိုမွှေးကြွေပန်း,,rec,agri,,Pelargonium graveolens,,နှင်းဆီ အနံ့ ရတဲ့ အရွက် ရှိပြီး အမွှေးဆီ ထုတ်တဲ့ အပင်။,A plant with rose-scented leaves used for essential oil.,葉帶玫瑰香、可提煉精油的植物（玫瑰天竺葵）。,,,,0,False,
@@ -2738,6 +2822,7 @@ teacher,teacher,教師、教練、老師,,ဆရာမ,ကျောင်းဆ�
 teakettle,teakettle,,,ရေနွေးအိုး,,rec,general,existing,,,,Kettle for boiling water to make tea.,,,,,0,False,2026-12-06
 tease,tease,取笑、挑逗,,နောက်,ပြောင်,rec,general,existing,,,,Mock or make fun of playfully.,,,,,0,False,2026-12-06
 teasel,teasel,起絨草,,ဆပ်သဖူးပန်း,,rec,agri,,,,ဆူးပါတဲ့ ပန်းခေါင်း ရှိပြီး အထည် ဖွ ဖို့ သုံးခဲ့တဲ့ အပင်။,Any of several herbs of the genus Dipsacus native to the Old World having flower heads surrounded by spiny bracts.,花序多刺、昔日用來起絨的植物（起絨草）。,,,,0,False,
+tebuconazole,tebuconazole,得克利,,တက်ဗျူကိုနာလ်ဇိုးလ်,,open,chem,,,,ထရိုင်ယာဇိုးအုပ်စု မှိုသတ်ဆေး။,A triazole fungicide.,三唑類殺菌劑。,,,,0,False,2026-12-18
 technique,technique,,,နည်းပညာ,အတတ်,rec,general,existing,,,,A practical method or art applied to some particular task.,,,,,0,False,2026-12-06
 telephone-line,telephone line,電話線,,တယ်လီဖုန်းလိုင်း,,rec,tech,existing,,,ဖုန်းခေါ်ဆိုမှုကို သယ်ဆောင်တဲ့ ကြိုး ဒါမှမဟုတ် ချိတ်ဆက်မှုပါ။,The wire or connection that carries telephone calls.,傳送電話的線路。,,,,0,False,2026-12-08
 telescope,telescope,,,မှန်ပြောင်း,အဝေးကြည့်မှန်ပြောင်း,rec,general,existing,,,,A magnifier of images of distant objects.,,,,,0,False,2026-12-06
@@ -2763,11 +2848,15 @@ textile-industry,textile industry,紡織業,,အဝတ်အထည်လုပ�
 texture-tactile-property,texture (tactile property),紋理、質地,,အသား,,rec,general,existing,,,,The feel of a surface or a fabric.,,,,,1,False,2026-12-06
 texture-visual-property,texture (visual property),,,အသား,,rec,general,existing,,,,The characteristic appearance of a surface having a tactile quality.,,,,,4,False,2026-12-06
 thai,Thai,泰、泰國的、泰國人的,,ထိုင်း,,rec,general,existing,,,,Of or relating to Thailand.,,,,,0,False,2026-12-06
+thanaka-tree,thanaka tree,黃楊木（塔納卡樹）,,သနပ်ခါး,Chinese box tree,rec,daily;agri,,Murraya paniculata / Limonia acidissima,,အခေါက်ကို သွေးပြီး မျက်နှာ လိမ်းတဲ့ သနပ်ခါးပင်။,The tree whose bark is ground into the cosmetic paste worn in Myanmar.,樹皮磨成緬甸人塗臉的塔納卡香粉。,,,,0,False,2026-12-18
 thermopsis-lupinoides,Thermopsis lupinoides,野決明,,မြွေပျောက်မြက်,ရယ်ကျွယ်မင်,rec,agri,,Thermopsis lupinoides,,အဝါရောင် ပန်း ပွင့်တဲ့ ပဲမျိုးနွယ် အပင်။,A bean-family plant with yellow flowers.,開黃花的豆科植物（野決明）。,,,,0,False,
+thiamethoxam,thiamethoxam,賽速安,,သိုင်ရာမီသောက်ဇင်,,open,chem;pest,,,,ဖြန်းသုံး ဒါမှမဟုတ် မျိုးစေ့နယ်သုံးတဲ့ နီယိုနီကိုတီနွိုက် ပိုးသတ်ဆေး။,A neonicotinoid insecticide used as a spray or seed treatment.,類尼古丁殺蟲劑，可噴施或拌種。,,,,0,False,2026-12-18
 thiamine,thiamine,硫胺素（維生素 B1）,,ဗီတာမင်ဘီ၁,သိုင်ယာမင်း,both,health,compound;calque,,ဗီတာမင် + ဘီ၁,ဗီတာမင် B1၊ အစာကို စွမ်းအင်အဖြစ် ပြောင်းဖို့ လိုတယ်။,"Vitamin B1, needed to turn food into energy.",維生素 B1，把食物轉成能量所需。,,,,0,False,2026-12-06
 thick,thick (abounding),,,ထူထပ်,,rec,general,existing,,,,Abounding; having a lot of.,,,,,0,False,2026-12-06
 think,think,思索、思考、想,,စဉ်းစား,စိတ်ကူး,rec,general,existing,,,,"Use or exercise the mind or one's power of reason in order to make inferences, decisions, or arrive at a solution or judgments.",,,,,0,False,2026-12-06
 thiodicarb,thiodicarb,硫雙威,,သိုင်အိုဒီကပ်,,open,pest,,,,ပိုးတုံးလုံးတွေအတွက် သုံးတဲ့ ကာဘာမိတ်အုပ်စု ပိုးသတ်ဆေး။,A carbamate insecticide used against caterpillars.,用來防治毛蟲的胺基甲酸鹽類殺蟲劑。,,,,0,False,2026-12-18
+thiophanate-methyl,thiophanate-methyl,甲基多保淨,,သိုင်အိုဖာနိတ်မီသိုင်းလ်,,open,chem,,,,အပင်ထဲမှာ ကာဘင်ဒါဇင် အဖြစ် ပြောင်းတဲ့ မှိုသတ်ဆေး။,A systemic fungicide that turns into carbendazim in the plant.,在植物體內轉為貝芬替的系統性殺菌劑。,,,,0,False,2026-12-18
+thiram,thiram,得恩地,,သိုင်ရမ်,,open,chem,,,,မျိုးစေ့နယ်ဖို့ အသုံးများတဲ့ မှိုသတ်ဆေး။,"A protective fungicide, often used to treat seed.",保護性殺菌劑，常用於拌種。,,,,0,False,2026-12-18
 third,third,,,တတိယ,,rec,general,existing,,,,Coming next after the second and just before the fourth in position.,,,,,0,False,2026-12-06
 third-party-insurance,third party insurance,第三責任險,,တတိယ ပုဂ္ဂိုလ် အာမခံ,,rec,transport;daily,calque,,တတိယ (third) + ပုဂ္ဂိုလ် (person) + အာမခံ (insurance),,,,,,,0,False,2026-12-07
 thoroughly-adverb,thoroughly (adverb),,,ဘယ်ပြန်ညာပြန်,စေ့စေ့စပ်စပ်,rec,general,existing,,,,In an exhaustive manner.,,,,,1,False,2026-12-06
@@ -2824,6 +2913,7 @@ translation,translation,,,ဘာသာပြန်,ဘာသာပြန်ဆ�
 translator,translator,,,ဘာသာပြန်,,rec,general,existing,,,,A person who translates written messages from one language to another.,,,,,0,False,2026-12-06
 transparency,transparency,透明度,,ပွင့်လင်းမြင်သာမှု,,rec,civic,compound,,,ဆုံးဖြတ်ချက်နဲ့ သတင်းအချက်အလက်တွေကို ပြည်သူ သိမြင်နိုင်အောင် ဖွင့်ထားခြင်း။,Being open so the public can see decisions and information.,公開決策和資訊，讓民眾看得到（透明）。,,,,0,False,2026-12-06
 transpiration,transpiration,蒸散作用,,ရေငွေ့ပျံထုတ်လွှတ်မှု,,rec,agri,,,,အပင်တွေ အရွက်ကနေ ရေငွေ့ ထုတ်လွှတ်ခြင်း။,Plants giving off water vapour through their leaves.,植物經由葉片釋放水蒸氣。,,,,0,False,2026-12-06
+transplanted-rice,transplanted rice,插秧稻,,ပျိုးထောင်ကောက်စိုက်စပါး,TPR,rec,agri,,,,ပျိုးထောင်ပြီးမှ လယ်ထဲ ကောက်စိုက်တဲ့ စပါး။,Rice raised in a nursery and then transplanted into the field.,先育苗再移植到田裡的稻作。,,,,0,False,2026-12-18
 transport,transport,傳送、帶、攜,,သယ်,သယ်ယူပို့ဆောင်ရေး;သယ်ပို့,rec,general,existing,,,,"Move while supporting, either in a vehicle or in one's hands or on one's body.",,,,,0,False,2026-12-06
 trap-crop,trap crop,誘殺作物,,ထောင်ချောက်သီးနှံ,,rec,pest,,,,ဖျက်ပိုးတွေကို အဓိကသီးနှံဆီ မရောက်အောင် ဆွဲဆောင်ဖို့ စိုက်တဲ့ အပင်။,A plant grown to attract pests away from the main crop.,種來把害蟲引離主要作物的植物。,,,,0,False,2026-12-18
 travel,travel,,,ခရီးသွား,ခရီးထွက်;ခရီး,rec,general,existing,,,,Undertake a journey or trip.,,,,,0,False,2026-12-06
@@ -2874,6 +2964,7 @@ universal-suffrage,universal suffrage,普選權,,အကြွင်းမဲ့�
 universe,universe,萬物、世界、太空,,လောက,စကြဝဠာ,rec,general,existing,,,,Everything that exists anywhere.,,,,,0,False,2026-12-06
 unsaturated-fat,unsaturated fat,不飽和脂肪,,မပြည့်ဝသောအဆီ,,rec,health,,,,အပင်ဆီ အများစုလို အခန်းအပူချိန်မှာ အရည်ဖြစ်နေတဲ့ အဆီ။,"Fat that is liquid at room temperature, such as most plant oils.",室溫下呈液態的脂肪，如多數植物油。,,,,0,False,2026-12-06
 upland-rice,upland rice,陸稻（旱稻）,,တောင်ယာစပါး,,rec,agri,,,,ရေမလွှမ်းဘဲ တောင်စောင်း ခြောက်မြေမှာ စိုက်တဲ့ စပါး။,Rice grown on dry hillsides without flooded fields.,在乾旱山坡上、不淹水種植的稻。,,,,0,False,2026-12-06
+upper-air-cyclonic-circulation,upper air cyclonic circulation,高空氣旋式環流,,လေထုအထက်ပိုင်း လေဝဲလှည့်ပတ်မှု,UACC,rec,general,,,,မိုးရွာစေနိုင်ပြီး လေဖိအားနိမ့်ဖြစ်လာနိုင်တဲ့ လေထုအထက်ပိုင်းက လေဝဲ။,A rotating wind pattern high in the air that can bring rain or grow into a low.,高空中旋轉的氣流，可帶來降雨或發展成低壓。,,,,0,False,2026-12-18
 upper-house,upper house,上議院,,အထက်လွှတ်တော်,,rec,civic,compound,,,လွှတ်တော် နှစ်ရပ် ရှိတဲ့ နိုင်ငံမှာ ဒုတိယ လွှတ်တော်၊ မြန်မာမှာ အမျိုးသားလွှတ်တော်။,The second chamber of a two-chamber parliament.,兩院制國會中的第二院（上議院）。,,,,0,False,2026-12-06
 urals,Urals,,,ယူရယ်တောင်တန်း,,rec,general,existing,,,,A mountain range in western Russia extending from the Arctic to the Caspian Sea; forms part of the traditional boundary between Europe and Asia.,,,,,0,False,2026-12-06
 urea,urea,尿素,,ဆီးဒြပ်,ယူရီးယား,rec,chem;agri,calque,,ဆီး (urine) + ဒြပ် (substance),ဆီးထဲမှာ ပါပြီး နိုက်ထရိုဂျင် မြေဩဇာအဖြစ် အများဆုံး သုံးတဲ့ ဒြပ်။,The chief solid component of mammalian urine; synthesized from ammonia and carbon dioxide and used as fertilizer and in animal feed and in plastics.,存在於尿液中、最常用的氮肥（尿素）。,,,,0,False,
@@ -2946,7 +3037,9 @@ water-chestnut,water chestnut,荸薺,,ဝက်မျှင်ဥ,,rec,agri,,Ele
 water-cress,"water cress, rabbit green, morning glory",,,ကန်စွန်းရွက်,,rec,agri,,,,ရေထဲ ဒါမှမဟုတ် စိုစွတ်တဲ့ နေရာမှာ ပေါက်တဲ့ အရွက် စားတဲ့ ဟင်းရွက်။,A leafy vegetable that grows in or near water.,長在水中或潮濕處、吃葉子的蔬菜。,,,,0,False,
 water-faucet,water faucet,水龍頭,,ဘုံပိုင်,,rec,general,existing,,,,A faucet for drawing water from a pipe or cask.,,,,,0,False,2026-12-06
 water-green,water green,紅梗空心菜,,ကန်စွန်းရိုးနီ,,rec,agri,,,,အရိုး အနီရောင် ကန်စွန်း အမျိုးအစား။,A water spinach with reddish stems.,莖帶紅色的空心菜。,,,,0,False,
+water-hardness,water hardness,水的硬度,,ရေစေးနှုန်း,,rec,agri,,,,ရေထဲ ပျော်နေတဲ့ ကယ်လ်ဆီယမ်နဲ့ မဂ္ဂနီဆီယမ် ပမာဏ။,The amount of calcium and magnesium dissolved in water.,水中溶解的鈣與鎂含量。,,,,0,False,2026-12-18
 water-management,water management,水資源管理,,ရေစီမံခန့်ခွဲမှု,,rec,agri,,,,ရေသုံးစွဲမှုကို စီစဉ် ထိန်းချုပ်ခြင်း။,Planning and controlling how water is used.,規劃和控制用水。,,,,0,False,2026-12-06
+water-pepper,water pepper,水蓼,,ဖက်ဖယ်ပင်,,rec,agri,,Persicaria hydropiper,,စိုစွတ်တဲ့နေရာမှာ ပေါက်ပြီး အရသာ စပ်တဲ့ အပင်။,A peppery-tasting herb of wet places.,生長在潮濕處、味辛辣的草本植物。,,,,0,False,2026-12-18
 water-pump,water pump,水泵,,ရေဖိအားပေးစက်,ရေတင်စက်,rec,agri,,,,ပိုက်ထဲ ရေတွန်းပို့ပေးတဲ့ စက်။,A machine that moves water through pipes.,把水經由管子送出去的機器。,,,,0,False,2026-12-06
 water-quality,water quality,水質,,ရေအရည်အသွေး,,rec,agri,,,,ရေ ဘယ်လောက် သန့်ပြီး သုံးဖို့ သင့်တော်သလဲ။,How clean and suitable water is for use.,水的乾淨程度與是否適合使用。,,,,0,False,2026-12-06
 water-spinach,water spinach,空心菜,,ကန်စွန်းရွက်,,rec,agri,,Ipomoea aquatica,,အရိုး အခေါင်းပေါက် ရှိပြီး ရေထဲ ဒါမှမဟုတ် စိုစွတ်တဲ့ မြေမှာ ပေါက်တဲ့ ဟင်းရွက်။,A leafy vegetable with hollow stems that grows in wet places.,莖中空、長在水邊或濕地的葉菜（空心菜）。,,,,0,False,
@@ -2967,6 +3060,7 @@ wedding,wedding,婚禮、結婚儀式,,မင်္ဂလာဆောင်,ထ�
 wednesday,Wednesday,週三、星期三、禮拜三,,ဗုဒ္ဓဟူး,,rec,general,existing,,,,The fourth day of the week; the third working day.,,,,,0,False,2026-12-06
 weed,weed,雜草,,ပေါင်းပင်,,rec,agri,,,,မလိုချင်တဲ့ နေရာမှာ ပေါက်နေတဲ့ အပင်။,A plant growing where it is not wanted.,長在不該長的地方的植物。,,,,0,False,2026-12-06
 weed-control,weed control,雜草防治,,ပေါင်းပင်ထိန်းချုပ်မှု,,rec,agri,,,,သီးနှံ မထိခိုက်အောင် ပေါင်းပင်တွေကို ထိန်းချုပ်ခြင်း။,Keeping weeds down so they do not harm crops.,抑制雜草避免危害作物。,,,,0,False,2026-12-06
+weed-science,weed science,雜草學,,ပေါင်းသိပ္ပံ,,rec,agri,,,,ပေါင်းပင်တွေနဲ့ ပေါင်းနှိမ်နင်းနည်းကို လေ့လာတဲ့ ပညာ။,The study of weeds and how to manage them.,研究雜草及其管理的學科。,,,,0,False,2026-12-18
 weeding,weeding,除草,,ပေါင်းနှက်,,rec,agri,,,,စိုက်ခင်းထဲက ပေါင်းပင်တွေကို ဖယ်ရှားတာ။,Removing weeds from where crops are growing.,清除田間雜草（除草）。,,,,0,False,
 west,west,西、西方,,အနောက်,အနောက်အရပ်;အနောက်ဘက်,rec,general,existing,,,,The cardinal compass point that is a 270 degrees.,,,,,0,False,2026-12-06
 wet-rot,wet rot,濕腐病,,အစိုပုပ်ရောဂါ,,rec,pest,,,,ရာသီဥတု စိုစွတ်ချိန် အပင်ရဲ့ နူးညံ့တဲ့ အစိတ်အပိုင်းတွေ ပုပ်စေတဲ့ ရောဂါ။,A plant disease that makes soft parts rot in wet weather.,潮濕天氣時讓植物柔軟部位腐爛的病害。,,,,0,False,2026-12-06
@@ -2992,6 +3086,7 @@ width,width,寬度、廣度,,အနံ,,rec,general,existing,,,,The extent of so
 wife,wife,太太、妻子、愛人,,မယား,ဇနီး,rec,general,existing,,,,A married woman; a man's partner in marriage.,,,,,0,False,2026-12-06
 wild,wild,未經馴服的、未馴服的、生長或生活在自然狀態下的,,ရိုင်း,တော,rec,general,existing,,,,In a natural state; not tamed or domesticated or cultivated.,,,,,0,False,2026-12-06
 wild-boar,wild boar,野豬,,တောဝက်,,rec,general,existing,,,,Old World wild swine having a narrow body and prominent tusks from which most domestic swine come; introduced in United States.,,,,,0,False,2026-12-06
+wild-ginger-cassumunar,wild ginger (cassumunar),野薑（泰國參薑）,,မိဿလင်,,rec,health;agri,,Zingiber cassumunar,,နာကျင်မှု၊ ရောင်ရမ်းမှုအတွက် တိုင်းရင်းဆေးမှာ သုံးတဲ့ ဂျင်းမျိုးနွယ်။,A ginger relative used in traditional medicine for pain and swelling.,傳統醫藥用來止痛消腫的薑屬植物。,,,,0,False,2026-12-18
 wild-snake-gourd,"wild snake gourd, coecinia fruit",紅瓜,,ကင်းပုံသီး,,rec,agri,,,,အစိမ်းရောင် အစင်းပါ အသီး သေးသေး ရှိတဲ့ နွယ်ပင်၊ အသီးနဲ့ အညွန့်ကို စားတယ်။,A vine with small striped green fruit; fruit and shoots are eaten.,結綠色條紋小果、果和嫩梢可食的藤本（紅瓜）。,,,,0,False,
 wildcat,wildcat,野貓,,တောကြောင်,,rec,general,existing,,,,Any small or medium-sized cat resembling the domestic cat and living in the wild.,,,,,0,False,2026-12-06
 wilt,wilt (Fusarium wilt),枯萎病,,ညှိုးကျရောဂါ,ပင်ညှိုးရောဂါ,rec,pest,,,,ရေပို့ကြော ပိတ်လို့ အပင် ညိုးပြီး သေသွားတဲ့ မှိုရောဂါ။,A fungal disease that blocks water vessels so plants wilt and die.,真菌堵塞輸水管道使植株萎凋死亡的病害（枯萎病）。,,,,0,False,
@@ -3038,15 +3133,19 @@ yeast,yeast,酵母菌,,ရစ်မှို,တဆေး,rec,agri,,,,မုန�
 yellow,yellow,,,အဝါ,အဝါရောင်,rec,general,existing,,,,Of the color intermediate between green and orange in the color spectrum; of something resembling the color of an egg yolk.,,,,,0,False,2026-12-06
 yellow-champaca,yellow champaca,黃玉蘭,,စံကားဝါ,,rec,agri,,Magnolia champaca,,အဝါ၊ လိမ္မော်ရောင် အနံ့ အလွန် မွှေးတဲ့ ပန်း ပွင့်တဲ့ သစ်ပင်။,A tree with very fragrant yellow-orange flowers.,開香氣濃郁黃橙色花的樹（黃玉蘭）。,,,,0,False,
 yellow-mosaic-disease,yellow mosaic disease,黃化嵌紋病,,အဝါရောင်မိုစေ့ဗိုင်းရပ်စ်ရောဂါ,အဝါရောင်မိုစေ့ရောဂါ,rec,pest,,,,ယင်ဖြူကနေ ကူးပြီး ပဲရွက်တွေကို အဝါကွက် ဖြစ်စေတဲ့ ဗိုင်းရပ်စ်ရောဂါ။,"A virus disease of beans that makes leaves patchy yellow, spread by whitefly.",由粉蝨傳播、讓豆葉出現黃色斑駁的病毒病。,,,,0,False,2026-12-06
+yellow-mosaic-virus,yellow mosaic virus,黃化嵌紋病毒,,ပဲမိုဇိတ်ဗိုင်းရပ်စ်,ရွှေဝါရောင် ပဲမိုဇိတ်ဗိုင်းရပ်စ်,rec,agri;pest,,,,ယင်ဖြူက ကူးစက်ပြီး ပဲရွက်တွေကို အဝါကွက် ဖြစ်စေတဲ့ ဗိုင်းရပ်စ်။,A whitefly-spread virus that turns bean leaves yellow and mottled.,由粉蝨傳播、使豆葉黃化斑駁的病毒。,,,,0,False,2026-12-18
 yellow-zucchini,yellow zucchini,黃櫛瓜,,အဝါရောင်သခွား,,rec,agri,,Cucurbita pepo,,အခွံ အဝါရောင် ဇူကီနီ ဖရုံ။,A zucchini with yellow skin.,外皮黃色的櫛瓜（黃櫛瓜）。,,,,0,False,
 yesterday-today-and-tomorrow,yesterday-today-and-tomorrow,番茉莉,,ဖြူပြာမူရာပန်း,,rec,agri,,Brunfelsia hopeana,,ပွင့်စ ခရမ်း၊ နောက် ပြာဖျော့၊ နောက်ဆုံး အဖြူ ပြောင်းတဲ့ အနံ့မွှေး ပန်း ပွင့်တဲ့ ချုံပင်။,A shrub with fragrant flowers that change from purple to pale blue to white.,花由紫轉淡藍再轉白、香氣宜人的灌木（番茉莉）。,,,,0,False,
 yoga,yoga,,,ယောဂ,,open,health,borrowing,,,ကိုယ်ခန္ဓာ ဟန်အမူအရာ၊ အသက်ရှူခြင်း၊ စိတ်ငြိမ်ခြင်းကို လေ့ကျင့်တဲ့ နည်းစနစ်။,"Exercises for the body, breathing and a calm mind.",鍛鍊身體姿勢、呼吸與靜心的瑜伽。,တချို့က ရောဂ လို့ ရေးကြပေမဲ့ အသံထွက်နဲ့ မကိုက်ပါဘူး။,"Sometimes written ရောဂ, which does not match the pronunciation.",,0,False,2026-12-06
 yoghurt,yoghurt,優格,,ဒိန်ချဉ်,,rec,daily,,,,အကျိုးပြုဘက်တီးရီးယားကြောင့် ပျစ်ပြီး ချဉ်လာတဲ့ နို့။,Milk thickened and soured by helpful bacteria.,牛奶經益菌發酵變稠變酸的食品。,,,,0,False,2026-12-06
+yolk-sac,yolk sac,卵黃囊,,ဥအစာအိတ်,,rec,agri,,,,ဥက ပေါက်ခါစ ငါးသားလောင်းကို အစာကျွေးတဲ့ အိတ်။,The food sac that feeds a newly hatched fish larva.,供剛孵化仔魚營養的囊。,,,,0,False,2026-12-18
 young,young,,,ငယ်,,rec,general,existing,,,,(used of living things especially persons) in an early period of life or development or growth.,,,,,0,False,2026-12-06
 yuan,yuan,,,ယွန်,,open,work,borrowing,,,တရုတ်နိုင်ငံရဲ့ ငွေကြေး။,The currency of China.,中國的貨幣（人民幣元）。,,,,0,False,2026-12-06
 zero,zero,,,သုည,ဇီးရိုး;ဗလာနတ္ထိ,rec,daily,,,,ဘာမှ မရှိတဲ့ ကိန်း၊ ၀။,The number 0; nothing.,數字 0；沒有。,,,,0,False,2026-12-06
+zero-tillage,zero tillage,不整地耕作,,ထွန်ရေးမဲ့စိုက်ပျိုးခြင်း,no-till,rec,agri,,,,မြေကို မထွန်ဘဲ သီးနှံ စိုက်ခြင်း။,Growing a crop without ploughing the soil.,不翻耕土壤就種植作物。,,,,0,False,2026-12-18
 zinc,zinc,鋅,,သွပ်,,rec,chem,,,,အပင်ကြီးထွားဖို့ အနည်းငယ် လိုအပ်တဲ့ သတ္တု ဒြပ်စင်။,A metal element plants need in small amounts to grow.,植物生長需要少量的金屬元素（鋅）。,,,,0,False,
 zineb,zineb,鋅乃浦,,ဇင့်နက်,,open,chem,,,,သွပ် ပါဝင်ပြီး မှိုရောဂါ ကာကွယ်ဖို့ ဖျန်းတဲ့ ဓာတုဆေး။,A zinc-based chemical sprayed against fungal disease.,含鋅、噴灑用來防治真菌病害的殺菌劑。,,,,0,False,
 zipper-quota,zipper quota,拉鍊式配額,,ဇစ်ပါစနစ်,,rec,civic,compound,,,ပါတီ စာရင်းမှာ ကျားမ တလှည့်စီ ဖြစ်ရမယ်လို့ သတ်မှတ်တဲ့ ခွဲတမ်း။,A quota requiring a party list to alternate men and women.,規定政黨名單須男女交替的配額（拉鍊式配額）。,,,,0,False,2026-12-06
 zipper-system,"zipper system, zipper",拉鍊式名單,,ဇစ်စနစ်,,rec,civic,compound,,,ပါတီ စာရင်းမှာ ယောက်ျား၊ မိန်းမ တလှည့်စီ စီတဲ့ စနစ်။,A party list that alternates men and women.,政黨名單中男女交替排列的制度（拉鍊式名單）。,,,,0,False,2026-12-06
+zoology,zoology,動物學,,သတ္တဗေဒ,,rec,agri,,,,သတ္တဝါတွေကို လေ့လာတဲ့ ပညာ။,The study of animals.,研究動物的學科。,,,,0,False,2026-12-18
 zooplankton,zooplankton,浮游動物,,အကောင်မျှော,,rec,agri,,,,ရေထဲမှာ မျောနေတဲ့ သတ္တဝါ အသေးလေးတွေ။,Tiny animals that drift in water.,漂浮在水中的微小動物。,,,,0,False,2026-12-06
