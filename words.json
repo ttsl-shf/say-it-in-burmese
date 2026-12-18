@@ -4671,6 +4671,39 @@
 "sense": 0
 },
 {
+"id": "animation",
+"en": "animation",
+"zh": "動畫",
+"zh_cn": "",
+"term": "အန်နီမေးရှင်း",
+"others": [],
+"status": "open",
+"domains": [
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "ရုပ်ပုံတွေကို ဆက်တိုက်ပြပြီး လှုပ်ရှားနေသလို ဖြစ်အောင်လုပ်တဲ့ ရုပ်ရှင်။",
+"def_en": "Moving pictures made from a series of drawings or computer images.",
+"def_zh": "以連續圖畫或電腦影像製成的活動影片。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အန်နီမေးရှင်း",
+"url": "https://www.bbc.com/burmese/articles/cedv1ywxz1no"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "aniseed",
 "en": "aniseed",
 "zh": "茴芹（洋茴香）",
@@ -11314,6 +11347,39 @@
 "sense": 0
 },
 {
+"id": "biofouling",
+"en": "biofouling",
+"zh": "生物附著（生物污損）",
+"zh_cn": "",
+"term": "ဇီဝကပ်တွယ်မှု",
+"others": [],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ဇီဝ (bio) + ကပ်တွယ်မှု (clinging)",
+"def_my": "ရေထဲက သက်ရှိတွေ သင်္ဘော၊ ပိုက်စတာတွေပေါ် ကပ်တွယ်ပေါက်ရောက်တာ။",
+"def_en": "The build-up of living things such as barnacles and algae on surfaces in water.",
+"def_zh": "藤壺、藻類等生物附著在水中物體表面。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဇီဝကပ်တွယ်မှု",
+"url": "https://www.bbc.com/burmese/articles/cvg0rd8v4y9o"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "biofuel",
 "en": "biofuel",
 "zh": "生質燃料",
@@ -11942,6 +12008,39 @@
 "sense": 0
 },
 {
+"id": "black-friday",
+"en": "Black Friday",
+"zh": "黑色星期五（購物節）",
+"zh_cn": "",
+"term": "ဘလက်ဖရိုက်ဒေး",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန် ကျေးဇူးတော်နေ့ နောက်တစ်ရက် ဈေးလျှော့ရောင်းတဲ့နေ့။",
+"def_en": "The day after US Thanksgiving, known for big shop sales.",
+"def_zh": "美國感恩節翌日的大型購物折扣日。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဘလက်ဖရိုက်ဒေး",
+"url": "https://www.bbc.com/burmese/articles/c2k0en5gd9qo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "black-ginger",
 "en": "black ginger",
 "zh": "黑薑（泰國人參）",
@@ -12168,7 +12267,8 @@
 "term": "အမည်ပျက်စာရင်း",
 "others": [
 "နာမည်ပျက်စာရင်း",
-"နာမည်ဆိုးစာရင်း"
+"နာမည်ဆိုးစာရင်း",
+"အမည်မဲစာရင်း"
 ],
 "status": "rec",
 "domains": [
@@ -32965,6 +33065,39 @@
 "sense": 5
 },
 {
+"id": "dark-web",
+"en": "dark web",
+"zh": "暗網",
+"zh_cn": "",
+"term": "အမှောင်အင်တာနက်",
+"others": [],
+"status": "rec",
+"domains": [
+"tech"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "အမှောင် (dark) + အင်တာနက် (internet)",
+"def_my": "သာမန် ရှာဖွေစက်တွေနဲ့ မရှာနိုင်တဲ့ ဝှက်ထားတဲ့ အင်တာနက်အပိုင်း။",
+"def_en": "A hidden part of the internet that ordinary search engines cannot reach.",
+"def_zh": "一般搜尋引擎找不到的隱藏網路。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အမှောင်အင်တာနက်",
+"url": "https://www.bbc.com/burmese/articles/c624dzey939o"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "darkroom",
 "en": "darkroom",
 "zh": "暗室",
@@ -38795,6 +38928,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "dyarchy",
+"en": "dyarchy",
+"zh": "雙頭政治（英屬緬甸二元政體）",
+"zh_cn": "",
+"term": "ဒိုင်အာခီ",
+"others": [],
+"status": "open",
+"domains": [
+"civic"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "အာဏာကို အဖွဲ့နှစ်ခု ခွဲယူထားတဲ့ အုပ်ချုပ်ရေးစနစ်၊ ဗြိတိသျှခေတ် မြန်မာမှာ ကျင့်သုံးခဲ့တယ်။",
+"def_en": "Government shared between two authorities, as under British rule in Burma in the 1920s.",
+"def_zh": "權力由兩方分掌的政體，英屬緬甸1920年代曾實行。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဒိုင်အာခီ",
+"url": "https://www.bbc.com/burmese/articles/cvgv08ndvdvo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -52197,7 +52363,8 @@
 "zh_cn": "",
 "term": "ဂျန်ဇီ",
 "others": [
-"Gen Z"
+"Gen Z",
+"ဂျန်ဇီး"
 ],
 "status": "open",
 "domains": [
@@ -54930,7 +55097,9 @@
 "zh": "灰名單",
 "zh_cn": "",
 "term": "မီးခိုးရောင်စာရင်း",
-"others": [],
+"others": [
+"စောင့်ကြည့်နိုင်ငံများစာရင်း"
+],
 "status": "rec",
 "domains": [
 "law",
@@ -54949,6 +55118,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — မီးခိုးရောင်စာရင်း",
 "url": "https://www.bbc.com/burmese/articles/cgmppg2729po"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — စောင့်ကြည့်နိုင်ငံများစာရင်း",
+"url": "https://www.bbc.com/burmese/articles/cw4g7ndkv7yo"
 }
 ],
 "reviewed": false,
@@ -66013,6 +66186,39 @@
 "sense": 0
 },
 {
+"id": "leasehold",
+"en": "leasehold",
+"zh": "租賃產權（長期租地權）",
+"zh_cn": "",
+"term": "နှစ်ရှည်မြေငှားရမ်းခွင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "နှစ်ရှည် (long-term) + မြေ (land) + ငှားရမ်းခွင့် (right to lease)",
+"def_my": "မြေကို ပိုင်ဆိုင်တာမဟုတ်ဘဲ နှစ်ရှည် ငှားသုံးခွင့်ရတာ။",
+"def_en": "The right to use land or property for a long fixed period without owning it.",
+"def_zh": "在固定長期內使用土地或房產而不擁有所有權。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — နှစ်ရှည်မြေငှားရမ်းခွင့်",
+"url": "https://www.bbc.com/burmese/articles/c89ng781qvzo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "leather",
 "en": "leather",
 "zh": "皮、皮革",
@@ -72713,6 +72919,42 @@
 "sense": 4
 },
 {
+"id": "may-day",
+"en": "May Day (Labour Day)",
+"zh": "勞動節（五一）",
+"zh_cn": "",
+"term": "မေဒေး",
+"others": [
+"အလုပ်သမားနေ့"
+],
+"status": "open",
+"domains": [
+"work",
+"civic"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "မေလ ၁ ရက်နေ့ အလုပ်သမားတွေကို ဂုဏ်ပြုတဲ့နေ့။",
+"def_en": "1 May, a day celebrating workers.",
+"def_zh": "五月一日，紀念勞工的節日。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — မေဒေး",
+"url": "https://www.bbc.com/burmese/articles/cn0v1xld399o"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "meaning",
 "en": "meaning",
 "zh": "含義、含意、意義",
@@ -75810,6 +76052,40 @@
 "sense": 0
 },
 {
+"id": "monetisation",
+"en": "monetisation",
+"zh": "變現（營利化）",
+"zh_cn": "",
+"term": "ငွေရှာခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"tech",
+"work"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အွန်လိုင်းပေါ်က အကြောင်းအရာကနေ ဝင်ငွေ ရအောင်လုပ်တာ။",
+"def_en": "Making money from something, such as online content.",
+"def_zh": "從某事物（如網路內容）賺取收入。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ငွေရှာခြင်း",
+"url": "https://www.bbc.com/burmese/articles/cmq8le9z8k9do"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "money",
 "en": "money",
 "zh": "財產、財富、貨幣",
@@ -75853,6 +76129,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "money-market",
+"en": "money market",
+"zh": "貨幣市場",
+"zh_cn": "",
+"term": "ငွေကြေးဈေးကွက်",
+"others": [],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ငွေကြေး (money) + ဈေးကွက် (market)",
+"def_my": "တိုတောင်းတဲ့ကာလအတွက် ငွေချေး၊ ငွေငှားတဲ့ ဈေးကွက်။",
+"def_en": "The market for borrowing and lending money for short periods.",
+"def_zh": "短期資金借貸的市場。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ငွေကြေးဈေးကွက်",
+"url": "https://www.bbc.com/burmese/articles/c4gv7y2zj0xo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -82763,6 +83072,42 @@
 "sense": 0
 },
 {
+"id": "online-trading",
+"en": "online trading",
+"zh": "網路交易（線上投資）",
+"zh_cn": "",
+"term": "အွန်လိုင်းထရိတ်ဒင်း",
+"others": [
+"အွန်လိုင်းကုန်သွယ်ပလက်ဖောင်း"
+],
+"status": "open",
+"domains": [
+"work",
+"tech"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "အင်တာနက်ကနေ ရှယ်ယာ၊ ငွေကြေး စတာတွေ အရောင်းအဝယ်လုပ်တာ။",
+"def_en": "Buying and selling shares, currencies and so on over the internet.",
+"def_zh": "透過網路買賣股票、外匯等。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အွန်လိုင်းထရိတ်ဒင်း",
+"url": "https://www.bbc.com/burmese/articles/c2528w19zp2o"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "oocyst",
 "en": "oocyst",
 "zh": "卵囊",
@@ -88532,6 +88877,40 @@
 "sense": 0
 },
 {
+"id": "pink-card",
+"en": "pink card (Thailand)",
+"zh": "粉紅卡（泰國外勞證）",
+"zh_cn": "",
+"term": "ပန်းရောင်ကတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"work",
+"law"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ပန်းရောင် (pink) + ကတ် (card)",
+"def_my": "ထိုင်းနိုင်ငံမှာ ရွှေ့ပြောင်းအလုပ်သမားတွေကို ထုတ်ပေးတဲ့ အလုပ်လုပ်ခွင့်ကတ်။",
+"def_en": "A work permit card issued to migrant workers in Thailand.",
+"def_zh": "泰國發給外籍移工的工作證。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ပန်းရောင်ကတ်",
+"url": "https://www.bbc.com/burmese/articles/cew1y51lk8ro"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "pipe-cylinder",
 "en": "pipe (cylinder)",
 "zh": "筒、管、管子",
@@ -91098,6 +91477,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "populist",
+"en": "populist",
+"zh": "民粹主義者",
+"zh_cn": "",
+"term": "အများကြိုက်ဝါဒီ",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "အများကြိုက် (popular) + ဝါဒီ (-ist)",
+"def_my": "သာမန်ပြည်သူကို ကိုယ်စားပြုတယ်လို့ ဆိုပြီး အထက်တန်းလွှာကို ဆန့်ကျင်တဲ့ နိုင်ငံရေးသမား။",
+"def_en": "A politician who claims to speak for ordinary people against the elite.",
+"def_zh": "自稱代表平民、反對菁英的政治人物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အများကြိုက်ဝါဒီ",
+"url": "https://www.bbc.com/burmese/articles/cwyelrpw7njo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -106964,6 +107376,40 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "smartwatch",
+"en": "smartwatch",
+"zh": "智慧手錶",
+"zh_cn": "",
+"term": "စမတ်နာရီ",
+"others": [],
+"status": "both",
+"domains": [
+"tech",
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "စမတ် (smart) + နာရီ (watch)",
+"def_my": "ဖုန်းနဲ့ ချိတ်ပြီး ကျန်းမာရေး၊ မက်ဆေ့ချ် စတာတွေ ပြတဲ့ လက်ပတ်နာရီ။",
+"def_en": "A wristwatch that works like a small computer, often linked to a phone.",
+"def_zh": "像小型電腦、常與手機連線的手錶。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — စမတ်နာရီ",
+"url": "https://www.bbc.com/burmese/articles/c8d2r58nn3vo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -125648,6 +126094,40 @@
 "def_my": "အရွက် အောက်ဘက်မှာ စုနေပြီး အရည်စုပ်တဲ့ အဖြူရောင် ပိုးကောင်လေး။",
 "def_en": "A tiny white insect that gathers under leaves and sucks sap.",
 "def_zh": "聚集在葉背吸汁的白色小昆蟲（粉蝨）。",
+"sense": 0
+},
+{
+"id": "whitelist",
+"en": "whitelist",
+"zh": "白名單",
+"zh_cn": "",
+"term": "ခွင့်ပြုစာရင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"tech",
+"law"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ခွင့်ပြု (allowed) + စာရင်း (list)",
+"def_my": "ခွင့်ပြုထားတဲ့ လူ၊ နိုင်ငံ ဒါမှမဟုတ် အရာတွေရဲ့ စာရင်း။",
+"def_en": "A list of people, countries or things that are approved or allowed.",
+"def_zh": "被核准或允許的人、國家或事物清單。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ခွင့်ပြုစာရင်း",
+"url": "https://www.bbc.com/burmese/articles/c5yw4kqzjvdo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
 "sense": 0
 },
 {
