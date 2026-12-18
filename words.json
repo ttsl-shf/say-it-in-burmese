@@ -3269,6 +3269,43 @@
 "sense": 0
 },
 {
+"id": "albumin",
+"en": "albumin",
+"zh": "白蛋白",
+"zh_cn": "",
+"term": "အယ်လ်ဗျူမင်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "သွေးထဲမှာ အများဆုံးပါတဲ့ ပရိုတိန်း။",
+"def_en": "The main protein in blood plasma.",
+"def_zh": "血漿中含量最多的蛋白質。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အယ်လ်ဗျူမင်",
+"url": "https://hellosayarwon.com/skin-health/hair-scalp-care/testosterone-and-male-balding/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=albumin"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "alfalfa",
 "en": "alfalfa",
 "zh": "苜蓿",
@@ -3878,6 +3915,43 @@
 "sense": 0
 },
 {
+"id": "alzheimers-disease",
+"en": "Alzheimer's disease",
+"zh": "阿茲海默症",
+"zh_cn": "",
+"term": "အယ်လ်ဇိုင်းမား",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "မှတ်ဉာဏ်နဲ့ စဉ်းစားနိုင်စွမ်း တဖြည်းဖြည်း ဆုတ်ယုတ်လာတဲ့ ဦးနှောက်ရောဂါ။",
+"def_en": "A brain disease that slowly destroys memory and thinking.",
+"def_zh": "記憶與思考能力逐漸退化的腦部疾病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အယ်လ်ဇိုင်းမား",
+"url": "https://hellosayarwon.com/healthy-eating/nutrition-facts/coconut-water-benefits/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=Alzheimer%27s%20disease"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ambarella",
 "en": "ambarella",
 "zh": "菴摩羅果",
@@ -4372,6 +4446,45 @@
 "sense": 0
 },
 {
+"id": "anaesthesia",
+"en": "anaesthesia",
+"zh": "麻醉",
+"zh_cn": "",
+"term": "မေ့ဆေး",
+"others": [
+"ထုံဆေး"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ခွဲစိတ်တဲ့အခါ မနာအောင် ပေးတဲ့ ဆေး ဒါမှမဟုတ် အဲဒီဆေးကြောင့်ဖြစ်တဲ့ အခြေအနေ။",
+"def_en": "Medicine given so a patient feels no pain during surgery.",
+"def_zh": "手術時讓病人不感疼痛的藥物或狀態。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — မေ့ဆေး",
+"url": "https://hellosayarwon.com/health/medical-procedures-and-surgeries/%e1%80%91%e1%80%b6%e1%80%af%e1%80%b1%e1%80%86%e1%80%b8%e1%81%8a-%e1%80%b1%e1%80%99%e1%80%b7%e1%80%b1%e1%80%86%e1%80%b8-anesthesia-%e1%80%9b%e1%80%b2%e1%82%95-%e1%80%9b%e1%80%8a%e1%80%b9%e1%80%9b/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=anaesthesia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "analog-forestry",
 "en": "analog forestry",
 "zh": "類比林業",
@@ -4516,6 +4629,78 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အင်ဒရိုဂျင်",
 "url": "https://hellosayarwon.com/mens-health/mens-hormone-issues/androgen-insensitivity-syndrome-%E1%80%A1%E1%80%84%E1%80%B9%E1%80%92%E1%80%9B%E1%80%AF%E1%80%AD%E1%80%82%E1%80%BA%E1%80%84%E1%80%B9%E1%80%A1%E1%80%AC%E1%80%9B%E1%80%AF%E1%80%B6%E1%80%90%E1%80%AF/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "angina",
+"en": "angina",
+"zh": "心絞痛",
+"zh_cn": "",
+"term": "ရင်ဘတ်အောင့်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နှလုံးဆီ သွေးမလုံလောက်လို့ ရင်ဘတ် အောင့်နာတာ။",
+"def_en": "Chest pain caused by too little blood reaching the heart.",
+"def_zh": "心臟供血不足引起的胸痛。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ရင်ဘတ်အောင့်ခြင်း",
+"url": "https://hellosayarwon.com/drugs-az/%e1%80%b1%e1%80%99%e1%80%b7%e1%80%b1%e1%80%86%e1%80%b8-%e1%80%9e%e1%80%ad%e1%80%af%e1%82%94%e1%80%99%e1%80%9f%e1%80%af%e1%80%90%e1%80%b9-%e1%80%91%e1%80%b6%e1%80%af%e1%80%b1%e1%80%86%e1%80%b8%e1%80%b1/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=angina"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "angioplasty",
+"en": "angioplasty",
+"zh": "血管成形術",
+"zh_cn": "",
+"term": "သွေးကြောချဲ့ခြင်း",
+"others": [
+"နှလုံးသွေးကြောချဲ့ခြင်း"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျဉ်းနေတဲ့ သွေးကြောကို ပူဖောင်းနဲ့ ချဲ့ပေးတဲ့ ကုသမှု။",
+"def_en": "A procedure that widens a narrowed blood vessel, often with a small balloon.",
+"def_zh": "用小氣球撐開狹窄血管的手術。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွေးကြောချဲ့ခြင်း",
+"url": "https://hellosayarwon.com/heart-health/other-cardiovascular-issues/%e1%80%94%e1%80%be%e1%80%9c%e1%80%af%e1%80%b6%e1%80%b8%e1%80%9e%e1%80%bd%e1%80%b1%e1%80%b8%e1%80%80%e1%80%bc%e1%80%b1%e1%80%ac%e1%80%81%e1%80%bb%e1%80%b2%e1%80%b7%e1%80%81%e1%80%bc%e1%80%84%e1%80%ba/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=angioplasty"
 }
 ],
 "reviewed": false,
@@ -4696,6 +4881,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အန်နီမေးရှင်း",
 "url": "https://www.bbc.com/burmese/articles/cedv1ywxz1no"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=animation"
 }
 ],
 "reviewed": false,
@@ -5198,6 +5387,42 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "antiperspirant",
+"en": "antiperspirant",
+"zh": "止汗劑",
+"zh_cn": "",
+"term": "ချွေးတိတ်ဆေး",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ချွေးထွက်တာကို လျော့စေတဲ့ လိမ်းဆေး။",
+"def_en": "A product that reduces sweating.",
+"def_zh": "減少出汗的產品。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ချွေးတိတ်ဆေး",
+"url": "https://hellosayarwon.com/health/general-health-knowledge/deodorant-antiperspirant-and-health/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=antiperspirant"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -6481,6 +6706,43 @@
 "sense": 0
 },
 {
+"id": "arrhythmia",
+"en": "arrhythmia",
+"zh": "心律不整",
+"zh_cn": "",
+"term": "နှလုံးခုန်စည်းချက်မမှန်ခြင်း",
+"others": [
+"နှလုံးခုန်မမှန်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နှလုံးခုန်တာ မြန်လွန်း၊ နှေးလွန်း ဒါမှမဟုတ် စည်းချက်မမှန်တာ။",
+"def_en": "A heartbeat that is too fast, too slow or irregular.",
+"def_zh": "心跳過快、過慢或不規則。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နှလုံးခုန်စည်းချက်မမှန်ခြင်း",
+"url": "https://hellosayarwon.com/heart-health/heart-disease-heart-health/%e1%82%8f%e1%80%bd%e1%80%9c%e1%80%b6%e1%80%af%e1%80%b8%e1%80%80%e1%80%ba%e1%80%94%e1%80%b9%e1%80%b8%e1%80%99%e1%80%ac%e1%80%b1%e1%80%9b%e1%80%b8%e1%80%a1%e1%80%90%e1%80%bc%e1%80%80%e1%80%b9-%e1%80%99/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=arrhythmia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "arrive",
 "en": "arrive",
 "zh": "出現、到、到來",
@@ -7407,6 +7669,39 @@
 "sense": 0
 },
 {
+"id": "atrium-heart",
+"en": "atrium (of the heart)",
+"zh": "心房",
+"zh_cn": "",
+"term": "သွေးလက်ခံခန်း",
+"others": [
+"သွေးပြန်ခန်း"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နှလုံးရဲ့ အပေါ်ပိုင်း သွေးလက်ခံတဲ့ အခန်းနှစ်ခန်းထဲက တစ်ခန်း။",
+"def_en": "One of the two upper chambers of the heart that receive blood.",
+"def_zh": "心臟上方接收血液的兩個腔室之一。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွေးလက်ခံခန်း",
+"url": "https://hellosayarwon.com/heart-health/heart-valve/heart-valves/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "attach",
 "en": "attach",
 "zh": "附上、連接",
@@ -7741,6 +8036,45 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "autism",
+"en": "autism",
+"zh": "自閉症",
+"zh_cn": "",
+"term": "အော်တစ်ဇင်",
+"others": [
+"အော်တစ်ဇင်စိတ်ရောဂါ"
+],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "လူမှုဆက်ဆံရေး၊ ဆက်သွယ်ပြောဆိုမှုမှာ ကွဲပြားမှုရှိတဲ့ ဖွံ့ဖြိုးမှုအခြေအနေ။",
+"def_en": "A developmental condition affecting social interaction and communication.",
+"def_zh": "影響社交與溝通的發展狀況。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အော်တစ်ဇင်",
+"url": "https://hellosayarwon.com/healthy-mind/healthy-relationships/%e1%80%a1%e1%80%b1%e1%80%ac%e1%80%80%e1%80%ba%e1%80%85%e1%80%ae%e1%80%90%e1%80%ad%e1%80%af%e1%80%85%e1%80%84%e1%80%ba-%e1%80%9e%e1%80%ad%e1%80%af%e1%80%b7%e1%80%99%e1%80%9f%e1%80%af%e1%80%90%e1%80%ba/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=autism"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -10965,6 +11299,45 @@
 "sense": 0
 },
 {
+"id": "bilirubin",
+"en": "bilirubin",
+"zh": "膽紅素",
+"zh_cn": "",
+"term": "ဘလီရူဘင်",
+"others": [
+"အဝါဓာတ်"
+],
+"status": "both",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "သွေးနီဥ ပျက်စီးတဲ့အခါ ထွက်လာတဲ့ အဝါရောင်ဓာတ်၊ များရင် အသားဝါတယ်။",
+"def_en": "A yellow substance made when red blood cells break down; too much causes jaundice.",
+"def_zh": "紅血球分解產生的黃色物質，過多會造成黃疸。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဘလီရူဘင်",
+"url": "https://hellosayarwon.com/blood-disorders/anaemia/hemolytic-anemia-%e1%80%b1%e1%80%9e%e1%80%bc%e1%80%b8%e1%80%94%e1%80%ae%e1%80%a5-%e1%80%b1%e1%80%95%e1%80%ab%e1%80%80%e1%80%b9%e1%80%80%e1%80%bc%e1%80%b2%e1%80%9e%e1%80%8a%e1%80%b9%e1%80%b7-%e1%80%b1/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bilirubin"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "bill-of-rights",
 "en": "bill of rights",
 "zh": "權利法案",
@@ -11372,6 +11745,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဇီဝကပ်တွယ်မှု",
 "url": "https://www.bbc.com/burmese/articles/cvg0rd8v4y9o"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=biofouling"
 }
 ],
 "reviewed": false,
@@ -11582,6 +11959,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
+"id": "biopsy",
+"en": "biopsy",
+"zh": "切片檢查",
+"zh_cn": "",
+"term": "အသားစယူစစ်ဆေးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခန္ဓာကိုယ်က အသားစ အနည်းငယ်ယူပြီး ဓာတ်ခွဲစစ်ဆေးတာ။",
+"def_en": "Taking a small piece of tissue from the body to examine it.",
+"def_zh": "取少量組織化驗的檢查。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အသားစယူစစ်ဆေးခြင်း",
+"url": "https://hellosayarwon.com/health/%e1%80%a1%e1%80%9e%e1%80%ac%e1%80%b8%e1%80%85%e1%80%9a%e1%80%b0-%e1%80%85%e1%80%85%e1%80%ba%e1%80%86%e1%80%b1%e1%80%b8%e1%80%81%e1%80%bc%e1%80%84%e1%80%ba%e1%80%b8biopsy-%e1%80%94%e1%80%b2%e1%80%b7/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=biopsy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -12033,6 +12445,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ဘလက်ဖရိုက်ဒေး",
 "url": "https://www.bbc.com/burmese/articles/c2k0en5gd9qo"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=Black%20Friday"
 }
 ],
 "reviewed": false,
@@ -12256,6 +12672,43 @@
 ],
 "reviewed": false,
 "added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
+"id": "blackhead",
+"en": "blackhead",
+"zh": "黑頭粉刺",
+"zh_cn": "",
+"term": "ဆားဝက်ခြံ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အရေပြားပေါက်ပေါက်မှာ အဆီပိတ်ပြီး ထိပ်က မည်းနေတဲ့ ဝက်ခြံ။",
+"def_en": "A clogged pore with a dark top.",
+"def_zh": "毛孔阻塞、頂端發黑的粉刺。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဆားဝက်ခြံ",
+"url": "https://hellosayarwon.com/skin-health/acne-skin-health/cc-acne/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=blackhead"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -14942,6 +15395,44 @@
 "sense": 0
 },
 {
+"id": "breast-pump",
+"en": "breast pump",
+"zh": "吸乳器",
+"zh_cn": "",
+"term": "နို့ညှစ်ကိရိယာ",
+"others": [],
+"status": "rec",
+"domains": [
+"health",
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "မိခင်နို့ကို ညှစ်ထုတ်တဲ့ ကိရိယာ။",
+"def_en": "A device for drawing milk from the breast.",
+"def_zh": "把母乳吸出的器具。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နို့ညှစ်ကိရိယာ",
+"url": "https://hellosayarwon.com/parenting/baby/breast-feeding/%e1%80%99%e1%80%ad%e1%80%81%e1%80%84%e1%80%ba%e1%80%94%e1%80%ad%e1%80%af%e1%80%b7%e1%80%9b%e1%80%8a%e1%80%ba%e1%80%80%e1%80%ad%e1%80%af-%e1%80%9e%e1%80%ad%e1%80%af%e1%80%9c%e1%80%be%e1%80%b1%e1%80%ac/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=breast%20pump"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "breathe",
 "en": "breathe",
 "zh": "吸、呼吸、進氣",
@@ -16791,6 +17282,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "caesarean-section",
+"en": "caesarean section (C-section)",
+"zh": "剖腹產",
+"zh_cn": "",
+"term": "ဗိုက်ခွဲမွေးဖွားခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗိုက်ကို ခွဲပြီး ကလေးကို မွေးဖွားတာ။",
+"def_en": "Delivering a baby through a cut in the mother's belly.",
+"def_zh": "切開腹部取出嬰兒的生產方式。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဗိုက်ခွဲမွေးဖွားခြင်း",
+"url": "https://hellosayarwon.com/health/medical-procedures-and-surgeries/caesarean-section-%e1%80%97%e1%80%ad%e1%80%af%e1%80%80%e1%80%b9%e1%80%81%e1%80%bc%e1%80%b2%e1%80%b1%e1%80%99%e1%80%bc%e1%80%b8%e1%80%96%e1%80%bc%e1%80%ac%e1%80%b8%e1%80%bb%e1%80%81%e1%80%84%e1%80%b9/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -19077,6 +19601,39 @@
 "sense": 0
 },
 {
+"id": "disease-carrier",
+"en": "carrier (of disease)",
+"zh": "帶原者",
+"zh_cn": "",
+"term": "ရောဂါသယ်ဆောင်သူ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ်တိုင် ရောဂါလက္ခဏာ မပြပေမယ့် ရောဂါပိုး ဒါမှမဟုတ် ဗီဇကို သယ်ဆောင်ထားသူ။",
+"def_en": "A person who carries a germ or gene without showing signs of the disease.",
+"def_zh": "帶有病菌或基因但未發病的人。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ရောဂါသယ်ဆောင်သူ",
+"url": "https://hellosayarwon.com/blood-disorders/hemophilia/all-about-hemophilia/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "carrot",
 "en": "carrot",
 "zh": "紅蘿蔔",
@@ -19525,6 +20082,45 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "cataract",
+"en": "cataract",
+"zh": "白內障",
+"zh_cn": "",
+"term": "အတွင်းတိမ်",
+"others": [
+"မျက်စိအတွင်းတိမ်"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "မျက်လုံးထဲက မှန်ဘီလူး ဝါးလာပြီး အမြင်မှုန်လာတာ။",
+"def_en": "Clouding of the lens of the eye, making sight blurry.",
+"def_zh": "眼睛水晶體混濁、視力模糊。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အတွင်းတိမ်",
+"url": "https://hellosayarwon.com/diabetes/diabetes-complications/%e1%80%86%e1%80%ae%e1%80%b8%e1%80%81%e1%80%bb%e1%80%ad%e1%80%af%e1%80%80%e1%80%bc%e1%80%b1%e1%80%ac%e1%80%84%e1%80%b7%e1%80%ba%e1%80%96%e1%80%bc%e1%80%85%e1%80%ba%e1%80%9e%e1%80%b1%e1%80%ac%e1%80%99/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cataract"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -20427,6 +21023,39 @@
 "sense": 0
 },
 {
+"id": "cerebral-cortex",
+"en": "cerebral cortex",
+"zh": "大腦皮質",
+"zh_cn": "",
+"term": "ဦးနှောက်အပြင်လွှာ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "",
+"def_my": "တွေးခေါ်၊ မှတ်ဉာဏ်စတာတွေကို ထိန်းတဲ့ ဦးနှောက်ရဲ့ အပြင်ဘက်အလွှာ။",
+"def_en": "The outer layer of the brain, used for thinking and memory.",
+"def_zh": "大腦外層，負責思考與記憶。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဦးနှောက်အပြင်လွှာ",
+"url": "https://hellosayarwon.com/parenting/school-age-children/school-age-children-milestones/%e1%80%9a%e1%80%b1%e1%80%ac%e1%80%80%e1%80%bb%e1%80%ac%e1%80%ba%e1%80%b8%e1%80%9c%e1%80%b1%e1%80%b8%e1%80%99%e1%80%bb%e1%80%ac%e1%80%b8%e1%80%94%e1%80%be%e1%80%84%e1%80%b7%e1%80%ba-%e1%80%99%e1%80%ad/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "cerebral-palsy",
 "en": "cerebral palsy",
 "zh": "腦性麻痺",
@@ -20456,6 +21085,45 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=cerebral%20palsy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "cerebrospinal-fluid",
+"en": "cerebrospinal fluid",
+"zh": "腦脊髓液",
+"zh_cn": "",
+"term": "ဦးနှောက်ကျောရိုးအရည်",
+"others": [
+"ဦးနှောက်ရည်ကြည်"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "",
+"def_my": "ဦးနှောက်နဲ့ ကျောရိုးအာရုံကြောကို ဝိုင်းထားတဲ့ ကြည်လင်တဲ့ အရည်။",
+"def_en": "The clear fluid around the brain and spinal cord.",
+"def_zh": "包圍腦和脊髓的透明液體。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဦးနှောက်ကျောရိုးအရည်",
+"url": "https://hellosayarwon.com/brain-ns/stroke-and-aneurysm/brain-aneurysm-in-middle-age/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cerebrospinal%20fluid"
 }
 ],
 "reviewed": false,
@@ -21223,7 +21891,9 @@
 "zh": "奇亞籽",
 "zh_cn": "",
 "term": "ချီယာစေ့",
-"others": [],
+"others": [
+"ချီရာအစေ့"
+],
 "status": "rec",
 "domains": [
 "daily"
@@ -22172,6 +22842,44 @@
 "sense": 0
 },
 {
+"id": "chlorine",
+"en": "chlorine",
+"zh": "氯",
+"zh_cn": "",
+"term": "ကလိုရင်း",
+"others": [],
+"status": "open",
+"domains": [
+"chem",
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "ရေသန့်စင်ဖို့ သုံးတဲ့ အနံ့ပြင်းတဲ့ ဓာတ်ငွေ့ ဒြပ်စင်။",
+"def_en": "A strong-smelling chemical element used to clean water.",
+"def_zh": "用於淨水、氣味刺鼻的化學元素。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကလိုရင်း",
+"url": "https://hellosayarwon.com/healthy-habits/first-aid-healthy-habits/chlorine-poisoning/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=chlorine"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "en": "chlorophyll",
 "zh": "葉綠素",
 "term": "ရွက်စိမ်းဒြပ်",
@@ -22957,6 +23665,41 @@
 "def_my": "ကိုယ် တကယ် နားလည်တဲ့ စီးပွားရေး ဒါမှမဟုတ် ရင်းနှီးမြှုပ်နှံမှု နယ်ပယ်။",
 "def_en": "The area of business or investing that you really understand.",
 "def_zh": "自己真正了解的事業或投資範圍。"
+},
+{
+"id": "circumcision",
+"en": "circumcision",
+"zh": "包皮環切術",
+"zh_cn": "",
+"term": "လိင်တံထိပ်အရေပြားဖြတ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လိင်တံထိပ်က အရေပြားကို ဖြတ်ထုတ်တာ။",
+"def_en": "Removing the foreskin of the penis.",
+"def_zh": "切除陰莖包皮。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — လိင်တံထိပ်အရေပြားဖြတ်ခြင်း",
+"url": "https://hellosayarwon.com/cancer/other-cancers/cancer-penis/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=circumcision"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
 },
 {
 "id": "citizen-assessment-of-democracy",
@@ -23879,6 +24622,41 @@
 "sense": 0
 },
 {
+"id": "claustrophobia",
+"en": "claustrophobia",
+"zh": "幽閉恐懼症",
+"zh_cn": "",
+"term": "အကျဉ်းကြောက်ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျဉ်းမြောင်းပိတ်လှောင်တဲ့ နေရာတွေကို အလွန်ကြောက်တာ။",
+"def_en": "A strong fear of small or closed spaces.",
+"def_zh": "對狹小或封閉空間的強烈恐懼。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အကျဉ်းကြောက်ရောဂါ",
+"url": "https://hellosayarwon.com/healthy-mind/other-mental-health-issues/%e1%80%a1%e1%80%80%e1%80%ba%e1%80%a5%e1%80%b9%e1%80%b8%e1%80%b1%e1%81%be%e1%80%80%e1%80%ac%e1%80%80%e1%80%b9%e1%80%b1%e1%80%9b%e1%80%ac%e1%80%82%e1%80%ab-claustrophobia/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=claustrophobia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "clay-soil",
 "en": "clay soil",
 "zh": "黏土",
@@ -24577,6 +25355,46 @@
 "sense": 0
 },
 {
+"id": "cocaine",
+"en": "cocaine",
+"zh": "古柯鹼",
+"zh_cn": "",
+"term": "ကိုကိန်း",
+"others": [
+"ကိုကင်း"
+],
+"status": "open",
+"domains": [
+"health",
+"law"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိုကာရွက်ကနေ ထုတ်တဲ့ တရားမဝင် မူးယစ်ဆေး။",
+"def_en": "An illegal drug made from coca leaves.",
+"def_zh": "由古柯葉提煉的非法毒品。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကိုကိန်း",
+"url": "https://hellosayarwon.com/health/general-health-knowledge/how-long-drugs-stay-in-body/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cocaine"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "cock",
 "en": "cock",
 "zh": "公雞",
@@ -24648,6 +25466,44 @@
 "def_my": "ချောကလက် လုပ်တဲ့ အစေ့ ရတဲ့ အပင်၊ ဒါမှမဟုတ် အဲဒီ အမှုန့်။",
 "def_en": "The plant whose beans make chocolate, or the powder made from them.",
 "def_zh": "可做巧克力的可可樹或可可粉。",
+"sense": 0
+},
+{
+"id": "cocoa-butter",
+"en": "cocoa butter",
+"zh": "可可脂",
+"zh_cn": "",
+"term": "ကိုကိုးထောပတ်",
+"others": [],
+"status": "both",
+"domains": [
+"health",
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ကိုကိုး (cocoa) + ထောပတ် (butter)",
+"def_my": "ကိုကိုးစေ့က ထုတ်ထားတဲ့ အဆီ၊ ချောကလက်နဲ့ အရေပြားလိမ်းဆေးမှာ သုံးတယ်။",
+"def_en": "Fat from cocoa beans, used in chocolate and skin creams.",
+"def_zh": "從可可豆提取的油脂，用於巧克力和護膚品。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကိုကိုးထောပတ်",
+"url": "https://hellosayarwon.com/pregnancy/getting-pregnant/other-conception-topics/%e1%80%80%e1%80%ad%e1%80%af%e1%80%9a%e1%80%ba%e1%80%9d%e1%80%94%e1%80%ba-%e1%80%94%e1%80%be%e1%80%84%e1%80%b7%e1%80%ba-%e1%80%95%e1%80%90%e1%80%ba%e1%80%9e%e1%80%90%e1%80%ba%e1%80%95%e1%80%bc%e1%80%ae/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cocoa%20butter"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
 "sense": 0
 },
 {
@@ -31854,6 +32710,46 @@
 "sense": 0
 },
 {
+"id": "curcumin",
+"en": "curcumin",
+"zh": "薑黃素",
+"zh_cn": "",
+"term": "ကာကူမင်",
+"others": [
+"ကာကူမင်ဓာတ်"
+],
+"status": "open",
+"domains": [
+"health",
+"chem"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "နနွင်းကို အဝါရောင်ဖြစ်စေတဲ့ ဓာတ်။",
+"def_en": "The yellow substance in turmeric.",
+"def_zh": "薑黃中的黃色成分。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကာကူမင်",
+"url": "https://hellosayarwon.com/heart-health/heart-disease-heart-health/healthy-eating-for-your-heart/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=curcumin"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "currency",
 "en": "currency",
 "zh": "貨幣",
@@ -33090,6 +33986,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အမှောင်အင်တာနက်",
 "url": "https://www.bbc.com/burmese/articles/c624dzey939o"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=dark%20web"
 }
 ],
 "reviewed": false,
@@ -33836,6 +34736,43 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "dehydration",
+"en": "dehydration",
+"zh": "脫水",
+"zh_cn": "",
+"term": "ရေဓာတ်ဆုံးရှုံးခြင်း",
+"others": [
+"ရေဓါတ်ဆုံးရှုံးခြင်း"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခန္ဓာကိုယ်ထဲ ရေဓာတ် မလုံလောက်တော့တာ။",
+"def_en": "When the body loses more water than it takes in.",
+"def_zh": "身體流失水分多於攝取。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ရေဓာတ်ဆုံးရှုံးခြင်း",
+"url": "https://hellosayarwon.com/parenting/child-health/infectious-diseases-in-children/hand-foot-and-mouth-disease/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=dehydration"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -34617,6 +35554,44 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "deodorant",
+"en": "deodorant",
+"zh": "體香劑",
+"zh_cn": "",
+"term": "ချွေးနံ့ပျောက်ဆေး",
+"others": [
+"ချွေးနံ့ထိန်းဆေး"
+],
+"status": "rec",
+"domains": [
+"daily",
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ချိုင်းက ချွေးနံ့ မထွက်အောင် လိမ်းတဲ့ဆေး။",
+"def_en": "A product that stops or covers body odour.",
+"def_zh": "防止或遮蓋體味的產品。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ချွေးနံ့ပျောက်ဆေး",
+"url": "https://hellosayarwon.com/health/general-health-knowledge/deodorant-antiperspirant-and-health/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=deodorant"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -35623,6 +36598,39 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သေးခံလောင်ခြင်း",
 "url": "https://hellosayarwon.com/parenting/child-health/skin-diseases-in-children/about-skin-diseases-in-children/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "diastolic-pressure",
+"en": "diastolic blood pressure",
+"zh": "舒張壓",
+"zh_cn": "",
+"term": "အောက်သွေး",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "နှလုံးခုန်ကြားမှာ သွေးကြောထဲက ဖိအား၊ သွေးပေါင်ချိန်ရဲ့ အောက်ဂဏန်း။",
+"def_en": "The pressure in the arteries between heartbeats; the bottom number of a blood pressure reading.",
+"def_zh": "心跳間歇時的動脈壓，血壓讀數的下面數字。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အောက်သွေး",
+"url": "https://hellosayarwon.com/heart-health/hypertension-heart-health/pulse-pressure/"
 }
 ],
 "reviewed": false,
@@ -38965,6 +39973,43 @@
 "sense": 0
 },
 {
+"id": "dysphagia",
+"en": "dysphagia",
+"zh": "吞嚥困難",
+"zh_cn": "",
+"term": "မျိုရခက်ခြင်း",
+"others": [
+"အစာမျိုရခက်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အစာ ဒါမှမဟုတ် အရည် မျိုရခက်တာ။",
+"def_en": "Difficulty swallowing.",
+"def_zh": "吞嚥困難。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — မျိုရခက်ခြင်း",
+"url": "https://hellosayarwon.com/digestive-health/other-digestive-health-issues/eosinophilic-esophagitis-%e1%80%a1%e1%80%ae%e1%80%9b%e1%80%ad%e1%80%af%e1%80%85%e1%80%84%e1%80%ba%e1%80%94%e1%80%ad%e1%80%af%e1%80%96%e1%80%b1%e1%80%b8%e1%80%9c%e1%80%ba%e1%80%80%e1%80%bc%e1%80%b1/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=dysphagia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "dysprosium",
 "en": "dysprosium",
 "zh": "鏑",
@@ -38996,6 +40041,42 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "e-cigarette",
+"en": "e-cigarette (vape)",
+"zh": "電子菸",
+"zh_cn": "",
+"term": "အီလက်ထရောနစ်စီးကရက်",
+"others": [
+"ဗေ့ပ်"
+],
+"status": "both",
+"domains": [
+"health",
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘက်ထရီနဲ့ အရည်ကို အငွေ့ပြန်ပြီး ရှူရတဲ့ စီးကရက်။",
+"def_en": "A battery device that heats liquid into vapour to inhale.",
+"def_zh": "用電池加熱液體產生煙霧吸食的裝置。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အီလက်ထရောနစ်စီးကရက်",
+"url": "https://hellosayarwon.com/healthy-habits/quit-smoking-healthy-habits/vape-%e1%80%b1%e1%80%9e%e1%80%ac%e1%80%80%e1%80%b9%e1%80%9b%e1%80%84%e1%80%b9%e1%80%b8-%e1%82%8f%e1%80%bd%e1%80%9c%e1%80%b6%e1%80%af%e1%80%b8%e1%80%b1%e1%80%9e%e1%80%bc%e1%80%b8%e1%80%b1%e1%81%be/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -39659,6 +40740,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "echocardiogram",
+"en": "echocardiogram",
+"zh": "心臟超音波",
+"zh_cn": "",
+"term": "နှလုံးအက်ကိုးရိုက်ခြင်း",
+"others": [],
+"status": "both",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အသံလှိုင်းနဲ့ နှလုံးကို ပုံဖော်စစ်ဆေးတာ။",
+"def_en": "An ultrasound scan of the heart.",
+"def_zh": "用超音波檢查心臟。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နှလုံးအက်ကိုးရိုက်ခြင်း",
+"url": "https://hellosayarwon.com/heart-health/%e1%80%a1%e1%80%99%e1%80%bb%e1%80%ad%e1%80%af%e1%80%b8%e1%80%9e%e1%80%99%e1%80%ae%e1%80%b8%e1%80%99%e1%80%bb%e1%80%ac%e1%80%b8%e1%80%94%e1%80%bb%e1%80%be%e1%80%84%e1%80%b7%e1%80%ba-%e1%80%94%e1%80%be/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=echocardiogram"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -41782,6 +42898,44 @@
 "sense": 0
 },
 {
+"id": "electrolyte",
+"en": "electrolyte",
+"zh": "電解質",
+"zh_cn": "",
+"term": "ဓာတ်ဆား",
+"others": [],
+"status": "rec",
+"domains": [
+"health",
+"chem"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ခန္ဓာကိုယ်ထဲ အရည်ညီမျှအောင် ထိန်းပေးတဲ့ ဆိုဒီယမ်၊ ပိုတက်စီယမ် စတဲ့ ဓာတ်ဆားတွေ။",
+"def_en": "Minerals such as sodium and potassium that keep the body's fluids in balance.",
+"def_zh": "鈉、鉀等維持體液平衡的礦物質。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဓာတ်ဆား",
+"url": "https://hellosayarwon.com/healthy-habits/first-aid-healthy-habits/diabetes-emergency-care/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=electrolyte"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "electronics",
 "en": "electronics",
 "zh": "電子學",
@@ -42865,6 +44019,43 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "epidural",
+"en": "epidural",
+"zh": "硬膜外麻醉",
+"zh_cn": "",
+"term": "ခါးထုံဆေး",
+"others": [
+"ခါးဆစ်ရိုးထုံဆေး"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မွေးဖွားချိန် ဒါမှမဟုတ် ခွဲစိတ်ချိန် ခါးကနေ ထိုးပြီး အောက်ပိုင်းကို ထုံစေတဲ့ ဆေး။",
+"def_en": "An injection in the back that numbs the lower body, often in childbirth.",
+"def_zh": "從背部注射、使下半身麻木，常用於分娩。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ခါးထုံဆေး",
+"url": "https://hellosayarwon.com/pregnancy/giving-birth/labor-delivery/ea-in-labour-pros-and-cons/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=epidural"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -49810,6 +51001,39 @@
 "sense": 0
 },
 {
+"id": "foundation-makeup",
+"en": "foundation (makeup)",
+"zh": "粉底",
+"zh_cn": "",
+"term": "အောက်ခံမိတ်ကပ်",
+"others": [],
+"status": "both",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "အောက်ခံ (base) + မိတ်ကပ် (makeup)",
+"def_my": "မျက်နှာ အသားအရောင် ညီအောင် အောက်ဆုံးက လိမ်းတဲ့ မိတ်ကပ်။",
+"def_en": "Makeup spread on the face as a base to even the skin tone.",
+"def_zh": "打底、使膚色均勻的化妝品。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အောက်ခံမိတ်ကပ်",
+"url": "https://hellosayarwon.com/skin-health/skin-care-cleansing/%e1%80%99%e1%80%ad%e1%80%94%e1%80%b9%e1%80%b8%e1%80%80%e1%80%b1%e1%80%9c%e1%80%b8%e1%80%90%e1%80%ad%e1%80%af%e1%80%84%e1%80%b9%e1%80%b8-%e1%80%9e%e1%80%ad%e1%80%91%e1%80%ac%e1%80%b8%e1%80%9e%e1%80%84/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "fraction-part",
 "en": "fraction (part)",
 "zh": "一小部分",
@@ -52544,6 +53768,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "genital-herpes",
+"en": "genital herpes",
+"zh": "生殖器疱疹",
+"zh_cn": "",
+"term": "လိင်အင်္ဂါရေယုန်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လိင်အင်္ဂါမှာ ရေကြည်ဖုလေးတွေ ထွက်တဲ့ ဗိုင်းရပ်စ်ကူးစက်ရောဂါ။",
+"def_en": "A virus infection causing painful blisters on the genitals.",
+"def_zh": "生殖器長出疼痛水泡的病毒感染。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — လိင်အင်္ဂါရေယုန်",
+"url": "https://hellosayarwon.com/mens-health/mens-health-issues/%e1%80%80%e1%80%ad%e1%80%af%e1%80%80%e1%80%ad%e1%80%af%e1%80%90%e1%80%bd%e1%80%b1%e1%80%a1%e1%80%90%e1%80%bd%e1%80%80%e1%80%ba-%e1%80%80%e1%80%bb%e1%80%94%e1%80%ba%e1%80%b8%e1%80%99%e1%80%ac%e1%80%9b/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=genital%20herpes"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -55865,6 +57124,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: RFA မြန်မာဌာန — ဂျိုင်ရိုကော်ပတာ",
 "url": "https://www.rfa.org/burmese/news/2026/11/08/eleven-civilians-killed-in-junta-airstrikes-on-school-and-homes-in-kani-township/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=gyrocopter"
 }
 ],
 "reviewed": false,
@@ -55978,6 +57241,45 @@
 {
 "text": "အသုံးပြုပုံ · Usage: RFA မြန်မာဌာန — လိပ်ခေါင်းရောဂါ",
 "url": "https://www.rfa.org/burmese/news/2026/04/27/myanmar-military-prison-medical-treatment-sai-zaw-thaik/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hair-dryer",
+"en": "hair dryer",
+"zh": "吹風機",
+"zh_cn": "",
+"term": "ဆံပင်အခြောက်ခံစက်",
+"others": [
+"ဆံပင်ခြောက်စက်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ဆံပင် (hair) + အခြောက်ခံ (dry) + စက် (machine)",
+"def_my": "ဆံပင်ကို လေပူနဲ့ ခြောက်အောင် မှုတ်တဲ့စက်။",
+"def_en": "A device that blows hot air to dry hair.",
+"def_zh": "吹熱風把頭髮吹乾的電器。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဆံပင်အခြောက်ခံစက်",
+"url": "https://hellosayarwon.com/skin-health/hair-scalp-care/hair-breakage/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=hair%20dryer"
 }
 ],
 "reviewed": false,
@@ -56649,6 +57951,43 @@
 "sense": 0
 },
 {
+"id": "heartburn",
+"en": "heartburn",
+"zh": "胃灼熱（火燒心）",
+"zh_cn": "",
+"term": "ရင်ပူခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အစာအိမ်က အက်ဆစ် ပြန်တက်လို့ ရင်ဘတ်မှာ ပူလောင်တာ။",
+"def_en": "A burning feeling in the chest from stomach acid rising.",
+"def_zh": "胃酸上湧造成的胸口灼熱感。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ရင်ပူခြင်း",
+"url": "https://hellosayarwon.com/heart-health/other-cardiovascular-issues/heartburn-or-heart-attack/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=heartburn"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "heat-stress",
 "en": "heat stress",
 "zh": "熱逆境",
@@ -57074,6 +58413,45 @@
 "sense": 0
 },
 {
+"id": "hernia",
+"en": "hernia",
+"zh": "疝氣",
+"zh_cn": "",
+"term": "အူကျွံခြင်း",
+"others": [
+"အူကျခြင်း"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကြွက်သားနံရံ အားနည်းတဲ့နေရာကနေ အူ စတာတွေ ထွက်ပြူလာတာ။",
+"def_en": "When part of an organ such as the bowel pushes through a weak spot in a muscle wall.",
+"def_zh": "腸等器官從肌肉薄弱處突出。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အူကျွံခြင်း",
+"url": "https://hellosayarwon.com/mens-health/mens-health-issues/inguinal-and-femoral-hernia/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=hernia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "hero",
 "en": "hero",
 "zh": "勇士、英雄",
@@ -57153,6 +58531,45 @@
 ],
 "reviewed": false,
 "added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "herpes",
+"en": "herpes",
+"zh": "疱疹",
+"zh_cn": "",
+"term": "ရေယုန်",
+"others": [
+"ရေယုန်ရောဂါ"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အရေပြားမှာ ရေကြည်ဖုလေးတွေ ထွက်တဲ့ ဗိုင်းရပ်စ်ရောဂါ။",
+"def_en": "A virus infection that causes small painful blisters.",
+"def_zh": "引起小水泡的病毒感染。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ရေယုန်",
+"url": "https://hellosayarwon.com/sexual-wellness/more-stis-stds/stis-in-males/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=herpes"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -59058,6 +60475,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hyperglycaemia",
+"en": "hyperglycaemia",
+"zh": "高血糖",
+"zh_cn": "",
+"term": "သွေးတွင်းသကြားဓာတ်မြင့်တက်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွေးထဲက သကြားဓာတ် အရမ်းများနေတာ။",
+"def_en": "Too much sugar in the blood.",
+"def_zh": "血液中的糖分過高。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွေးတွင်းသကြားဓာတ်မြင့်တက်ခြင်း",
+"url": "https://hellosayarwon.com/diabetes/diabetes-complications/hyperglycemia-in-diabetes/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -62914,6 +64362,39 @@
 "sense": 0
 },
 {
+"id": "japanese-encephalitis",
+"en": "Japanese encephalitis",
+"zh": "日本腦炎",
+"zh_cn": "",
+"term": "ဂျပန်ဦးနှောက်ရောင်ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "",
+"def_my": "ခြင်ကနေ ကူးစက်တဲ့ ဦးနှောက်ရောင်ရမ်းရောဂါ။",
+"def_en": "A brain infection spread by mosquitoes.",
+"def_zh": "由蚊子傳播的腦部感染。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဂျပန်ဦးနှောက်ရောင်ရောဂါ",
+"url": "https://hellosayarwon.com/infectious-diseases/infections-from-insects/%e1%80%82%e1%80%bb%e1%80%95%e1%80%94%e1%80%ba%e1%80%a6%e1%80%b8%e1%80%94%e1%80%be%e1%80%b1%e1%80%ac%e1%80%80%e1%80%ba%e1%80%a1%e1%80%99%e1%80%bc%e1%80%be%e1%80%b1%e1%80%b8%e1%80%9b%e1%80%b1/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "japanese-honeysuckle",
 "en": "Japanese honeysuckle",
 "zh": "金銀花 / 忍冬",
@@ -63874,6 +65355,43 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "keratin",
+"en": "keratin",
+"zh": "角蛋白",
+"zh_cn": "",
+"term": "ကဲရာတင်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆံပင်၊ လက်သည်း၊ အရေပြားကို ဖွဲ့စည်းတဲ့ ပရိုတိန်း။",
+"def_en": "The protein that makes up hair, nails and skin.",
+"def_zh": "構成頭髮、指甲和皮膚的蛋白質。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကဲရာတင်",
+"url": "https://hellosayarwon.com/health/things-you-should-know-about-your-nails/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=keratin"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -65453,6 +66971,43 @@
 "sense": 0
 },
 {
+"id": "laser-therapy",
+"en": "laser therapy",
+"zh": "雷射治療",
+"zh_cn": "",
+"term": "လေဆာကုထုံး",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "လေဆာ (laser) + ကုထုံး (treatment)",
+"def_my": "လေဆာရောင်ခြည်ကို သုံးပြီး ကုသတဲ့နည်း။",
+"def_en": "Treatment that uses laser light.",
+"def_zh": "使用雷射光的治療。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — လေဆာကုထုံး",
+"url": "https://hellosayarwon.com/cancer/other-cancers/cancer-penis/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=laser%20therapy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "late-blight",
 "en": "late blight",
 "zh": "晚疫病",
@@ -66211,6 +67766,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — နှစ်ရှည်မြေငှားရမ်းခွင့်",
 "url": "https://www.bbc.com/burmese/articles/c89ng781qvzo"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=leasehold"
 }
 ],
 "reviewed": false,
@@ -67312,6 +68871,43 @@
 "sense": 0
 },
 {
+"id": "leptin",
+"en": "leptin",
+"zh": "瘦素",
+"zh_cn": "",
+"term": "လက်ပ်တင်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗိုက်ပြည့်ပြီလို့ ဦးနှောက်ကို သိစေတဲ့ ဟော်မုန်း။",
+"def_en": "A hormone that tells the brain the body has had enough food.",
+"def_zh": "告訴大腦已經吃飽的荷爾蒙。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — လက်ပ်တင်",
+"url": "https://hellosayarwon.com/healthy-eating/obesity-healthy-eating/main-causes-of-obese/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=leptin"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "lesson",
 "en": "lesson",
 "zh": "功課",
@@ -67468,6 +69064,39 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=leukaemia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "leukocyte",
+"en": "leukocyte (white blood cell)",
+"zh": "白血球",
+"zh_cn": "",
+"term": "သွေးဖြူဥ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ရောဂါပိုးတွေကို တိုက်ဖျက်တဲ့ သွေးဆဲလ်။",
+"def_en": "A blood cell that fights infection.",
+"def_zh": "對抗感染的血球。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွေးဖြူဥ",
+"url": "https://hellosayarwon.com/health/medical-tests-health/home-test-for-urinary-tract-infection-%e1%80%86%e1%80%ae%e1%80%b8%e1%80%9c%e1%80%99%e1%80%b9%e1%80%b8%e1%80%b1%e1%81%be%e1%80%80%e1%80%ac%e1%80%84%e1%80%b9%e1%80%b8%e1%80%95%e1%80%ad%e1%80%af%e1%80%b8/"
 }
 ],
 "reviewed": false,
@@ -71746,6 +73375,45 @@
 "sense": 0
 },
 {
+"id": "malaria",
+"en": "malaria",
+"zh": "瘧疾",
+"zh_cn": "",
+"term": "ငှက်ဖျား",
+"others": [
+"ငှက်ဖျားရောဂါ"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ခြင်ကိုက်လို့ ကူးစက်ပြီး ချမ်းတုန်ဖျားနာတဲ့ ရောဂါ။",
+"def_en": "A disease spread by mosquitoes that causes fever and chills.",
+"def_zh": "蚊子傳播、引起發燒畏寒的疾病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ငှက်ဖျား",
+"url": "https://hellosayarwon.com/infectious-diseases/infections-from-insects/%e1%80%84%e1%80%be%e1%80%80%e1%80%ba%e1%80%96%e1%80%bb%e1%80%ac%e1%80%b8%e1%80%9b%e1%80%b1%e1%80%ac%e1%80%82%e1%80%ab%e1%80%95%e1%80%ad%e1%80%af%e1%80%b8%e1%80%9b%e1%80%be%e1%80%ad%e1%80%90%e1%80%b2/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=malaria"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "malathion",
 "en": "malathion",
 "zh": "馬拉松",
@@ -71944,6 +73612,45 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "mammogram",
+"en": "mammogram",
+"zh": "乳房攝影",
+"zh_cn": "",
+"term": "ရင်သားဓာတ်မှန်",
+"others": [
+"ရင်သားဓာတ်မှန်စစ်ဆေးမှု"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "",
+"def_my": "ရင်သားကင်ဆာ ရှာဖို့ ရိုက်တဲ့ ဓာတ်မှန်။",
+"def_en": "An X-ray of the breast used to look for cancer.",
+"def_zh": "檢查乳癌的乳房X光。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ရင်သားဓာတ်မှန်",
+"url": "https://hellosayarwon.com/cancer/breast-cancer-cancer/self-examination-of-breast-cancer/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=mammogram"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -72710,6 +74417,40 @@
 "sense": 0
 },
 {
+"id": "marijuana",
+"en": "marijuana (cannabis)",
+"zh": "大麻",
+"zh_cn": "",
+"term": "ဆေးခြောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"health",
+"law"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ခြောက်သွေ့ထားတဲ့ ဆေးခြောက်ပင်ရွက်၊ မူးယစ်ဆေးအဖြစ် သောက်ကြတယ်။",
+"def_en": "Dried cannabis leaves and flowers, smoked as a drug.",
+"def_zh": "曬乾的大麻葉與花，常作毒品吸食。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဆေးခြောက်",
+"url": "https://hellosayarwon.com/mens-health/erectile-dysfunction/10-things-that-can-affect-erections/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "massage-manipulate",
 "en": "massage (manipulate)",
 "zh": "按摩",
@@ -73134,6 +74875,45 @@
 "sense": 0
 },
 {
+"id": "melatonin",
+"en": "melatonin",
+"zh": "褪黑激素",
+"zh_cn": "",
+"term": "မယ်လတိုနင်",
+"others": [
+"မက်လတိုနင်"
+],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "အိပ်ချိန်၊ နိုးချိန်ကို ထိန်းပေးတဲ့ ဟော်မုန်း။",
+"def_en": "A hormone that controls the sleep cycle.",
+"def_zh": "調節睡眠週期的荷爾蒙。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — မယ်လတိုနင်",
+"url": "https://hellosayarwon.com/healthy-sleep/insomnia/%e1%80%a1%e1%80%ad%e1%80%95%e1%80%ba%e1%80%99%e1%80%95%e1%80%bb%e1%80%b1%e1%80%ac%e1%80%ba%e1%80%9e%e1%80%b1%e1%80%ac-%e1%80%85%e1%80%ad%e1%80%90%e1%80%b9%e1%80%90%e1%80%87%e1%80%8a%e1%80%99%e1%80%bb/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=melatonin"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "membrane",
 "en": "membrane",
 "zh": "膜",
@@ -73250,6 +75030,75 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "meningitis",
+"en": "meningitis",
+"zh": "腦膜炎",
+"zh_cn": "",
+"term": "ဦးနှောက်အမြှေးရောင်ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဦးနှောက်နဲ့ ကျောရိုးအာရုံကြောကို ဖုံးထားတဲ့ အမြှေး ရောင်ရမ်းတာ။",
+"def_en": "Inflammation of the membranes around the brain and spinal cord.",
+"def_zh": "包覆腦與脊髓的膜發炎。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဦးနှောက်အမြှေးရောင်ရောဂါ",
+"url": "https://hellosayarwon.com/brain-ns/seizure-disorders/%e1%80%a1%e1%80%90%e1%80%80%e1%80%ba%e1%80%9b%e1%80%b1%e1%80%ac%e1%80%82%e1%80%ab-seizure-%e1%80%9d%e1%80%b1%e1%80%92%e1%80%94%e1%80%ac%e1%80%9e%e1%80%8a%e1%80%ba%e1%80%80%e1%80%ad%e1%80%af/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=meningitis"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "menstrual-cup",
+"en": "menstrual cup",
+"zh": "月亮杯",
+"zh_cn": "",
+"term": "ရာသီခွက်",
+"others": [],
+"status": "rec",
+"domains": [
+"health",
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ရာသီ (period) + ခွက် (cup)",
+"def_my": "ရာသီလာချိန် သွေးကို ခံဖို့ ထည့်သုံးတဲ့ ဆီလီကွန်ခွက်ငယ်။",
+"def_en": "A small flexible cup worn to collect blood during a period.",
+"def_zh": "月經期間置入收集經血的柔軟小杯。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ရာသီခွက်",
+"url": "https://hellosayarwon.com/womens-health/menstruation/%e1%80%9b%e1%80%ac%e1%80%9e%e1%80%ae%e1%80%81%e1%80%bd%e1%80%80%e1%80%ba-menstrual-cups-%e1%80%9c%e1%80%b1%e1%80%b8%e1%80%90%e1%80%bd%e1%80%b1%e1%80%a1%e1%80%80%e1%80%bc%e1%80%b1%e1%80%ac%e1%80%84/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -74455,7 +76304,9 @@
 "zh": "偏頭痛",
 "zh_cn": "",
 "term": "ခေါင်းတစ်ခြမ်းကိုက်တဲ့ရောဂါ",
-"others": [],
+"others": [
+"ခေါင်းတစ်ခြမ်းကိုက်ခြင်း"
+],
 "status": "rec",
 "domains": [
 "health"
@@ -76158,6 +78009,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ငွေကြေးဈေးကွက်",
 "url": "https://www.bbc.com/burmese/articles/c4gv7y2zj0xo"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=money%20market"
 }
 ],
 "reviewed": false,
@@ -76721,6 +78576,43 @@
 "sense": 0
 },
 {
+"id": "morphine",
+"en": "morphine",
+"zh": "嗎啡",
+"zh_cn": "",
+"term": "မော်ဖင်း",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘိန်းကနေ ထုတ်တဲ့ အလွန်ပြင်းတဲ့ အကိုက်အခဲပျောက်ဆေး။",
+"def_en": "A strong painkiller made from opium.",
+"def_zh": "由鴉片提煉的強效止痛藥。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — မော်ဖင်း",
+"url": "https://hellosayarwon.com/health/general-health-knowledge/how-long-drugs-stay-in-body/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=morphine"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "mortgage",
 "en": "mortgage (home loan)",
 "zh": "房貸",
@@ -77249,6 +79141,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-08",
+"examples": [],
+"sense": 0
+},
+{
+"id": "mouth-guard",
+"en": "mouth guard",
+"zh": "護齒套",
+"zh_cn": "",
+"term": "သွားစွပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "သွား (tooth) + စွပ် (cover)",
+"def_my": "သွားကို ကာကွယ်ဖို့ ပါးစပ်ထဲ ထည့်ဝတ်တဲ့ အစွပ်။",
+"def_en": "A cover worn over the teeth to protect them.",
+"def_zh": "戴在牙齒上保護牙齒的套子。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွားစွပ်",
+"url": "https://hellosayarwon.com/oral-health/dental-conditions/bruxism-%e1%80%9e%e1%80%bd%e1%80%ac%e1%80%b8%e1%80%80%e1%80%bc%e1%80%ad%e1%80%90%e1%80%ba%e1%80%81%e1%80%bc%e1%80%84%e1%80%ba%e1%80%b8/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -79157,6 +81082,37 @@
 "sense": 0
 },
 {
+"id": "nasal-polyp",
+"en": "nasal polyp",
+"zh": "鼻息肉",
+"zh_cn": "",
+"term": "နှာခေါင်းအသားပို",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နှာခေါင်းအတွင်းမှာ ပေါက်တဲ့ ကင်ဆာမဟုတ်တဲ့ အသားပို။",
+"def_en": "A soft, harmless growth inside the nose.",
+"def_zh": "鼻腔內的良性軟組織增生。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နှာခေါင်းအသားပို",
+"url": "https://hellosayarwon.com/ent/nose-conditions/sinusitis-%e1%80%91%e1%80%ad%e1%80%95%e1%80%ba%e1%80%80%e1%80%95%e1%80%ba%e1%80%94%e1%80%ac%e1%80%9b%e1%80%b1%e1%80%ac%e1%80%82%e1%80%ab/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "nasal-spray",
 "en": "nasal spray",
 "zh": "鼻噴劑",
@@ -79746,6 +81702,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "nebuliser",
+"en": "nebuliser",
+"zh": "霧化器",
+"zh_cn": "",
+"term": "ဆေးငွေ့ရှူစက်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ဆေး (medicine) + ငွေ့ (vapour) + ရှူ (inhale) + စက် (machine)",
+"def_my": "ဆေးရည်ကို အငွေ့ဖြစ်အောင်လုပ်ပြီး ရှူသွင်းပေးတဲ့ စက်။",
+"def_en": "A machine that turns liquid medicine into a mist to breathe in.",
+"def_zh": "把藥液變成霧氣供吸入的機器。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဆေးငွေ့ရှူစက်",
+"url": "https://hellosayarwon.com/respiratory-health/%e1%80%94%e1%80%ac%e1%80%90%e1%80%ac%e1%80%9b%e1%80%be%e1%80%8a%e1%80%ba%e1%80%a1%e1%80%86%e1%80%af%e1%80%90%e1%80%ba%e1%80%9b%e1%80%b1%e1%80%ac%e1%80%82%e1%80%ab-copd-%e1%80%9c%e1%80%b0%e1%80%94/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -80656,6 +82645,46 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "nicotine",
+"en": "nicotine",
+"zh": "尼古丁",
+"zh_cn": "",
+"term": "နီကိုတင်း",
+"others": [
+"နီကိုတင်းဓာတ်"
+],
+"status": "open",
+"domains": [
+"health",
+"chem"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆေးလိပ်ထဲမှာ ပါပြီး စွဲလမ်းစေတဲ့ ဓာတ်။",
+"def_en": "The addictive chemical in tobacco.",
+"def_zh": "菸草中使人成癮的物質。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နီကိုတင်း",
+"url": "https://hellosayarwon.com/healthy-habits/quit-smoking-healthy-habits/death-rate-rise-cause-of-vape/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=nicotine"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -83338,6 +85367,37 @@
 "sense": 0
 },
 {
+"id": "oral-thrush",
+"en": "oral thrush",
+"zh": "鵝口瘡",
+"zh_cn": "",
+"term": "ခံတွင်းမှိုရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပါးစပ်ထဲမှာ မှိုကြောင့် အဖြူကွက်တွေ ဖြစ်တာ။",
+"def_en": "A fungal infection causing white patches in the mouth.",
+"def_zh": "口腔黴菌感染，出現白斑。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ခံတွင်းမှိုရောဂါ",
+"url": "https://hellosayarwon.com/oral-health/gum-mouth-diseases/burning-mouth-syndrome-%e1%80%81%e1%80%b6%e1%80%90%e1%80%bd%e1%80%84%e1%80%ba%e1%80%b8%e1%80%a1%e1%80%95%e1%80%b0%e1%80%9c%e1%80%b1%e1%80%ac%e1%80%84%e1%80%ba%e1%80%81%e1%80%bc%e1%80%84%e1%80%ba/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "orange-colour",
 "en": "orange (colour)",
 "zh": "橘色",
@@ -84218,6 +86278,43 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အရိုးပွရောဂါ",
 "url": "https://hellosayarwon.com/healthy-eating/nutrition-facts/mulberries/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "otoscope",
+"en": "otoscope",
+"zh": "耳鏡",
+"zh_cn": "",
+"term": "နားကြည့်မှန်ပြောင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "နား (ear) + ကြည့် (look) + မှန်ပြောင်း (scope)",
+"def_my": "နားထဲကို ကြည့်ဖို့ ဆရာဝန်သုံးတဲ့ မီးပါ ကိရိယာ။",
+"def_en": "A lighted tool doctors use to look inside the ear.",
+"def_zh": "醫生檢查耳內用的帶燈器具。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နားကြည့်မှန်ပြောင်း",
+"url": "https://hellosayarwon.com/health/medical-tests-health/home-ear-examination-%e1%80%a1%e1%80%ad%e1%80%99%e1%80%b9%e1%80%90%e1%80%bc%e1%80%84%e1%80%b9%e1%80%b8-%e1%80%94%e1%80%ac%e1%80%b8%e1%80%85%e1%80%85%e1%80%b9%e1%80%b1%e1%80%86%e1%80%b8%e1%80%94/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=otoscope"
 }
 ],
 "reviewed": false,
@@ -85185,6 +87282,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: RFA မြန်မာဌာန — စက်တပ်လေထီး",
 "url": "https://www.rfa.org/burmese/news/2026/11/25/three-killed-eight-injured-ayadaw-full-moon-day-airstrike/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=paramotor"
 }
 ],
 "reviewed": false,
@@ -87479,6 +89580,37 @@
 "sense": 0
 },
 {
+"id": "peripheral-neuropathy",
+"en": "peripheral neuropathy",
+"zh": "周邊神經病變",
+"zh_cn": "",
+"term": "အစွန်အဖျားအာရုံကြောရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လက်၊ ခြေ စတဲ့ အစွန်ပိုင်း အာရုံကြောတွေ ပျက်စီးပြီး ထုံကျင်၊ နာကျင်တာ။",
+"def_en": "Damage to the nerves in the hands and feet, causing numbness or pain.",
+"def_zh": "手腳末梢神經受損，造成麻木或疼痛。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အစွန်အဖျားအာရုံကြောရောဂါ",
+"url": "https://hellosayarwon.com/diabetes/diabetes-complications/%e1%80%86%e1%80%ae%e1%80%b8%e1%80%81%e1%80%ba%e1%80%b3%e1%80%ad%e1%80%b1%e1%80%94%e1%80%ac%e1%80%80%e1%80%b9%e1%80%86%e1%80%80%e1%80%b9%e1%80%90%e1%80%bc%e1%80%b2-%e1%80%a1%e1%80%ac%e1%80%9b%e1%80%af/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "periscope",
 "en": "periscope",
 "zh": "潛望鏡",
@@ -87822,6 +89954,41 @@
 "def_my": "ပစ္စည်းတစ်ခု ဘယ်လောက် ချဉ်သလဲ၊ ငံသလဲ ပြတဲ့ တိုင်းတာချက် (၀ ကနေ ၁၄)။",
 "def_en": "A measure of how acidic or alkaline something is (0 to 14).",
 "def_zh": "表示酸鹼程度的數值，0 到 14（酸鹼值）。",
+"sense": 0
+},
+{
+"id": "pharyngitis",
+"en": "pharyngitis",
+"zh": "咽喉炎",
+"zh_cn": "",
+"term": "လည်ချောင်းရောင်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လည်ချောင်း ရောင်ပြီး နာတာ။",
+"def_en": "Inflammation of the throat, causing a sore throat.",
+"def_zh": "喉嚨發炎疼痛。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — လည်ချောင်းရောင်ခြင်း",
+"url": "https://hellosayarwon.com/ent/throat-conditions/%e1%80%9c%e1%80%8a%e1%80%ba%e1%80%81%e1%80%bb%e1%80%b1%e1%80%ac%e1%80%84%e1%80%ba%e1%80%b8%e1%80%94%e1%80%ac%e1%80%81%e1%80%bc%e1%80%84%e1%80%ba%e1%80%b8/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=pharyngitis"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
 "sense": 0
 },
 {
@@ -88996,6 +91163,45 @@
 "sense": 1
 },
 {
+"id": "pistachio",
+"en": "pistachio",
+"zh": "開心果",
+"zh_cn": "",
+"term": "ပီစတာချီအို",
+"others": [
+"ရင်ကွဲသီး"
+],
+"status": "both",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "အခွံပွင့်နေတဲ့ အစိမ်းရောင်အဆံ စားလို့ရတဲ့ သစ်စေ့။",
+"def_en": "A green nut in a hard shell that splits open.",
+"def_zh": "硬殼裂開、果仁綠色的堅果。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ပီစတာချီအို",
+"url": "https://hellosayarwon.com/healthy-eating/other-healthy-eating-tips/%e1%80%95%e1%80%84%e1%80%ba%e1%80%95%e1%80%94%e1%80%ba%e1%80%b8%e1%80%94%e1%80%bd%e1%80%99%e1%80%ba%e1%80%b8%e1%80%94%e1%80%9a%e1%80%ba%e1%80%81%e1%80%bc%e1%80%84%e1%80%ba%e1%80%b8%e1%80%a1%e1%80%90/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=pistachio"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "pistol",
 "en": "pistol",
 "zh": "",
@@ -89636,6 +91842,43 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "platelet",
+"en": "platelet",
+"zh": "血小板",
+"zh_cn": "",
+"term": "သွေးမွှားဥ",
+"others": [
+"သွေးတိတ်ဆဲလ်"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွေးထွက်တဲ့အခါ သွေးခဲအောင် ကူညီတဲ့ သွေးထဲက ဆဲလ်ငယ်။",
+"def_en": "A tiny blood cell that helps blood clot.",
+"def_zh": "幫助血液凝固的微小血球。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွေးမွှားဥ",
+"url": "https://hellosayarwon.com/skin-health/other-skin-diseases/%e1%80%a1%e1%80%9b%e1%80%b1%e1%80%95%e1%80%bc%e1%80%ac%e1%80%b8%e1%80%a1%e1%80%94%e1%80%ae%e1%81%8a%e1%80%81%e1%80%9b%e1%80%99%e1%80%ba%e1%80%b8-%e1%80%a1%e1%80%85%e1%80%80%e1%80%ba%e1%80%a1%e1%80%80/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=platelet"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -91506,6 +93749,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — အများကြိုက်ဝါဒီ",
 "url": "https://www.bbc.com/burmese/articles/cwyelrpw7njo"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=populist"
 }
 ],
 "reviewed": false,
@@ -93775,6 +96022,39 @@
 "sense": 0
 },
 {
+"id": "prostate",
+"en": "prostate gland",
+"zh": "攝護腺（前列腺）",
+"zh_cn": "",
+"term": "သုတ်လွှတ်ဂလင်း",
+"others": [
+"ပရော့စတိတ်"
+],
+"status": "both",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ယောက်ျားတွေရဲ့ ဆီးအိမ်အောက်က သုတ်ရည်ထုတ်တဲ့ ဂလင်း။",
+"def_en": "A gland below the bladder in men that helps make semen.",
+"def_zh": "男性膀胱下方、參與製造精液的腺體。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သုတ်လွှတ်ဂလင်း",
+"url": "https://hellosayarwon.com/mens-health/mens-hormone-issues/low-testosterone-explained-how-do-you-know-when-levels-are-too-low/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "prostitute",
 "en": "prostitute",
 "zh": "性工作者",
@@ -94247,6 +96527,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "psychotherapy",
+"en": "psychotherapy",
+"zh": "心理治療",
+"zh_cn": "",
+"term": "စကားပြောကုသနည်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိတ်ပညာရှင်နဲ့ စကားပြောပြီး စိတ်ပိုင်းဆိုင်ရာ ပြဿနာတွေကို ကုသတဲ့နည်း။",
+"def_en": "Treating mental problems by talking with a trained professional.",
+"def_zh": "透過與專業人員談話治療心理問題。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — စကားပြောကုသနည်း",
+"url": "https://hellosayarwon.com/healthy-mind/suicide-prevention/what-are-warning-signs-for-suicide/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=psychotherapy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -97878,6 +100193,39 @@
 "sense": 0
 },
 {
+"id": "respiratory-system",
+"en": "respiratory system",
+"zh": "呼吸系統",
+"zh_cn": "",
+"term": "အသက်ရှူစနစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "",
+"def_my": "နှာခေါင်း၊ လေပြွန်၊ အဆုတ် စတဲ့ အသက်ရှူတဲ့ အင်္ဂါများ။",
+"def_en": "The organs used for breathing, such as the nose, airways and lungs.",
+"def_zh": "鼻、氣管、肺等呼吸器官。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အသက်ရှူစနစ်",
+"url": "https://hellosayarwon.com/health/general-health-knowledge/bodilyfunctions-you-shouldnt-hold-in/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "responsiveness",
 "en": "responsiveness",
 "zh": "回應性",
@@ -99767,6 +102115,44 @@
 "sense": 0
 },
 {
+"id": "rose-water",
+"en": "rose water",
+"zh": "玫瑰水",
+"zh_cn": "",
+"term": "နှင်းဆီရည်",
+"others": [],
+"status": "rec",
+"domains": [
+"health",
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "နှင်းဆီပွင့်ကို ရေနဲ့ပေါင်းခံပြီး ထုတ်ထားတဲ့ အမွှေးရည်။",
+"def_en": "Scented water made by soaking or distilling rose petals.",
+"def_zh": "用玫瑰花瓣浸泡或蒸餾製成的香水。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နှင်းဆီရည်",
+"url": "https://hellosayarwon.com/skin-health/skin-care-cleansing/%e1%80%9e%e1%80%84%e1%80%b9%e1%80%b7%e1%80%a1%e1%80%9e%e1%80%ac%e1%80%b8%e1%80%a1%e1%80%9b%e1%80%8a%e1%80%b9%e1%80%a1%e1%80%90%e1%80%bc%e1%80%80%e1%80%b9-%e1%80%b1%e1%80%80%e1%80%ac%e1%80%84%e1%80%b9/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=rose%20water"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "rose-apple",
 "en": "rose-apple",
 "zh": "蒲桃",
@@ -100178,6 +102564,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "rubella",
+"en": "rubella (German measles)",
+"zh": "德國麻疹",
+"zh_cn": "",
+"term": "ဂျာမန်ဝက်သက်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "ဂျာမန် (German) + ဝက်သက် (measles)",
+"def_my": "အဖုအနီလေးတွေ ထွက်တဲ့ ဗိုင်းရပ်စ်ရောဂါ၊ ကိုယ်ဝန်ဆောင်တွေအတွက် အန္တရာယ်ရှိတယ်။",
+"def_en": "A virus illness with a rash, dangerous in pregnancy.",
+"def_zh": "伴隨紅疹的病毒病，對孕婦危險。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဂျာမန်ဝက်သက်",
+"url": "https://hellosayarwon.com/health/need-to-know-about-infectious-disease/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -101214,6 +103633,39 @@
 "sense": 0
 },
 {
+"id": "saline",
+"en": "saline (salt solution)",
+"zh": "生理食鹽水",
+"zh_cn": "",
+"term": "ဆားရည်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆားနဲ့ရေ ရောထားတဲ့ ဆေးဘက်သုံး အရည်။",
+"def_en": "A salt and water solution used in medicine.",
+"def_zh": "醫療用的鹽水溶液。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဆားရည်",
+"url": "https://hellosayarwon.com/health/medical-procedures-and-surgeries/side-effects-of-breast-augmentation/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "salinity",
 "en": "salinity",
 "zh": "鹽度",
@@ -101646,6 +104098,41 @@
 "sense": 0
 },
 {
+"id": "sarcopenia",
+"en": "sarcopenia",
+"zh": "肌少症",
+"zh_cn": "",
+"term": "ကြွက်သားလျော့ပါးလာမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အသက်ကြီးလာတာနဲ့အမျှ ကြွက်သားနဲ့ ခွန်အား လျော့လာတာ။",
+"def_en": "Loss of muscle and strength with age.",
+"def_zh": "隨年齡增長肌肉量與力量流失。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကြွက်သားလျော့ပါးလာမှု",
+"url": "https://hellosayarwon.com/healthy-aging/24865-%e1%80%9e%e1%80%80%e1%80%ba%e1%80%80%e1%80%bc%e1%80%ae%e1%80%b8%e1%80%9b%e1%80%bd%e1%80%9a%e1%80%ba%e1%80%a1%e1%80%ad%e1%80%af%e1%80%90%e1%80%bd%e1%80%b1%e1%80%99%e1%80%be%e1%80%ac-%e1%80%bc/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=sarcopenia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "sarong",
 "en": "sarong",
 "zh": "紗籠",
@@ -102020,6 +104507,43 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "scabies",
+"en": "scabies",
+"zh": "疥瘡",
+"zh_cn": "",
+"term": "ဝဲခြောက်ယားနာ",
+"others": [
+"ဝဲနာ"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဝဲပိုးလေးတွေကြောင့် အရေပြား အလွန်ယားတဲ့ ကူးစက်ရောဂါ။",
+"def_en": "A very itchy skin condition caused by tiny mites.",
+"def_zh": "由疥蟎引起、奇癢的傳染性皮膚病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဝဲခြောက်ယားနာ",
+"url": "https://hellosayarwon.com/mens-health/mens-health-issues/%e1%80%80%e1%80%ad%e1%80%af%e1%80%80%e1%80%ad%e1%80%af%e1%80%90%e1%80%bd%e1%80%b1%e1%80%a1%e1%80%90%e1%80%bd%e1%80%80%e1%80%ba-%e1%80%80%e1%80%bb%e1%80%94%e1%80%ba%e1%80%b8%e1%80%99%e1%80%ac%e1%80%9b/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=scabies"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -107406,6 +109930,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — စမတ်နာရီ",
 "url": "https://www.bbc.com/burmese/articles/c8d2r58nn3vo"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=smartwatch"
 }
 ],
 "reviewed": false,
@@ -114215,6 +116743,37 @@
 "sense": 10
 },
 {
+"id": "swine-flu",
+"en": "swine flu (H1N1)",
+"zh": "豬流感",
+"zh_cn": "",
+"term": "ဝက်တုပ်ကွေး",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဝက်ကနေ စတင်ခဲ့တဲ့ H1N1 တုပ်ကွေး။",
+"def_en": "A type of influenza (H1N1) that first came from pigs.",
+"def_zh": "最初源自豬的H1N1型流感。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဝက်တုပ်ကွေး",
+"url": "https://hellosayarwon.com/respiratory-health/influenza/h1n1-%e1%80%b1%e1%80%81%e1%81%9a-%e1%81%80%e1%80%80%e1%80%b9%e1%80%90%e1%80%af%e1%80%95%e1%80%b9%e1%80%b1%e1%80%80%e1%80%bc%e1%80%b8/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "swing-mechanical-device",
 "en": "swing (mechanical device)",
 "zh": "鞦韆",
@@ -114661,6 +117220,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "systolic-pressure",
+"en": "systolic blood pressure",
+"zh": "收縮壓",
+"zh_cn": "",
+"term": "အပေါ်သွေး",
+"others": [
+"အပေါ်သွေးပေါင်ချိန်"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "နှလုံးခုန်ချိန် သွေးကြောထဲက ဖိအား၊ သွေးပေါင်ချိန်ရဲ့ အပေါ်ဂဏန်း။",
+"def_en": "The pressure in the arteries when the heart beats; the top number of a blood pressure reading.",
+"def_zh": "心臟收縮時的動脈壓，血壓讀數的上面數字。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အပေါ်သွေး",
+"url": "https://hellosayarwon.com/heart-health/hypertension-heart-health/pulse-pressure/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -116119,6 +118713,43 @@
 "sense": 0
 },
 {
+"id": "tendon",
+"en": "tendon",
+"zh": "肌腱",
+"zh_cn": "",
+"term": "အရွတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "ကြွက်သားကို အရိုးနဲ့ ဆက်ထားတဲ့ ခိုင်ခံ့တဲ့ ကြိုး။",
+"def_en": "A tough cord that joins a muscle to a bone.",
+"def_zh": "連接肌肉與骨骼的強韌組織。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အရွတ်",
+"url": "https://hellosayarwon.com/orthopedics-musculoskeletal/other-joint-tendon-diseases/tendon-and-ligaments/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=tendon"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "tennis",
 "en": "tennis",
 "zh": "",
@@ -117090,6 +119721,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: RFA မြန်မာဌာန — အကြံပေးအဖွဲ့",
 "url": "https://www.rfa.org/burmese/news/2026/10/01/myanmar-burmese-military-trump-xi-china-min-zin/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=think%20tank"
 }
 ],
 "reviewed": false,
@@ -118712,6 +121347,43 @@
 "sense": 13
 },
 {
+"id": "tourniquet",
+"en": "tourniquet",
+"zh": "止血帶",
+"zh_cn": "",
+"term": "သွေးထိန်းစည်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "သွေး (blood) + ထိန်း (stop) + စည်း (band)",
+"def_my": "သွေးထွက်မများအောင် လက်၊ ခြေကို တင်းတင်းစည်းတဲ့ ကြိုး။",
+"def_en": "A band tied tightly around a limb to stop bleeding.",
+"def_zh": "綁緊四肢止血的帶子。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွေးထိန်းစည်း",
+"url": "https://hellosayarwon.com/sexual-wellness/sex-tips/things-you-need-to-know-about-penis-size/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=tourniquet"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "towel",
 "en": "towel",
 "zh": "毛巾",
@@ -120056,6 +122728,44 @@
 "sense": 0
 },
 {
+"id": "triglyceride",
+"en": "triglyceride",
+"zh": "三酸甘油酯",
+"zh_cn": "",
+"term": "ထရိုင်ဂလစ်စရိုက်",
+"others": [],
+"status": "open",
+"domains": [
+"health",
+"chem"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "သွေးထဲမှာ ရှိတဲ့ အဆီအမျိုးအစား၊ များရင် နှလုံးရောဂါ ဖြစ်နိုင်ခြေ မြင့်တယ်။",
+"def_en": "A type of fat in the blood; high levels raise heart risk.",
+"def_zh": "血液中的一種脂肪，過高增加心臟病風險。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ထရိုင်ဂလစ်စရိုက်",
+"url": "https://hellosayarwon.com/heart-health/cholesterol/cholesterol-and-triglycerides-tests-%e1%80%80%e1%80%ad%e1%80%af%e1%80%9c%e1%80%80%e1%80%b9%e1%80%85%e1%80%91%e1%80%b1%e1%80%9b%e1%80%ac-%e1%80%94%e1%80%b2%e1%82%94-%e1%80%91%e1%82%90%e1%80%ad%e1%80%af/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=triglyceride"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "trip",
 "en": "trip",
 "zh": "旅行、行程",
@@ -120894,6 +123604,40 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ultraviolet",
+"en": "ultraviolet (UV)",
+"zh": "紫外線",
+"zh_cn": "",
+"term": "ခရမ်းလွန်ရောင်ခြည်",
+"others": [],
+"status": "rec",
+"domains": [
+"health",
+"tech"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "",
+"def_my": "မျက်စိနဲ့ မမြင်ရတဲ့ နေရောင်ခြည်ထဲက အရေပြားကို လောင်စေနိုင်တဲ့ ရောင်ခြည်။",
+"def_en": "Invisible light from the sun that can burn the skin.",
+"def_zh": "陽光中肉眼看不見、會曬傷皮膚的光。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ခရမ်းလွန်ရောင်ခြည်",
+"url": "https://hellosayarwon.com/skin-health/other-skin-diseases/%e1%80%9e%e1%80%90%e1%80%ad%e1%80%91%e1%80%ac%e1%80%b8%e1%80%9b%e1%80%99%e1%80%9a%e1%80%b9%e1%80%b7-%e1%80%81%e1%80%9b%e1%80%99%e1%80%b9%e1%80%b8%e1%80%9c%e1%80%bc%e1%80%94%e1%80%b9%e1%80%b1%e1%80%9b/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -122128,6 +124872,43 @@
 "def_my": "လုပ်ငန်းရဲ့ တကယ့်တန်ဖိုးထက် ဈေးနိမ့်တယ်လို့ ထင်ရတဲ့ ရှယ်ယာ ဝယ်ခြင်း။",
 "def_en": "Buying shares that seem priced below what the business is really worth.",
 "def_zh": "買進價格看起來低於公司真正價值的股票。"
+},
+{
+"id": "vanilla",
+"en": "vanilla",
+"zh": "香草（香莢蘭）",
+"zh_cn": "",
+"term": "ဗနီလာ",
+"others": [],
+"status": "open",
+"domains": [
+"daily"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "မုန့်၊ ရေခဲမုန့်တွေမှာ အနံ့ပေးဖို့ သုံးတဲ့ သစ်ခွပင်တစ်မျိုးရဲ့ အတောင့်။",
+"def_en": "A flavouring from the pods of a tropical orchid, used in sweets.",
+"def_zh": "熱帶蘭科植物豆莢製成的香料，用於甜點。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဗနီလာ",
+"url": "https://hellosayarwon.com/healthy-eating/other-healthy-eating-tips/foods-for-love/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=vanilla"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
 },
 {
 "id": "vapidly",
@@ -126097,6 +128878,43 @@
 "sense": 0
 },
 {
+"id": "whitehead",
+"en": "whitehead",
+"zh": "白頭粉刺",
+"zh_cn": "",
+"term": "အဆီဖု",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အရေပြားအောက်မှာ အဆီပိတ်ပြီး ထိပ်ဖြူနေတဲ့ အဖုလေး။",
+"def_en": "A small clogged pore with a white top.",
+"def_zh": "毛孔阻塞、頂端發白的小丘疹。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အဆီဖု",
+"url": "https://hellosayarwon.com/skin-health/acne-skin-health/cc-acne/"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=whitehead"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "whitelist",
 "en": "whitelist",
 "zh": "白名單",
@@ -126123,6 +128941,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: BBC News မြန်မာ — ခွင့်ပြုစာရင်း",
 "url": "https://www.bbc.com/burmese/articles/c5yw4kqzjvdo"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=whitelist"
 }
 ],
 "reviewed": false,
