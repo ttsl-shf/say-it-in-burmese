@@ -23193,6 +23193,41 @@
 "sense": 0
 },
 {
+"id": "civil-disobedience-movement",
+"en": "civil disobedience movement (CDM)",
+"zh": "公民不服從運動（CDM）",
+"zh_cn": "",
+"term": "အကြမ်းမဖက်အာဏာဖီဆန်ရေးလှုပ်ရှားမှု",
+"others": [
+"CDM"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "အကြမ်းမဖက် (non-violent) + အာဏာဖီဆန်ရေး (defying authority) + လှုပ်ရှားမှု (movement)",
+"def_my": "အစိုးရအာဏာကို အကြမ်းမဖက်ဘဲ မနာခံဘဲ ဆန့်ကျင်တဲ့ လှုပ်ရှားမှု။",
+"def_en": "A non-violent movement of refusing to obey or work for those in power.",
+"def_zh": "以非暴力方式拒絕服從當權者的運動。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာဌာန — အကြမ်းမဖက်အာဏာဖီဆန်ရေးလှုပ်ရှားမှု",
+"url": "https://www.rfa.org/burmese/news/2026/11/11/nug-knu-dispute-junta-claims-of-capturing-military-headquarters/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "civil-liberties",
 "en": "civil liberties",
 "zh": "公民自由",
@@ -55632,6 +55667,39 @@
 "sense": 0
 },
 {
+"id": "gyrocopter",
+"en": "gyrocopter",
+"zh": "旋翼機",
+"zh_cn": "",
+"term": "ဂျိုင်ရိုကော်ပတာ",
+"others": [],
+"status": "open",
+"domains": [
+"transport"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "အပေါ်က လေတိုက်လို့ လည်တဲ့ ပန်ကာနဲ့ ပျံတဲ့ လေယာဉ်ငယ်။",
+"def_en": "A small aircraft lifted by a freely spinning rotor and pushed by a propeller.",
+"def_zh": "靠自由旋轉旋翼升空、螺旋槳推進的小型飛機。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာဌာန — ဂျိုင်ရိုကော်ပတာ",
+"url": "https://www.rfa.org/burmese/news/2026/11/08/eleven-civilians-killed-in-junta-airstrikes-on-school-and-homes-in-kani-township/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "hack",
 "en": "hack",
 "zh": "",
@@ -72861,6 +72929,42 @@
 "sense": 0
 },
 {
+"id": "memorandum-of-understanding",
+"en": "memorandum of understanding (MOU)",
+"zh": "合作備忘錄（MOU）",
+"zh_cn": "",
+"term": "နားလည်မှုစာချွန်လွှာ",
+"others": [
+"MOU"
+],
+"status": "rec",
+"domains": [
+"civic",
+"law"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "နားလည်မှု (understanding) + စာချွန်လွှာ (memorandum)",
+"def_my": "နှစ်ဖက် သဘောတူထားတာကို ရေးထားတဲ့ စာချုပ်မဆန်သေးတဲ့ စာတမ်း။",
+"def_en": "A written record of what two sides have agreed, usually not a binding contract.",
+"def_zh": "記錄雙方共識、通常不具約束力的文件。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာဌာန — နားလည်မှုစာချွန်လွှာ",
+"url": "https://www.rfa.org/burmese/news/2026/11/02/junta-backed-government-discusses-plan-to-ship-russian-gas-to-thailand-via-dawei/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "menagerie",
 "en": "menagerie",
 "zh": "動物園",
@@ -84707,6 +84811,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "paramotor",
+"en": "paramotor",
+"zh": "動力飛行傘",
+"zh_cn": "",
+"term": "စက်တပ်လေထီး",
+"others": [],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "စက် (engine) + တပ် (fitted) + လေထီး (parachute)",
+"def_my": "နောက်ကျောမှာ စက်ပန်ကာ တပ်ထားတဲ့ လေထီးနဲ့ ပျံသန်းတဲ့ ကိရိယာ။",
+"def_en": "A paraglider powered by a motor and propeller worn on the pilot's back.",
+"def_zh": "背負引擎螺旋槳飛行的動力滑翔傘。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာဌာန — စက်တပ်လေထီး",
+"url": "https://www.rfa.org/burmese/news/2026/11/25/three-killed-eight-injured-ayadaw-full-moon-day-airstrike/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -116478,6 +116615,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "think-tank",
+"en": "think tank",
+"zh": "智庫",
+"zh_cn": "",
+"term": "အကြံပေးအဖွဲ့",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "အကြံပေး (advisory) + အဖွဲ့ (group)",
+"def_my": "မူဝါဒရေးရာ သုတေသနလုပ်ပြီး အကြံဉာဏ်ပေးတဲ့ အဖွဲ့။",
+"def_en": "An organisation that researches policy and gives advice.",
+"def_zh": "研究政策並提供建議的機構。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: RFA မြန်မာဌာန — အကြံပေးအဖွဲ့",
+"url": "https://www.rfa.org/burmese/news/2026/10/01/myanmar-burmese-military-trump-xi-china-min-zin/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
