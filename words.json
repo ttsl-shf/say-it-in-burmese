@@ -5221,13 +5221,20 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ငမြှောင်တောင်",
 "url": "https://www.greenwaymyanmar.com/articles/farming/corn_cultivation_techniques"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ငမြောင်တောင်",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
 }
 ],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ငမြောင်တောင်",
+"ပိုးနဂါး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -5751,6 +5758,37 @@
 "def_my": "နုနုလေး အညွန့်ကို စားတဲ့ ဟင်းသီးဟင်းရွက်။",
 "def_en": "A vegetable whose young shoots are eaten.",
 "def_zh": "吃嫩莖的蔬菜（蘆筍）。",
+"sense": 0
+},
+{
+"id": "assassin-bug",
+"en": "assassin bug",
+"zh": "獵椿象",
+"zh_cn": "",
+"term": "ပိုးစားကြမ်းပိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တခြား အင်းဆက်တွေကို စားတဲ့ ကြမ်းပိုး၊ ဖျက်ပိုးတွေရဲ့ သဘာဝရန်သူ။",
+"def_en": "A predatory bug that eats other insects, a natural enemy of pests.",
+"def_zh": "捕食其他昆蟲的椿象，是害蟲的天敵。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပိုးစားကြမ်းပိုး",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
 "sense": 0
 },
 {
@@ -9504,6 +9542,37 @@
 "sense": 0
 },
 {
+"id": "biopesticide",
+"en": "biopesticide",
+"zh": "生物農藥",
+"zh_cn": "",
+"term": "ဇီဝပိုးသတ်ဆေး",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဘက်တီးရီးယား၊ ဗိုင်းရပ်စ်၊ အပင် စတဲ့ သက်ရှိကနေ လုပ်တဲ့ ပိုးသတ်ဆေး။",
+"def_en": "A pesticide made from living things such as bacteria, viruses or plants.",
+"def_zh": "以細菌、病毒或植物等生物製成的農藥。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဇီဝပိုးသတ်ဆေး",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "biosecurity",
 "en": "biosecurity",
 "zh": "生物安全",
@@ -12716,12 +12785,19 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဘီတီ",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Bacillus thuringiensis",
-"others": [],
+"others": [
+"ဘီတီ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -18210,6 +18286,37 @@
 "def_my": "ပုစွန်၊ ဂဏန်း အခွံကနေ ထုတ်ယူတဲ့ ဒြပ်၊ အပင် ကာကွယ်ဖို့ သုံးတယ်။",
 "def_en": "A substance made from shrimp and crab shells, used to protect plants.",
 "def_zh": "從蝦蟹殼提取的物質，可用來保護植物（殼聚糖）。",
+"sense": 0
+},
+{
+"id": "chlorantraniliprole",
+"en": "chlorantraniliprole",
+"zh": "氯蟲苯甲醯胺",
+"zh_cn": "",
+"term": "ကလိုရမ်ထရမ်နိလီပရိုး",
+"others": [],
+"status": "open",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပိုးတုံးလုံးတွေကို နှိမ်ဖို့ သုံးတဲ့ ဒိုင်အေမိုက်အုပ်စု ပိုးသတ်ဆေး။",
+"def_en": "An insecticide of the diamide group used against caterpillars.",
+"def_zh": "二醯胺類殺蟲劑，用來防治鱗翅目幼蟲。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ကလိုရမ်ထရမ်နိလီပရိုး",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
 "sense": 0
 },
 {
@@ -26658,12 +26765,19 @@
 ],
 "form": "",
 "note_zh": "",
-"refs": [],
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဖယောင်းလွှာ",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"ဖယောင်းလွှာ"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -26760,6 +26874,37 @@
 "def_my": "နေရောင်ကို သုံးပြီး အစာ ချက်နိုင်တဲ့ အစိမ်းပြာရောင် ဘက်တီးရီးယား၊ နိုက်ထရိုဂျင် ဖမ်းနိုင်တဲ့ အမျိုးလည်း ရှိတယ်။",
 "def_en": "Blue-green bacteria that make food from sunlight; some fix nitrogen.",
 "def_zh": "能行光合作用的藍綠色細菌，有些能固氮（藍菌）。",
+"sense": 0
+},
+{
+"id": "cyantraniliprole",
+"en": "cyantraniliprole",
+"zh": "氰蟲醯胺",
+"zh_cn": "",
+"term": "ဆိုင်ယမ်ထရာနိလီပရိုး",
+"others": [],
+"status": "open",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကိုက်စားပိုး၊ စုပ်စားပိုးတွေကို နှိမ်တဲ့ ဒိုင်အေမိုက် ပိုးသတ်ဆေး။",
+"def_en": "A diamide insecticide against chewing and sucking pests.",
+"def_zh": "防治咀嚼式和刺吸式害蟲的二醯胺類殺蟲劑。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဆိုင်ယမ်ထရာနိလီပရိုး",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
 "sense": 0
 },
 {
@@ -35332,6 +35477,37 @@
 "def_my": "အင်တာနက်ကနေ ပို့တဲ့ စာ။",
 "def_en": "A message sent over the internet.",
 "def_zh": "透過網路傳送的信件（電子郵件）。",
+"sense": 0
+},
+{
+"id": "emamectin-benzoate",
+"en": "emamectin benzoate",
+"zh": "甲氨基阿維菌素苯甲酸鹽",
+"zh_cn": "",
+"term": "အီမာမက်တင်ဘန်ဇိုရိတ်",
+"others": [],
+"status": "open",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေထဲက ဘက်တီးရီးယားကနေ ထုတ်ပြီး ပိုးတုံးလုံးနှိမ်ဖို့ သုံးတဲ့ ပိုးသတ်ဆေး။",
+"def_en": "An insecticide made from a soil bacterium, used against caterpillars.",
+"def_zh": "源自土壤細菌、用來防治毛蟲的殺蟲劑。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အီမာမက်တင်ဘန်ဇိုရိတ်",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
 "sense": 0
 },
 {
@@ -50770,6 +50946,37 @@
 "sense": 0
 },
 {
+"id": "indoxacarb",
+"en": "indoxacarb",
+"zh": "因得克",
+"zh_cn": "",
+"term": "အင်ဒိုဇာကပ်",
+"others": [],
+"status": "open",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပိုးတုံးလုံးတွေ မစားနိုင်အောင် လုပ်တဲ့ ပိုးသတ်ဆေး။",
+"def_en": "An insecticide that stops caterpillars feeding.",
+"def_zh": "使毛蟲停止取食的殺蟲劑。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အင်ဒိုဇာကပ်",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "induce",
 "en": "induce",
 "zh": "",
@@ -51546,6 +51753,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "integrated-pest-management",
+"en": "integrated pest management",
+"zh": "害蟲綜合管理（IPM）",
+"zh_cn": "",
+"term": "ဘက်စုံပိုးမွှားကာကွယ်နှိမ်နင်းနည်း",
+"others": [
+"IPM"
+],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိုက်ပျိုးနည်း၊ စောင့်ကြည့်ခြင်း၊ သဘာဝရန်သူ နဲ့ လိုမှသာ ပိုးသတ်ဆေး ပေါင်းသုံးပြီး ပိုးမွှား နှိမ်နင်းနည်း။",
+"def_en": "Controlling pests by combining farming methods, monitoring, natural enemies and, only when needed, pesticides.",
+"def_zh": "結合耕作方法、監測、天敵，必要時才用農藥來防治害蟲。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဘက်စုံပိုးမွှားကာကွယ်နှိမ်နင်းနည်း",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -54771,6 +55011,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ပိုးတီ",
 "url": "https://www.greenwaymyanmar.com/articles/health/llish_fish_to_healthy"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လောက်ကောင်",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
 }
 ],
 "wf": [],
@@ -54778,7 +55022,8 @@
 "note_en": "",
 "sci": "",
 "others": [
-"ပိုးတီ"
+"ပိုးတီ",
+"လောက်ကောင်"
 ],
 "reviewed": false,
 "added": "",
@@ -57368,6 +57613,37 @@
 "sense": 0
 },
 {
+"id": "light-trap",
+"en": "light trap",
+"zh": "誘蟲燈",
+"zh_cn": "",
+"term": "မီးထောင်ချောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ညဘက် ပျံတဲ့ အင်းဆက်တွေကို မီးရောင်နဲ့ ဆွဲပြီး ဖမ်းတဲ့ ထောင်ချောက်။",
+"def_en": "A lamp at night that draws flying insects into a trap.",
+"def_zh": "夜間用燈光把飛蟲引入陷阱。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — မီးထောင်ချောက်",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "like-adjective",
 "en": "like (adjective)",
 "zh": "",
@@ -59207,6 +59483,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "lufenuron",
+"en": "lufenuron",
+"zh": "祿芬隆",
+"zh_cn": "",
+"term": "လူဖန်နျူရွန်",
+"others": [],
+"status": "open",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပိုးလောင်းတွေ အရေခွံလဲချိန် အရေခွံသစ် မဖြစ်အောင် တားတဲ့ ဆေး။",
+"def_en": "An insect growth regulator that stops larvae forming new skin when moulting.",
+"def_zh": "昆蟲生長調節劑，使幼蟲蛻皮時無法形成新表皮。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — လူဖန်နျူရွန်",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -64845,6 +65152,37 @@
 "sense": 0
 },
 {
+"id": "moulting",
+"en": "moulting",
+"zh": "蛻皮",
+"zh_cn": "",
+"term": "အရေခွံလဲခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အင်းဆက်၊ ပုစွန် စတာတွေ ကြီးထွားဖို့ အရေခွံဟောင်း လဲခြင်း။",
+"def_en": "An insect or crustacean shedding its old skin or shell to grow.",
+"def_zh": "昆蟲或甲殼動物脫去舊皮殼以便長大。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အရေခွံလဲခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "mountain",
 "en": "mountain",
 "zh": "大山、山、山脈",
@@ -66943,13 +67281,19 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သဘာဝရန်သူ",
 "url": "https://www.greenwaymyanmar.com/articles/plantdiseases/mango_shoot_webber"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သဘာဝမိတ်ဆွေပိုး",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
 }
 ],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "",
-"others": [],
+"others": [
+"သဘာဝမိတ်ဆွေပိုး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -67283,6 +67627,39 @@
 "def_my": "တမာစေ့ကနေ ရတဲ့ ဆီ၊ ပိုးရှောင်ဆေးအဖြစ် သုံးတယ်။",
 "def_en": "Oil from neem seeds, used as a natural insect repellent.",
 "def_zh": "由印楝種子榨出、用作天然驅蟲劑的油（苦楝油、印楝油）。",
+"sense": 0
+},
+{
+"id": "neem-pesticide",
+"en": "neem pesticide",
+"zh": "苦楝（印楝）殺蟲劑",
+"zh_cn": "",
+"term": "တမာပိုးသတ်ဆေး",
+"others": [
+"azadirachtin"
+],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တမာစေ့ကနေ လုပ်တဲ့ ပိုးသတ်ဆေး၊ အဓိကဓာတ်က azadirachtin။",
+"def_en": "An insecticide from neem seeds; its active part is azadirachtin.",
+"def_zh": "由印楝種子製成的殺蟲劑，有效成分是印楝素。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — တမာပိုးသတ်ဆေး",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
 "sense": 0
 },
 {
@@ -73787,6 +74164,37 @@
 "sense": 0
 },
 {
+"id": "pheromone-trap",
+"en": "pheromone trap",
+"zh": "費洛蒙誘捕器",
+"zh_cn": "",
+"term": "ဟော်မုန်းထောင်ချောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အင်းဆက်ရဲ့ လိင်အနံ့သုံးပြီး အထီးတွေကို ဖမ်းတဲ့ ထောင်ချောက်။",
+"def_en": "A trap baited with an insect sex scent to catch or count male insects.",
+"def_zh": "用昆蟲性費洛蒙引誘並捕捉雄蟲的陷阱。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဟော်မုန်းထောင်ချောက်",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "philippines",
 "en": "Philippines",
 "zh": "",
@@ -76609,6 +77017,37 @@
 "sense": 0
 },
 {
+"id": "polyphagous-pest",
+"en": "polyphagous pest",
+"zh": "雜食性害蟲",
+"zh_cn": "",
+"term": "အစုံစားဖျက်ပိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သီးနှံ အမျိုးအစား အများကြီးကို စားတဲ့ ဖျက်ပိုး။",
+"def_en": "A pest that feeds on many different kinds of crops.",
+"def_zh": "取食多種作物的害蟲。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အစုံစားဖျက်ပိုး",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "polyphenol",
 "en": "polyphenol",
 "zh": "多酚",
@@ -79085,6 +79524,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "pupa",
+"en": "pupa",
+"zh": "蛹",
+"zh_cn": "",
+"term": "ရုပ်ဖုံး",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အင်းဆက်ရဲ့ ပိုးလောင်းနဲ့ အကောင်ကြီးကြားက နားနေတဲ့ အဆင့်။",
+"def_en": "The resting stage of an insect between larva and adult.",
+"def_zh": "昆蟲由幼蟲變為成蟲之間的靜止階段。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရုပ်ဖုံး",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
 "examples": [],
 "sense": 0
 },
@@ -93067,6 +93537,37 @@
 "sense": 0
 },
 {
+"id": "spinetoram",
+"en": "spinetoram",
+"zh": "賜諾特",
+"zh_cn": "",
+"term": "စပိုင်နီတိုရမ်",
+"others": [],
+"status": "open",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေဘက်တီးရီးယားကနေ ထုတ်ပြီး ပိုးတုံးလုံး၊ လှေးပိုးတွေအတွက် သုံးတဲ့ ပိုးသတ်ဆေး။",
+"def_en": "An insecticide made from a soil bacterium, used on caterpillars and thrips.",
+"def_zh": "源自土壤細菌，用於毛蟲和薊馬的殺蟲劑。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — စပိုင်နီတိုရမ်",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "spit",
 "en": "spit",
 "zh": "吐、吐出、吐口",
@@ -98675,6 +99176,37 @@
 "sense": 0
 },
 {
+"id": "thiodicarb",
+"en": "thiodicarb",
+"zh": "硫雙威",
+"zh_cn": "",
+"term": "သိုင်အိုဒီကပ်",
+"others": [],
+"status": "open",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပိုးတုံးလုံးတွေအတွက် သုံးတဲ့ ကာဘာမိတ်အုပ်စု ပိုးသတ်ဆေး။",
+"def_en": "A carbamate insecticide used against caterpillars.",
+"def_zh": "用來防治毛蟲的胺基甲酸鹽類殺蟲劑。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သိုင်အိုဒီကပ်",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "third",
 "en": "third",
 "zh": "",
@@ -99471,13 +100003,20 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ငမြှောင်တောင်",
 "url": "https://www.greenwaymyanmar.com/articles/farming/corn_cultivation_techniques"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ငမြောင်တောင် (Spodoptera litura)",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
 }
 ],
 "wf": [],
 "note_my": "",
 "note_en": "",
 "sci": "Spodoptera litura",
-"others": [],
+"others": [
+"ငမြောင်တောင်",
+"ပိုးနဂါး"
+],
 "reviewed": false,
 "added": "",
 "examples": [],
@@ -100788,6 +101327,37 @@
 "sense": 0
 },
 {
+"id": "trap-crop",
+"en": "trap crop",
+"zh": "誘殺作物",
+"zh_cn": "",
+"term": "ထောင်ချောက်သီးနှံ",
+"others": [],
+"status": "rec",
+"domains": [
+"pest"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဖျက်ပိုးတွေကို အဓိကသီးနှံဆီ မရောက်အောင် ဆွဲဆောင်ဖို့ စိုက်တဲ့ အပင်။",
+"def_en": "A plant grown to attract pests away from the main crop.",
+"def_zh": "種來把害蟲引離主要作物的植物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ထောင်ချောက်သီးနှံ",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
 "id": "travel",
 "en": "travel",
 "zh": "",
@@ -101135,6 +101705,10 @@
 {
 "text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ထရိုင်ဂိုဂရားမား ဥကပ်ပါးနဂျီ",
 "url": "https://www.greenwaymyanmar.com/articles/plantdiseases/mango_shoot_webber"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဥကပ်ပါးနဂျီ",
+"url": "https://www.greenwaymyanmar.com/articles/plantdiseases/army_worm_integrated_pest_management"
 }
 ],
 "reviewed": false,
