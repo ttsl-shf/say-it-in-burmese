@@ -1646,6 +1646,37 @@
 "sense": 2
 },
 {
+"id": "adrenaline",
+"en": "adrenaline",
+"zh": "腎上腺素",
+"zh_cn": "",
+"term": "အဒရီနယ်လင်း",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိတ်ဖိစီးမှု ဒါမှမဟုတ် အန္တရာယ်ကြုံချိန် ထွက်ပြီး နှလုံးခုန်မြန်စေတဲ့ ဟော်မုန်း။",
+"def_en": "A hormone released in stress or danger that speeds up the heart.",
+"def_zh": "在壓力或危險時分泌、使心跳加快的荷爾蒙。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အဒရီနယ်လင်း",
+"url": "https://hellosayarwon.com/blood-disorders/other-blood-disorders/health-conditions-that-tell-your-blood-types/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "adult-adjective",
 "en": "adult (adjective)",
 "zh": "",
@@ -4199,6 +4230,37 @@
 "sense": 0
 },
 {
+"id": "androgen",
+"en": "androgen",
+"zh": "雄激素",
+"zh_cn": "",
+"term": "အင်ဒရိုဂျင်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အမျိုးသမီးတွေမှာလည်း ရှိတဲ့ အမျိုးသား အမျိုးအစား ဟော်မုန်းအုပ်စု။",
+"def_en": "A group of male-type hormones, also present in women.",
+"def_zh": "一類男性型荷爾蒙，女性體內也有。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အင်ဒရိုဂျင်",
+"url": "https://hellosayarwon.com/womens-health/pcos/what-you-need-know-about-pcos/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "angiosperm",
 "en": "angiosperm",
 "zh": "被子植物",
@@ -4824,6 +4886,37 @@
 "sense": 0
 },
 {
+"id": "anxiety-disorder",
+"en": "anxiety disorder",
+"zh": "焦慮症",
+"zh_cn": "",
+"term": "စိတ်ပူပန်မှုရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိုးရိမ်ပူပန်မှု၊ ကြောက်ရွံ့မှု အမြဲ ဒါမှမဟုတ် အလွန်အကျွံ ဖြစ်နေတဲ့ စိတ်ကျန်းမာရေး အခြေအနေ။",
+"def_en": "A mental health condition with constant or overwhelming worry and fear.",
+"def_zh": "持續或過度擔憂、恐懼的心理疾病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — စိတ်ပူပန်မှုရောဂါ",
+"url": "https://hellosayarwon.com/healthy-mind/suicide-prevention/what-are-warning-signs-for-suicide/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ape",
 "en": "ape",
 "zh": "無尾猿、類人猿",
@@ -5164,6 +5257,38 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "apple-cider-vinegar",
+"en": "apple cider vinegar",
+"zh": "蘋果醋",
+"zh_cn": "",
+"term": "ပန်းသီးရှာလကာရည်",
+"others": [],
+"status": "rec",
+"domains": [
+"health",
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပန်းသီးဖျော်ရည်ကို ချဉ်ဖောက်ပြီး လုပ်တဲ့ ရှာလကာရည်။",
+"def_en": "Vinegar made from fermented apple juice.",
+"def_zh": "用發酵蘋果汁做的醋。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ပန်းသီးရှာလကာရည်",
+"url": "https://hellosayarwon.com/skin-health/hair-scalp-care/%e1%80%a6%e1%80%b8%e1%80%9b%e1%80%b1%e1%80%95%e1%80%bc%e1%80%ac%e1%80%b8-%e1%80%a1%e1%80%86%e1%80%ae%e1%80%95%e1%80%bc%e1%80%94%e1%80%ba%e1%80%81%e1%80%bc%e1%80%84%e1%80%ba%e1%80%b8%e1%80%a1%e1%80%90/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -9829,6 +9954,37 @@
 "sense": 0
 },
 {
+"id": "beta-carotene",
+"en": "beta-carotene",
+"zh": "β-胡蘿蔔素",
+"zh_cn": "",
+"term": "ဘီတာကယ်ရိုတင်း",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခန္ဓာကိုယ်က ဗီတာမင် A အဖြစ် ပြောင်းယူတဲ့ လိမ္မော်ရောင် အပင်ရောင်ခြယ်။",
+"def_en": "An orange plant pigment the body turns into vitamin A.",
+"def_zh": "身體可轉化為維生素A的橙色植物色素。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဘီတာကယ်ရိုတင်း",
+"url": "https://hellosayarwon.com/healthy-eating/nutrition-facts/best-foods-for-immune/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "betel-palm",
 "en": "betel palm",
 "zh": "檳榔樹",
@@ -10916,6 +11072,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
+"id": "bipolar-disorder",
+"en": "bipolar disorder",
+"zh": "雙相情緒障礙（躁鬱症）",
+"zh_cn": "",
+"term": "စိတ်ကြွ စိတ်ကျရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိတ်အလွန်ကြွတဲ့အချိန်နဲ့ အလွန်ကျတဲ့အချိန် လှည့်ပြီးဖြစ်တဲ့ စိတ်ရောဂါ။",
+"def_en": "A mental illness with swings between very high and very low moods.",
+"def_zh": "情緒在極度高昂與低落之間擺盪的精神疾病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — စိတ်ကြွ စိတ်ကျရောဂါ",
+"url": "https://hellosayarwon.com/healthy-mind/suicide-prevention/what-are-warning-signs-for-suicide/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -12167,6 +12354,39 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 2
+},
+{
+"id": "body-mass-index",
+"en": "body mass index (BMI)",
+"zh": "身體質量指數",
+"zh_cn": "",
+"term": "ကိုယ်အလေးချိန်ညွှန်းကိန်း",
+"others": [
+"BMI"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ်အလေးချိန်နဲ့ အရပ်ကနေ တွက်ပြီး ကိုယ်အလေးချိန် ကျန်းမာမမာ စစ်တဲ့ ကိန်း။",
+"def_en": "A number from weight and height used to check if weight is healthy.",
+"def_zh": "由體重和身高算出、用來評估體重是否健康的數值。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကိုယ်အလေးချိန်ညွှန်းကိန်း",
+"url": "https://hellosayarwon.com/brain-ns/dementia-and-alzheimers-disease/%e1%80%99%e1%80%be%e1%80%90%e1%80%ba%e1%80%89%e1%80%ac%e1%80%8f%e1%80%ba%e1%80%81%e1%80%bb%e1%80%ad%e1%80%af%e1%80%b7%e1%80%90%e1%80%b2%e1%80%b7%e1%80%9b%e1%80%b1%e1%80%ac%e1%80%82%e1%80%ab-%e1%80%98/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
 },
 {
 "id": "body-waste",
@@ -17498,6 +17718,37 @@
 "sense": 0
 },
 {
+"id": "cardio",
+"en": "cardio (exercise)",
+"zh": "有氧運動",
+"zh_cn": "",
+"term": "ကာဒီယို",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပြေးတာ၊ စက်ဘီးစီးတာလို နှလုံးခုန်နှုန်း မြင့်စေတဲ့ လေ့ကျင့်ခန်း။",
+"def_en": "Exercise that raises the heart rate, like running or cycling.",
+"def_zh": "使心跳加快的運動，如跑步、騎車。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကာဒီယို",
+"url": "https://hellosayarwon.com/health-fitness/cardio-endurance/best-exercises-heart-health1/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "careen",
 "en": "careen",
 "zh": "",
@@ -20498,6 +20749,37 @@
 "sense": 0
 },
 {
+"id": "chlamydia",
+"en": "chlamydia",
+"zh": "披衣菌感染",
+"zh_cn": "",
+"term": "ကလိုက်မိုင်းဒီးယား",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လက္ခဏာ မပြတတ်တဲ့ အဖြစ်များ လိင်မှတဆင့်ကူး ဘက်တီးရီးယားရောဂါ။",
+"def_en": "A common sexually transmitted bacterial infection, often without symptoms.",
+"def_zh": "常見、常無症狀的細菌性性傳染病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကလိုက်မိုင်းဒီးယား",
+"url": "https://hellosayarwon.com/womens-health/menopause/postmenopausal-bleeding/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "chlorantraniliprole",
 "en": "chlorantraniliprole",
 "zh": "氯蟲苯甲醯胺",
@@ -20710,6 +20992,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "choline",
+"en": "choline",
+"zh": "膽鹼",
+"zh_cn": "",
+"term": "ကိုလင်း",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဦးနှောက်နဲ့ အသည်းအတွက် လိုတဲ့ အာဟာရ၊ ကိုယ်ဝန်ဆောင်ချိန် အရေးကြီးတယ်။",
+"def_en": "A nutrient needed for the brain and liver, important in pregnancy.",
+"def_zh": "腦和肝需要的營養素，懷孕時尤其重要。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကိုလင်း",
+"url": "https://hellosayarwon.com/pregnancy/being-pregnant/prenatal-care/pregnancy-best-fruits-to-eat%e2%88%92benefits/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -22303,6 +22616,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "clitoris",
+"en": "clitoris",
+"zh": "陰蒂",
+"zh_cn": "",
+"term": "မအင်္ဂါစေ့",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အမျိုးသမီး အပြင်လိင်အင်္ဂါ အပေါ်ဘက်က သေးငယ်ပြီး ခံစားမှုမြင့်တဲ့ အစိတ်အပိုင်း။",
+"def_en": "A small, sensitive female sex organ at the top of the vulva.",
+"def_zh": "位於外陰上方、小而敏感的女性性器官。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — မအင်္ဂါစေ့",
+"url": "https://hellosayarwon.com/sexual-wellness/sex-tips/facts-about-female-orgasm/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -27536,6 +27880,39 @@
 "sense": 0
 },
 {
+"id": "coronary-artery-disease",
+"en": "coronary artery disease",
+"zh": "冠狀動脈心臟病",
+"zh_cn": "",
+"term": "နှလုံးသွေးလွှတ်ကြောရောဂါ",
+"others": [
+"CAD"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နှလုံးကို သွေးပို့တဲ့ သွေးကြောတွေ ကျဉ်းသွားတဲ့ ရောဂါ။",
+"def_en": "Narrowing of the blood vessels that supply the heart.",
+"def_zh": "供應心臟的血管變窄的疾病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နှလုံးသွေးလွှတ်ကြောရောဂါ",
+"url": "https://hellosayarwon.com/heart-health/other-cardiovascular-issues/high-cholesterol-preventing-cad/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "correct",
 "en": "correct",
 "zh": "",
@@ -31559,6 +31936,37 @@
 "sense": 0
 },
 {
+"id": "dementia",
+"en": "dementia",
+"zh": "失智症",
+"zh_cn": "",
+"term": "အသိမှတ်ဉာဏ်လျော့ပါးလာသည့်ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မှတ်ဉာဏ်နဲ့ တွေးခေါ်နိုင်စွမ်း ကျဆင်းပြီး နေ့စဉ်ဘဝကို ထိခိုက်တဲ့ ရောဂါ။",
+"def_en": "A decline in memory and thinking serious enough to affect daily life.",
+"def_zh": "記憶與思考能力衰退到影響日常生活。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အသိမှတ်ဉာဏ်လျော့ပါးလာသည့်ရောဂါ",
+"url": "https://hellosayarwon.com/healthy-mind/suicide-prevention/what-are-warning-signs-for-suicide/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "demersal-fish",
 "en": "demersal fish",
 "zh": "底棲魚類",
@@ -32021,6 +32429,38 @@
 "sense": 0
 },
 {
+"id": "dental-floss",
+"en": "dental floss",
+"zh": "牙線",
+"zh_cn": "",
+"term": "သွားပွတ်ကြိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"health",
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွားကြားကို သန့်ရှင်းဖို့ သုံးတဲ့ ကြိုးပါး။",
+"def_en": "A thin thread used to clean between the teeth.",
+"def_zh": "清潔牙縫用的細線。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွားပွတ်ကြိုး",
+"url": "https://hellosayarwon.com/oral-health/oral-care/how-to-properly-taking-care-of-teeth-and-gum/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "dentist",
 "en": "dentist",
 "zh": "牙醫、牙科醫生",
@@ -32240,7 +32680,8 @@
 "zh_cn": "",
 "term": "စိတ်ဓာတ်ကျခြင်း",
 "others": [
-"စိတ်အားငယ်ခြင်း"
+"စိတ်အားငယ်ခြင်း",
+"စိတ်ကျရောဂါ"
 ],
 "status": "rec",
 "domains": [
@@ -35221,6 +35662,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "dopamine",
+"en": "dopamine",
+"zh": "多巴胺",
+"zh_cn": "",
+"term": "ဒိုပါမင်း",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆုလာဘ်ခံစားမှု၊ စိတ်အားထက်သန်မှု၊ လှုပ်ရှားမှုနဲ့ ဆိုင်တဲ့ ဦးနှောက်ဓာတု။",
+"def_en": "A brain chemical linked to reward, motivation and movement.",
+"def_zh": "與獎賞、動機和動作有關的腦內化學物質。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဒိုပါမင်း",
+"url": "https://hellosayarwon.com/brain-ns/parkinsons-disease/what-you-need-to-know-about-parkinsons-disease/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -39506,6 +39978,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "endorphin",
+"en": "endorphin",
+"zh": "腦內啡",
+"zh_cn": "",
+"term": "အင်ဒိုဖင်ဟော်မုန်း",
+"others": [
+"အန်ဒိုဖင်"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နာကျင်မှု လျော့စေပြီး စိတ်ကြည်လင်စေတဲ့ ကိုယ်တွင်း သဘာဝဓာတု။",
+"def_en": "A natural chemical in the body that eases pain and lifts mood.",
+"def_zh": "體內天然的止痛、提振情緒物質。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အင်ဒိုဖင်ဟော်မုန်း",
+"url": "https://hellosayarwon.com/healthy-eating/nutrition-facts/valentines-day/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -45276,6 +45781,40 @@
 "sense": 0
 },
 {
+"id": "fluoride",
+"en": "fluoride",
+"zh": "氟化物",
+"zh_cn": "",
+"term": "ဖလိုရိုက်",
+"others": [
+"ဖရိုရိုက်"
+],
+"status": "open",
+"domains": [
+"health",
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွားပိုးမစားအောင် သွားတိုက်ဆေးနဲ့ ရေထဲ ထည့်တဲ့ ဓာတ်သတ္တု။",
+"def_en": "A mineral added to toothpaste and water to prevent tooth decay.",
+"def_zh": "加在牙膏和飲水中預防蛀牙的礦物質。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဖလိုရိုက်",
+"url": "https://hellosayarwon.com/oral-health/oral-care/best-toothpaste-for-family/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "flute",
 "en": "flute",
 "zh": "橫笛、笛、長笛",
@@ -45510,6 +46049,37 @@
 "def_my": "မြေထဲ မထည့်ဘဲ အရွက်ပေါ် ဖျန်းပေးတဲ့ မြေဩဇာ။",
 "def_en": "Fertiliser sprayed onto leaves instead of put in the soil.",
 "def_zh": "噴在葉面而非施入土中的肥料（葉面肥）。",
+"sense": 0
+},
+{
+"id": "folic-acid",
+"en": "folic acid",
+"zh": "葉酸",
+"zh_cn": "",
+"term": "ဖောလစ်အက်ဆစ်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ်ဝန်မရခင်နဲ့ ကိုယ်ဝန်ဆောင်စဉ် အရေးကြီးတဲ့ ဗီတာမင် B။",
+"def_en": "A B vitamin important before and during pregnancy.",
+"def_zh": "懷孕前後很重要的維生素B群。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဖောလစ်အက်ဆစ်",
+"url": "https://hellosayarwon.com/healthy-mind/mood-disorder/not-all-depression-are-caused-by-mental-illness/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
 "sense": 0
 },
 {
@@ -46588,6 +47158,38 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "free-radical",
+"en": "free radical",
+"zh": "自由基",
+"zh_cn": "",
+"term": "ဓာတ်တိုးပစ္စည်း",
+"others": [],
+"status": "rec",
+"domains": [
+"health",
+"chem"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆဲလ်ကို ပျက်စီးစေနိုင်တဲ့ မတည်ငြိမ်တဲ့ မော်လီကျူး။",
+"def_en": "An unstable molecule that can damage cells.",
+"def_zh": "可能傷害細胞的不穩定分子。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဓာတ်တိုးပစ္စည်း",
+"url": "https://hellosayarwon.com/healthy-eating/other-healthy-eating-tips/how-can-antioxidants-benefit-our-health/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -50174,6 +50776,40 @@
 "sense": 0
 },
 {
+"id": "gonorrhoea",
+"en": "gonorrhoea",
+"zh": "淋病",
+"zh_cn": "",
+"term": "ဂနိုရောဂါ",
+"others": [
+"ဆီးပူညောင်းကျ",
+"gonorrhea"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆီးသွားရင် နာပြီး အရည်ဆင်းစေတဲ့ လိင်မှတဆင့်ကူး ဘက်တီးရီးယားရောဂါ။",
+"def_en": "A sexually transmitted bacterial infection that causes painful urination and discharge.",
+"def_zh": "引起排尿疼痛和分泌物的細菌性性傳染病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဂနိုရောဂါ",
+"url": "https://hellosayarwon.com/sexual-wellness/more-stis-stds/stis-in-males/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "good-governance",
 "en": "good governance",
 "zh": "善治",
@@ -52041,6 +52677,40 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "hand-sanitiser",
+"en": "hand sanitiser",
+"zh": "乾洗手液",
+"zh_cn": "",
+"term": "လက်သန့်စင်ဆေးရည်",
+"others": [
+"hand sanitizer"
+],
+"status": "rec",
+"domains": [
+"health",
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေမလိုဘဲ လက်ကို သန့်စင်ပေးတဲ့ အရက်ပျံပါ အရည် ဒါမှမဟုတ် ဂျယ်။",
+"def_en": "A liquid or gel, usually with alcohol, that cleans hands without water.",
+"def_zh": "不用水即可清潔雙手的含酒精液體或凝膠。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — လက်သန့်စင်ဆေးရည်",
+"url": "https://hellosayarwon.com/respiratory-health/common-cold/why-you-have-fever-frequently/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -55519,6 +56189,37 @@
 "sense": 0
 },
 {
+"id": "incubation-period",
+"en": "incubation period",
+"zh": "潛伏期",
+"zh_cn": "",
+"term": "ရောဂါပျိုးချိန်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပိုးဝင်ချိန်ကနေ လက္ခဏာ စပြချိန်ကြား ကာလ။",
+"def_en": "The time between catching an infection and the first symptoms.",
+"def_zh": "從感染到出現症狀之間的時間。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ရောဂါပျိုးချိန်",
+"url": "https://hellosayarwon.com/health/%e1%80%81%e1%80%bd%e1%80%b1%e1%80%b8%e1%80%9b%e1%80%b0%e1%80%b8%e1%80%9b%e1%80%b1%e1%80%ac%e1%80%82%e1%80%ab-%e1%80%a1%e1%80%80%e1%80%bc%e1%80%b1%e1%80%ac%e1%80%84%e1%80%ba%e1%80%b8-%e1%80%9e%e1%80%84/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "independence",
 "en": "independence",
 "zh": "獨立、自主",
@@ -56095,6 +56796,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "infant-formula",
+"en": "infant formula",
+"zh": "嬰兒配方奶粉",
+"zh_cn": "",
+"term": "ဖော်မြူလာနို့မှုန့်",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မိခင်နို့အစား ဒါမှမဟုတ် တွဲပြီး ကလေးကို တိုက်တဲ့ နို့မှုန့်။",
+"def_en": "Powdered milk made for feeding babies instead of or with breast milk.",
+"def_zh": "代替或搭配母乳餵嬰兒的配方奶粉。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဖော်မြူလာနို့မှုန့်",
+"url": "https://hellosayarwon.com/parenting/baby/baby-nutrition/benefits-of-infant-milk-formula/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -67743,6 +68475,39 @@
 "sense": 0
 },
 {
+"id": "melanin",
+"en": "melanin",
+"zh": "黑色素",
+"zh_cn": "",
+"term": "အမည်းရောင်ခြယ်ပစ္စည်း",
+"others": [
+"မယ်လနင်"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေပြား၊ ဆံပင်၊ မျက်လုံးကို အရောင်ပေးတဲ့ ရောင်ခြယ်ပစ္စည်း။",
+"def_en": "The pigment that gives colour to skin, hair and eyes.",
+"def_zh": "使皮膚、頭髮和眼睛有顏色的色素。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အမည်းရောင်ခြယ်ပစ္စည်း",
+"url": "https://hellosayarwon.com/healthy-habits/quit-smoking-healthy-habits/smoking-and-dark-lips/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "membrane",
 "en": "membrane",
 "zh": "膜",
@@ -68926,6 +69691,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "migraine",
+"en": "migraine",
+"zh": "偏頭痛",
+"zh_cn": "",
+"term": "ခေါင်းတစ်ခြမ်းကိုက်တဲ့ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခေါင်းတစ်ခြမ်း ပြင်းပြင်းထန်ထန် ခဏခဏ ကိုက်ပြီး အော့အန်ချင်တတ်တဲ့ ရောဂါ။",
+"def_en": "Severe, often one-sided headaches that keep coming back, sometimes with nausea.",
+"def_zh": "反覆發作、常在一側的劇烈頭痛，有時伴隨噁心。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ခေါင်းတစ်ခြမ်းကိုက်တဲ့ရောဂါ",
+"url": "https://hellosayarwon.com/parenting/child-health/common-symptoms-and-conditions/can-kids-have-headaches/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -70139,6 +70935,40 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "moisturiser",
+"en": "moisturiser",
+"zh": "保濕霜",
+"zh_cn": "",
+"term": "အစိုဓာတ်ထိန်းခရင်မ်",
+"others": [
+"moisturizer"
+],
+"status": "rec",
+"domains": [
+"health",
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေပြား မခြောက်အောင် ထိန်းပေးတဲ့ ခရင်မ်။",
+"def_en": "A cream that keeps the skin from drying out.",
+"def_zh": "防止皮膚乾燥的乳霜。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အစိုဓာတ်ထိန်းခရင်မ်",
+"url": "https://hellosayarwon.com/health/general-health-knowledge/tips-for-long-distance-air-travel/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -73225,6 +74055,37 @@
 "sense": 0
 },
 {
+"id": "nasal-spray",
+"en": "nasal spray",
+"zh": "鼻噴劑",
+"zh_cn": "",
+"term": "နှာခေါင်းဖြန်းဆေး",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နှာခေါင်းထဲ ဖြန်းတဲ့ ဆေး။",
+"def_en": "Medicine sprayed into the nose.",
+"def_zh": "噴入鼻腔的藥。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နှာခေါင်းဖြန်းဆေး",
+"url": "https://hellosayarwon.com/healthy-mind/addiction/%e1%80%94%e1%80%be%e1%80%ac%e1%80%81%e1%80%b1%e1%80%ab%e1%80%84%e1%80%ba%e1%80%b8%e1%80%96%e1%80%bc%e1%80%94%e1%80%ba%e1%80%b8%e1%80%86%e1%80%b1%e1%80%b8%e1%80%9f%e1%80%ac-%e1%80%86%e1%80%b1%e1%80%b8/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "nasal-swab",
 "en": "nasal swab",
 "zh": "鼻腔拭子",
@@ -75975,6 +76836,39 @@
 "sense": 0
 },
 {
+"id": "obstructive-sleep-apnoea",
+"en": "obstructive sleep apnoea",
+"zh": "阻塞型睡眠呼吸中止症",
+"zh_cn": "",
+"term": "အိပ်ဟောက်အသက်ရှူရပ်ရောဂါ",
+"others": [
+"sleep apnea"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အိပ်နေစဉ် လေလမ်းကြောင်း ပိတ်ပြီး အသက်ရှူ ခဏခဏ ရပ်သွားတဲ့ ရောဂါ၊ အိပ်ဟောက်လေ့ရှိတယ်။",
+"def_en": "A condition where breathing stops again and again during sleep because the airway is blocked, often with loud snoring.",
+"def_zh": "睡眠中氣道阻塞而反覆停止呼吸，常伴有大聲打鼾。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အိပ်ဟောက်အသက်ရှူရပ်ရောဂါ",
+"url": "https://hellosayarwon.com/healthy-sleep/sleep-apnea/untreated-sleep-apnea-puts-your-heart-at-high-risk/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ocean-floor",
 "en": "ocean floor",
 "zh": "",
@@ -76083,6 +76977,40 @@
 "def_my": "ကား ဘယ်လောက် ဝေးဝေး မောင်းပြီးပြီလဲ ပြတဲ့ မိုင်တိုင်။",
 "def_en": "A meter that shows mileage traversed.",
 "def_zh": "顯示車輛行駛總里程的里程表。",
+"sense": 0
+},
+{
+"id": "oestrogen",
+"en": "oestrogen",
+"zh": "雌激素",
+"zh_cn": "",
+"term": "မဟော်မုန်း",
+"others": [
+"estrogen",
+"အီစထရိုဂျင်"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဓိက အမျိုးသမီး လိင်ဟော်မုန်း။",
+"def_en": "The main female sex hormone.",
+"def_zh": "主要的女性荷爾蒙。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — မဟော်မုန်း",
+"url": "https://hellosayarwon.com/sexual-wellness/sex-tips/sex-can-healthy-u/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
 "sense": 0
 },
 {
@@ -77820,6 +78748,37 @@
 "sense": 0
 },
 {
+"id": "osteoporosis",
+"en": "osteoporosis",
+"zh": "骨質疏鬆症",
+"zh_cn": "",
+"term": "အရိုးပွရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရိုးတွေ ပွပြီး အလွယ်တကူ ကျိုးတတ်တဲ့ ရောဂါ။",
+"def_en": "A condition in which bones become weak and break easily.",
+"def_zh": "骨頭變脆弱、容易骨折的疾病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အရိုးပွရောဂါ",
+"url": "https://hellosayarwon.com/orthopedics-musculoskeletal/musculoskeletal-pain/%e1%80%81%e1%80%ab%e1%80%b8%e1%80%80%e1%80%ad%e1%80%af%e1%80%80%e1%80%ba%e1%80%81%e1%80%ab%e1%80%b8%e1%80%94%e1%80%ac-%e1%80%9d%e1%80%b1%e1%80%92%e1%80%94%e1%80%ac%e1%80%80%e1%80%ad%e1%80%af-%e1%80%99/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "oven",
 "en": "oven",
 "zh": "烤箱",
@@ -77950,6 +78909,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
+"id": "oxytocin",
+"en": "oxytocin",
+"zh": "催產素",
+"zh_cn": "",
+"term": "အောက်စီတိုစင်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မီးဖွားခြင်း၊ နို့တိုက်ခြင်း၊ ချစ်ခင်နှောင်ဖွဲ့မှုနဲ့ ဆိုင်တဲ့ ဟော်မုန်း။",
+"def_en": "A hormone involved in childbirth, breastfeeding and bonding.",
+"def_zh": "與分娩、哺乳和親密連結有關的荷爾蒙。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အောက်စီတိုစင်",
+"url": "https://hellosayarwon.com/healthy-eating/nutrition-facts/valentines-day/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -78267,6 +79257,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "pandemic",
+"en": "pandemic",
+"zh": "大流行病",
+"zh_cn": "",
+"term": "ကမ္ဘာလုံးဆိုင်ရာ ကပ်ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံအများအပြားကို ပျံ့နှံ့တဲ့ ကပ်ရောဂါ။",
+"def_en": "An outbreak of disease that spreads across many countries.",
+"def_zh": "擴散到許多國家的疾病大流行。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကမ္ဘာလုံးဆိုင်ရာ ကပ်ရောဂါ",
+"url": "https://hellosayarwon.com/infectious-diseases/covid-19-%e1%80%94%e1%80%be%e1%80%84%e1%80%ba%e1%80%b7-%e1%80%80%e1%80%99%e1%80%b9%e1%80%98%e1%80%ac%e1%80%b7%e1%80%80%e1%80%95%e1%80%ba%e1%80%9b%e1%80%b1%e1%80%ac%e1%80%82%e1%80%ab%e1%80%86%e1%80%ad/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -80585,6 +81606,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "perimenopause",
+"en": "perimenopause",
+"zh": "更年期前期",
+"zh_cn": "",
+"term": "သွေးဆုံးခါနီးကာလ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွေးမဆုံးခင် ဟော်မုန်းပြောင်းပြီး ရာသီမမှန်ဖြစ်တဲ့ နှစ်တွေ။",
+"def_en": "The years before menopause when hormones change and periods become irregular.",
+"def_zh": "停經前荷爾蒙變化、月經變得不規律的幾年。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — သွေးဆုံးခါနီးကာလ",
+"url": "https://hellosayarwon.com/womens-health/female-hormonal-imbalance/how-can-you-know-you-have-low-female-hormone/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -83116,6 +84168,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "pneumonia",
+"en": "pneumonia",
+"zh": "肺炎",
+"zh_cn": "",
+"term": "အဆုတ်ရောင်ခြင်း",
+"others": [
+"အဆုတ်ရောင်ရောဂါ"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဆုတ်တစ်ဖက် ဒါမှမဟုတ် နှစ်ဖက်လုံးက လေအိတ်တွေ ရောင်ရမ်းတဲ့ ပိုးဝင်မှု။",
+"def_en": "An infection that inflames the air sacs in one or both lungs.",
+"def_zh": "使單側或雙側肺泡發炎的感染。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — အဆုတ်ရောင်ခြင်း",
+"url": "https://hellosayarwon.com/infectious-diseases/coronavirus-infectious-diseases/challenges-novel-corona-virus/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -86150,6 +87235,68 @@
 "sense": 0
 },
 {
+"id": "progesterone",
+"en": "progesterone",
+"zh": "黃體素",
+"zh_cn": "",
+"term": "ပရိုဂျက်စတီရုန်းဟော်မုန်း",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကိုယ်ဝန်ရဖို့ သားအိမ်ကို ပြင်ဆင်ပေးတဲ့ အမျိုးသမီး ဟော်မုန်း။",
+"def_en": "A female hormone that prepares the womb for pregnancy.",
+"def_zh": "為子宮準備懷孕的女性荷爾蒙。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ပရိုဂျက်စတီရုန်းဟော်မုန်း",
+"url": "https://hellosayarwon.com/womens-health/female-hormonal-imbalance/female-hormone/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "prolactin",
+"en": "prolactin",
+"zh": "泌乳素",
+"zh_cn": "",
+"term": "ပရိုလက်တင်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရင်သားက နို့ထွက်အောင် လုပ်ပေးတဲ့ ဟော်မုန်း။",
+"def_en": "A hormone that makes the breasts produce milk.",
+"def_zh": "促使乳房分泌乳汁的荷爾蒙。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ပရိုလက်တင်",
+"url": "https://hellosayarwon.com/womens-health/menstruation/no-period-but-not-pregnancy/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "promulgate",
 "en": "promulgate",
 "zh": "頒布",
@@ -86307,6 +87454,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "property-insurance",
+"en": "property insurance",
+"zh": "財產保險",
+"zh_cn": "",
+"term": "ပိုင်ဆိုင်မှုအာမခံ",
+"others": [],
+"status": "rec",
+"domains": [
+"work"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အိမ် ဒါမှမဟုတ် ပစ္စည်းဥစ္စာ ပျက်စီး၊ ဆုံးရှုံးရင် လျော်ပေးတဲ့ အာမခံ။",
+"def_en": "Insurance that pays for damage to or loss of a home or belongings.",
+"def_zh": "賠償房屋或財物損失的保險。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ပိုင်ဆိုင်မှုအာမခံ",
+"url": "https://hellosayarwon.com/health/health-insurance/how-to-protect-property/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -90781,6 +91959,37 @@
 "sense": 0
 },
 {
+"id": "rheumatoid-arthritis",
+"en": "rheumatoid arthritis",
+"zh": "類風濕性關節炎",
+"zh_cn": "",
+"term": "လေးဖက်နာ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဆစ်တွေ နာပြီး ရောင်ရမ်းစေတဲ့ ကိုယ်ခံအား ကမောက်ကမ ရောဂါ။",
+"def_en": "An autoimmune disease that causes painful, swollen joints.",
+"def_zh": "造成關節疼痛腫脹的自體免疫疾病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — လေးဖက်နာ",
+"url": "https://hellosayarwon.com/respiratory-health/other-respiratory-issues/%e1%80%95%e1%80%b1%e1%80%ab%e1%80%80%e1%80%ba%e1%80%95%e1%80%b1%e1%80%ab%e1%80%80%e1%80%ba%e1%80%86%e1%80%af%e1%80%95%e1%80%ba-%e1%80%a1%e1%80%86%e1%80%af%e1%80%90%e1%80%ba-popcorn-lung/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "rhinoceros-beetle",
 "en": "rhinoceros beetle",
 "zh": "獨角仙",
@@ -94554,6 +95763,37 @@
 "sense": 0
 },
 {
+"id": "schizophrenia",
+"en": "schizophrenia",
+"zh": "思覺失調症",
+"zh_cn": "",
+"term": "စိတ်ကစဉ့်ကလျားရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တွေးခေါ်မှု၊ ခံစားသိမှုကို ထိခိုက်ပြီး တခါတလေ မရှိတာ မြင်ကြားတတ်တဲ့ ပြင်းထန်တဲ့ စိတ်ရောဂါ။",
+"def_en": "A serious mental illness that affects thinking and perception, sometimes with hallucinations.",
+"def_zh": "影響思考與知覺、有時出現幻覺的嚴重精神疾病。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — စိတ်ကစဉ့်ကလျားရောဂါ",
+"url": "https://hellosayarwon.com/healthy-mind/suicide-prevention/what-are-warning-signs-for-suicide/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "scholar",
 "en": "scholar",
 "zh": "學習者、學者、文人",
@@ -96637,6 +97877,37 @@
 "def_my": "အရွက်ပေါ်မှာ အလယ်က အမည်းစက်ပါတဲ့ အဝိုင်းကွက်တွေ ဖြစ်တဲ့ မှိုရောဂါ။",
 "def_en": "A fungal disease with round leaf spots that have dark dots in the centre.",
 "def_zh": "葉片出現中心有黑點的圓形病斑的真菌病害（斑枯病）。",
+"sense": 0
+},
+{
+"id": "serotonin",
+"en": "serotonin",
+"zh": "血清素",
+"zh_cn": "",
+"term": "ဆီရိုတိုနင်",
+"others": [],
+"status": "open",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိတ်ခံစားမှု၊ အိပ်စက်မှု၊ စားချင်စိတ်ကို ထိန်းပေးတဲ့ ဦးနှောက်ဓာတု။",
+"def_en": "A brain chemical that helps regulate mood, sleep and appetite.",
+"def_zh": "調節情緒、睡眠和食慾的腦內化學物質。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ဆီရိုတိုနင်",
+"url": "https://hellosayarwon.com/brain-ns/headaches-and-migraines/migraine-explained/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
 "sense": 0
 },
 {
@@ -104928,6 +106199,38 @@
 "sense": 0
 },
 {
+"id": "sunscreen",
+"en": "sunscreen",
+"zh": "防曬乳",
+"zh_cn": "",
+"term": "နေလောင်ကာခရင်မ်",
+"others": [],
+"status": "rec",
+"domains": [
+"health",
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နေရောင်ခြည်ထဲက ခရမ်းလွန်ရောင်ခြည်ကနေ အရေပြားကို ကာကွယ်တဲ့ ခရင်မ်။",
+"def_en": "A cream that protects the skin from the sun’s ultraviolet rays.",
+"def_zh": "保護皮膚免受紫外線傷害的乳霜。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — နေလောင်ကာခရင်မ်",
+"url": "https://hellosayarwon.com/skin-health/skin-care-cleansing/hydration-moisture/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "super",
 "en": "super",
 "zh": "",
@@ -108060,6 +109363,39 @@
 "sense": 0
 },
 {
+"id": "testosterone",
+"en": "testosterone",
+"zh": "睪固酮",
+"zh_cn": "",
+"term": "ကျားဟော်မုန်း",
+"others": [
+"တက်စတိုစတီရုန်း"
+],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဓိက အမျိုးသား လိင်ဟော်မုန်း။",
+"def_en": "The main male sex hormone.",
+"def_zh": "主要的男性荷爾蒙。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကျားဟော်မုန်း",
+"url": "https://hellosayarwon.com/sexual-wellness/sex-tips/sex-can-healthy-u/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "textbook",
 "en": "textbook",
 "zh": "教科書、課本",
@@ -109662,6 +110998,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "tooth-enamel",
+"en": "tooth enamel",
+"zh": "琺瑯質",
+"zh_cn": "",
+"term": "ကြွေသွားလွှာ",
+"others": [],
+"status": "rec",
+"domains": [
+"health"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွားရဲ့ အပြင်ဘက် မာကျောတဲ့ အလွှာ။",
+"def_en": "The hard outer layer of a tooth.",
+"def_zh": "牙齒最外層堅硬的部分。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Hello ဆရာဝန် (Hello Sayarwon) — ကြွေသွားလွှာ",
+"url": "https://hellosayarwon.com/oral-health/dental-conditions/common-oral-health-problems-in-myanmar/"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
