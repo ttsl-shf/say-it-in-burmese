@@ -233075,6 +233075,35 @@
 "sense": 0
 },
 {
+"id": "consumer-guarantees-act",
+"en": "Consumer Guarantees Act (NZ)",
+"zh": "消費者保障法",
+"term": "စားသုံးသူ အာမခံချက်ဥပဒေ",
+"others": [],
+"status": "rec",
+"domains": [
+"law",
+"daily"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "စားသုံးသူ (consumer) + အာမခံချက် (guarantee) + ဥပဒေ (act)",
+"note_my": "နယူးဇီလန်မှာ ဝယ်တဲ့ ပစ္စည်းနဲ့ ဝန်ဆောင်မှုတွေ အရည်အသွေး ပြည့်မီဖို့ ကာကွယ်ပေးတဲ့ ဥပဒေပါ။ ဈေးလျှော့ပစ္စည်းကိုလည်း ကာကွယ်ပါတယ်။",
+"note_en": "NZ law that guarantees goods and services meet acceptable quality, including sale items.",
+"note_zh": "保障在紐西蘭購買的商品與服務品質的法律，特價品也適用。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "consumerism",
 "en": "consumerism",
 "zh": "消費主義",
@@ -382848,6 +382877,34 @@
 "sense": 0
 },
 {
+"id": "extended-warranty",
+"en": "extended warranty",
+"zh": "延長保固",
+"term": "အာမခံကာလ တိုးချဲ့ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "အာမခံကာလ (warranty period) + တိုးချဲ့ခြင်း (extending)",
+"note_my": "ကုမ္ပဏီ အာမခံကာလ ကုန်ပြီးနောက် ပိုက်ဆံ ထပ်ပေးပြီး ဝယ်ရတဲ့ အာမခံပါ။",
+"note_en": "Paid cover that lasts beyond the manufacturer's warranty.",
+"note_zh": "原廠保固之外另外付費購買的保固。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "extension",
 "en": "extension",
 "zh": "延伸；分機",
@@ -388291,6 +388348,34 @@
 "sense": 0
 },
 {
+"id": "fair-trading-act",
+"en": "Fair Trading Act (NZ)",
+"zh": "公平交易法",
+"term": "တရားမျှတသော ကုန်သွယ်မှုဥပဒေ",
+"others": [],
+"status": "rec",
+"domains": [
+"law"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "တရားမျှတသော (fair) + ကုန်သွယ်မှု (trading) + ဥပဒေ (act)",
+"note_my": "ကုန်သွယ်ရာမှာ လှည့်စားတာ၊ လမ်းလွဲစေတာကို တားမြစ်တဲ့ ဥပဒေပါ။",
+"note_en": "NZ law that bans misleading and deceptive conduct in trade.",
+"note_zh": "禁止交易中誤導與欺騙行為的法律。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "fair-haired",
 "en": "fair-haired",
 "zh": "金髮的",
@@ -391820,6 +391905,37 @@
 "added": "2026-12-19",
 "examples": [],
 "sense": 0
+},
+{
+"id": "farmers-market",
+"en": "farmers market",
+"zh": "農夫市集",
+"term": "တောင်သူ့ဈေး",
+"others": [
+"ဖာမာစ်မားကက်"
+],
+"status": "rec",
+"domains": [
+"daily",
+"agri"
+],
+"wf": [
+"calque"
+],
+"sci": "",
+"form": "တောင်သူ့ (farmers') + ဈေး (market)",
+"note_my": "တောင်သူတွေ ကိုယ်တိုင် စိုက်ပျိုး ထုတ်လုပ်တာကို တိုက်ရိုက် ရောင်းတဲ့ ဈေးပါ။",
+"note_en": "A market where farmers sell what they grow or make directly.",
+"note_zh": "農民直接販售自產農產品的市集。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "farmhand",
@@ -443203,6 +443319,36 @@
 "sense": 0
 },
 {
+"id": "gift-card",
+"en": "gift card",
+"zh": "禮品卡",
+"term": "လက်ဆောင်ကတ်",
+"others": [
+"ဂစ်ဖ်ကတ်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "လက်ဆောင် (gift) + ကတ် (card)",
+"note_my": "ဆိုင်မှာ ပစ္စည်းဝယ်ဖို့ ငွေဖြည့်ထားတဲ့ ကတ်ပါ။",
+"note_en": "A card loaded with value to spend at a shop.",
+"note_zh": "儲值後可在店家消費的卡。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "gig-economy",
 "en": "gig economy",
 "zh": "零工經濟",
@@ -466069,6 +466215,36 @@
 "added": "2026-12-19",
 "examples": [],
 "sense": 0
+},
+{
+"id": "outdoor-market",
+"en": "market (outdoor or weekend market)",
+"zh": "市集",
+"term": "ပွဲဈေးတန်း",
+"others": [
+"ရက်ချိန်းဈေး"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ပွဲဈေး (fair market) + တန်း (row)",
+"note_my": "ရက်သတ်မှတ်ပြီး ဆိုင်ခုံလေးတွေ ခင်းရောင်းတဲ့ ဈေးပါ။",
+"note_en": "A market of stalls held on set days, often outdoors.",
+"note_zh": "在固定日子擺攤的市集。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "massage-manipulate",
@@ -489695,6 +489871,34 @@
 "sense": 0
 },
 {
+"id": "price-history",
+"en": "price history",
+"zh": "歷史價格",
+"term": "ဈေးနှုန်းမှတ်တမ်း",
+"others": [],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ဈေးနှုန်း (price) + မှတ်တမ်း (record)",
+"note_my": "ပစ္စည်းတစ်ခုရဲ့ ဈေး အရင်က ဘယ်လောက်ရှိခဲ့လဲ ဆိုတဲ့ မှတ်တမ်းပါ။",
+"note_en": "A record of what an item has cost over time.",
+"note_zh": "商品過去價格變化的紀錄。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "price-index-insurance",
 "en": "price index insurance",
 "zh": "價格指數保險",
@@ -494348,6 +494552,38 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "refund",
+"en": "refund",
+"zh": "退款",
+"term": "ငွေပြန်အမ်းခြင်း",
+"others": [
+"ငွေပြန်အမ်း",
+"ရီဖန်း"
+],
+"status": "rec",
+"domains": [
+"daily",
+"law"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ငွေ (money) + ပြန် (back) + အမ်း (give change)",
+"note_my": "ဝယ်ထားတဲ့ ပစ္စည်းကို ပြန်ပေးပြီး ပေးခဲ့တဲ့ ငွေကို ပြန်ရတာပါ။",
+"note_en": "Getting your money back for something you bought.",
+"note_zh": "退回購買的商品並拿回付款。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "region",
@@ -511808,6 +512044,36 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "store-credit",
+"en": "store credit",
+"zh": "店內抵用金",
+"term": "ဆိုင်သုံးငွေ",
+"others": [
+"စတိုးခရက်ဒစ်"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ဆိုင် (shop) + သုံး (spend) + ငွေ (money)",
+"note_my": "ငွေပြန်မအမ်းဘဲ အဲဒီဆိုင်မှာပဲ ပြန်သုံးလို့ရတဲ့ ငွေပါ။",
+"note_en": "Credit you can only spend at that shop, instead of a cash refund.",
+"note_zh": "只能在該店使用、取代退款的額度。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "storm",
