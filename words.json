@@ -149779,6 +149779,36 @@
 "sense": 0
 },
 {
+"id": "car-park-space",
+"en": "car park (parking space)",
+"zh": "停車格",
+"term": "ကားရပ်ကွက်",
+"others": [
+"ပါကင်"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ကားရပ် (park) + ကွက် (plot)",
+"note_my": "ကားတစ်စီး ရပ်ဖို့ မျဉ်းသားထားတဲ့ နေရာတစ်ကွက်ပါ။",
+"note_en": "A marked space for parking one car.",
+"note_zh": "劃線供一台車停放的位置。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "caracas",
 "en": "caracas",
 "zh": "卡拉卡斯",
@@ -188240,6 +188270,34 @@
 "sense": 0
 },
 {
+"id": "driveway",
+"en": "driveway",
+"zh": "車道",
+"term": "ကားဝင်လမ်း",
+"others": [],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ကား (car) + ဝင် (enter) + လမ်း (road)",
+"note_my": "လမ်းမကနေ အိမ်ဝင်းထဲ ကားဝင်တဲ့ လမ်းပါ။",
+"note_en": "The short private road from the street to a house.",
+"note_zh": "從馬路通往住家的私人車道。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "drone",
 "en": "drone",
 "zh": "無人機",
@@ -202531,6 +202589,36 @@
 "sense": 0
 },
 {
+"id": "garage-home",
+"en": "garage (at home)",
+"zh": "車庫",
+"term": "ကားဂိုဒေါင်",
+"others": [
+"ဂိုဒေါင်"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ကား (car) + ဂိုဒေါင် (store room)",
+"note_my": "အိမ်မှာ ကားထားဖို့ အဆောက်အအုံပါ။ ကားပြင်ဆိုင် (garage) နဲ့ မတူပါဘူး။",
+"note_en": "A building at home for keeping a car, different from a repair garage.",
+"note_zh": "住家停放車子的空間，與修車廠不同。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "garage",
 "en": "garage (car repair)",
 "zh": "修車廠",
@@ -208584,6 +208672,35 @@
 "added": "2026-12-19",
 "examples": [],
 "sense": 0
+},
+{
+"id": "height",
+"en": "height",
+"zh": "高度",
+"term": "အမြင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"transport"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"note_my": "အောက်ကနေ အပေါ်အထိ အမြင့်ပါ။",
+"note_en": "How tall something is from bottom to top.",
+"note_zh": "物體從底部到頂部的高度。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "help",
@@ -219954,6 +220071,35 @@
 "def_en": "A lemon-scented grass used in cooking.",
 "def_zh": "帶檸檬香、用於調味的禾草（檸檬草、香茅）。",
 "sense": 0
+},
+{
+"id": "length",
+"en": "length",
+"zh": "長度",
+"term": "အလျား",
+"others": [],
+"status": "rec",
+"domains": [
+"daily",
+"transport"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"note_my": "အရာတစ်ခုရဲ့ ရှေ့ကနေ နောက်အထိ အရှည်ပါ။",
+"note_en": "How long something is from end to end.",
+"note_zh": "物體從一端到另一端的長度。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "lenin",
@@ -240537,6 +240683,36 @@
 "sense": 2
 },
 {
+"id": "parking-sensor",
+"en": "parking sensor",
+"zh": "倒車雷達",
+"term": "ကားရပ်အာရုံခံကိရိယာ",
+"others": [
+"ပါကင်ဆင်ဆာ"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "ကားရပ် (park) + အာရုံခံကိရိယာ (sensor)",
+"note_my": "ကားရပ်တဲ့အခါ နောက်က ဒါမှမဟုတ် ရှေ့က အတားအဆီးကို အသံနဲ့ သတိပေးတဲ့ ကိရိယာပါ။",
+"note_en": "A device that beeps to warn you about obstacles when parking.",
+"note_zh": "停車時以聲音提醒前後障礙物的裝置。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "parliament",
 "en": "parliament",
 "zh": "國會、議會",
@@ -254932,6 +255108,36 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "reversing-camera",
+"en": "reversing camera",
+"zh": "倒車鏡頭",
+"term": "နောက်ဆုတ်ကင်မရာ",
+"others": [
+"ရီဗာစင်ကင်မရာ"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "နောက်ဆုတ် (reverse) + ကင်မရာ (camera)",
+"note_my": "ကားနောက်ဆုတ်တဲ့အခါ နောက်ဘက်ကို မျက်နှာပြင်မှာ ပြပေးတဲ့ ကင်မရာပါ။",
+"note_en": "A camera that shows the area behind the car on a screen when reversing.",
+"note_zh": "倒車時在螢幕上顯示車後畫面的鏡頭。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "revolve",
@@ -279975,6 +280181,36 @@
 "sense": 0
 },
 {
+"id": "turning-circle",
+"en": "turning circle",
+"zh": "迴轉直徑",
+"term": "လှည့်ကွေ့စက်ဝိုင်း",
+"others": [
+"တာနင်ဆာကယ်"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "လှည့်ကွေ့ (turn) + စက်ဝိုင်း (circle)",
+"note_my": "စတီယာရင်ကို အဆုံးထိ ချိုးပြီး လှည့်တဲ့အခါ ကားလိုအပ်တဲ့ စက်ဝိုင်းအရွယ်ပါ။ သေးလေ ကားရပ်ရ လွယ်လေပါ။",
+"note_en": "The size of circle a car needs when the steering wheel is turned all the way. Smaller is easier to park.",
+"note_zh": "方向盤打到底時車子迴轉所需的直徑，越小越好停車。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
+},
+{
 "id": "turning-the-compost-pile",
 "en": "turning the compost pile",
 "zh": "翻堆",
@@ -281353,6 +281589,37 @@
 "added": "2026-12-06",
 "examples": [],
 "sense": 0
+},
+{
+"id": "ute",
+"en": "ute (pickup truck)",
+"zh": "皮卡",
+"term": "ပစ်ကပ်ကား",
+"others": [
+"ယူ့တ်",
+"ပစ်ကပ်"
+],
+"status": "rec",
+"domains": [
+"transport"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "ပစ်ကပ် (pickup) + ကား (car)",
+"note_my": "နောက်မှာ ပစ္စည်းတင်ဖို့ အဖွင့်ကုန်တင်ခန်း ပါတဲ့ ကားပါ။ နယူးဇီလန်နဲ့ သြစတြေးလျမှာ ute လို့ ခေါ်ကြပါတယ်။",
+"note_en": "A vehicle with an open cargo tray at the back, called a ute in New Zealand and Australia.",
+"note_zh": "後方有開放式貨斗的車，紐澳稱 ute。",
+"refs": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"sense": 0,
+"zh_cn": "",
+"def_my": "",
+"def_en": "",
+"def_zh": ""
 },
 {
 "id": "uterus",
