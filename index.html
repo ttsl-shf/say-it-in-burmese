@@ -310,7 +310,7 @@ const JOIN={
  en:`<h2>Take part</h2><p>Everyone is welcome to help. The editor reviews every suggestion before it is added; accepted suggestions are credited by name, with the contributor's consent.</p><h3>Three ways to help</h3><ol><li><b>Suggest a word</b> that needs a Burmese rendering.</li><li><b>Respond to an entry</b> with "I'll use this word" or "I have another idea".</li><li><b>Write to the editor</b> using the <a href="https://imprint-of-a-life.blogspot.com/p/about.html#contact" target="_blank" rel="noopener">contact form</a> on the blog Imprint of a Life; messages go straight to the editor.</li></ol><h3>Thanks</h3><p>The first accepted contributor will be credited here.</p>`,
  my:`<h2>ပါဝင်ကူညီရန်</h2><p>ဒီစာရင်းကို အားလုံး ပါဝင်ပြီး ဖြည့်စွက်နိုင်ပါတယ်။ အကြံပြုချက် တိုင်းကို စုစည်းသူက စစ်ဆေးပြီးမှ ထည့်သွင်းပါတယ်။ လက်ခံထားတဲ့ အကြံပြုချက်တွေအတွက် ခွင့်ပြုချက်နဲ့ အမည် ဖော်ပြ ကျေးဇူးတင်ပါတယ်။</p><h3>ပါဝင်နိုင်ပုံ</h3><ol><li><b>စကားလုံးအသစ် အကြံပြုခြင်း</b></li><li><b>ဝေါဟာရ တစ်ခုချင်းအပေါ် ထင်မြင်ချက် ပေးခြင်း</b></li><li><b>စုစည်းသူထံ စာပို့ခြင်း</b>: ကျန်ရစ်ခဲ့သောခြေရာများ ရဲ့ <a href="https://imprint-of-a-life.blogspot.com/p/about.html#contact" target="_blank" rel="noopener">ဆက်သွယ်ရန် ပုံစံ</a>ကို ဖြည့်ပြီး ပို့နိုင်ပါတယ်။ စာက စုစည်းသူဆီ တိုက်ရိုက် ရောက်ပါတယ်။</li></ol><h3>ကျေးဇူးတင်လွှာ</h3><p>ပထမဆုံး လက်ခံထားတဲ့ အကြံပြုသူရဲ့ အမည်ကို ဒီမှာ ဖော်ပြပါမယ်။</p>`};
 
-let ZG={},ZHS={},W=[],S={nw:false,un:false,lim:50,lang:"my",q:"",dom:"",st:"",wf:"",sel:"hybrid",view:"words",rv:false,msg:""};
+const own=(o,k)=>o&&Object.prototype.hasOwnProperty.call(o,k)?String(o[k]):"";let ZG={},ZHS={},W=[],S={nw:false,un:false,lim:50,lang:"my",q:"",dom:"",st:"",wf:"",sel:"hybrid",view:"words",rv:false,msg:""};
 try{S.lang=localStorage.getItem("wl-lang")||"my";S.rv=localStorage.getItem("wl-rv")==="1"}catch(e){}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
@@ -341,7 +341,7 @@ function hit(w,o){
   if(F.nw&&!isNew(w))return false;
   if(F.ex&&!(w.experts||[]).length)return false;
   if(!q)return true;
-  return [w.en,w.zh,w.zh_cn,w.term,w.sci,w.def_my,w.def_en,w.def_zh,w.note_my,w.note_en,w.note_zh,...(w.others||[])].some(v=>nz(v).includes(q))||(ZG[w.id]||"").includes(S.q.trim())||(ZHS[w.id]||"").includes(S.q.trim());
+  return [w.en,w.zh,w.zh_cn,w.term,w.sci,w.def_my,w.def_en,w.def_zh,w.note_my,w.note_en,w.note_zh,...(w.others||[])].some(v=>nz(v).includes(q))||own(ZG,w.id).includes(S.q.trim())||own(ZHS,w.id).includes(S.q.trim());
 }
 function formHref(w,kind){
   if(!FORM.url)return "";
@@ -351,14 +351,14 @@ function formHref(w,kind){
   if(FORM.kind)p.set(FORM.kind,FORM.kinds[kind]||kind);
   return FORM.url+"?"+p.toString();
 }
-let VOTES={},THANKS=[];
+let VOTES=Object.create(null),THANKS=[];
 // Published summary tabs of the responses sheet (only these two tabs are public, never the raw responses).
 const SHEET={counts:"https://docs.google.com/spreadsheets/d/e/2PACX-1vR9_MiClKNV1ImNGc0Ctf3833ttR6pv5KVkGmsi61nODiwzhfhOJgBbUajLEZz2-B4erJPWoAicMlWJ/pub?single=true&output=csv&gid=1754848881",thanks:"https://docs.google.com/spreadsheets/d/e/2PACX-1vR9_MiClKNV1ImNGc0Ctf3833ttR6pv5KVkGmsi61nODiwzhfhOJgBbUajLEZz2-B4erJPWoAicMlWJ/pub?single=true&output=csv&gid=933565596"};
 function csv(txt){const R=[];let row=[],f="",q=false;for(let i=0;i<txt.length;i++){const c=txt[i];if(q){if(c==='"'){if(txt[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===",")(row.push(f),f="");else if(c==="\n"){row.push(f);R.push(row);row=[];f=""}else if(c!=="\r")f+=c}if(f||row.length){row.push(f);R.push(row)}return R}
 function loadCounts(){
   fetch(SHEET.counts).then(r=>r.ok?r.text():"").then(txt=>{
-    const by={};W.forEach(w=>{(by[w.en.trim().toLowerCase()]=by[w.en.trim().toLowerCase()]||[]).push(w)});
-    const V={};csv(txt).slice(1).forEach(([en,form,n])=>{n=parseInt(n,10);if(!en||!form||!(n>0))return;
+    const by=Object.create(null);W.forEach(w=>{(by[w.en.trim().toLowerCase()]=by[w.en.trim().toLowerCase()]||[]).push(w)});
+    const V=Object.create(null);csv(txt).slice(1).forEach(([en,form,n])=>{n=parseInt(n,10);if(!en||!form||!(n>0))return;
       const ws=by[en.trim().toLowerCase()]||[];const w=ws.length>1?(ws.find(x=>formsOf(x).includes(form.trim()))||ws[0]):ws[0];if(!w)return;
       const f=form.trim();V[w.id]=V[w.id]||{};V[w.id][f]=(V[w.id][f]||0)+n});
     const mine=votes();Object.keys(mine).forEach(id=>{V[id]=V[id]||{};V[id][mine[id]]=Math.max(V[id][mine[id]]||0,1)});
@@ -366,7 +366,7 @@ function loadCounts(){
   }).catch(()=>{});
   fetch(SHEET.thanks).then(r=>r.ok?r.text():"").then(txt=>{THANKS=[...new Set(csv(txt).slice(1).map(r=>(r[0]||"").trim()).filter(Boolean))];if(S.view==="join")render()}).catch(()=>{});
 }
-function votes(){let v={};try{v=JSON.parse(localStorage.getItem("wl-vote")||"{}");const old=JSON.parse(localStorage.getItem("wl-used")||"[]");old.forEach(id=>{if(!v[id]){const w=W.find(x=>x.id===id);if(w)v[id]=w.term}})}catch(x){}return v}
+function votes(){let v=Object.create(null);try{v=Object.assign(Object.create(null),JSON.parse(localStorage.getItem("wl-vote")||"{}"));const old=JSON.parse(localStorage.getItem("wl-used")||"[]");old.forEach(id=>{if(!v[id]){const w=W.find(x=>x.id===id);if(w)v[id]=w.term}})}catch(x){}return v}
 const formsOf=w=>[...new Set([w.term,...(w.others||[])].filter(Boolean))];
 function sibs(w){const b=e=>e.replace(/\s*\(.*?\)/g,"").trim().toLowerCase();const L=W.filter(x=>x.id!==w.id&&b(x.en)===b(w.en)).sort((x,y)=>(x.sense||9)-(y.sense||9));return L.length?`<div class="sibs"><b>${t("sibs")}</b><ul>${L.map(x=>`<li><a href="#w-${esc(x.id)}">${esc(x.en)}</a>: ${esc(x.term||"")}</li>`).join("")}</ul></div>`:""}
 function voteBox(w){
@@ -522,7 +522,7 @@ addEventListener("hashchange",route);
 if(innerWidth<900)document.querySelector(".fgroup[open]")?.removeAttribute("open");
 {const hd=document.querySelector("header"),sh=()=>document.documentElement.style.setProperty("--hh",hd.offsetHeight+"px");sh();try{new ResizeObserver(sh).observe(hd)}catch(x){addEventListener("resize",sh)}}
 try{const q=new URLSearchParams(location.search).get("w");if(q&&!location.hash)history.replaceState(null,"","#w-"+q)}catch(x){}
-fetch("words.json").then(r=>r.json()).then(d=>{W=d;const c={};W.forEach(w=>{const k=w.en.toLowerCase();c[k]=(c[k]||0)+1});DUP=new Set(Object.keys(c).filter(k=>c[k]>1));route();loadCounts();fetch("zhs.json").then(r=>r.json()).then(z=>{ZHS=z}).catch(()=>{});fetch("zg.json").then(r=>r.json()).then(z=>{ZG=z}).catch(()=>{})}).catch(()=>{$("list").innerHTML=`<div class="empty">words.json ?</div>`});
+fetch("words.json").then(r=>r.json()).then(d=>{W=d;const c=Object.create(null);W.forEach(w=>{const k=w.en.toLowerCase();c[k]=(c[k]||0)+1});DUP=new Set(Object.keys(c).filter(k=>c[k]>1));route();loadCounts();fetch("zhs.json").then(r=>r.json()).then(z=>{ZHS=z}).catch(()=>{});fetch("zg.json").then(r=>r.json()).then(z=>{ZG=z}).catch(()=>{})}).catch(()=>{$("list").innerHTML=`<div class="empty">words.json ?</div>`});
 }
 </script>
 
