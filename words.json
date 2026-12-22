@@ -7457,42 +7457,6 @@
 "sense": 0
 },
 {
-"id": "accompaning",
-"en": "accompaning",
-"zh": "伴隨（拼寫有誤）",
-"zh_cn": "",
-"term": "လိုက်ပါနေ",
-"others": [
-"တွဲဖက်ပါလာသော",
-"အတူပါလာသော",
-"လိုက်ပါခြင်း",
-"တွဲဖက်ပါဝင်ခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "လိုက်ပါနေ။",
-"def_en": "",
-"def_zh": "accompanying 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=accompaning"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "accompanist",
 "en": "accompanist",
 "zh": "伴奏者",
@@ -7534,7 +7498,12 @@
 "နှင့်အတူ ပေါ်ပေါက်လာသည်",
 ") တွဲဖက် ဆိုပေး",
 "တီးပေးသည်",
-"တစ်စုံတစ်ယောက်နှင့်အတူသွားသည်"
+"တစ်စုံတစ်ယောက်နှင့်အတူသွားသည်",
+"လိုက်ပါနေ",
+"တွဲဖက်ပါလာသော",
+"အတူပါလာသော",
+"လိုက်ပါခြင်း",
+"တွဲဖက်ပါဝင်ခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -7553,6 +7522,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=accompany"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=accompaning"
 }
 ],
 "reviewed": false,
@@ -12173,7 +12146,9 @@
 "zh": "精算的",
 "zh_cn": "",
 "term": "အာမခံလုပ်ငန်းနှင့်ဆိုင်သော",
-"others": [],
+"others": [
+"အာမခံ ကိန်းဂဏန်းဆိုင်ရာ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -12191,6 +12166,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=actuarial"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=acturial"
 }
 ],
 "reviewed": false,
@@ -12263,37 +12242,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=actuate"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "acturial",
-"en": "acturial",
-"zh": "精算的（拼寫有誤）",
-"zh_cn": "",
-"term": "အာမခံ ကိန်းဂဏန်းဆိုင်ရာ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အာမခံ ကိန်းဂဏန်းဆိုင်ရာ။",
-"def_en": "",
-"def_zh": "actuarial 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=acturial"
 }
 ],
 "reviewed": false,
@@ -19986,40 +19934,6 @@
 "sense": 0
 },
 {
-"id": "affabililty",
-"en": "affabililty",
-"zh": "和藹（拼寫有誤）",
-"zh_cn": "",
-"term": "ဖော်ရွေမှု",
-"others": [
-"ဖော်ရွေပျူငှာမှု",
-"ခင်မင်လွယ်ကူမှု"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဖော်ရွေမှု။",
-"def_en": "",
-"def_zh": "affability 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=affabililty"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "affability",
 "en": "affability",
 "zh": "和藹",
@@ -20028,7 +19942,10 @@
 "others": [
 "ဖော်ရွေခြင်း",
 "ချစ်ခင်ဖွယ်ကောင်းသော စိတ်ထား",
-"ယဉ်ကျေးသော အပြုအမူ"
+"ယဉ်ကျေးသော အပြုအမူ",
+"ဖော်ရွေမှု",
+"ဖော်ရွေပျူငှာမှု",
+"ခင်မင်လွယ်ကူမှု"
 ],
 "status": "rec",
 "domains": [
@@ -20047,6 +19964,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=affability"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=affabililty"
 }
 ],
 "reviewed": false,
@@ -22097,9 +22018,9 @@
 "sense": 0
 },
 {
-"id": "african-amerian",
-"en": "african-amerian",
-"zh": "非裔美國人（拼寫有誤）",
+"id": "african-american",
+"en": "african-american",
+"zh": "非裔美國人",
 "zh_cn": "",
 "term": "အမေရိကန် နိုင်ငံသား အာဖရိကလူမျိုး",
 "others": [
@@ -22116,14 +22037,14 @@
 "form": "",
 "def_my": "အမေရိကန် နိုင်ငံသား အာဖရိကလူမျိုး၊ လူမည်းဆိုင်ရာ။",
 "def_en": "",
-"def_zh": "African-American 的錯拼。",
+"def_zh": "非洲裔的美國人。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=african-amerian"
+"url": "https://www.ornagai.com/search?q=african-american"
 }
 ],
 "reviewed": false,
@@ -34991,39 +34912,6 @@
 "sense": 0
 },
 {
-"id": "amberstia",
-"en": "amberstia",
-"zh": "（不明，可能拼寫有誤）",
-"zh_cn": "",
-"term": "သော်ကပန်း",
-"others": [
-"အမ္မာတီယပင်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "သော်ကပန်း။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=amberstia"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "ambiance",
 "en": "ambiance",
 "zh": "氣氛",
@@ -36383,6 +36271,39 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=amethyst"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "amherstia",
+"en": "amherstia",
+"zh": "瓔珞木",
+"zh_cn": "",
+"term": "သော်ကပန်း",
+"others": [
+"အမ္မာတီယပင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သော်ကပန်း။",
+"def_en": "",
+"def_zh": "緬甸的花樹 Amherstia nobilis。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=amherstia"
 }
 ],
 "reviewed": false,
@@ -43438,44 +43359,6 @@
 "sense": 0
 },
 {
-"id": "annonymous",
-"en": "annonymous",
-"zh": "匿名的（拼寫有誤）",
-"zh_cn": "",
-"term": "အမည်မဖော်လိုသော",
-"others": [
-"အမည်မဖော်ပြသော",
-"အမည်မသိ",
-"အညတရ",
-"ထင်ရှားပေါ်လွင်မှု မရှိသော",
-"အမည်မသိသော",
-"မည်သူမည်ဝါဖြစ်ကြောင်း မသိသော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အမည်မဖော်လိုသော။ အမည်မဖော်ပြသော။ အမည်မသိ။ ထင်ရှားပေါ်လွင်မှု မရှိသော။ အညတရ။",
-"def_en": "",
-"def_zh": "anonymous 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=annonymous"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "annotate",
 "en": "annotate",
 "zh": "註解",
@@ -44639,7 +44522,9 @@
 "အညတရ",
 "ထင်ရှားပေါ်လွင်မှု မရှိသော",
 "အမည်မဖော်သူ",
-"အမည်မသိသူ"
+"အမည်မသိသူ",
+"အမည်မသိသော",
+"မည်သူမည်ဝါဖြစ်ကြောင်း မသိသော"
 ],
 "status": "rec",
 "domains": [
@@ -44658,6 +44543,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=anonymous"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=annonymous"
 }
 ],
 "reviewed": false,
@@ -46371,9 +46260,9 @@
 "sense": 0
 },
 {
-"id": "anthurian",
-"en": "anthurian",
-"zh": "（不明，可能拼寫有誤）",
+"id": "anthurium",
+"en": "anthurium",
+"zh": "火鶴花",
 "zh_cn": "",
 "term": "ပိန်းပန်း",
 "others": [
@@ -46388,14 +46277,14 @@
 "form": "",
 "def_my": "ပိန်းပန်း။",
 "def_en": "",
-"def_zh": "Ornagai 原文詞條。",
+"def_zh": "花燭屬觀賞植物。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=anthurian"
+"url": "https://www.ornagai.com/search?q=anthurium"
 }
 ],
 "reviewed": false,
@@ -46850,7 +46739,11 @@
 "လက်ဦးမှု ရသည်",
 "မျှော်လင့်စောင့်စားသည်",
 "ကြိုတင်တွေးတောသည်",
-"ကြိုတင်ပြင်ဆင်သည်"
+"ကြိုတင်ပြင်ဆင်သည်",
+"ကြိုတင်မျှော်မှန်း",
+"မျှော်လင့်သည်",
+"ကြိုတင်သိသည်",
+"အခက်အခဲကိုကြိုတင်တွက်ဆပြီးစီမံသည်"
 ],
 "status": "rec",
 "domains": [
@@ -46883,6 +46776,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=anticipate"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=anticipats"
 }
 ],
 "reviewed": false,
@@ -46952,41 +46849,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=anticipatory"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "anticipats",
-"en": "anticipats",
-"zh": "預期（拼寫有誤）",
-"zh_cn": "",
-"term": "ကြိုတင်မျှော်မှန်း",
-"others": [
-"မျှော်လင့်သည်",
-"ကြိုတင်သိသည်",
-"အခက်အခဲကိုကြိုတင်တွက်ဆပြီးစီမံသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ကြိုတင်မျှော်မှန်း။",
-"def_en": "",
-"def_zh": "anticipates 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=anticipats"
 }
 ],
 "reviewed": false,
@@ -50922,6 +50784,42 @@
 "sense": 0
 },
 {
+"id": "appear",
+"en": "appear",
+"zh": "出現",
+"zh_cn": "",
+"term": "ရောက်လာခဲ့သည်",
+"others": [
+"အသွင်အပြင်",
+"ပုံပန်းသဏ္ဍာန်",
+"ထင်ရှားပေါ်လွင်မှု",
+"တက်ရောက်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရောက်လာခဲ့သည်။",
+"def_en": "",
+"def_zh": "來到、顯現。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=appear"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "appear-verb",
 "en": "appear (verb)",
 "zh": "出場、出席、出現",
@@ -51055,42 +50953,6 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
-"examples": [],
-"sense": 0
-},
-{
-"id": "appearaned",
-"en": "appearaned",
-"zh": "（不明，可能拼寫有誤）",
-"zh_cn": "",
-"term": "ရောက်လာခဲ့သည်",
-"others": [
-"အသွင်အပြင်",
-"ပုံပန်းသဏ္ဍာန်",
-"ထင်ရှားပေါ်လွင်မှု",
-"တက်ရောက်ခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ရောက်လာခဲ့သည်။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=appearaned"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
 "examples": [],
 "sense": 0
 },
@@ -51479,41 +51341,6 @@
 "sense": 0
 },
 {
-"id": "apperhending",
-"en": "apperhending",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ဆက်နွယ်နေ",
-"others": [
-"ဖမ်းဆီးခြင်း",
-"စိုးရိမ်ပူပန်ခြင်း",
-"နားလည်သဘောပေါက်ခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဆက်နွယ်နေ။",
-"def_en": "",
-"def_zh": "apprehending 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=apperhending"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "appertain",
 "en": "appertain",
 "zh": "屬於",
@@ -51522,7 +51349,11 @@
 "others": [
 "ဆက်နွှယ်နေသည်",
 "ဆက်စပ်သည်",
-"သက်ဆိုင်သည်"
+"သက်ဆိုင်သည်",
+"ဆက်နွယ်နေ",
+"ဖမ်းဆီးခြင်း",
+"စိုးရိမ်ပူပန်ခြင်း",
+"နားလည်သဘောပေါက်ခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -51541,6 +51372,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=appertain"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=apperhending"
 }
 ],
 "reviewed": false,
@@ -54427,6 +54262,42 @@
 "sense": 0
 },
 {
+"id": "aquarian",
+"en": "aquarian",
+"zh": "水瓶座的人",
+"zh_cn": "",
+"term": "ကုံရာသီဖွား",
+"others": [
+"ကုံရာသီနှင့် သက်ဆိုင်သော",
+"ကုမ်ရာသီဖွားများ",
+"ကုံရာသီဖွားသူ",
+"ကုံရာသီနှင့်ဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကုံရာသီနှင့် သက်ဆိုင်သော။",
+"def_en": "",
+"def_zh": "水瓶座出生的人。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=aquarian"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "aquarium",
 "en": "aquarium",
 "zh": "水族館；水族箱",
@@ -54529,42 +54400,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=aquatic"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "aquauian",
-"en": "aquauian",
-"zh": "（不明，可能拼寫有誤）",
-"zh_cn": "",
-"term": "ကုံရာသီဖွား",
-"others": [
-"ကုံရာသီနှင့် သက်ဆိုင်သော",
-"ကုမ်ရာသီဖွားများ",
-"ကုံရာသီဖွားသူ",
-"ကုံရာသီနှင့်ဆိုင်သော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ကုံရာသီနှင့် သက်ဆိုင်သော။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=aquauian"
 }
 ],
 "reviewed": false,
@@ -61808,7 +61643,7 @@
 {
 "id": "asa",
 "en": "asa",
-"zh": "（縮寫，意義不明）",
+"zh": "美國標準協會",
 "zh_cn": "",
 "term": "American Standards Association. အမေရိကန် စံချိန် စံညွှန်းသတ်မှတ်ရေးအသင်း",
 "others": [
@@ -61823,7 +61658,7 @@
 "form": "",
 "def_my": "American Standards Association. အမေရိကန် စံချိန် စံညွှန်းသတ်မှတ်ရေးအသင်း။",
 "def_en": "",
-"def_zh": "Ornagai 原文詞條。",
+"def_zh": "American Standards Association 的縮寫。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -64041,7 +63876,14 @@
 "မေးခွန်း များဖြင့် ထိုးနှက်သည်",
 "စကားဖြင့် ပုတ်ခတ်ထိုးနှက်သည်",
 "တိုက်ခိုက်သည်",
-"စိတ်အနှောင့်အယှက်ဖြစ်စေသည်"
+"စိတ်အနှောင့်အယှက်ဖြစ်စေသည်",
+"သဲကြီးမဲကြီးတိုက်ခိုက်ခဲ့",
+"သဲကြီးမဲကြီးတိုက်ခိုက်ခဲ့ပြီး",
+"အသုံးပြုခွင့်ရရှိပြီး",
+"သဲကြီးမဲကြီးတိုက်ခိုက်နေ",
+"အသုံးပြုခြင်း",
+"ရယူခြင်း",
+"ဝင်ရောက်ခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -64060,6 +63902,14 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=assail"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=asscessed"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=asscessing"
 }
 ],
 "reviewed": false,
@@ -64332,75 +64182,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=assay"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "asscessed",
-"en": "asscessed",
-"zh": "評估（拼寫有誤）",
-"zh_cn": "",
-"term": "သဲကြီးမဲကြီးတိုက်ခိုက်ခဲ့",
-"others": [
-"သဲကြီးမဲကြီးတိုက်ခိုက်ခဲ့ပြီး",
-"အသုံးပြုခွင့်ရရှိပြီး"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "သဲကြီးမဲကြီးတိုက်ခိုက်ခဲ့ပြီး။",
-"def_en": "",
-"def_zh": "assessed 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=asscessed"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "asscessing",
-"en": "asscessing",
-"zh": "評估（拼寫有誤）",
-"zh_cn": "",
-"term": "သဲကြီးမဲကြီးတိုက်ခိုက်နေ",
-"others": [
-"အသုံးပြုခြင်း",
-"ရယူခြင်း",
-"ဝင်ရောက်ခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "သဲကြီးမဲကြီးတိုက်ခိုက်နေ။",
-"def_en": "",
-"def_zh": "assessing 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=asscessing"
 }
 ],
 "reviewed": false,
@@ -75039,7 +74820,7 @@
 {
 "id": "avr",
 "en": "avr",
-"zh": "（縮寫，意義不明）",
+"zh": "自動穩壓器",
 "zh_cn": "",
 "term": "Automatic Voltage Regulator. အလိုလျှောက် ဗို့အားချိန်ညီွ ကိရိယာ",
 "others": [
@@ -75054,7 +74835,7 @@
 "form": "",
 "def_my": "Automatic Voltage Regulator. အလိုလျှောက် ဗို့အားချိန်ညီွ ကိရိယာ။",
 "def_en": "",
-"def_zh": "Ornagai 原文詞條。",
+"def_zh": "Automatic Voltage Regulator 的縮寫。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -81114,7 +80895,9 @@
 "zh_cn": "",
 "term": "သိုးမွေး ခေါင်းစွပ်",
 "others": [
-"မျက်နှာဖုံး"
+"မျက်နှာဖုံး",
+"ခေါင်းစွပ်ဦးထုပ်များ",
+"မျက်နှာဖုံးပါသောဦးထုပ်တစ်မျိုး"
 ],
 "status": "rec",
 "domains": [
@@ -81133,36 +80916,7 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=balaclava"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
 },
-{
-"id": "balaelave-cap",
-"en": "balaelave-cap",
-"zh": "頭套（拼寫有誤）",
-"zh_cn": "",
-"term": "ခေါင်းစွပ်ဦးထုပ်များ",
-"others": [
-"မျက်နှာဖုံးပါသောဦးထုပ်တစ်မျိုး"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ခေါင်းစွပ်ဦးထုပ်များ။",
-"def_en": "",
-"def_zh": "balaclava 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=balaelave-cap"
@@ -82782,7 +82536,10 @@
 "စိတ်ဝင်စားဖွယ်ရာ ကင်းမဲ့သော",
 "သာမန်",
 "စိတ်ဝင်စားမှုမရှိသော",
-"ပုံမှန်ဖြစ်နေကျ"
+"ပုံမှန်ဖြစ်နေကျ",
+"စိတ်ဝင်စားဖွယ်ကင်းမဲ့သော",
+"ရိုးရိုးလေး",
+"ထူးခြားမှုမရှိ"
 ],
 "status": "rec",
 "domains": [
@@ -82801,6 +82558,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=banal"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bannal"
 }
 ],
 "reviewed": false,
@@ -84254,41 +84015,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=bankruptcy"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "bannal",
-"en": "bannal",
-"zh": "陳腐的（拼寫有誤）",
-"zh_cn": "",
-"term": "စိတ်ဝင်စားဖွယ်ကင်းမဲ့သော",
-"others": [
-"ရိုးရိုးလေး",
-"သာမန်",
-"ထူးခြားမှုမရှိ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "စိတ်ဝင်စားဖွယ်ကင်းမဲ့သော။။",
-"def_en": "",
-"def_zh": "banal 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=bannal"
 }
 ],
 "reviewed": false,
@@ -85842,41 +85568,6 @@
 "sense": 0
 },
 {
-"id": "baregains",
-"en": "baregains",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "အပေးအယူများ",
-"others": [
-"ဈေးသက်သာသောပစ္စည်း",
-"အပေးအယူ",
-"ဈေးဆစ်သည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အပေးအယူများ။",
-"def_en": "",
-"def_zh": "bargains 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=baregains"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "barehanded",
 "en": "barehanded",
 "zh": "赤手空拳的",
@@ -86033,7 +85724,9 @@
 "ညှိနှိုင်းမှု",
 "သဘောတူညီချက်",
 "ဈေးညှိသည်",
-"ညှိနှိုင်းသည်"
+"ညှိနှိုင်းသည်",
+"အပေးအယူများ",
+"ဈေးသက်သာသောပစ္စည်း"
 ],
 "status": "rec",
 "domains": [
@@ -86052,6 +85745,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=bargain"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=baregains"
 }
 ],
 "reviewed": false,
@@ -87170,42 +86867,6 @@
 "sense": 0
 },
 {
-"id": "barral",
-"en": "barral",
-"zh": "桶（拼寫有誤）",
-"zh_cn": "",
-"term": "စည်",
-"others": [
-"စည်ပိုင်း",
-"သေနတ်ပြောင်း",
-"စည်ထဲတွင်သိုလှောင်သည်",
-"ပီပါ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "စည်။စည်ပိုင်း။သေနတ်ပြောင်း။",
-"def_en": "",
-"def_zh": "barrel 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=barral"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "barred",
 "en": "barred",
 "zh": "有柵欄的",
@@ -87254,7 +86915,11 @@
 "စည်ထဲတွင်သိုလှောင်ထားသည်",
 "သစ်သားဖြင့်ပြုလုပ်ထားသော ပုံးကြီး",
 "ရေနံသိုလှောင်ရန်သုံးသောပုံးကြီး",
-"အလွန်မြန်မြန်သွားသည်"
+"အလွန်မြန်မြန်သွားသည်",
+"စည်",
+"စည်ပိုင်း",
+"စည်ထဲတွင်သိုလှောင်သည်",
+"ပီပါ"
 ],
 "status": "rec",
 "domains": [
@@ -87287,6 +86952,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=barrel"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=barral"
 }
 ],
 "reviewed": false,
@@ -88854,39 +88523,6 @@
 "sense": 0
 },
 {
-"id": "bassons",
-"en": "bassons",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ဘေ့စ်ဂီတာများ",
-"others": [
-"ဘေ့စ်ဆွန်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဘေ့စ်ဂီတာများ။",
-"def_en": "",
-"def_zh": "bassoons 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=bassons"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "bassoon",
 "en": "bassoon",
 "zh": "低音管",
@@ -88894,7 +88530,9 @@
 "term": "နဲွကြီးတစ်မျိုး",
 "others": [
 "အနိမ့်အသံတူရိယာတစ်မျိုး",
-"ဝါးပြွန်တစ်မျိုး"
+"ဝါးပြွန်တစ်မျိုး",
+"ဘေ့စ်ဂီတာများ",
+"ဘေ့စ်ဆွန်း"
 ],
 "status": "rec",
 "domains": [
@@ -88913,6 +88551,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=bassoon"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bassons"
 }
 ],
 "reviewed": false,
@@ -93394,7 +93036,10 @@
 "term": "အိပ်ယာခင်း",
 "others": [
 "အိပ်ရာခင်းနှင့်စောင်",
-"စောင်းစသည့်အသုံးအဆောင်များ"
+"စောင်းစသည့်အသုံးအဆောင်များ",
+"အိပ်ရာခင်း",
+"စောင်စသည်",
+"အိပ်ယာခင်း အဝတ်အထည်များ"
 ],
 "status": "rec",
 "domains": [
@@ -93413,37 +93058,7 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=bedclothes"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
 },
-{
-"id": "bedcloths",
-"en": "bedcloths",
-"zh": "床上用品（拼寫有誤）",
-"zh_cn": "",
-"term": "အိပ်ရာခင်း",
-"others": [
-"စောင်စသည်",
-"အိပ်ယာခင်း အဝတ်အထည်များ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အိပ်ရာခင်း၊ စောင်စသည်။",
-"def_en": "",
-"def_zh": "bedclothes 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=bedcloths"
@@ -94755,39 +94370,6 @@
 "sense": 0
 },
 {
-"id": "beetal",
-"en": "beetal",
-"zh": "檳榔（拼寫有誤）",
-"zh_cn": "",
-"term": "ပိုးတောင်မာ",
-"others": [
-"နွားချေးပိုး"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ပိုးတောင်မာ။နွားချေးပိုး။",
-"def_en": "",
-"def_zh": "betel 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=beetal"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "beetle",
 "en": "beetle",
 "zh": "甲蟲",
@@ -94806,6 +94388,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=beetle"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=beetal"
 }
 ],
 "wf": [],
@@ -95612,41 +95198,6 @@
 "sense": 0
 },
 {
-"id": "beginings",
-"en": "beginings",
-"zh": "開端（拼寫有誤）",
-"zh_cn": "",
-"term": "အစများ",
-"others": [
-"အစပိုင်းများ",
-"အစ",
-"မူလအစများ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အစများ။",
-"def_en": "",
-"def_zh": "beginnings 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=beginings"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "beginner",
 "en": "beginner",
 "zh": "初學者",
@@ -95699,7 +95250,10 @@
 "စတင်ခြင်း",
 "ပထမအဆင့်",
 "အစပိုင်းနှင့်ဆိုင်သော",
-"စတင်ခြင်းနှင့်ဆိုင်သော"
+"စတင်ခြင်းနှင့်ဆိုင်သော",
+"အစများ",
+"အစပိုင်းများ",
+"မူလအစများ"
 ],
 "status": "rec",
 "domains": [
@@ -95732,6 +95286,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=beginning"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=beginings"
 }
 ],
 "reviewed": false,
@@ -99286,7 +98844,8 @@
 "others": [
 "ဆုမွန်ကောင်းပေးခြင်း",
 "ကောင်းချီးပေးခြင်း",
-"ဘုရားသခင်ထံမှ ကောင်းချီးမင်္ဂလာပေးစကား"
+"ဘုရားသခင်ထံမှ ကောင်းချီးမင်္ဂလာပေးစကား",
+"ကောင်းချီ"
 ],
 "status": "rec",
 "domains": [
@@ -99305,6 +98864,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=benediction"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=benedition"
 }
 ],
 "reviewed": false,
@@ -99336,40 +98899,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=benedictory"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "benedition",
-"en": "benedition",
-"zh": "祝福（拼寫有誤）",
-"zh_cn": "",
-"term": "ကောင်းချီးပေးခြင်း",
-"others": [
-"ကောင်းချီ",
-"ကောင်းချီးမင်္ဂလာပေးခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "(ခရစ်ယာန် သိက္ခာတော်ရဆရာ)ကောင်းချီးပေးခြင်း။ ကောင်းချီ။",
-"def_en": "",
-"def_zh": "benediction 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=benedition"
 }
 ],
 "reviewed": false,
@@ -99889,43 +99418,6 @@
 "sense": 0
 },
 {
-"id": "bengin",
-"en": "bengin",
-"zh": "良性的（拼寫有誤）",
-"zh_cn": "",
-"term": "စိတ်ကောင်းရှိသော",
-"others": [
-"စိတ်ကောင်းထားသော",
-"ကြင်နာသော",
-"အန္တရာယ်မဖြစ်နိုင်သော",
-"စိုးရိန်ဖွယ်မရှိသော",
-"စတင်သည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "စိတ်ကောင်းရှိသော။ စိတ်ကောင်းထားသော။ ကြင်နာသော။ အန္တရာယ်မဖြစ်နိုင်သော။စိုးရိန်ဖွယ်မရှိသော။",
-"def_en": "",
-"def_zh": "benign 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=bengin"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "benighted",
 "en": "benighted",
 "zh": "愚昧的",
@@ -99971,7 +99463,13 @@
 "သနားကြင်နာသော",
 "ကြည့်ကောင်းသော",
 "ကောင်းသော",
-"အန္တရာယ်မရှိသော"
+"အန္တရာယ်မရှိသော",
+"စိတ်ကောင်းရှိသော",
+"စိတ်ကောင်းထားသော",
+"ကြင်နာသော",
+"အန္တရာယ်မဖြစ်နိုင်သော",
+"စိုးရိန်ဖွယ်မရှိသော",
+"စတင်သည်"
 ],
 "status": "rec",
 "domains": [
@@ -99990,6 +99488,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=benign"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bengin"
 }
 ],
 "reviewed": false,
@@ -100548,39 +100050,6 @@
 "sense": 0
 },
 {
-"id": "bereav",
-"en": "bereav",
-"zh": "使喪失（拼寫有誤）",
-"zh_cn": "",
-"term": "ချစ်ခင်မြတ်နိုးသူသေဆုံး၍ ပူဆွေးရသည်",
-"others": [
-"ဆုံးရှုံးခြင်းဝေဒနာခံစားရစေ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ချစ်ခင်မြတ်နိုးသူသေဆုံး၍ ပူဆွေးရသည်။",
-"def_en": "",
-"def_zh": "bereave 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=bereav"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "bereave",
 "en": "bereave",
 "zh": "使喪失",
@@ -100588,7 +100057,9 @@
 "term": "ရုပ်သိမ်းသည်",
 "others": [
 "လုယူသည်",
-"အနှစ်တစ်ခုခုကို ဆုံးရှုံးစေသည်"
+"အနှစ်တစ်ခုခုကို ဆုံးရှုံးစေသည်",
+"ချစ်ခင်မြတ်နိုးသူသေဆုံး၍ ပူဆွေးရသည်",
+"ဆုံးရှုံးခြင်းဝေဒနာခံစားရစေ"
 ],
 "status": "rec",
 "domains": [
@@ -100607,6 +100078,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=bereave"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bereav"
 }
 ],
 "reviewed": false,
@@ -100682,40 +100157,6 @@
 "sense": 0
 },
 {
-"id": "beref",
-"en": "beref",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "စစ်သားများဆောင်းသည့်ဦးထုပ်ပြား",
-"others": [
-"ဆုံးရှုံးထားသော",
-"ကင်းမဲ့သော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "စစ်သားများဆောင်းသည့်ဦးထုပ်ပြား။",
-"def_en": "",
-"def_zh": "bereft 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=beref"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "bereft",
 "en": "bereft",
 "zh": "失去的",
@@ -100758,7 +100199,10 @@
 "zh_cn": "",
 "term": "သံပုရာခွံဦးထုပ်ကလေး",
 "others": [
-"ဘယ်ရက်ဦးထုပ်"
+"ဘယ်ရက်ဦးထုပ်",
+"စစ်သားများဆောင်းသည့်ဦးထုပ်ပြား",
+"ဆုံးရှုံးထားသော",
+"ကင်းမဲ့သော"
 ],
 "status": "rec",
 "domains": [
@@ -100777,6 +100221,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=beret"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=beref"
 }
 ],
 "reviewed": false,
@@ -111496,6 +110944,37 @@
 "sense": 0
 },
 {
+"id": "black-widow",
+"en": "black widow",
+"zh": "黑寡婦蜘蛛",
+"zh_cn": "",
+"term": "အဆိပ်ရှိသော ပင့်ကူအမ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဆိပ်ရှိသော ပင့်ကူအမ။",
+"def_en": "",
+"def_zh": "有毒的蜘蛛。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=black%20widow"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "blackamoor",
 "en": "blackamoor",
 "zh": "黑人（舊稱，冒犯）",
@@ -112168,37 +111647,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=blackthorn"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "blackwido",
-"en": "blackwido",
-"zh": "黑寡婦蜘蛛（拼寫有誤）",
-"zh_cn": "",
-"term": "အဆိပ်ရှိသော ပင့်ကူအမ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အဆိပ်ရှိသော ပင့်ကူအမ။",
-"def_en": "",
-"def_zh": "black widow。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=blackwido"
 }
 ],
 "reviewed": false,
@@ -114702,7 +114150,10 @@
 "အရည်ကြည်ဖု",
 "အရေပြားပေါ်တွင် ပေါက်သောဖု",
 "အရည်ကြည်ဖုများပေါက်သည်",
-"ဖုထစေသည်"
+"ဖုထစေသည်",
+"ရေကြည်ဖု",
+"အရေပြားပေါ်တွင် ရေကြည်ဖုထခြင်း",
+"ရေကြည်ဖုထအောင်လုပ်သည်"
 ],
 "status": "rec",
 "domains": [
@@ -114721,6 +114172,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=blister"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=blster"
 }
 ],
 "reviewed": false,
@@ -117309,40 +116764,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=blowzy"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "blster",
-"en": "blster",
-"zh": "水泡（拼寫有誤）",
-"zh_cn": "",
-"term": "ရေကြည်ဖု",
-"others": [
-"အရေပြားပေါ်တွင် ရေကြည်ဖုထခြင်း",
-"ရေကြည်ဖုထအောင်လုပ်သည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ရေကြည်ဖု။",
-"def_en": "",
-"def_zh": "blister 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=blster"
 }
 ],
 "reviewed": false,
@@ -122191,6 +121612,42 @@
 "sense": 0
 },
 {
+"id": "bombing",
+"en": "bombing",
+"zh": "轟炸",
+"zh_cn": "",
+"term": "ဗုံးကြဲတိုက်ခိုက်နေ",
+"others": [
+"အရှိန်အဟုန်ပြင်းစွာ တိုးတက်သော",
+"ကြီးထွားသော",
+"အသံดังသော",
+"ကြီးကျယ်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဗုံးကြဲတိုက်ခိုက်နေ။",
+"def_en": "",
+"def_zh": "投擲炸彈攻擊。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bombing"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "bombshell",
 "en": "bombshell",
 "zh": "炸彈；驚人消息",
@@ -122217,42 +121674,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=bombshell"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "boming",
-"en": "boming",
-"zh": "轟炸（拼寫有誤）",
-"zh_cn": "",
-"term": "ဗုံးကြဲတိုက်ခိုက်နေ",
-"others": [
-"အရှိန်အဟုန်ပြင်းစွာ တိုးတက်သော",
-"ကြီးထွားသော",
-"အသံดังသော",
-"ကြီးကျယ်သော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဗုံးကြဲတိုက်ခိုက်နေ။",
-"def_en": "",
-"def_zh": "bombing 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=boming"
 }
 ],
 "reviewed": false,
@@ -123112,39 +122533,6 @@
 "sense": 0
 },
 {
-"id": "bonnic",
-"en": "bonnic",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ဝဝတစ်တစ်ချစ်စဖွယ်ဖြစ်သော",
-"others": [
-"လုံးကြီးပေါက်လှဖြစ်သော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဝဝတစ်တစ်ချစ်စဖွယ်ဖြစ်သော။လုံးကြီးပေါက်လှဖြစ်သော။",
-"def_en": "",
-"def_zh": "bonnie 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=bonnic"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "bonnie",
 "en": "bonnie",
 "zh": "漂亮的",
@@ -123236,6 +122624,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=bonny"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bonnic"
 }
 ],
 "reviewed": false,
@@ -126375,9 +125767,9 @@
 "sense": 0
 },
 {
-"id": "borsta",
-"en": "borsta",
-"zh": "少年感化院（拼寫有誤）",
+"id": "borstal",
+"en": "borstal",
+"zh": "少年感化院",
 "zh_cn": "",
 "term": "ကလေးရာဇဝတ်သားများကိုထားသောဌာန",
 "others": [
@@ -126392,14 +125784,14 @@
 "form": "",
 "def_my": "ကလေးရာဇဝတ်သားများကိုထားသောဌာန။ကလေးထောင်။",
 "def_en": "",
-"def_zh": "borstal 的錯拼。",
+"def_zh": "少年犯管教所。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=borsta"
+"url": "https://www.ornagai.com/search?q=borstal"
 }
 ],
 "reviewed": false,
@@ -127166,37 +126558,6 @@
 "sense": 0
 },
 {
-"id": "bottel-green",
-"en": "bottel-green",
-"zh": "深綠色（拼寫有誤）",
-"zh_cn": "",
-"term": "အစိမ်းရင့်ရောင် ဖြစ်သော",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အစိမ်းရင့်ရောင် ဖြစ်သော။",
-"def_en": "",
-"def_zh": "bottle-green。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=bottel-green"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "bottle",
 "en": "bottle",
 "zh": "瓶子",
@@ -127260,6 +126621,37 @@
 "def_my": "ပုလင်းပုံ ဒါမှမဟုတ် ရှည်ရှည် အသီး သီးတဲ့ နွယ်ပင်၊ ဟင်းချက်စားတယ်။",
 "def_en": "A vine with bottle-shaped or long fruit, cooked as a vegetable.",
 "def_zh": "結瓶形或長形果實、可煮食的瓜類（瓠瓜）。",
+"sense": 0
+},
+{
+"id": "bottle-green",
+"en": "bottle-green",
+"zh": "深綠色",
+"zh_cn": "",
+"term": "အစိမ်းရင့်ရောင် ဖြစ်သော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အစိမ်းရင့်ရောင် ဖြစ်သော။",
+"def_en": "",
+"def_zh": "瓶綠色。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bottle-green"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
 "sense": 0
 },
 {
@@ -128449,6 +127841,37 @@
 "sense": 0
 },
 {
+"id": "bow-net",
+"en": "bow-net",
+"zh": "捕魚籠",
+"zh_cn": "",
+"term": "ပုစွန် ငါး ထောင်သောမြှူံး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပုစွန် ငါး ထောင်သောမြှူံး။",
+"def_en": "",
+"def_zh": "捕魚蝦的籠網。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bow-net"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "bow-wow",
 "en": "bow-wow",
 "zh": "汪汪",
@@ -128824,37 +128247,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=bowman"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "bownet",
-"en": "bownet",
-"zh": "（不明）",
-"zh_cn": "",
-"term": "ပုစွန် ငါး ထောင်သောမြှူံး",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ပုစွန် ငါး ထောင်သောမြှူံး။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=bownet"
 }
 ],
 "reviewed": false,
@@ -137801,6 +137193,37 @@
 "sense": 0
 },
 {
+"id": "brood-hen",
+"en": "brood-hen",
+"zh": "抱窩母雞",
+"zh_cn": "",
+"term": "မျိုးကောင်းဖောက်ရန် မွေးမြူထားသော ကြက်မ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မျိုးကောင်းဖောက်ရန် မွေးမြူထားသော ကြက်မ။",
+"def_en": "",
+"def_zh": "孵蛋的母雞。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=brood-hen"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "brood-mare",
 "en": "brood-mare",
 "zh": "種母馬",
@@ -138860,37 +138283,6 @@
 "sense": 0
 },
 {
-"id": "brrod-hen",
-"en": "brrod-hen",
-"zh": "抱窩母雞（拼寫有誤）",
-"zh_cn": "",
-"term": "မျိုးကောင်းဖောက်ရန် မွေးမြူထားသော ကြက်မ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မျိုးကောင်းဖောက်ရန် မွေးမြူထားသော ကြက်မ။",
-"def_en": "",
-"def_zh": "brood-hen。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=brrod-hen"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "bruin",
 "en": "bruin",
 "zh": "熊",
@@ -139517,7 +138909,8 @@
 "others": [
 "လူမဆန်သော လုပ်ရပ်",
 "ရက်စက်မှု",
-"ကြမ်းကြုတ်မှု"
+"ကြမ်းကြုတ်မှု",
+"ကြင်နာမှုကင်းအောင် ရက်စက်ခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -139536,6 +138929,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=brutality"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bruteity"
 }
 ],
 "reviewed": false,
@@ -139608,37 +139005,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=brute"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "bruteity",
-"en": "bruteity",
-"zh": "殘暴（拼寫有誤）",
-"zh_cn": "",
-"term": "ကြင်နာမှုကင်းအောင် ရက်စက်ခြင်း",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ကြင်နာမှုကင်းအောင် ရက်စက်ခြင်း။",
-"def_en": "",
-"def_zh": "brutality 的誤寫。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=bruteity"
 }
 ],
 "reviewed": false,
@@ -141658,40 +141024,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=bulbul"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "bulesque",
-"en": "bulesque",
-"zh": "滑稽（拼寫有誤）",
-"zh_cn": "",
-"term": "စာပြောင်",
-"others": [
-"နောက်ပြောင်သော",
-"စာချိုးသော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "နောက်ပြောင်သော။စာချိုးသော။",
-"def_en": "",
-"def_zh": "burlesque 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=bulesque"
 }
 ],
 "reviewed": false,
@@ -144753,7 +144085,10 @@
 "zh_cn": "",
 "term": "စာပြောင်ရေးသည်",
 "others": [
-"လှောင်ပြောင်တဲ့ပုံစံဖြင့် ဖော်ပြသည်"
+"လှောင်ပြောင်တဲ့ပုံစံဖြင့် ဖော်ပြသည်",
+"စာပြောင်",
+"နောက်ပြောင်သော",
+"စာချိုးသော"
 ],
 "status": "rec",
 "domains": [
@@ -144772,6 +144107,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=burlesque"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=bulesque"
 }
 ],
 "reviewed": false,
@@ -146253,45 +145592,15 @@
 "sense": 0
 },
 {
-"id": "businessowmen",
-"en": "businessowmen",
-"zh": "女商人（拼寫有誤）",
-"zh_cn": "",
-"term": "စီးပွားရေးလုပ်ငန်းရှင်များ",
-"others": [
-"စီးပွားရေးလုပ်ငန်းရှင်အမျိုးသမီးများ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "စီးပွားရေးလုပ်ငန်းရှင်များ။",
-"def_en": "",
-"def_zh": "businesswomen 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=businessowmen"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "businesswoman",
 "en": "businesswoman",
 "zh": "女商人",
 "zh_cn": "",
 "term": "အရောင်းအဝယ်လုပ်သူ",
-"others": [],
+"others": [
+"စီးပွားရေးလုပ်ငန်းရှင်များ",
+"စီးပွားရေးလုပ်ငန်းရှင်အမျိုးသမီးများ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -146309,6 +145618,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=businesswoman"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=businessowmen"
 }
 ],
 "reviewed": false,
@@ -155315,7 +154628,8 @@
 "ကိစ္စတစ်ခုနှင့် သင့်တော်သူ",
 "ရွေးကောက်ပွဲဝင်သူ",
 "လျှောက်ထားသူ",
-"အမည်စာရင်းတင်သွင်းထားသူ"
+"အမည်စာရင်းတင်သွင်းထားသူ",
+"ကိုယ်စားလှယ်လောင်းများ"
 ],
 "status": "rec",
 "domains": [
@@ -155334,6 +154648,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=candidate"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=candidutes"
 }
 ],
 "reviewed": false,
@@ -155432,37 +154750,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=candidness"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "candidutes",
-"en": "candidutes",
-"zh": "候選人（拼寫有誤）",
-"zh_cn": "",
-"term": "ကိုယ်စားလှယ်လောင်းများ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ကိုယ်စားလှယ်လောင်းများ။",
-"def_en": "",
-"def_zh": "candidates 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=candidutes"
 }
 ],
 "reviewed": false,
@@ -156592,41 +155879,6 @@
 "sense": 0
 },
 {
-"id": "canocing",
-"en": "canocing",
-"zh": "划獨木舟（拼寫有誤）",
-"zh_cn": "",
-"term": "ကနူးလှေလှော်ကစားနည်းနေ",
-"others": [
-"ကနူးလှေလှော်ကစားနည်းများ",
-"ကနူးလှေလှော်ကစားနည်း",
-"လှေငယ်ဖြင့်ခရီးသွားခြင်း အတတ်ပညာ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ကနူးလှေလှော်ကစားနည်းများ။",
-"def_en": "",
-"def_zh": "canoeing 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=canocing"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "canoe",
 "en": "canoe",
 "zh": "獨木舟",
@@ -156673,7 +155925,10 @@
 "လှေငယ်ဖြင့် ခရီးသွားနေ",
 "လှေလှော်ခြင်းအားကစား",
 "လှေလှော်ခြင်းလုပ်ငန်း",
-"လှေလှော်ခြင်း"
+"လှေလှော်ခြင်း",
+"ကနူးလှေလှော်ကစားနည်းနေ",
+"ကနူးလှေလှော်ကစားနည်းများ",
+"လှေငယ်ဖြင့်ခရီးသွားခြင်း အတတ်ပညာ"
 ],
 "status": "rec",
 "domains": [
@@ -156692,6 +155947,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=canoeing"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=canocing"
 }
 ],
 "reviewed": false,
@@ -163860,40 +163119,6 @@
 "sense": 0
 },
 {
-"id": "carring",
-"en": "carring",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "သယ်ယူနေ",
-"others": [
-"သယ်ဆောင်နေခြင်း",
-"သယ်ယူပို့ဆောင်နေခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "သယ်ယူနေ။",
-"def_en": "",
-"def_zh": "caring 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=carring"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "carrion",
 "en": "carrion",
 "zh": "腐肉",
@@ -164084,7 +163309,10 @@
 "ဖော်ပြသည်",
 "ဆိုင်၌တင်ရောင်းသည်",
 "လုံးဝ အောင်မြင်သည်",
-"တစ်နေရာမှတစ်နေရာသို့ သယ်ဆောင်သည်"
+"တစ်နေရာမှတစ်နေရာသို့ သယ်ဆောင်သည်",
+"သယ်ယူနေ",
+"သယ်ဆောင်နေခြင်း",
+"သယ်ယူပို့ဆောင်နေခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -164103,6 +163331,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=carry"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=carring"
 }
 ],
 "reviewed": false,
@@ -167172,7 +166404,10 @@
 "zh_cn": "",
 "term": "နှာစေးချောင်းဆိုးရောဂာ",
 "others": [
-"ချွဲကျပ်ခြင်း"
+"ချွဲကျပ်ခြင်း",
+"ထိပ်ကပ်နာ",
+"အအေးမိခြင်းကြောင့်ဖြစ်သော လည်ချောင်းနာ",
+"နှာစေးခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -167191,37 +166426,7 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=catarrh"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
 },
-{
-"id": "catarrrh",
-"en": "catarrrh",
-"zh": "卡他（拼寫有誤）",
-"zh_cn": "",
-"term": "ထိပ်ကပ်နာ",
-"others": [
-"အအေးမိခြင်းကြောင့်ဖြစ်သော လည်ချောင်းနာ",
-"နှာစေးခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ထိပ်ကပ်နာ။",
-"def_en": "",
-"def_zh": "catarrh 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=catarrrh"
@@ -167374,9 +166579,9 @@
 "sense": 0
 },
 {
-"id": "catch-orn",
-"en": "catch-",
-"zh": "（不完整詞條）",
+"id": "catch-22",
+"en": "catch-22",
+"zh": "進退兩難",
 "zh_cn": "",
 "term": "ကြာအေး အမေရိုက်၍) လွတ်လမ်းမမြင်သော အခြေအနေ",
 "others": [
@@ -167402,14 +166607,14 @@
 "form": "",
 "def_my": "ကြာအေး အမေရိုက်၍) လွတ်လမ်းမမြင်သော အခြေအနေ။ ရှေ့ ကလူကိုမီသွားသည်။ မပြီးပြတ်သေးသော အလုပ် အတွက် အချိန်ပိုလုပ်သည်။ အလုပ်ကြွေးဆပ်သည်။ မသိခဲ့သည်များကို သအောင် လုပ်သည်။ စိတ်ဝင်စားသည် (သို့) ပါဝင်ပတ်သက်သည်။ ကိုးရိုးကားရားရှိချိန် အလစ်ဖမ်းမိသည်။ အလစ်မိသည်။",
 "def_en": "",
-"def_zh": "Ornagai 原文詞條。",
+"def_zh": "怎麼做都沒有出路的處境。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=catch-"
+"url": "https://www.ornagai.com/search?q=catch-22"
 }
 ],
 "reviewed": false,
@@ -170396,7 +169601,8 @@
 "အမြင့်ဆုံးသတ်မှတ်ချက်",
 "အလွန်ဆုံးတက်နိုင်သည့်အမြင့်",
 "အခန်း၏အမိုး",
-"မိုးကာပျဉ် စသည်"
+"မိုးကာပျဉ် စသည်",
+"မျက်နှာကျက်"
 ],
 "status": "rec",
 "domains": [
@@ -170415,36 +169621,7 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=ceiling"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
 },
-{
-"id": "ceilling",
-"en": "ceilling",
-"zh": "天花板（拼寫有誤）",
-"zh_cn": "",
-"term": "မျက်နှာကြက်",
-"others": [
-"မျက်နှာကျက်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မျက်နှာကြက်။",
-"def_en": "",
-"def_zh": "ceiling 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=ceilling"
@@ -172350,9 +171527,9 @@
 "sense": 0
 },
 {
-"id": "centimen",
-"en": "centimen",
-"zh": "（拼寫有誤）",
+"id": "centime",
+"en": "centime",
+"zh": "生丁",
 "zh_cn": "",
 "term": "ပြင်သစ်ပြည်သုံး ဖရန့်ငွေ၏ တစ်ရာပုံတစ်ပုံ",
 "others": [],
@@ -172365,14 +171542,14 @@
 "form": "",
 "def_my": "ပြင်သစ်ပြည်သုံး ဖရန့်ငွေ၏ တစ်ရာပုံတစ်ပုံ။",
 "def_en": "",
-"def_zh": "Ornagai 原文詞條。",
+"def_zh": "法郎的百分之一。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=centimen"
+"url": "https://www.ornagai.com/search?q=centime"
 }
 ],
 "reviewed": false,
@@ -173820,7 +172997,7 @@
 {
 "id": "cern",
 "en": "cern",
-"zh": "（不明）",
+"zh": "歐洲核子研究組織",
 "zh_cn": "",
 "term": "ဥရောပ အဏုမြူသုတေသန အဖွဲ့",
 "others": [
@@ -173835,7 +173012,7 @@
 "form": "",
 "def_my": "( é é) ဥရောပ အဏုမြူသုတေသန အဖွဲ့။",
 "def_en": "",
-"def_zh": "Ornagai 原文詞條。",
+"def_zh": "CERN，歐洲的核物理研究機構。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -174191,40 +173368,6 @@
 "sense": 0
 },
 {
-"id": "certifing",
-"en": "certifing",
-"zh": "證明（拼寫有誤）",
-"zh_cn": "",
-"term": "ဟုတ်မှန်ကြောင်း လက်မှတ်ရေးထိုးနေ",
-"others": [
-"အသိအမှတ်ပြုကြောင်း ထောက်ခံခြင်း",
-"အာမခံခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဟုတ်မှန်ကြောင်း လက်မှတ်ရေးထိုးနေ။",
-"def_en": "",
-"def_zh": "certifying 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=certifing"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "certify",
 "en": "certify",
 "zh": "證明",
@@ -174232,7 +173375,10 @@
 "term": "မှန်ကန် ကြောင်း တရားဝင်ဖော်ပြသည်",
 "others": [
 "စိတ်မမှန်ကြောင်း တရားဝင် ထုတ်ပြန်သည်",
-"တရားဝင်အထောက်အထားဖြင့် အတည်ပြုသည်"
+"တရားဝင်အထောက်အထားဖြင့် အတည်ပြုသည်",
+"ဟုတ်မှန်ကြောင်း လက်မှတ်ရေးထိုးနေ",
+"အသိအမှတ်ပြုကြောင်း ထောက်ခံခြင်း",
+"အာမခံခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -174251,6 +173397,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=certify"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=certifing"
 }
 ],
 "reviewed": false,
@@ -197011,7 +196161,8 @@
 "zh_cn": "",
 "term": "ခွာညိုပန်း",
 "others": [
-"ကြာပန်းပွင့်နှင့်ဆင်သော ပန်းပင်တစ်မျိုး"
+"ကြာပန်းပွင့်နှင့်ဆင်သော ပန်းပင်တစ်မျိုး",
+"ကလီမက်တစ်ပန်း"
 ],
 "status": "rec",
 "domains": [
@@ -197030,6 +196181,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=clematis"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=climatis"
 }
 ],
 "reviewed": false,
@@ -197912,39 +197067,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=climatic"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "climatis",
-"en": "climatis",
-"zh": "鐵線蓮（拼寫有誤）",
-"zh_cn": "",
-"term": "ခွာညိုပန်း",
-"others": [
-"ကလီမက်တစ်ပန်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ခွာညိုပန်း။",
-"def_en": "",
-"def_zh": "clematis 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=climatis"
 }
 ],
 "reviewed": false,
@@ -202490,7 +201612,8 @@
 "others": [
 "မီးကျီးခဲ",
 "မီးသွေး",
-"မီးသွေးထည့်သည်"
+"မီးသွေးထည့်သည်",
+"ကျောက်မီးသွေးများ"
 ],
 "status": "rec",
 "domains": [
@@ -202509,6 +201632,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=coal"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=coasls"
 }
 ],
 "reviewed": false,
@@ -203141,37 +202268,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=coarseness"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "coasls",
-"en": "coasls",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ကျောက်မီးသွေးများ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ကျောက်မီးသွေးများ။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=coasls"
 }
 ],
 "reviewed": false,
@@ -223741,7 +222837,12 @@
 "ပြုမူဆောင်ရွက်ခြင်း",
 "အပြုအမူ",
 "ဦးဆောင်သည်",
-"လုပ်ဆောင်သည်"
+"လုပ်ဆောင်သည်",
+"ဦးစီးဦးရွက်ပြုနေ",
+"စီမံခန့်ခွဲခြင်း",
+"ကြီးကြပ်ခြင်း",
+"ကွပ်ကဲခြင်း",
+"လျှပ်ကူးပစ္စည်းများ"
 ],
 "status": "rec",
 "domains": [
@@ -223760,6 +222861,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=conduct"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=conductiong"
 }
 ],
 "reviewed": false,
@@ -223794,42 +222899,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=conduction"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "conductiong",
-"en": "conductiong",
-"zh": "傳導（拼寫有誤）",
-"zh_cn": "",
-"term": "ဦးစီးဦးရွက်ပြုနေ",
-"others": [
-"စီမံခန့်ခွဲခြင်း",
-"ကြီးကြပ်ခြင်း",
-"ကွပ်ကဲခြင်း",
-"လျှပ်ကူးပစ္စည်းများ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဦးစီးဦးရွက်ပြုနေ။",
-"def_en": "",
-"def_zh": "conduction 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=conductiong"
 }
 ],
 "reviewed": false,
@@ -240719,9 +239788,9 @@
 "sense": 0
 },
 {
-"id": "copperlate",
-"en": "copperlate",
-"zh": "（拼寫有誤）",
+"id": "copperplate",
+"en": "copperplate",
+"zh": "銅版",
 "zh_cn": "",
 "term": "စာလုံးရုပ်ပုံထွင်းထားသည့်ကြေးနီးပြား",
 "others": [],
@@ -240734,14 +239803,14 @@
 "form": "",
 "def_my": "စာလုံးရုပ်ပုံထွင်းထားသည့်ကြေးနီးပြား။",
 "def_en": "",
-"def_zh": "copperplate 的錯拼。",
+"def_zh": "銅版雕刻；工整的字體。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=copperlate"
+"url": "https://www.ornagai.com/search?q=copperplate"
 }
 ],
 "reviewed": false,
@@ -241127,7 +240196,9 @@
 "စာကူး",
 "ပေကူးသမား",
 "မိတ္တူကူးသူ",
-"စာကူးသူ"
+"စာကူးသူ",
+"မိတ္တူကကူးသူ",
+"တုပလုပ်သူ"
 ],
 "status": "rec",
 "domains": [
@@ -241146,36 +240217,7 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=copyist"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
 },
-{
-"id": "copylist",
-"en": "copylist",
-"zh": "抄寫員（拼寫有誤）",
-"zh_cn": "",
-"term": "မိတ္တူကကူးသူ",
-"others": [
-"တုပလုပ်သူ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မိတ္တူကကူးသူ။တုပလုပ်သူ။",
-"def_en": "",
-"def_zh": "copyist 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=copylist"
@@ -247110,9 +246152,9 @@
 "sense": 0
 },
 {
-"id": "counteration",
-"en": "counteration",
-"zh": "（拼寫有誤）",
+"id": "counteraction",
+"en": "counteraction",
+"zh": "抵消",
 "zh_cn": "",
 "term": "ဆန့်ကျင်ဘက်ပြုခြင်း",
 "others": [],
@@ -247125,14 +246167,14 @@
 "form": "",
 "def_my": "ဆန့်ကျင်ဘက်ပြုခြင်း။",
 "def_en": "",
-"def_zh": "counteraction 的錯拼。",
+"def_zh": "對抗的作用。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=counteration"
+"url": "https://www.ornagai.com/search?q=counteraction"
 }
 ],
 "reviewed": false,
@@ -251545,9 +250587,9 @@
 "sense": 0
 },
 {
-"id": "craftym",
-"en": "craftym",
-"zh": "（拼寫有誤）",
+"id": "crafty",
+"en": "crafty",
+"zh": "狡猾的",
 "zh_cn": "",
 "term": "ဥာဏ်များသော",
 "others": [],
@@ -251560,14 +250602,14 @@
 "form": "",
 "def_my": "ဥာဏ်များသော။",
 "def_en": "",
-"def_zh": "crafty 的錯拼。",
+"def_zh": "有心機的。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=craftym"
+"url": "https://www.ornagai.com/search?q=crafty"
 }
 ],
 "reviewed": false,
@@ -253018,37 +252060,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=crazy"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "crdu",
-"en": "crdu",
-"zh": "（縮寫，意義不明）",
-"zh_cn": "",
-"term": "သဘာဝအတိုင်းရှိသော",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "သဘာဝအတိုင်းရှိသော။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=crdu"
 }
 ],
 "reviewed": false,
@@ -254723,9 +253734,9 @@
 "sense": 0
 },
 {
-"id": "cretacious",
-"en": "cretacious",
-"zh": "白堊紀的（拼寫有誤）",
+"id": "cretaceous",
+"en": "cretaceous",
+"zh": "白堊的",
 "zh_cn": "",
 "term": "မြေဖြူကျောက်ဓါတ်ပါသော",
 "others": [],
@@ -254738,14 +253749,14 @@
 "form": "",
 "def_my": "မြေဖြူကျောက်ဓါတ်ပါသော။",
 "def_en": "",
-"def_zh": "cretaceous 的錯拼。",
+"def_zh": "含白堊的；白堊紀的。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=cretacious"
+"url": "https://www.ornagai.com/search?q=cretaceous"
 }
 ],
 "reviewed": false,
@@ -259402,7 +258413,8 @@
 "မပြီးပြတ်သော",
 "မသန့်ရှင်းသော",
 "စိမ်းသော",
-"မသန့်ရှင်းသော ရေနံကြမ်း"
+"မသန့်ရှင်းသော ရေနံကြမ်း",
+"သဘာဝအတိုင်းရှိသော"
 ],
 "status": "rec",
 "domains": [
@@ -259421,6 +258433,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=crude"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=crdu"
 }
 ],
 "reviewed": false,
@@ -261434,37 +260450,6 @@
 "sense": 0
 },
 {
-"id": "cudddlesome",
-"en": "cudddlesome",
-"zh": "可愛的（拼寫有誤）",
-"zh_cn": "",
-"term": "ပွေ့ပိုက်ချင်စရာကောင်းသော",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ပွေ့ပိုက်ချင်စရာကောင်းသော။",
-"def_en": "",
-"def_zh": "cuddlesome 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=cudddlesome"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "cuddle",
 "en": "cuddle",
 "zh": "擁抱",
@@ -261493,6 +260478,37 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=cuddle"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "cuddlesome",
+"en": "cuddlesome",
+"zh": "惹人抱的",
+"zh_cn": "",
+"term": "ပွေ့ပိုက်ချင်စရာကောင်းသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပွေ့ပိုက်ချင်စရာကောင်းသော။",
+"def_en": "",
+"def_zh": "可愛想抱的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=cuddlesome"
 }
 ],
 "reviewed": false,
@@ -265251,9 +264267,9 @@
 "sense": 0
 },
 {
-"id": "curtnessy",
-"en": "curtnessy",
-"zh": "（拼寫有誤）",
+"id": "curtness",
+"en": "curtness",
+"zh": "無禮；簡慢",
 "zh_cn": "",
 "term": "ရိုင်းပျခြင်း",
 "others": [
@@ -265268,14 +264284,14 @@
 "form": "",
 "def_my": "ရိုင်းပျခြင်း။ပြတ်ပြတ်ပြောခြင်း။",
 "def_en": "",
-"def_zh": "curtness 或 courtesy。",
+"def_zh": "說話粗率。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=curtnessy"
+"url": "https://www.ornagai.com/search?q=curtness"
 }
 ],
 "reviewed": false,
@@ -268339,9 +267355,9 @@
 "sense": 0
 },
 {
-"id": "czarevra",
-"en": "czarevra",
-"zh": "（拼寫有誤）",
+"id": "czarevna",
+"en": "czarevna",
+"zh": "沙皇的女兒",
 "zh_cn": "",
 "term": "ဇာဘုရင်၏သမီးတော်",
 "others": [],
@@ -268354,14 +267370,14 @@
 "form": "",
 "def_my": "ဇာဘုရင်၏သမီးတော်။",
 "def_en": "",
-"def_zh": "czarevna 的錯拼。",
+"def_zh": "俄國公主。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=czarevra"
+"url": "https://www.ornagai.com/search?q=czarevna"
 }
 ],
 "reviewed": false,
@@ -299579,7 +298595,7 @@
 {
 "id": "dict",
 "en": "dict",
-"zh": "（不完整詞條）",
+"zh": "字典（縮寫）",
 "zh_cn": "",
 "term": "dictionary အဘိဓါန် အတိုကောက်",
 "others": [],
@@ -299592,7 +298608,7 @@
 "form": "",
 "def_my": "dictionary အဘိဓါန် အတိုကောက်။",
 "def_en": "",
-"def_zh": "Ornagai 原文詞條。",
+"def_zh": "dictionary 的縮寫。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -304284,42 +303300,6 @@
 "sense": 0
 },
 {
-"id": "dipute",
-"en": "dipute",
-"zh": "爭論（拼寫有誤）",
-"zh_cn": "",
-"term": "အငြင်းဖြစ်ပွားခြင်း",
-"others": [
-"အငြင်းပွားမှု",
-"ခိုက်ရန်ဖြစ်ပွားမှု",
-"ငြင်းခုန်သည်",
-"အငြင်းပွားသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အငြင်းဖြစ်ပွားခြင်း။",
-"def_en": "",
-"def_zh": "dispute 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=dipute"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "dire",
 "en": "dire",
 "zh": "可怕的",
@@ -307115,9 +306095,9 @@
 "sense": 0
 },
 {
-"id": "discerniblea",
-"en": "discerniblea",
-"zh": "可辨別的（拼寫有誤）",
+"id": "discernible",
+"en": "discernible",
+"zh": "可辨別的",
 "zh_cn": "",
 "term": "ရှင်းရှင်းလင်းလင်းသိသာနိုင်သော",
 "others": [],
@@ -307130,14 +306110,14 @@
 "form": "",
 "def_my": "ရှင်းရှင်းလင်းလင်းသိသာနိုင်သော။",
 "def_en": "",
-"def_zh": "discernible 的錯拼。",
+"def_zh": "看得出來的。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=discerniblea"
+"url": "https://www.ornagai.com/search?q=discernible"
 }
 ],
 "reviewed": false,
@@ -312302,7 +311282,10 @@
 "အရေးမထားခြင်း",
 "အလုပ်မှ ထုတ်ပယ်ခြင်း",
 "ပယ်ချခြင်း",
-"လစ်လပ်ခွင့်ပေးခြင်း"
+"လစ်လပ်ခွင့်ပေးခြင်း",
+"ပလပ်ခြင်းများ",
+"ထုတ်ပစ်ခြင်း",
+"ရာထူးမှထုတ်ပစ်ခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -312321,6 +311304,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=dismissal"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=dismissls"
 }
 ],
 "reviewed": false,
@@ -312357,41 +311344,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=dismissive"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "dismissls",
-"en": "dismissls",
-"zh": "解僱（拼寫有誤）",
-"zh_cn": "",
-"term": "ပလပ်ခြင်းများ",
-"others": [
-"ပယ်ချခြင်း",
-"ထုတ်ပစ်ခြင်း",
-"ရာထူးမှထုတ်ပစ်ခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ပလပ်ခြင်းများ။",
-"def_en": "",
-"def_zh": "dismissals 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=dismissls"
 }
 ],
 "reviewed": false,
@@ -314613,7 +313565,12 @@
 "အငြင်းအခုံ",
 "အချေအတင် ပြောဆိုမှု",
 "အငြင်းအခုံဖြစ်သည်",
-"အချေအတင် ပြောဆိုသည်"
+"အချေအတင် ပြောဆိုသည်",
+"အငြင်းဖြစ်ပွားခြင်း",
+"အငြင်းပွားမှု",
+"ခိုက်ရန်ဖြစ်ပွားမှု",
+"ငြင်းခုန်သည်",
+"အငြင်းပွားသည်"
 ],
 "status": "rec",
 "domains": [
@@ -314632,6 +313589,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=dispute"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=dipute"
 }
 ],
 "reviewed": false,
@@ -319836,40 +318797,6 @@
 "sense": 0
 },
 {
-"id": "divoce",
-"en": "divoce",
-"zh": "離婚（拼寫有誤）",
-"zh_cn": "",
-"term": "ကွာရှင်းခြင်း",
-"others": [
-"ကွာရှင်းပြတ်စဲခြင်း",
-"ကွာရှင်းပြတ်စဲသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ကွာရှင်းခြင်း။",
-"def_en": "",
-"def_zh": "divorce 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=divoce"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "divorce",
 "en": "divorce",
 "zh": "離婚",
@@ -319885,7 +318812,10 @@
 "တစ်ခုလပ်",
 "တရားဝင်ကွာရှင်း",
 "လင်မယားကွာရှင်းခြင်း",
-"လင်မယားကွာရှင်းသည်"
+"လင်မယားကွာရှင်းသည်",
+"ကွာရှင်းခြင်း",
+"ကွာရှင်းပြတ်စဲခြင်း",
+"ကွာရှင်းပြတ်စဲသည်"
 ],
 "status": "rec",
 "domains": [
@@ -319904,6 +318834,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=divorce"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=divoce"
 }
 ],
 "reviewed": false,
@@ -338195,7 +337129,8 @@
 "term": "စိတ်ထက်သန်သော",
 "others": [
 "စိတ်အားထက်သန်သော",
-"လုပ်ချင်ကိုင်ချင်ဖြစ်သော"
+"လုပ်ချင်ကိုင်ချင်ဖြစ်သော",
+"လိုလိုလားလားရှိသော"
 ],
 "status": "rec",
 "domains": [
@@ -338214,6 +337149,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=eager"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=earger"
 }
 ],
 "reviewed": false,
@@ -338638,39 +337577,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=earful"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "earger",
-"en": "earger",
-"zh": "渴望的（拼寫有誤）",
-"zh_cn": "",
-"term": "စိတ်အားထက်သန်သော",
-"others": [
-"လိုလိုလားလားရှိသော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "စိတ်အားထက်သန်သော။",
-"def_en": "",
-"def_zh": "eager 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=earger"
 }
 ],
 "reviewed": false,
@@ -350226,41 +349132,6 @@
 "sense": 0
 },
 {
-"id": "elever",
-"en": "elever",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ငါးရှဉ့်ငယ်ကလေး",
-"others": [
-"မြှင့်တင်",
-"ချီးမြှောက်",
-"အားပေး"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ငါးရှဉ့်ငယ်ကလေး။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=elever"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "elf",
 "en": "elf",
 "zh": "小精靈",
@@ -351530,6 +350401,41 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=elusive"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "elver",
+"en": "elver",
+"zh": "幼鰻",
+"zh_cn": "",
+"term": "ငါးရှဉ့်ငယ်ကလေး",
+"others": [
+"မြှင့်တင်",
+"ချီးမြှောက်",
+"အားပေး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ငါးရှဉ့်ငယ်ကလေး။",
+"def_en": "",
+"def_zh": "小鰻魚。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=elver"
 }
 ],
 "reviewed": false,
@@ -357515,6 +356421,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=encyclopedia"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=encyoclopedia"
 }
 ],
 "reviewed": false,
@@ -357548,37 +356458,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=encyclopedic"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "encyoclopedia",
-"en": "encyoclopedia",
-"zh": "百科全書（拼寫有誤）",
-"zh_cn": "",
-"term": "စွယ်စုံကျမ်း",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "စွယ်စုံကျမ်း။",
-"def_en": "",
-"def_zh": "encyclopedia 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=encyoclopedia"
 }
 ],
 "reviewed": false,
@@ -366083,7 +364962,9 @@
 "မြင်းစီးကျောက်ရုပ်",
 "မြင်းစီးခြင်းနှင့်သက်ဆိုင်သော",
 "မြင်းစီးသူ",
-"မြင်းစီးအားကစားသမား"
+"မြင်းစီးအားကစားသမား",
+"မြင်းစီးသမားမြင်းစီးလျက်ရှိသော",
+"မြင်းစီးခြင်းနှင့်ပတ်သက်သော"
 ],
 "status": "rec",
 "domains": [
@@ -366102,36 +364983,7 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=equestrian"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
 },
-{
-"id": "equestrianm",
-"en": "equestrianm",
-"zh": "馬術的（拼寫有誤）",
-"zh_cn": "",
-"term": "မြင်းစီးသမားမြင်းစီးလျက်ရှိသော",
-"others": [
-"မြင်းစီးခြင်းနှင့်ပတ်သက်သော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မြင်းစီးသမားမြင်းစီးလျက်ရှိသော။မြင်းစီးခြင်းနှင့်ပတ်သက်သော။",
-"def_en": "",
-"def_zh": "equestrian 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=equestrianm"
@@ -367510,7 +366362,9 @@
 "zh": "侵蝕性的",
 "zh_cn": "",
 "term": "တိုက်စားတတ်သော",
-"others": [],
+"others": [
+"တိုက်စားသော"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -367528,6 +366382,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=erosive"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=erosivem"
 }
 ],
 "reviewed": false,
@@ -367536,11 +366394,11 @@
 "sense": 0
 },
 {
-"id": "erosivem",
-"en": "erosivem",
-"zh": "侵蝕性的（拼寫有誤）",
+"id": "erotic",
+"en": "erotic",
+"zh": "情色的",
 "zh_cn": "",
-"term": "တိုက်စားသော",
+"term": "တဏှာချစ်နှင့်ဆိုင်သော",
 "others": [],
 "status": "rec",
 "domains": [
@@ -367549,16 +366407,16 @@
 "wf": [],
 "sci": "",
 "form": "",
-"def_my": "တိုက်စားသော။",
+"def_my": "တဏှာချစ်နှင့်ဆိုင်သော။",
 "def_en": "",
-"def_zh": "erosive 的錯拼。",
+"def_zh": "和性慾有關的。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=erosivem"
+"url": "https://www.ornagai.com/search?q=erotic"
 }
 ],
 "reviewed": false,
@@ -367628,37 +366486,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=eroticism"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "eroticm",
-"en": "eroticm",
-"zh": "情色（拼寫有誤）",
-"zh_cn": "",
-"term": "တဏှာချစ်နှင့်ဆိုင်သော",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "တဏှာချစ်နှင့်ဆိုင်သော။",
-"def_en": "",
-"def_zh": "erotic 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=eroticm"
 }
 ],
 "reviewed": false,
@@ -380527,7 +379354,10 @@
 "တွေ့ကြုံ",
 "လက်တွေ့ခံစားမှု",
 "အတွေ့အကြုံရှိသည်",
-"လက်တွေ့ခံစားသည်"
+"လက်တွေ့ခံစားသည်",
+"ဘဝအတွေ့အကြုံ",
+"ကြုံတွေ့ရသည်",
+"ခံစားရသည်"
 ],
 "status": "rec",
 "domains": [
@@ -380546,6 +379376,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=experience"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=experienes"
 }
 ],
 "reviewed": false,
@@ -380582,42 +379416,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=experienced"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "experienes",
-"en": "experienes",
-"zh": "經驗（拼寫有誤）",
-"zh_cn": "",
-"term": "တွေ့ကြုံ",
-"others": [
-"အတွေ့အကြုံ",
-"ဘဝအတွေ့အကြုံ",
-"ကြုံတွေ့ရသည်",
-"ခံစားရသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "တွေ့ကြုံ။",
-"def_en": "",
-"def_zh": "experiences 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=experienes"
 }
 ],
 "reviewed": false,
@@ -381908,7 +380706,10 @@
 "term": "ဖော်ပြ",
 "others": [
 "မြင်သာအောင်ပြ",
-"ပြ"
+"ပြ",
+"ဖော်ထုတ်သည်",
+"ထင်ရှားစေသည်",
+"အကာအကွယ်မဲ့စေသည်"
 ],
 "status": "rec",
 "domains": [
@@ -381941,6 +380742,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=expose"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=expostses"
 }
 ],
 "reviewed": false,
@@ -382012,41 +380817,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=expository"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "expostses",
-"en": "expostses",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "မြင်သာအောင်ပြ",
-"others": [
-"ဖော်ထုတ်သည်",
-"ထင်ရှားစေသည်",
-"အကာအကွယ်မဲ့စေသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မြင်သာအောင်ပြ။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=expostses"
 }
 ],
 "reviewed": false,
@@ -385389,41 +384159,14 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=eyebrow"
-}
-],
-"reviewed": false,
-"added": "2026-12-06",
-"examples": [],
-"sense": 0
 },
-{
-"id": "eyebrown",
-"en": "eyebrown",
-"zh": "眉毛（拼寫有誤）",
-"zh_cn": "",
-"term": "မျက်ခုံး",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မျက်ခုံး။",
-"def_en": "",
-"def_zh": "eyebrow 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=eyebrown"
 }
 ],
 "reviewed": false,
-"added": "2026-12-19",
+"added": "2026-12-06",
 "examples": [],
 "sense": 0
 },
@@ -386131,7 +384874,14 @@
 "လုပ်ဇာတ် ခင်းသည်",
 "ထုတ်လုပ် သည်",
 "တစ်စုံတစ်ရာကို မှားယွင်းစွာ ဖန်တီးသည်",
-"လုပ်ကြံသည်"
+"လုပ်ကြံသည်",
+"လုပ်ကြံပြောဆိုခဲ့",
+"လုပ်ကြံပြောဆိုခဲ့ပြီး",
+"အထောက်အထားမဲ့ တီထွင်ဖန်တီးထားသော",
+"မဟုတ်မမှန် လုပ်ကြံဖန်တီးထားသော",
+"လုပ်ကြံပြောဆိုနေ",
+"တီထွင်ထုတ်လုပ်ခြင်း",
+"မဟုတ်မမှန်စွပ်စွဲခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -386164,6 +384914,14 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=fabricate"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fribricated"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fribricating"
 }
 ],
 "reviewed": false,
@@ -388843,9 +387601,9 @@
 "sense": 0
 },
 {
-"id": "faithfulnes",
-"en": "faithfulnes",
-"zh": "忠實（拼寫有誤）",
+"id": "faithfulness",
+"en": "faithfulness",
+"zh": "忠實",
 "zh_cn": "",
 "term": "သစ္စရှိမှု",
 "others": [
@@ -388862,14 +387620,14 @@
 "form": "",
 "def_my": "သစ္စရှိမှု။",
 "def_en": "",
-"def_zh": "faithfulness 的錯拼。",
+"def_zh": "忠誠。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=faithfulnes"
+"url": "https://www.ornagai.com/search?q=faithfulness"
 }
 ],
 "reviewed": false,
@@ -389191,6 +387949,37 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=falconry"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "fall-orn",
+"en": "fall",
+"zh": "落下",
+"zh_cn": "",
+"term": "ကျခဲ့ပြီး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျခဲ့ပြီး။",
+"def_en": "",
+"def_zh": "掉下來。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fall"
 }
 ],
 "reviewed": false,
@@ -390053,41 +388842,6 @@
 "sense": 0
 },
 {
-"id": "familarity",
-"en": "familarity",
-"zh": "熟悉（拼寫有誤）",
-"zh_cn": "",
-"term": "ကျွှမ်းဝင်မှု",
-"others": [
-"ရင်းနှီးမှု",
-"ကျွမ်းဝင်မှု",
-"အလေ့အကျက်ရှိမှု"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ကျွှမ်းဝင်မှု။",
-"def_en": "",
-"def_zh": "familiarity 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=familarity"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "familial",
 "en": "familial",
 "zh": "家族的",
@@ -390165,7 +388919,9 @@
 "term": "ရင်းနှီးခြင်း",
 "others": [
 "ကျွမ်းဝင်မှု",
-"ရင်းနှီးမှု"
+"ရင်းနှီးမှု",
+"ကျွှမ်းဝင်မှု",
+"အလေ့အကျက်ရှိမှု"
 ],
 "status": "rec",
 "domains": [
@@ -390184,6 +388940,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=familiarity"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=familarity"
 }
 ],
 "reviewed": false,
@@ -390660,40 +389420,6 @@
 "sense": 0
 },
 {
-"id": "fanatacism",
-"en": "fanatacism",
-"zh": "狂熱（拼寫有誤）",
-"zh_cn": "",
-"term": "အယူသည်းခြင်း",
-"others": [
-"ဘာသာရေး",
-"ဘဝင်ကျခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အယူသည်းခြင်း။",
-"def_en": "",
-"def_zh": "fanaticism 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fanatacism"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "fanatic",
 "en": "fanatic",
 "zh": "狂熱者",
@@ -390738,7 +389464,11 @@
 "others": [
 "တယူသန်ဖြစ်သော",
 "အလွန်အမင်းစွဲလမ်းသော",
-"တစ်ခုတည်းကိုသာ စွဲလမ်းသော"
+"တစ်ခုတည်းကိုသာ စွဲလမ်းသော",
+"အရူးအမူးဖြစ်သော",
+"ဘာသာရေး",
+"နိုင်ငံရေး စသည့်တို့တွင် အစွန်းရောက်သော",
+"ရူးသွပ်သော"
 ],
 "status": "rec",
 "domains": [
@@ -390757,6 +389487,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=fanatical"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fanitical"
 }
 ],
 "reviewed": false,
@@ -390773,7 +389507,10 @@
 "others": [
 "စိတ်အာရုံလွန်ကဲမှု",
 "အလွန်အမင်းယုံကြည်မှု",
-"လိုက်စားမှု"
+"လိုက်စားမှု",
+"အယူသည်းခြင်း",
+"ဘာသာရေး",
+"ဘဝင်ကျခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -390792,6 +389529,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=fanaticism"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fanatacism"
 }
 ],
 "reviewed": false,
@@ -391063,42 +389804,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=fang"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "fanitical",
-"en": "fanitical",
-"zh": "狂熱的（拼寫有誤）",
-"zh_cn": "",
-"term": "အယူသည်းသော",
-"others": [
-"အရူးအမူးဖြစ်သော",
-"ဘာသာရေး",
-"နိုင်ငံရေး စသည့်တို့တွင် အစွန်းရောက်သော",
-"ရူးသွပ်သော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အယူသည်းသော။ အရူးအမူးဖြစ်သော။",
-"def_en": "",
-"def_zh": "fanatical 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fanitical"
 }
 ],
 "reviewed": false,
@@ -393050,44 +391755,14 @@
 "sense": 0
 },
 {
-"id": "fatalish",
-"en": "fatalish",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ကမ္မပဓါန ဝါဒ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ကမ္မပဓါန ဝါဒ။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fatalish"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "fatalism",
 "en": "fatalism",
 "zh": "宿命論",
 "zh_cn": "",
 "term": "ကံကြမ္မာကို ယုံကြည်ထားသော အယူဝါဒ",
 "others": [
-"ကံကြမ္မာအပေါ်ယုံကြည်မှု"
+"ကံကြမ္မာအပေါ်ယုံကြည်မှု",
+"ကမ္မပဓါန ဝါဒ"
 ],
 "status": "rec",
 "domains": [
@@ -393106,6 +391781,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=fatalism"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fatalish"
 }
 ],
 "reviewed": false,
@@ -393702,6 +392381,37 @@
 "sense": 0
 },
 {
+"id": "fatigable",
+"en": "fatigable",
+"zh": "易疲勞的",
+"zh_cn": "",
+"term": "မောပန်းနို်င်ဖွယ်ဖြစ်သော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မောပန်းနို်င်ဖွယ်ဖြစ်သော။",
+"def_en": "",
+"def_zh": "容易累的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fatigable"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "fatigue",
 "en": "fatigue",
 "zh": "疲勞",
@@ -394028,37 +392738,6 @@
 "sense": 0
 },
 {
-"id": "fatugable",
-"en": "fatugable",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "မောပန်းနို်င်ဖွယ်ဖြစ်သော",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မောပန်းနို်င်ဖွယ်ဖြစ်သော။",
-"def_en": "",
-"def_zh": "fatigable 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fatugable"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "fatuous",
 "en": "fatuous",
 "zh": "愚蠢的",
@@ -394303,7 +392982,10 @@
 "zh_cn": "",
 "term": "အပြစ်ကင်းသော",
 "others": [
-"အမှားမရှိသော"
+"အမှားမရှိသော",
+"အပြစ်မရှိသော",
+"ချို့ယွင်းချက်ရှိခြင်း",
+"မှားယွင်းမှုရှိခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -394322,6 +393004,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=faultless"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=faultness"
 }
 ],
 "reviewed": false,
@@ -394353,40 +393039,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=faultlessly"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "faultness",
-"en": "faultness",
-"zh": "缺陷（拼寫有誤）",
-"zh_cn": "",
-"term": "အပြစ်မရှိသော",
-"others": [
-"ချို့ယွင်းချက်ရှိခြင်း",
-"မှားယွင်းမှုရှိခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အပြစ်မရှိသော။",
-"def_en": "",
-"def_zh": "faultiness 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=faultness"
 }
 ],
 "reviewed": false,
@@ -397009,41 +395661,6 @@
 "sense": 0
 },
 {
-"id": "felicitious",
-"en": "felicitious",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ကောင်းစွာရွေးချယ်ထားသော",
-"others": [
-"သင့်လျော်သော",
-"လျော်ကန်သော",
-"ကောင်းသော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ကောင်းစွာရွေးချယ်ထားသော။",
-"def_en": "",
-"def_zh": "felicitous 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=felicitious"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "felicitous",
 "en": "felicitous",
 "zh": "恰當的",
@@ -397053,7 +395670,10 @@
 "အဆီအဝေါ်တည့်သော",
 "သင့်လျော်သော",
 "လိုက်ဖက်သော",
-"ကောင်းမွန်သော"
+"ကောင်းမွန်သော",
+"ကောင်းစွာရွေးချယ်ထားသော",
+"လျော်ကန်သော",
+"ကောင်းသော"
 ],
 "status": "rec",
 "domains": [
@@ -397072,6 +395692,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=felicitous"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=felicitious"
 }
 ],
 "reviewed": false,
@@ -397281,37 +395905,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=fellatio"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "fellen",
-"en": "fellen",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ကျခဲ့ပြီး",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ကျခဲ့ပြီး။",
-"def_en": "",
-"def_zh": "fallen 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fellen"
 }
 ],
 "reviewed": false,
@@ -405349,39 +403942,6 @@
 "sense": 0
 },
 {
-"id": "fire-craker",
-"en": "fire-craker",
-"zh": "鞭炮（拼寫有誤）",
-"zh_cn": "",
-"term": "ဗြောက်အိုး",
-"others": [
-"မီးရှူးမီးပန်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဗြောက်အိုး။",
-"def_en": "",
-"def_zh": "firecracker 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fire-craker"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "fire-eater",
 "en": "fire-eater",
 "zh": "吞火表演者",
@@ -405618,7 +404178,9 @@
 "term": "ဗျောက်အိုး",
 "others": [
 "မီးပေါက်ကွဲစေသော ပစ္စည်း",
-"မီးပန်း"
+"မီးပန်း",
+"ဗြောက်အိုး",
+"မီးရှူးမီးပန်း"
 ],
 "status": "rec",
 "domains": [
@@ -405637,6 +404199,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=firecracker"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fire-craker"
 }
 ],
 "reviewed": false,
@@ -406722,6 +405288,40 @@
 "sense": 0
 },
 {
+"id": "fisher",
+"en": "fisher",
+"zh": "漁夫",
+"zh_cn": "",
+"term": "တံငါ",
+"others": [
+"လက်သီးဆုပ်",
+"လက်သီးဖြင့်ထိုး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တံငါ။",
+"def_en": "",
+"def_zh": "捕魚的人。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fisher"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
 "id": "fisheries",
 "en": "fisheries",
 "zh": "漁業",
@@ -407370,40 +405970,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=fitness"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "fitsts",
-"en": "fitsts",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "တံငါ",
-"others": [
-"လက်သီးဆုပ်",
-"လက်သီးဖြင့်ထိုး"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "တံငါ။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fitsts"
 }
 ],
 "reviewed": false,
@@ -413357,68 +411923,6 @@
 "sense": 0
 },
 {
-"id": "floopily",
-"en": "floopily",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ဖျတ်ဖျတ်လတ်လတ်မရှိဘဲ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဖျတ်ဖျတ်လတ်လတ်မရှိဘဲ။",
-"def_en": "",
-"def_zh": "floppily 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=floopily"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "floopiness",
-"en": "floopiness",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ဖျတ်ဖျတ်လတ်လတ်မရှိခြင်း",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဖျတ်ဖျတ်လတ်လတ်မရှိခြင်း။",
-"def_en": "",
-"def_zh": "floppiness 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=floopiness"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "floor",
 "en": "floor",
 "zh": "地板；樓層",
@@ -413617,6 +412121,68 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=flop"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "floppily",
+"en": "floppily",
+"zh": "鬆垮地",
+"zh_cn": "",
+"term": "ဖျတ်ဖျတ်လတ်လတ်မရှိဘဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဖျတ်ဖျတ်လတ်လတ်မရှိဘဲ။",
+"def_en": "",
+"def_zh": "無力下垂地。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=floppily"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "floppiness",
+"en": "floppiness",
+"zh": "鬆垮",
+"zh_cn": "",
+"term": "ဖျတ်ဖျတ်လတ်လတ်မရှိခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဖျတ်ဖျတ်လတ်လတ်မရှိခြင်း။",
+"def_en": "",
+"def_zh": "無力下垂。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=floppiness"
 }
 ],
 "reviewed": false,
@@ -417537,37 +416103,6 @@
 "sense": 0
 },
 {
-"id": "folklate",
-"en": "folklate",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ရိုးရာပုံပြင်",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ရိုးရာပုံပြင်။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=folklate"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "folklore",
 "en": "folklore",
 "zh": "民間傳說",
@@ -417669,6 +416204,37 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=folksy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "folktale",
+"en": "folktale",
+"zh": "民間故事",
+"zh_cn": "",
+"term": "ရိုးရာပုံပြင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရိုးရာပုံပြင်။",
+"def_en": "",
+"def_zh": "流傳的傳說。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=folktale"
 }
 ],
 "reviewed": false,
@@ -422382,40 +420948,6 @@
 "sense": 0
 },
 {
-"id": "foreteenth",
-"en": "foreteenth",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ဆယ့်လေးခုဖြစ်သော",
-"others": [
-"တစ်ဆယ့်လေးခုမြောက်",
-"တစ်ဆယ့်လေးခုမြောက်အရာ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဆယ့်လေးခုဖြစ်သော။",
-"def_en": "",
-"def_zh": "fourteenth 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=foreteenth"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "foretell",
 "en": "foretell",
 "zh": "預言",
@@ -424993,40 +423525,6 @@
 "sense": 0
 },
 {
-"id": "fortieh",
-"en": "fortieh",
-"zh": "第四十（拼寫有誤）",
-"zh_cn": "",
-"term": "လေးဆယ်မြောက်",
-"others": [
-"အမှတ် မြောက်",
-"လေးဆယ်ပုံတစ်ပုံ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "လေးဆယ်မြောက်။",
-"def_en": "",
-"def_zh": "fortieth 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fortieh"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "fortieth",
 "en": "fortieth",
 "zh": "第四十",
@@ -425035,7 +423533,13 @@
 "others": [
 "၄၀ မြောက်  လေးဆယ်ပုံပုံ",
 "လေးဆယ်ပိုင်းပိုင်း",
-"လေးဆယ်မြောက်"
+"လေးဆယ်မြောက်",
+"အမှတ် မြောက်",
+"လေးဆယ်ပုံတစ်ပုံ",
+"အကြိမ် ၄၀ မြောက်",
+"အ​ရေအတွက်​အ​နေဖြင့် အ​ယောက်​​​​မြောက်",
+"အ​ရေအတွက်​အ​နေဖြင့် ​လေးဆယ်​​မြောက်​ အရာ",
+"လူ"
 ],
 "status": "rec",
 "domains": [
@@ -425054,6 +423558,14 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=fortieth"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fortieh"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fourtieth"
 }
 ],
 "reviewed": false,
@@ -426001,40 +424513,6 @@
 "sense": 0
 },
 {
-"id": "foundary",
-"en": "foundary",
-"zh": "鑄造廠（拼寫有誤）",
-"zh_cn": "",
-"term": "သတ္တုရည်ကြိုစက်",
-"others": [
-"သတ္တုသွန်းလုပ်သောစက်ရုံ",
-"သတ္တုပုံသွန်းစက်ရုံ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "သတ္တုရည်ကြိုစက်။",
-"def_en": "",
-"def_zh": "foundry 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=foundary"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "foundation-makeup",
 "en": "foundation (makeup)",
 "zh": "粉底",
@@ -426145,7 +424623,10 @@
 "zh_cn": "",
 "term": "သတ္တုအရည်ကျိုရုံ",
 "others": [
-"သတ္တုလုပ်ငန်းစက်ရုံ"
+"သတ္တုလုပ်ငန်းစက်ရုံ",
+"သတ္တုရည်ကြိုစက်",
+"သတ္တုသွန်းလုပ်သောစက်ရုံ",
+"သတ္တုပုံသွန်းစက်ရုံ"
 ],
 "status": "rec",
 "domains": [
@@ -426164,6 +424645,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=foundry"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=foundary"
 }
 ],
 "reviewed": false,
@@ -426523,7 +425008,10 @@
 "ဆယ့်လေး",
 "ဆယ့်လေးခုမြောက်",
 "ဆယ့်လေးခုမြောက်အရာ",
-"ဆယ့်လေးခုမြောက်နေ့"
+"ဆယ့်လေးခုမြောက်နေ့",
+"ဆယ့်လေးခုဖြစ်သော",
+"တစ်ဆယ့်လေးခုမြောက်",
+"တစ်ဆယ့်လေးခုမြောက်အရာ"
 ],
 "status": "rec",
 "domains": [
@@ -426542,6 +425030,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=fourteenth"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=foreteenth"
 }
 ],
 "reviewed": false,
@@ -426578,41 +425070,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=fourth"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "fourtieth",
-"en": "fourtieth",
-"zh": "第四十（拼寫有誤）",
-"zh_cn": "",
-"term": "အကြိမ် ၄၀ မြောက်",
-"others": [
-"အ​ရေအတွက်​အ​နေဖြင့် အ​ယောက်​​​​မြောက်",
-"အ​ရေအတွက်​အ​နေဖြင့် ​လေးဆယ်​​မြောက်​ အရာ",
-"လူ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အကြိမ် ၄၀ မြောက်။",
-"def_en": "",
-"def_zh": "fortieth 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fourtieth"
 }
 ],
 "reviewed": false,
@@ -427573,41 +426030,6 @@
 "sense": 0
 },
 {
-"id": "fraility",
-"en": "fraility",
-"zh": "虛弱（拼寫有誤）",
-"zh_cn": "",
-"term": "အပြစ်အနာအဆာ",
-"others": [
-"အားနည်းခြင်း",
-"မခိုင်ခံ့ခြင်း",
-"ကျန်းမာရေးချို့တဲ့ခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အပြစ်အနာအဆာ။",
-"def_en": "",
-"def_zh": "frailty 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fraility"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "frailly",
 "en": "frailly",
 "zh": "虛弱地",
@@ -427646,7 +426068,10 @@
 "term": "ချည့်နဲ့ခြင်း",
 "others": [
 "အားနည်းခြင်း",
-"ခွန်အားနည်းခြင်း"
+"ခွန်အားနည်းခြင်း",
+"အပြစ်အနာအဆာ",
+"မခိုင်ခံ့ခြင်း",
+"ကျန်းမာရေးချို့တဲ့ခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -427665,6 +426090,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=frailty"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fraility"
 }
 ],
 "reviewed": false,
@@ -431469,75 +429898,6 @@
 "sense": 0
 },
 {
-"id": "fribricated",
-"en": "fribricated",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "လုပ်ကြံပြောဆိုခဲ့",
-"others": [
-"လုပ်ကြံပြောဆိုခဲ့ပြီး",
-"အထောက်အထားမဲ့ တီထွင်ဖန်တီးထားသော",
-"မဟုတ်မမှန် လုပ်ကြံဖန်တီးထားသော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "လုပ်ကြံပြောဆိုခဲ့ပြီး။",
-"def_en": "",
-"def_zh": "fabricated 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fribricated"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "fribricating",
-"en": "fribricating",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "လုပ်ကြံပြောဆိုနေ",
-"others": [
-"တီထွင်ထုတ်လုပ်ခြင်း",
-"မဟုတ်မမှန်စွပ်စွဲခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "လုပ်ကြံပြောဆိုနေ။",
-"def_en": "",
-"def_zh": "fabricating 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fribricating"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "fricassee",
 "en": "fricassee",
 "zh": "燉肉",
@@ -434112,37 +432472,6 @@
 "sense": 0
 },
 {
-"id": "fruds",
-"en": "fruds",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "သစ်သီးများ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "သစ်သီးများ။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=fruds"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "frugal",
 "en": "frugal",
 "zh": "節儉的",
@@ -434251,7 +432580,8 @@
 "others": [
 "သစ်သီး",
 "အသီးသီးသည်",
-"အကျိုးပေးသည်"
+"အကျိုးပေးသည်",
+"သစ်သီးများ"
 ],
 "status": "rec",
 "domains": [
@@ -434270,6 +432600,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=fruit"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=fruds"
 }
 ],
 "reviewed": false,
@@ -440446,39 +438780,6 @@
 "sense": 0
 },
 {
-"id": "gaintess",
-"en": "gaintess",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ဘီးလူးမ",
-"others": [
-"ဧရာမအမျိုးသမီး"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဘီးလူးမ။",
-"def_en": "",
-"def_zh": "giantess 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=gaintess"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "gait",
 "en": "gait",
 "zh": "步態",
@@ -443961,46 +442262,14 @@
 "sense": 0
 },
 {
-"id": "garrent",
-"en": "garrent",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "အထပ်ခိုး",
-"others": [
-"အိမ်ခေါင်မိုးအောက်ရှိ အခန်းငယ်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အထပ်ခိုး။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=garrent"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "garret",
 "en": "garret",
 "zh": "閣樓",
 "zh_cn": "",
 "term": "အထပ်ခိုး",
 "others": [
-"အိမ်မိုးထိန်းခန်း"
+"အိမ်မိုးထိန်းခန်း",
+"အိမ်ခေါင်မိုးအောက်ရှိ အခန်းငယ်"
 ],
 "status": "rec",
 "domains": [
@@ -444019,6 +442288,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=garret"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=garrent"
 }
 ],
 "reviewed": false,
@@ -444187,37 +442460,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=garrulously"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "garss",
-"en": "garss",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "မြက်ခင်း",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မြက်ခင်း။",
-"def_en": "",
-"def_zh": "grass 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=garss"
 }
 ],
 "reviewed": false,
@@ -445546,7 +443788,9 @@
 "လူသူကင်းမဲ့၍ စိတ်ညှိုးငယ်စရာကောင်းသော",
 "ပိန်လှီသော",
 "မျက်နှာချိုင့်သော",
-"သွေးရောင် မရှိသော"
+"သွေးရောင် မရှိသော",
+"ငတ်မွတ်ပိန်ချုံးနေသော",
+"ခွင့်ပြုသည်"
 ],
 "status": "rec",
 "domains": [
@@ -445565,6 +443809,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=gaunt"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=graunt"
 }
 ],
 "reviewed": false,
@@ -447996,7 +446244,10 @@
 "zh_cn": "",
 "term": "ယေဘုယျကောက်ချက်ဆွဲယူခြင်း",
 "others": [
-"ယေဘုယျသဘောတရား"
+"ယေဘုယျသဘောတရား",
+"အများအားဖြင့်ဟူသည့်သဘော",
+"အထွေထွေသဘောသက်ဝင်စေမှု",
+"ယေဘုယျသတ်မှတ်ခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -448015,6 +446266,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=generalization"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=generallization"
 }
 ],
 "reviewed": false,
@@ -448049,40 +446304,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=generalize"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "generallization",
-"en": "generallization",
-"zh": "概括（拼寫有誤）",
-"zh_cn": "",
-"term": "အများအားဖြင့်ဟူသည့်သဘော",
-"others": [
-"အထွေထွေသဘောသက်ဝင်စေမှု",
-"ယေဘုယျသတ်မှတ်ခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အများအားဖြင့်ဟူသည့်သဘော။",
-"def_en": "",
-"def_zh": "generalization 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=generallization"
 }
 ],
 "reviewed": false,
@@ -450294,7 +448515,10 @@
 "zh_cn": "",
 "term": "ဘူမဗေဒပညာရှင်",
 "others": [
-"ဘူမိဗေဒပညာရှင်"
+"ဘူမိဗေဒပညာရှင်",
+"ဘူမဗေဒပညာရှင်များ",
+"ဘူမိဗေဒနှင့်ဆိုင်သော",
+"ဘူမိဗေဒနည်းကျသော"
 ],
 "status": "rec",
 "domains": [
@@ -450313,37 +448537,7 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=geologist"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
 },
-{
-"id": "geologistic",
-"en": "geologistic",
-"zh": "地質學的（拼寫有誤）",
-"zh_cn": "",
-"term": "ဘူမဗေဒပညာရှင်များ",
-"others": [
-"ဘူမိဗေဒနှင့်ဆိုင်သော",
-"ဘူမိဗေဒနည်းကျသော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ဘူမဗေဒပညာရှင်များ။",
-"def_en": "",
-"def_zh": "geological 的誤寫。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=geologistic"
@@ -452171,6 +450365,39 @@
 "def_my": "အရွက် အကြီးကြီး ရှိတဲ့ ပိန်းမျိုးနွယ် အပင်၊ အစိမ်း မစားရ။",
 "def_en": "A taro-like plant with huge leaves; not safe to eat raw.",
 "def_zh": "葉片巨大的芋類植物，不可生食（海芋）。",
+"sense": 0
+},
+{
+"id": "giantess",
+"en": "giantess",
+"zh": "女巨人",
+"zh_cn": "",
+"term": "ဘီးလူးမ",
+"others": [
+"ဧရာမအမျိုးသမီး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဘီးလူးမ။",
+"def_en": "",
+"def_zh": "巨大的女性。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=giantess"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
 "sense": 0
 },
 {
@@ -458650,7 +456877,9 @@
 "zh": "地精",
 "zh_cn": "",
 "term": "မြေအောက်ရတနာသိုက်စောင့်နာနာဘာဝကလေး",
-"others": [],
+"others": [
+"တိုတိုနှင့်အသားပါသည့် တိုတိုနှင့်အချက်ကျသည့် စကားပုံ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -458668,6 +456897,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=gnome"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=gnone"
 }
 ],
 "reviewed": false,
@@ -458701,37 +456934,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=gnomish"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "gnone",
-"en": "gnone",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "တိုတိုနှင့်အသားပါသည့် တိုတိုနှင့်အချက်ကျသည့် စကားပုံ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "တိုတိုနှင့်အသားပါသည့် တိုတိုနှင့်အချက်ကျသည့် စကားပုံ။",
-"def_en": "",
-"def_zh": "gnome 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=gnone"
 }
 ],
 "reviewed": false,
@@ -459849,7 +458051,10 @@
 "zh": "女神",
 "zh_cn": "",
 "term": "နတ်ဘုရားမ",
-"others": [],
+"others": [
+"နတ်သမီး",
+"အမျိုးသမီးဘုရား"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -459867,36 +458072,7 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=goddess"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
 },
-{
-"id": "goddness",
-"en": "goddness",
-"zh": "女神（拼寫有誤）",
-"zh_cn": "",
-"term": "နတ်သမီး",
-"others": [
-"အမျိုးသမီးဘုရား"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "နတ်သမီး။",
-"def_en": "",
-"def_zh": "goddess 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=goddness"
@@ -465207,7 +463383,9 @@
 "zh_cn": "",
 "term": "သဒ္ဒါ",
 "others": [
-"ဘာသာစကား၏ စည်းမျဉ်းများ"
+"ဘာသာစကား၏ စည်းမျဉ်းများ",
+"သဒ္ဒါစာအုပ်",
+"သဒ္ဒါနည်း"
 ],
 "status": "rec",
 "domains": [
@@ -465226,6 +463404,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=grammar"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=grammer"
 }
 ],
 "reviewed": false,
@@ -465267,74 +463449,6 @@
 "sense": 0
 },
 {
-"id": "grammartical",
-"en": "grammartical",
-"zh": "文法的（拼寫有誤）",
-"zh_cn": "",
-"term": "သဒ္ဒါနှင့်ဆိုင်သော",
-"others": [
-"သဒ္ဒါနှင့်ညီညွတ်သော",
-"သဒ္ဒါနည်းကျကျ မှန်ကန်သော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "သဒ္ဒါနှင့်ဆိုင်သော။",
-"def_en": "",
-"def_zh": "grammatical 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=grammartical"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "grammartically",
-"en": "grammartically",
-"zh": "文法上（拼寫有誤）",
-"zh_cn": "",
-"term": "သဒ္ဒါနှင့်ဆိုင်စွာ",
-"others": [
-"သဒ္ဒါနည်းအရ",
-"သဒ္ဒါစည်းမျဉ်းများနှင့်အညီ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "သဒ္ဒါနှင့်ဆိုင်စွာ။",
-"def_en": "",
-"def_zh": "grammatically 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=grammartically"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "grammatical",
 "en": "grammatical",
 "zh": "文法的",
@@ -465342,7 +463456,9 @@
 "term": "သဒ္ဒါနှင့်ဆိုင်သော",
 "others": [
 "သဒ္ဒါနှင့် ညီညွတ်သော",
-"သဒ္ဒါနည်းအရ မှန်ကန်သော"
+"သဒ္ဒါနည်းအရ မှန်ကန်သော",
+"သဒ္ဒါနှင့်ညီညွတ်သော",
+"သဒ္ဒါနည်းကျကျ မှန်ကန်သော"
 ],
 "status": "rec",
 "domains": [
@@ -465361,6 +463477,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=grammatical"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=grammartical"
 }
 ],
 "reviewed": false,
@@ -465376,7 +463496,8 @@
 "term": "သဒ္ဒွာနှင့်ဆိုင်လျက်",
 "others": [
 "သဒ္ဒါနည်းအရ",
-"သဒ္ဒါစည်းမျဉ်းများနှင့်အညီ"
+"သဒ္ဒါစည်းမျဉ်းများနှင့်အညီ",
+"သဒ္ဒါနှင့်ဆိုင်စွာ"
 ],
 "status": "rec",
 "domains": [
@@ -465395,6 +463516,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=grammatically"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=grammartically"
 }
 ],
 "reviewed": false,
@@ -465428,40 +463553,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=gramme"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "grammer",
-"en": "grammer",
-"zh": "文法（拼寫有誤）",
-"zh_cn": "",
-"term": "သဒ္ဒါစာအုပ်",
-"others": [
-"သဒ္ဒါ",
-"သဒ္ဒါနည်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "သဒ္ဒါစာအုပ်။",
-"def_en": "",
-"def_zh": "grammar 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=grammer"
 }
 ],
 "reviewed": false,
@@ -465645,7 +463736,10 @@
 "zh": "孫子女",
 "zh_cn": "",
 "term": "မြေး",
-"others": [],
+"others": [
+"မြေးများ",
+"မြေးများ သမီး၏ သားသမီးများ)"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -465663,36 +463757,7 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=grandchild"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
 },
-{
-"id": "grandchildern",
-"en": "grandchildern",
-"zh": "孫子女（拼寫有誤）",
-"zh_cn": "",
-"term": "မြေးများ",
-"others": [
-"မြေးများ သမီး၏ သားသမီးများ)"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မြေးများ။",
-"def_en": "",
-"def_zh": "grandchildren 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=grandchildern"
@@ -467349,6 +465414,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=grass"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=garss"
 }
 ],
 "reviewed": false,
@@ -467953,39 +466022,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=gratuity"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "graunt",
-"en": "graunt",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ငတ်မွတ်ပိန်ချုံးနေသော",
-"others": [
-"ခွင့်ပြုသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ငတ်မွတ်ပိန်ချုံးနေသော။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=graunt"
 }
 ],
 "reviewed": false,
@@ -469900,37 +467936,6 @@
 "sense": 0
 },
 {
-"id": "green-stoffs",
-"en": "green-stoffs",
-"zh": "蔬菜（拼寫有誤）",
-"zh_cn": "",
-"term": "စိမ်းစိုသောဟင်းသီးဟင်းရွက်များ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "စိမ်းစိုသောဟင်းသီးဟင်းရွက်များ။",
-"def_en": "",
-"def_zh": "綠色蔬菜。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=green-stoffs"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "greenback",
 "en": "greenback",
 "zh": "美鈔",
@@ -470352,6 +468357,37 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=greenroom"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "greenstuff",
+"en": "greenstuff",
+"zh": "蔬菜",
+"zh_cn": "",
+"term": "စိမ်းစိုသောဟင်းသီးဟင်းရွက်များ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိမ်းစိုသောဟင်းသီးဟင်းရွက်များ။",
+"def_en": "",
+"def_zh": "綠色蔬菜。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=greenstuff"
 }
 ],
 "reviewed": false,
@@ -470934,40 +468970,6 @@
 "sense": 0
 },
 {
-"id": "greyhish",
-"en": "greyhish",
-"zh": "淺灰色的（拼寫有誤）",
-"zh_cn": "",
-"term": "မီးခိုးရောင်ဖြစ်သော",
-"others": [
-"မီးခိုးရောင်သန်းသော",
-"မီးခိုးရောင်ကဲ့သို့ဖြစ်သော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မီးခိုးရောင်ဖြစ်သော။",
-"def_en": "",
-"def_zh": "greyish 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=greyhish"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "greyhound",
 "en": "greyhound",
 "zh": "灰獵犬",
@@ -470993,6 +468995,40 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=greyhound"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "greyish",
+"en": "greyish",
+"zh": "淺灰色的",
+"zh_cn": "",
+"term": "မီးခိုးရောင်ဖြစ်သော",
+"others": [
+"မီးခိုးရောင်သန်းသော",
+"မီးခိုးရောင်ကဲ့သို့ဖြစ်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မီးခိုးရောင်ဖြစ်သော။",
+"def_en": "",
+"def_zh": "帶灰色的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=greyish"
 }
 ],
 "reviewed": false,
@@ -472109,40 +470145,6 @@
 "sense": 0
 },
 {
-"id": "gritly",
-"en": "gritly",
-"zh": "有沙礫的（拼寫有誤）",
-"zh_cn": "",
-"term": "သဲရှပ်ရှပ်ဖြစ်သော",
-"others": [
-"ကြမ်းတမ်းစွာ",
-"ခက်ထန်စွာ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "သဲရှပ်ရှပ်ဖြစ်သော။",
-"def_en": "",
-"def_zh": "gritty 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=gritly"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "gritty",
 "en": "gritty",
 "zh": "有沙礫的",
@@ -472151,7 +470153,9 @@
 "others": [
 "ကြမ်းတမ်းသော",
 "သဲဝင်နေသော",
-"ခံနိုင်ရည်ရှိသော"
+"ခံနိုင်ရည်ရှိသော",
+"ကြမ်းတမ်းစွာ",
+"ခက်ထန်စွာ"
 ],
 "status": "rec",
 "domains": [
@@ -472170,6 +470174,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=gritty"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=gritly"
 }
 ],
 "reviewed": false,
@@ -474986,7 +472994,9 @@
 "others": [
 "အာမခံအပေါင်ပစ္စည်း",
 "အာမခံ",
-"အာမခံသည်"
+"အာမခံသည်",
+"အာမခံခြင်း",
+"အာမခံပစ္စည်း"
 ],
 "status": "rec",
 "domains": [
@@ -475005,38 +473015,7 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=guaranty"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
 },
-{
-"id": "guararanty",
-"en": "guararanty",
-"zh": "保證（拼寫有誤）",
-"zh_cn": "",
-"term": "အာမခံခြင်း",
-"others": [
-"အာမခံပစ္စည်း",
-"အာမခံချက်",
-"အာမခံသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အာမခံခြင်း။အာမခံပစ္စည်း။",
-"def_en": "",
-"def_zh": "guaranty 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=guararanty"
@@ -475442,6 +473421,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=guava"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=guavea"
 }
 ],
 "wf": [],
@@ -475449,7 +473432,8 @@
 "note_en": "",
 "sci": "Psidium guajava",
 "others": [
-"နာနတ်သီး"
+"နာနတ်သီး",
+"ဂွါဗာသီး"
 ],
 "reviewed": false,
 "added": "",
@@ -475458,39 +473442,6 @@
 "def_my": "အထဲမှာ အစေ့များပြီး အနံ့မွှေးတဲ့ အစိမ်းရောင် အသီး။",
 "def_en": "A green fruit with many seeds and a sweet smell.",
 "def_zh": "籽多、香氣濃的綠色水果（芭樂）。",
-"sense": 0
-},
-{
-"id": "guavea",
-"en": "guavea",
-"zh": "芭樂（拼寫有誤）",
-"zh_cn": "",
-"term": "မာလကာသီး",
-"others": [
-"ဂွါဗာသီး"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မာလကာသီး။",
-"def_en": "",
-"def_zh": "guava 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=guavea"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
 "sense": 0
 },
 {
@@ -479062,34 +477013,7 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=gymnasium"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
 },
-{
-"id": "gymnassium",
-"en": "gymnassium",
-"zh": "體育館（拼寫有誤）",
-"zh_cn": "",
-"term": "အားကစားရုံ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "အားကစားရုံ။",
-"def_en": "",
-"def_zh": "gymnasium 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=gymnassium"
@@ -491069,46 +488993,16 @@
 "sense": 0
 },
 {
-"id": "haughly",
-"en": "haughly",
-"zh": "傲慢地（拼寫有誤）",
-"zh_cn": "",
-"term": "စိတ်ကြီးဝင်သော",
-"others": [
-"ကြောက်လန့်တကြား",
-"ထိတ်လန့်တုန်လှုပ်စွာ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "စိတ်ကြီးဝင်သော။",
-"def_en": "",
-"def_zh": "haughtily 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=haughly"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "haughtily",
 "en": "haughtily",
 "zh": "傲慢地",
 "zh_cn": "",
 "term": "မောက်မာစွာ",
-"others": [],
+"others": [
+"စိတ်ကြီးဝင်သော",
+"ကြောက်လန့်တကြား",
+"ထိတ်လန့်တုန်လှုပ်စွာ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -491126,6 +489020,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=haughtily"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=haughly"
 }
 ],
 "reviewed": false,
@@ -491770,39 +489668,6 @@
 "sense": 0
 },
 {
-"id": "hawken",
-"en": "hawken",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ခေါင်းရွက်ဗျပ်ထိုးဈေးသည်",
-"others": [
-"ဟော်ကင်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ခေါင်းရွက်ဗျပ်ထိုးဈေးသည်။",
-"def_en": "",
-"def_zh": "Ornagai 原文詞條。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=hawken"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "hawker",
 "en": "hawker",
 "zh": "小販",
@@ -491810,7 +489675,9 @@
 "term": "လက်ပွေ့ရောင်းသူ",
 "others": [
 "ခေါင်းရွက် ဗျက်ထိုးစျေးသည်",
-"လှည့်လည်ရောင်းချသူ"
+"လှည့်လည်ရောင်းချသူ",
+"ခေါင်းရွက်ဗျပ်ထိုးဈေးသည်",
+"ဟော်ကင်"
 ],
 "status": "rec",
 "domains": [
@@ -491829,6 +489696,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=hawker"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=hawken"
 }
 ],
 "reviewed": false,
@@ -504838,6 +502709,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=hillock"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=hilock"
 }
 ],
 "reviewed": false,
@@ -504940,37 +502815,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=hilly"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "hilock",
-"en": "hilock",
-"zh": "小丘（拼寫有誤）",
-"zh_cn": "",
-"term": "တောင်ပူစာ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "တောင်ပူစာ။",
-"def_en": "",
-"def_zh": "hillock 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=hilock"
 }
 ],
 "reviewed": false,
@@ -511672,7 +509516,9 @@
 "ခုန်အုပ်သည်",
 "ခြေတစ်ဖက်တည်းဖြင့် ခုန်သည်",
 "ဟော့ပ်",
-"ခရီးစဉ်"
+"ခရီးစဉ်",
+"ခုန်ဆွခုန်ဆွလုပ်ခြင်း",
+"ခုန်ခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -511691,6 +509537,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=hop"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=hopp"
 }
 ],
 "reviewed": false,
@@ -511942,40 +509792,6 @@
 "sense": 0
 },
 {
-"id": "hopp",
-"en": "hopp",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ခုန်ဆွခုန်ဆွလုပ်ခြင်း",
-"others": [
-"ခုန်သည်",
-"ခုန်ခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ခုန်ဆွခုန်ဆွလုပ်ခြင်း။",
-"def_en": "",
-"def_zh": "hop 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=hopp"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "hopper",
 "en": "hopper",
 "zh": "漏斗",
@@ -512100,40 +509916,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=horde"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "horibly",
-"en": "horibly",
-"zh": "可怕地（拼寫有誤）",
-"zh_cn": "",
-"term": "တုန်လှုပ်ချောက်ခြားဖွယ်",
-"others": [
-"ကြောက်မက်ဖွယ်ကောင်းလောက်အောင်",
-"ဆိုးဆိုးရွားရွား"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "တုန်လှုပ်ချောက်ခြားဖွယ်။",
-"def_en": "",
-"def_zh": "horribly 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=horibly"
 }
 ],
 "reviewed": false,
@@ -512764,7 +510546,8 @@
 "term": "ကြောက်စရာ",
 "others": [
 "ကြောက်မက်ဖွယ်ကောင်းလောက်အောင်",
-"ဆိုးဆိုးရွားရွား"
+"ဆိုးဆိုးရွားရွား",
+"တုန်လှုပ်ချောက်ခြားဖွယ်"
 ],
 "status": "rec",
 "domains": [
@@ -512783,6 +510566,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=horribly"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=horibly"
 }
 ],
 "reviewed": false,
@@ -517854,7 +515641,9 @@
 "လူသားအကျိုးဆောင်ရွက်ရေးနှင့်ဆိုင်သော",
 "လူသားတို့အကျိုးဆောင်ရွက်သူ",
 "လူသားချင်းစာနာထောက်ထားသော",
-"လူသားချင်းစာနာထောက်ထားသူ"
+"လူသားချင်းစာနာထောက်ထားသူ",
+"လူလူချင်းစာနာ ထောက်ထားသော",
+"လူလူချင်းစာနာထောက်ထားသူ"
 ],
 "status": "rec",
 "domains": [
@@ -517873,6 +515662,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=humanitarian"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=humantarian"
 }
 ],
 "reviewed": false,
@@ -518074,41 +515867,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=humanoid"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "humantarian",
-"en": "humantarian",
-"zh": "人道主義的（拼寫有誤）",
-"zh_cn": "",
-"term": "လူလူချင်းစာနာ ထောက်ထားသော",
-"others": [
-"လူလူချင်းစာနာထောက်ထားသူ",
-"လူသားချင်းစာနာထောက်ထားသော",
-"လူသားချင်းစာနာထောက်ထားသူ"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "လူလူချင်းစာနာ ထောက်ထားသော။",
-"def_en": "",
-"def_zh": "humanitarian 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=humantarian"
 }
 ],
 "reviewed": false,
@@ -523691,7 +521449,7 @@
 {
 "id": "hyzone",
 "en": "hyzone",
-"zh": "（拼寫有誤）",
+"zh": "三原子氫",
 "zh_cn": "",
 "term": "အနုမြူသုံးဆရှိသောဟိုက်ဒရိုဂျင်ဓါတ်",
 "others": [],
@@ -523704,7 +521462,7 @@
 "form": "",
 "def_my": "အနုမြူသုံးဆရှိသောဟိုက်ဒရိုဂျင်ဓါတ်။",
 "def_en": "",
-"def_zh": "Ornagai 原文詞條。",
+"def_zh": "由三個氫原子組成的分子（舊稱）。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -535378,7 +533136,9 @@
 "အရေးအရာ",
 "သွင်းကုန်လုပ်သည်",
 "တင်သွင်းသည်",
-"အဓိပ္ပါယ်"
+"အဓိပ္ပါယ်",
+"ပြည်ပမှကုန်တင်သွင်းနေ",
+"တင်သွင်းခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -535397,6 +533157,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=import"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=importinf"
 }
 ],
 "reviewed": false,
@@ -535577,39 +533341,6 @@
 "sense": 0
 },
 {
-"id": "importinf",
-"en": "importinf",
-"zh": "（拼寫有誤）",
-"zh_cn": "",
-"term": "ပြည်ပမှကုန်တင်သွင်းနေ",
-"others": [
-"တင်သွင်းခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "ပြည်ပမှကုန်တင်သွင်းနေ။",
-"def_en": "",
-"def_zh": "importing 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=importinf"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
 "id": "importunate",
 "en": "importunate",
 "zh": "糾纏不休的",
@@ -535705,40 +533436,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=importunity"
-}
-],
-"reviewed": false,
-"added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "imporving",
-"en": "imporving",
-"zh": "改善（拼寫有誤）",
-"zh_cn": "",
-"term": "တိုးတက်နေ",
-"others": [
-"တိုးတက်အောင်လုပ်ခြင်း",
-"ပိုကောင်းအောင် လုပ်ဆောင်နေခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "တိုးတက်နေ။",
-"def_en": "",
-"def_zh": "improving 的錯拼。",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=imporving"
 }
 ],
 "reviewed": false,
@@ -537343,7 +535040,10 @@
 "others": [
 "ပိုကောင်းအောင်လုပ်သည်",
 "တိုးတက်အောင်လုပ်သည်",
-"အဆင့်မြှင့်တင်သည်"
+"အဆင့်မြှင့်တင်သည်",
+"တိုးတက်နေ",
+"တိုးတက်အောင်လုပ်ခြင်း",
+"ပိုကောင်းအောင် လုပ်ဆောင်နေခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -537362,6 +535062,10 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=improve"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=imporving"
 }
 ],
 "reviewed": false,
