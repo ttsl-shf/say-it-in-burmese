@@ -306,14 +306,18 @@ def build(W):
     by = {d: sorted([w for w in W if d in w["domains"]], key=lambda w: w["en"].lower()) for d in DOM}
     wdir = os.path.join(ROOT, "w")
     if os.path.isdir(wdir): shutil.rmtree(wdir)
+    # Look-ups made once, so each page does not search all the entries again
+    b = lambda x: re.sub(r"\s*\(.*?\)", "", x["en"]).strip().lower()
+    same = {}
+    for x in W: same.setdefault(b(x), []).append(x)
+    pos = {d: {x["id"]: k for k, x in enumerate(ws)} for d, ws in by.items()}
     for w in W:
         d0 = w["domains"][0] if w["domains"] else None
         pool = by.get(d0, [])
-        i = next((k for k, x in enumerate(pool) if x["id"] == w["id"]), 0)
+        i = pos.get(d0, {}).get(w["id"], 0)
         related = [x for x in pool[max(0, i - 5): i + 6] if x["id"] != w["id"]][:10]
         d = os.path.join(wdir, w["id"]); os.makedirs(d)
-        b = lambda x: re.sub(r"\s*\(.*?\)", "", x["en"]).strip().lower()
-        sibs = sorted([x for x in W if x["id"] != w["id"] and b(x) == b(w)], key=lambda x: x.get("sense") or 9)
+        sibs = sorted([x for x in same[b(w)] if x["id"] != w["id"]], key=lambda x: x.get("sense") or 9)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(word_page(w, related, sibs))
     fdir = os.path.join(ROOT, "f")
     if os.path.isdir(fdir): shutil.rmtree(fdir)
