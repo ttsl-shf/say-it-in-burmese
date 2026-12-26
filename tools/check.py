@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check words.json and rebuild data/words.csv.
+"""Check the word list (words/*.json, or a joined words.json) and rebuild data/words.csv.
 
 Run from the repository root:  python3 tools/check.py
 Exits with an error listing every problem; fix them and run again.
@@ -17,8 +17,10 @@ ZAWGYI = re.compile(r"[ၚၠ-႗]|္(?![က-အ])")
 INVISIBLE = re.compile(r"[​⁠﻿]")
 
 def main():
-    path = os.path.join(ROOT, "words.json")
-    W = json.load(open(path, encoding="utf-8"))
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import words
+    words.check_join_is_current()
+    W = words.load()
     errs, ids, seen = [], set(), {}
     for n, w in enumerate(W):
         where = f"#{n} {w.get('id','?')}"
@@ -57,14 +59,14 @@ def main():
     if errs:
         print("\n".join(errs)); print(f"\n{len(errs)} problem(s)."); sys.exit(1)
     W.sort(key=lambda w: w["en"].lower())
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(W, f, ensure_ascii=False, indent=0)
+    words.save(W)
+    words.finish_join()
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     cols = ["id", "en", "zh", "zh_cn", "term", "others", "status", "domains", "wf", "sci", "form", "def_my", "def_en", "def_zh", "note_my", "note_en", "note_zh", "sense", "reviewed", "added"]
     with open(os.path.join(ROOT, "data", "words.csv"), "w", encoding="utf-8-sig", newline="") as f:
         wr = csv.writer(f); wr.writerow(cols)
         for w in W: wr.writerow([";".join(w[c]) if isinstance(w[c], list) else w[c] for c in cols])
-    print(f"OK: {len(W)} entries. words.json sorted, data/words.csv rebuilt.")
+    print(f"OK: {len(W)} entries. words/ sorted, data/words.csv rebuilt.")
 
 if __name__ == "__main__":
     main()

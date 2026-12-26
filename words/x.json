@@ -1,0 +1,2486 @@
+[
+{
+"id": "x-axis",
+"en": "x-axis",
+"zh": "X 軸",
+"zh_cn": "",
+"term": "အက်စ်ဝင်ရိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အက်စ်ဝင်ရိုး (ဂရပ် သို့မဟုတ် ဇယားတစ်ခုတွင် အလျားလိုက် မျဉ်းကြောင်း)",
+"def_en": "",
+"def_zh": "橫軸。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-axis"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-chromosome",
+"en": "x-chromosome",
+"zh": "X 染色體",
+"zh_cn": "",
+"term": "အမမျိုးရိုးဗီဇ သယ်ဆောင်သောအမျှင်",
+"others": [
+"အမဗီဇဆောင်အမျှင်",
+"အိတ်စ် ခရိုမိုဆုမ်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အမမျိုးရိုးဗီဇ သယ်ဆောင်သောအမျှင်။ အမဗီဇဆောင်အမျှင်၊ အိတ်စ် ခရိုမိုဆုမ်း။",
+"def_en": "",
+"def_zh": "性染色體。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-chromosome"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-height",
+"en": "x-height",
+"zh": "x 字高",
+"zh_cn": "",
+"term": "အက္ခရာ၏အမြင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အက္ခရာ၏အမြင့် (အထက်သို့တက်သော သို့မဟုတ် အောက်သို့ဆင်းသော အစိတ်အပိုင်းများမပါဘဲ)",
+"def_en": "",
+"def_zh": "小寫字母高度。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-height"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-irradiation",
+"en": "x-irradiation",
+"zh": "X 光照射",
+"zh_cn": "",
+"term": "အက်စ်-ဓါတ်ရောင်ခြည်ဖြာထွက်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အက်စ်-ဓါတ်ရောင်ခြည်ဖြာထွက်ခြင်း",
+"def_en": "",
+"def_zh": "X 射線照射。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-irradiation"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-radiation",
+"en": "x-radiation",
+"zh": "X 輻射",
+"zh_cn": "",
+"term": "အက်စ်ရေးဓါတ်ရောင်ခြည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အက်စ်ရေးဓါတ်ရောင်ခြည်။",
+"def_en": "",
+"def_zh": "X 射線。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-radiation"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-rated",
+"en": "x-rated",
+"zh": "限制級的",
+"zh_cn": "",
+"term": "ကလေးမကြည့်ရ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကလေးမကြည့်ရ(ရုပ်ရှင်)။",
+"def_en": "",
+"def_zh": "成人的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-rated"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-ray",
+"en": "x-ray",
+"zh": "X 光",
+"zh_cn": "",
+"term": "အိတ်စရေး ဓါတ်ရောင်ခြည်",
+"others": [
+"ဓါတ်မှန်",
+"ဓါတ်မှန်ရိုက်ခြင်း",
+"ဓါတ်မှန်ရိုက်သည်",
+"ဓာတ်မှန်ရိုက်ခြင်း",
+"ဓာတ်မှန်",
+"ဓာတ်မှန်ရိုက်သည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အိတ်စရေး ဓါတ်ရောင်ခြည်။ ဓါတ်မှန်။ ဓါတ်မှန်ရိုက်ခြင်း။",
+"def_en": "electromagnetic radiation of short wavelength produced when high-speed electrons strike a solid target",
+"def_zh": "X 射線。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-ray"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xanadu",
+"en": "xanadu",
+"zh": "世外桃源",
+"zh_cn": "",
+"term": "ရှန်ဂရီလာနှင့်ဆင်တူသော အလွန်လှပပြီး သာယာသောနေရာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရှန်ဂရီလာနှင့်ဆင်တူသော အလွန်လှပပြီး သာယာသောနေရာ။",
+"def_en": "",
+"def_zh": "上都。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xanadu"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xanax",
+"en": "xanax",
+"zh": "贊安諾",
+"zh_cn": "",
+"term": "အစွဲအလမ်းကြီးသော စိတ်ငြိမ်ဆေးအမျိုးအစားတစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အစွဲအလမ်းကြီးသော စိတ်ငြိမ်ဆေးအမျိုးအစားတစ်ခု",
+"def_en": "",
+"def_zh": "抗焦慮藥。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xanax"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xanthate",
+"en": "xanthate",
+"zh": "黃原酸鹽",
+"zh_cn": "",
+"term": "ဇန်သိတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇန်သိတ်(သတ္တုရိုင်းများကို ရွေးထုတ်ရာတွင် အသုံးပြုသော ဓာတုပစ္စည်းတစ်မျိုး)",
+"def_en": "",
+"def_zh": "黃藥。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xanthate"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xanthene",
+"en": "xanthene",
+"zh": "呫噸",
+"zh_cn": "",
+"term": "ဇန်သင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇန်သင်း (အရောင်ဆိုးဆေးများ ပြုလုပ်ရာတွင် အသုံးပြုသည့် ဒြပ်ပေါင်း)",
+"def_en": "",
+"def_zh": "氧雜蒽。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xanthene"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xanthic",
+"en": "xanthic",
+"zh": "黃色的",
+"zh_cn": "",
+"term": "အဝါရောင်ရှိသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဝါရောင်ရှိသော။",
+"def_en": "",
+"def_zh": "黃原的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xanthic"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xanthine",
+"en": "xanthine",
+"zh": "黃嘌呤",
+"zh_cn": "",
+"term": "ဇန္သင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇန္သင်း (လူနှင့် တိရစ္ဆာန်တို့၏ ကိုယ်တွင်း၌ တွေ့ရသော အော်ဂဲနစ်ဒြပ်ပေါင်း)",
+"def_en": "",
+"def_zh": "黃質。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xanthine"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xanthine-dehydrogenase-xdh",
+"en": "xanthine dehydrogenase; XDH",
+"zh": "黃嘌呤脫氫酶",
+"term": "ပျူရင်းဝါဟိုက်ဒရိုဂျင်မဲ့ကစော်ဒြပ်",
+"status": "rec",
+"domains": [
+"chem"
+],
+"form": "",
+"note_zh": "",
+"refs": [],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"zh_cn": "",
+"def_my": "ပျူရင်း ဒြပ်တွေကို ချေဖျက်ပေးတဲ့ ကစော်ဒြပ်။",
+"def_en": "An enzyme that breaks down purines.",
+"def_zh": "分解嘌呤類物質的酵素。",
+"sense": 0
+},
+{
+"id": "xanthoma",
+"en": "xanthoma",
+"zh": "黃色瘤",
+"zh_cn": "",
+"term": "အရေပြားတွင် အဆီများစုပုံနေခြင်းကြောင့် ဖြစ်ပေါ်လာသော အဝါရောင်အဖုအပိမ့်များ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေပြားတွင် အဆီများစုပုံနေခြင်းကြောင့် ဖြစ်ပေါ်လာသော အဝါရောင်အဖုအပိမ့်များ။",
+"def_en": "",
+"def_zh": "黃瘤。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xanthoma"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xanthophyll",
+"en": "xanthophyll",
+"zh": "葉黃素",
+"zh_cn": "",
+"term": "အရွက်ဝါရောင်ခြယ်ပစ္စည်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရွက်ဝါရောင်ခြယ်ပစ္စည်း (အဝါရောင်ရှိသော ကာရိုတီးနွိုက် ခြယ်ပစ္စည်း)",
+"def_en": "",
+"def_zh": "胡蘿蔔醇。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xanthophyll"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xe",
+"en": "xe",
+"zh": "氙",
+"zh_cn": "",
+"term": "ဇီနွန် ၏ သင်္ကေတ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇီနွန် (xenon) ၏ သင်္ကေတ",
+"def_en": "",
+"def_zh": "Xe；中性代名詞。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xe"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xebec",
+"en": "xebec",
+"zh": "三桅小帆船",
+"zh_cn": "",
+"term": "ရွက်တိုက်သင်္ဘောအမျိုးအစား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရွက်တိုက်သင်္ဘောအမျိုးအစား",
+"def_en": "",
+"def_zh": "地中海帆船。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xebec"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenarthra",
+"en": "xenarthra",
+"zh": "異關節總目",
+"zh_cn": "",
+"term": "သွားအနည်းငယ်သာရှိသော သို့မဟုတ် သွားမရှိသော အမေရိကတိုက်ဖွား နို့တိုက်သတ္တဝါများပါဝင်သည့် အုပ်စု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွားအနည်းငယ်သာရှိသော သို့မဟုတ် သွားမရှိသော အမေရိကတိုက်ဖွား နို့တိုက်သတ္တဝါများပါဝင်သည့် အုပ်စု (ဥပမာ- ပျင်းရိကောင်၊ ချိုင့်ဝှက်)",
+"def_en": "",
+"def_zh": "貧齒類。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenarthra"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenia",
+"en": "xenia",
+"zh": "花粉直感",
+"zh_cn": "",
+"term": "ဧည့်ဝတ်ကျေပွန်မှု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဧည့်ဝတ်ကျေပွန်မှု၊ နိုင်ငံခြားသားနှင့် ဧည့်သည်များကို ချစ်ခင်စွာ ဆက်ဆံခြင်း။ ရှေးဂရိလူမျိုးတို့၏ ဓလေ့ထုံးစံအရ ဧည့်သည်များကို အိမ်ရှင်က ရက်ရောစွာ ပြုစုစောင့်ရှောက်ခြင်း။",
+"def_en": "",
+"def_zh": "異粉性。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenical",
+"en": "xenical",
+"zh": "羅氏鮮",
+"zh_cn": "",
+"term": "အဝလွန်ခြင်းကိုကုသရန်အသုံးပြုသည့်ဆေးအမှတ်တံဆိပ်တစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဝလွန်ခြင်းကိုကုသရန်အသုံးပြုသည့်ဆေးအမှတ်တံဆိပ်တစ်ခု",
+"def_en": "",
+"def_zh": "減肥藥。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenical"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xennial",
+"en": "xennial",
+"zh": "X 與千禧之間世代",
+"zh_cn": "",
+"term": "၁၉၇၇ ခုနှစ်နှင့် ၁၉၈၃ ခုနှစ်ကြားတွင် မွေးဖွားသူများဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "၁၉၇၇ ခုနှစ်နှင့် ၁၉၈၃ ခုနှစ်ကြားတွင် မွေးဖွားသူများဖြစ်သည်။ Generation X နှင့် Millennials နှစ်ခုစလုံး၏ လက္ခဏာရပ်များကို ပေါင်းစပ်ထားသော မျိုးဆက်ဖြစ်သည်။",
+"def_en": "",
+"def_zh": "1977–83 年出生者。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xennial"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xeno",
+"en": "xeno-",
+"zh": "（字首）外來",
+"zh_cn": "",
+"term": "ဂြိုလ်သား",
+"others": [
+"သူစိမ်း",
+"နိုင်ငံခြားသား"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂြိုလ်သား၊ သူစိမ်း၊ နိုင်ငံခြားသား",
+"def_en": "",
+"def_zh": "異。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xeno-"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenobiotic",
+"en": "xenobiotic",
+"zh": "外源性物質",
+"zh_cn": "",
+"term": "ဇီဝရုပ်မဟုတ်သော အရာ",
+"others": [
+"ဇီဝရုပ်မဟုတ်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇီဝရုပ်မဟုတ်သော အရာ။ (ခန္ဓာကိုယ်အပြင်မှ ဝင်ရောက်လာသော ဓာတုပစ္စည်း)",
+"def_en": "",
+"def_zh": "異生物質。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenobiotic"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenocryst",
+"en": "xenocryst",
+"zh": "捕虜晶",
+"zh_cn": "",
+"term": "မိခင်ကျောက်ထဲတွင်ပါရှိသော သလင်းကျောက်အစိမ်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မိခင်ကျောက်ထဲတွင်ပါရှိသော သလင်းကျောက်အစိမ်း",
+"def_en": "",
+"def_zh": "外來晶體。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenocryst"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenoestrogen",
+"en": "xenoestrogen",
+"zh": "環境雌激素",
+"zh_cn": "",
+"term": "ဇီနိုအီစထရိုဂျင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇီနိုအီစထရိုဂျင် (ခန္ဓာကိုယ်ပြင်ပမှ ဓာတုပစ္စည်းများကဲ့သို့သော အီစထရိုဂျင်နှင့်တူသော အာနိသင်ရှိသည့် အရာများ)",
+"def_en": "",
+"def_zh": "外源性雌激素。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenoestrogen"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenogamy",
+"en": "xenogamy",
+"zh": "異花授粉",
+"zh_cn": "",
+"term": "အခြားအပင်မှ ဝတ်မှုန်ကူးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အခြားအပင်မှ ဝတ်မှုန်ကူးခြင်း။",
+"def_en": "",
+"def_zh": "異株授粉。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenogamy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenogeneic",
+"en": "xenogeneic",
+"zh": "異種的",
+"zh_cn": "",
+"term": "အခြားမျိုးစိတ်မှ တစ်ရှူးများ သို့မဟုတ် အင်္ဂါအစိတ်အပိုင်းများကို ခွဲစိတ်အစားထိုးခြင်း သို့မဟုတ် မျိုးရိုးဗီဇပြုပြင်ထားသော တိရစ္ဆာန်များမှ အသုံးပြုခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အခြားမျိုးစိတ်မှ တစ်ရှူးများ သို့မဟုတ် အင်္ဂါအစိတ်အပိုင်းများကို ခွဲစိတ်အစားထိုးခြင်း သို့မဟုတ် မျိုးရိုးဗီဇပြုပြင်ထားသော တိရစ္ဆာန်များမှ အသုံးပြုခြင်း။",
+"def_en": "",
+"def_zh": "異種移植的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenogeneic"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenograft",
+"en": "xenograft",
+"zh": "異種移植",
+"zh_cn": "",
+"term": "အခြားမျိုးစိတ်တစ်ခုမှ အစားထိုးခြင်း ကူးပြောင်းခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အခြားမျိုးစိတ်တစ်ခုမှ (ဥပမာ လူသို့တိရစ္ဆာန်) အစားထိုးခြင်း (သို့) ကူးပြောင်းခြင်း",
+"def_en": "",
+"def_zh": "異種移植物。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenograft"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenolith",
+"en": "xenolith",
+"zh": "捕虜岩",
+"zh_cn": "",
+"term": "အခြားကျောက်ထဲတွင်ပါရှိသော ကျောက်တုံး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အခြားကျောက်ထဲတွင်ပါရှိသော ကျောက်တုံး",
+"def_en": "",
+"def_zh": "捕擄岩。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenolith"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenology",
+"en": "xenology",
+"zh": "外星生物學",
+"zh_cn": "",
+"term": "ဂြိုလ်သားများ သို့မဟုတ် ဂြိုလ်ပြင်ပ သက်ရှိများကို လေ့လာသော သိပ္ပံပညာရပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂြိုလ်သားများ သို့မဟုတ် ဂြိုလ်ပြင်ပ သက်ရှိများကို လေ့လာသော သိပ္ပံပညာရပ်။",
+"def_en": "",
+"def_zh": "異種學。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenology"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenon",
+"en": "xenon",
+"zh": "氙",
+"zh_cn": "",
+"term": "ဇီနွန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇီနွန် (ဓာတုဗေဒ သင်္ကေတ Xe ဖြင့် ရည်ညွှန်းသော အရောင်မဲ့၊ အနံ့မရှိသော ဓာတ်ငွေ့)",
+"def_en": "",
+"def_zh": "稀有氣體。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenon"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenophanes",
+"en": "xenophanes",
+"zh": "色諾芬尼",
+"zh_cn": "",
+"term": "ဂရိလူမျိုး ဒဿနပညာရှင်",
+"others": [
+"ဘာသာရေးဝေဖန်သူ",
+"ကဗျာဆရာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂရိလူမျိုး ဒဿနပညာရှင်၊ ဘာသာရေးဝေဖန်သူ၊ ကဗျာဆရာ",
+"def_en": "",
+"def_zh": "古希臘哲學家。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenophanes"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenophile",
+"en": "xenophile",
+"zh": "親外者",
+"zh_cn": "",
+"term": "အခြားနိုင်ငံများနှင့်ယဉ်ကျေးမှုများကိုနှစ်သက်သူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အခြားနိုင်ငံများနှင့်ယဉ်ကျေးမှုများကိုနှစ်သက်သူ။",
+"def_en": "",
+"def_zh": "崇洋者。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenophile"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenophobe",
+"en": "xenophobe",
+"zh": "仇外者",
+"zh_cn": "",
+"term": "နိုင်ငံခြားသား",
+"others": [
+"ကြောက်ရွံ့သူ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံခြားသား ၊ နို်င်ငံခြား ဓလေ့များ ကို မုန်းတီးသူ သို့မဟုတ် ကြောက်ရွံ့သူ။",
+"def_en": "",
+"def_zh": "排外者。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenophobe"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenophobia",
+"en": "xenophobia",
+"zh": "仇外心理",
+"zh_cn": "",
+"term": "နိုင်ငံခြားသားကို မုန်းတီးကြောက်ရွံ့မှု",
+"others": [
+"လူစိမ်းကို မုန်းတီးကြောက်ရွံ့မှု",
+"လူမျိုးခြားမုန်းတီးမှု",
+"သူစိမ်းကြောက်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံခြားသား ဒါမှမဟုတ် လူစိမ်းကို မုန်းတီး ကြောက်ရွံ့တဲ့ စိတ်။",
+"def_en": "Fear or hatred of foreigners or strangers.",
+"def_zh": "對外國人或陌生人的恐懼或仇恨（仇外心理）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 155 · CC BY-NC-SA — နိုင်ငံခြားသား (ဝါ)လူစိမ်းကို မုန်းတီးကြောက်ရွံ့မှု",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=155"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenophobia"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenophobic",
+"en": "xenophobic",
+"zh": "仇外的",
+"zh_cn": "",
+"term": "နိုင်ငံခြားသား - သူစိမ်း- ကို မနှစ်သက်သော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ငံခြားသား - သူစိမ်း- ကို မနှစ်သက်သော။",
+"def_en": "suffering from xenophobia; having abnormal fear or hatred of the strange or foreign",
+"def_zh": "排外的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenophobic"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenophon",
+"en": "xenophon",
+"zh": "色諾芬",
+"zh_cn": "",
+"term": "ဇီနိုဖွန် )",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇီနိုဖွန် (ဂရိလူမျိုး စစ်သား၊ စစ်သမိုင်းပညာရှင် နှင့် စာရေးဆရာ (၄၃၀-၃၅၄ ဘီစီ))",
+"def_en": "",
+"def_zh": "古希臘史家。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenophon"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenopus",
+"en": "xenopus",
+"zh": "爪蟾",
+"zh_cn": "",
+"term": "ဇီဝဗေဒဆိုင်ရာ သုတေသနတွင် အသုံးပြုကြသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "Xenopus (မျိုးစု)။ တောင်အာဖရိကနိုင်ငံမှ ရေနေဖားမျိုးစုဖြစ်သည်။ ဇီဝဗေဒဆိုင်ရာ သုတေသနတွင် အသုံးပြုကြသည်။",
+"def_en": "",
+"def_zh": "非洲爪蟾。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenopus"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenotime",
+"en": "xenotime",
+"zh": "磷釔礦",
+"zh_cn": "",
+"term": "ရှားပါးသော ဖော့စဖိတ်တွင်းထွက်တစ်မျိုးဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရှားပါးသော ဖော့စဖိတ်တွင်းထွက်တစ်မျိုးဖြစ်သည်။ ၎င်းတွင် ဓာတုဗေဒ ဖော်မြူလာ YPO4 ပါရှိသည်။",
+"def_en": "",
+"def_zh": "釔礦。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenotime"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenotransplant",
+"en": "xenotransplant",
+"zh": "異種移植",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်မှ လူသို့ အင်္ဂါအစိတ်အပိုင်းအစားထိုးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်မှ လူသို့ အင်္ဂါအစိတ်အပိုင်းအစားထိုးခြင်း။",
+"def_en": "",
+"def_zh": "異種器官移植。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenotransplant"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenotransplantation",
+"en": "xenotransplantation",
+"zh": "異種移植",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်မှ လူသို့ အင်္ဂါအစိတ်အပိုင်းအစားထိုးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်မှ လူသို့ အင်္ဂါအစိတ်အပိုင်းအစားထိုးခြင်း။",
+"def_en": "",
+"def_zh": "異種器官移植。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenotransplantation"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xer",
+"en": "xer",
+"zh": "其",
+"zh_cn": "",
+"term": "ခြောက်သွေ့သော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခြောက်သွေ့သော။",
+"def_en": "",
+"def_zh": "中性代名詞所有格。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xer"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xeric",
+"en": "xeric",
+"zh": "乾燥的",
+"zh_cn": "",
+"term": "ခြောက်သွေ့သောဒေသတွင်ရှင်သန်နိုင်သော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခြောက်သွေ့သောဒေသတွင်ရှင်သန်နိုင်သော (အပင်)",
+"def_en": "",
+"def_zh": "旱生的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xeric"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xeriscape",
+"en": "xeriscape",
+"zh": "節水景觀",
+"zh_cn": "",
+"term": "ရေအလွန်အကျွံမလိုအပ်သောအပင်များစိုက်ပျိုး၍ ဥယျာဉ်ပြုလုပ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေလိုအပ်မှုနည်းသော ဒေသခံအပင်များကို အသုံးပြု၍ မြေ landscape ပြုလုပ်ခြင်း။",
+"def_en": "",
+"def_zh": "旱生植栽。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xeriscape"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xero",
+"en": "xero-",
+"zh": "（字首）乾",
+"zh_cn": "",
+"term": "ခြောက်သွေ့သော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခြောက်သွေ့သော၊ ရေမရှိသော အရာများနှင့် သက်ဆိုင်သည့်အကြောင်းအရာ။",
+"def_en": "",
+"def_zh": "乾燥。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xero-"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xeroderma",
+"en": "xeroderma",
+"zh": "皮膚乾燥症",
+"zh_cn": "",
+"term": "အရေပြား ခြောက်သွေ့ခြင်းရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေပြား ခြောက်သွေ့ခြင်းရောဂါ",
+"def_en": "",
+"def_zh": "乾皮症。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xeroderma"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xerography",
+"en": "xerography",
+"zh": "靜電複印",
+"zh_cn": "",
+"term": "လျှပ်စစ်ဓာတ်အားသုံး၍ စာရွက်စာတမ်းများ ပုံတူကူးယူခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လျှပ်စစ်ဓာတ်အားသုံး၍ စာရွက်စာတမ်းများ ပုံတူကူးယူခြင်း။",
+"def_en": "",
+"def_zh": "乾式複印。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xerography"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xerophilous",
+"en": "xerophilous",
+"zh": "喜旱的",
+"zh_cn": "",
+"term": "ခြောက်သွေ့သော ပတ်ဝန်းကျင်တွင် ရှင်သန်နိုင်သော အပင်များ သို့မဟုတ် သက်ရှိများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခြောက်သွေ့သော ပတ်ဝန်းကျင်တွင် ရှင်သန်နိုင်သော အပင်များ သို့မဟုတ် သက်ရှိများ။",
+"def_en": "",
+"def_zh": "旱生的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xerophilous"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xerophthalmia",
+"en": "xerophthalmia",
+"zh": "乾眼症",
+"zh_cn": "",
+"term": "မျက်ကြည်လွှာ ခြောက်သွေ့ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မျက်ကြည်လွှာ ခြောက်သွေ့ရောဂါ (ဗီတာမင်အေ ချို့တဲ့ခြင်းကြောင့် ဖြစ်သော မျက်စိရောဂါတစ်မျိုး)",
+"def_en": "",
+"def_zh": "角膜乾燥症。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xerophthalmia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xerophyte",
+"en": "xerophyte",
+"zh": "旱生植物",
+"zh_cn": "",
+"term": "ရေနည်းသောဒေသတွင်ရှင်သန်နိုင်သော အပင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေနည်းသောဒေသတွင်ရှင်သန်နိုင်သော အပင်",
+"def_en": "",
+"def_zh": "耐旱植物。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xerophyte"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xerox",
+"en": "xerox",
+"zh": "影印",
+"zh_cn": "",
+"term": "ဓါတ်ပုံ",
+"others": [
+"မိတ္တူကူးခြင်း",
+"မိတ္တူ",
+"မိတ္တူကူးသည်",
+"မိတ္တူကူးစက်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဓါတ်ပုံ/ မိတ္တူကူးခြင်း။ မိတ္တူ။",
+"def_en": "a copy made by a xerographic printer",
+"def_zh": "全錄影印機。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xerox"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xhosa",
+"en": "xhosa",
+"zh": "科薩人",
+"zh_cn": "",
+"term": "တောင်အာဖရိကရှိ ဘန်တူလူမျိုးစုတစ်စု",
+"others": [
+"၎င်းတို့၏ဘာသာစကား"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တောင်အာဖရိကရှိ ဘန်တူလူမျိုးစုတစ်စု၊ ၎င်းတို့၏ဘာသာစကား။",
+"def_en": "",
+"def_zh": "科薩語。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xhosa"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xi",
+"en": "xi",
+"zh": "克西",
+"zh_cn": "",
+"term": "ဂရိအက္ခရာတစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂရိအက္ခရာတစ်ခု (Ξ, ξ)",
+"def_en": "",
+"def_zh": "希臘字母 ξ。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xi"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xiamen",
+"en": "xiamen",
+"zh": "廈門",
+"zh_cn": "",
+"term": "ရှမန်မြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရှမန်မြို့ (တရုတ်ပြည် အရှေ့တောင်ပိုင်း ဖူကျန့်ပြည်နယ်ရှိ ဆိပ်ကမ်းမြို့)",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xiamen"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xian",
+"en": "xian",
+"zh": "西安",
+"zh_cn": "",
+"term": "ရှီအန်းမြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရှီအန်းမြို့ (တရုတ်ပြည် အနောက်မြောက်ပိုင်းရှိ ရှန်စီပြည်နယ်၏ မြို့တော်)",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xian"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xiang",
+"en": "xiang",
+"zh": "湘",
+"zh_cn": "",
+"term": "တရုတ်မျိုးနွယ်စုအမည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တရုတ်မျိုးနွယ်စုအမည်။",
+"def_en": "",
+"def_zh": "湘語、湖南。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xiang"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xingtai",
+"en": "xingtai",
+"zh": "邢台",
+"zh_cn": "",
+"term": "တရုတ်နိုင်ငံ",
+"others": [
+"ဟဲဘေပြည်နယ်ရှိ မြို့တစ်မြို့"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တရုတ်နိုင်ငံ၊ ဟဲဘေပြည်နယ်ရှိ မြို့တစ်မြို့။",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xingtai"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xining",
+"en": "xining",
+"zh": "西寧",
+"zh_cn": "",
+"term": "တရုတ်ပြည် အနောက်မြောက်ပိုင်း",
+"others": [
+"ချင်းဟိုင်ပြည်နယ်၏ မြို့တော်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တရုတ်ပြည် အနောက်မြောက်ပိုင်း၊ ချင်းဟိုင်ပြည်နယ်၏ မြို့တော်။",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xining"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xinjiang",
+"en": "xinjiang",
+"zh": "新疆",
+"zh_cn": "",
+"term": "ရှင်းကျန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရှင်းကျန်း (တရုတ်ပြည် အနောက်မြောက်ပိုင်းရှိ ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ)",
+"def_en": "",
+"def_zh": "中國自治區。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xinjiang"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xiphisternum",
+"en": "xiphisternum",
+"zh": "劍突",
+"zh_cn": "",
+"term": "ရင်ညွန့်ရိုးအောက်ပိုင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရင်ညွန့်ရိုးအောက်ပိုင်း",
+"def_en": "",
+"def_zh": "胸骨劍突。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xiphisternum"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xiphoid",
+"en": "xiphoid",
+"zh": "劍突",
+"zh_cn": "",
+"term": "ရင်ညွန့်ရိုးအောက်ပိုင်းရှိ ဓားသွားပုံအရိုးနု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရင်ညွန့်ရိုးအောက်ပိုင်းရှိ ဓားသွားပုံအရိုးနုနှင့်ဆိုင်သော။",
+"def_en": "",
+"def_zh": "劍狀的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xiphoid"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xizang",
+"en": "xizang",
+"zh": "西藏",
+"zh_cn": "",
+"term": "တိဗက်ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိဗက်ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ (တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ၏ အနောက်တောင်ဘက်တွင် တည်ရှိသော ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ)",
+"def_en": "",
+"def_zh": "藏區（拼音）。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xizang"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xmas",
+"en": "xmas",
+"zh": "聖誕節",
+"zh_cn": "",
+"term": "ခရစ္စမတ် နာတာလူးပွဲ",
+"others": [
+"ခရစ္စမတ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခရစ္စမတ် နာတာလူးပွဲ။",
+"def_en": "a Christian holiday celebrating the birth of Christ; a quarter day in England, Wales, and Ireland",
+"def_zh": "Christmas 的縮寫。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xmas"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xo",
+"en": "xo",
+"zh": "親親抱抱",
+"zh_cn": "",
+"term": "အဆင့်မြင့် ကော့ညက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဆင့်မြင့် ကော့ညက် (brandy)",
+"def_en": "",
+"def_zh": "XO 干邑。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xuzhou",
+"en": "xuzhou",
+"zh": "徐州",
+"zh_cn": "",
+"term": "ကျန်းဆူပြည်နယ်ရှိ စီရင်စုအဆင့်ရှိ မြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "China နိုင်ငံ အရှေ့ပိုင်း၊ ကျန်းဆူပြည်နယ်ရှိ စီရင်စုအဆင့်ရှိ မြို့။",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xuzhou"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xxl",
+"en": "xxl",
+"zh": "特大號",
+"zh_cn": "",
+"term": "အလွန်ကြီးသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အလွန်ကြီးသော (size)",
+"def_en": "",
+"def_zh": "XXL。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xxl"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xylan",
+"en": "xylan",
+"zh": "木聚醣",
+"zh_cn": "",
+"term": "ဇိုင်လန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုင်လန် (အပင်များတွင်ပါရှိသော ဟီမီဆယ်လူလို့စ် အမျိုးအစား)",
+"def_en": "",
+"def_zh": "木聚糖。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xylan"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xylem",
+"en": "xylem",
+"zh": "木質部",
+"term": "ရေကြော",
+"status": "rec",
+"domains": [
+"agri"
+],
+"form": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Princeton WordNet 3.0 (English definitions)",
+"url": "http://wordnetweb.princeton.edu/perl/webwn?s=xylem"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေကြော",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_233"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xylem"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေကြော",
+"url": "https://greenwaymyanmar.com/articles/farming/cultivation-of-air-layering"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ရေကြော",
+"url": "https://greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_233"
+}
+],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"ဇိုင်လမ်"
+],
+"reviewed": false,
+"added": "",
+"examples": [],
+"zh_cn": "",
+"def_my": "အမြစ်ကနေ ရေနဲ့ ဓာတ်သတ္တုကို အပင် တစ်ကိုယ်လုံး ပို့ပေးတဲ့ တစ်ရှူး။",
+"def_en": "The woody part of plants: the supporting and water-conducting tissue, consisting primarily of tracheids and vessels.",
+"def_zh": "從根部向全株輸送水分和礦物質的組織（木質部）。",
+"sense": 0
+},
+{
+"id": "xylem-vascular-tissue",
+"en": "xylem (vascular tissue)",
+"zh": "木質部",
+"zh_cn": "",
+"term": "အသား",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [
+"existing"
+],
+"sci": "",
+"form": "",
+"def_my": "အမြစ်ကနေ ရေနဲ့ ဓာတ်သတ္တုကို အပင် တစ်ကိုယ်လုံး ပို့ပေးတဲ့ တစ်ရှူး။",
+"def_en": "The woody part of plants: the supporting and water-conducting tissue, consisting primarily of tracheids and vessels.",
+"def_zh": "從根部向全株輸送水分和礦物質的組織（木質部）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "Chinese Open Wordnet",
+"url": "https://bond-lab.github.io/cow/"
+},
+{
+"text": "Princeton WordNet 3.0 (English definitions)",
+"url": "https://wordnet.princeton.edu/"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 1
+},
+{
+"id": "xylene",
+"en": "xylene",
+"zh": "二甲苯",
+"zh_cn": "",
+"term": "ဇိုင်လင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုင်လင်း (အရောင်မဲ့အရည်တစ်မျိုး)",
+"def_en": "",
+"def_zh": "溶劑。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xylene"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xylidine",
+"en": "xylidine",
+"zh": "二甲苯胺",
+"zh_cn": "",
+"term": "ဇိုင်လီဒင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုင်လီဒင်း (အရောင်တင်ဆီနှင့် ဆေးများတွင်အသုံးပြုသော အဆိပ်ရှိသော အော်ဂဲနစ်ဒြပ်ပေါင်း)",
+"def_en": "",
+"def_zh": "染料原料。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xylidine"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xylitol",
+"en": "xylitol",
+"zh": "木糖醇",
+"zh_cn": "",
+"term": "သကြားအစားထိုးအဖြစ်အသုံးပြုသော အယ်လ်ကိုဟောတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သကြားအစားထိုးအဖြစ်အသုံးပြုသော အယ်လ်ကိုဟောတစ်မျိုး။",
+"def_en": "",
+"def_zh": "代糖。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xylitol"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xylo",
+"en": "xylo-",
+"zh": "（字首）木",
+"zh_cn": "",
+"term": "သစ်သား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သစ်သား",
+"def_en": "",
+"def_zh": "木的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xylo-"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xylography",
+"en": "xylography",
+"zh": "木刻",
+"zh_cn": "",
+"term": "သစ်သားပုံနှိပ်အတတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သစ်သားပုံနှိပ်အတတ်",
+"def_en": "",
+"def_zh": "木版印刷。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xylography"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xylophagous",
+"en": "xylophagous",
+"zh": "食木的",
+"zh_cn": "",
+"term": "သစ်သားကို စားသော သတ္တဝါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သစ်သားကို စားသော သတ္တဝါ။",
+"def_en": "",
+"def_zh": "蛀木的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xylophagous"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xylophone",
+"en": "xylophone",
+"zh": "木琴",
+"zh_cn": "",
+"term": "ပတ္တလား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပတ္တလား။",
+"def_en": "a percussion instrument with wooden bars tuned to produce a chromatic scale and with resonators; played with small mallets",
+"def_zh": "鐵琴。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xylophone"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xylose",
+"en": "xylose",
+"zh": "木糖",
+"zh_cn": "",
+"term": "ဇိုင်လို့စ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုင်လို့စ် (သစ်သားသကြား)",
+"def_en": "",
+"def_zh": "五碳糖。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xylose"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+}
+]

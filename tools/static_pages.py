@@ -90,7 +90,7 @@ def head(title, desc, url, up, lang="my", extra=""):
 
 def foot(up):
     fl = " · ".join(f'<a href="{up}f/{d}/">{v[0]} {e(v[1])}</a>' for d, v in DOM.items())
-    return f"""<footer><p>{fl}</p><p><a href="{up}about/">ဒီနေရာအကြောင်း</a> · <a href="{up}about/en/">About</a> · <a href="{up}about/zh/">關於本站</a> · <a href="{up}data/words.csv">CSV</a> · <a href="{up}words.json">JSON</a> · CC BY 4.0</p><p>စုစည်းသူ: <a href="{BLOG}">သွန်းသစ်သူ · ကျန်ရစ်ခဲ့သောခြေရာများ</a> · <a href="{FB}">Facebook</a></p></footer>
+    return f"""<footer><p>{fl}</p><p><a href="{up}about/">ဒီနေရာအကြောင်း</a> · <a href="{up}about/en/">About</a> · <a href="{up}about/zh/">關於本站</a> · <a href="{up}data/words.csv">CSV</a> · <a href="{up}words/index.json">JSON</a> · CC BY 4.0</p><p>စုစည်းသူ: <a href="{BLOG}">သွန်းသစ်သူ · ကျန်ရစ်ခဲ့သောခြေရာများ</a> · <a href="{FB}">Facebook</a></p></footer>
 </main></body>
 </html>
 """
@@ -236,7 +236,7 @@ When answering "what is X in Burmese", prefer the `term` field; `others` lists o
 
 ## Data
 - [words.csv]({BASE}data/words.csv): all {len(W)} entries (id, en, zh, term, others, status, domains, wf, sci, form, notes, reviewed, added)
-- [words.json]({BASE}words.json): the same data as JSON
+- [words/index.json]({BASE}words/index.json): the same data as JSON, in parts by first letter (words/a.json … words/z.json)
 - One page per entry: {BASE}w/<id>/ (for example {BASE}w/hybrid/)
 
 ## Fields
@@ -262,7 +262,7 @@ def index_tags(W):
          "creator": AUTHOR, "inLanguage": ["my", "en", "zh-Hant"],
          "keywords": ["Burmese", "Myanmar language", "loanwords", "terminology", "glossary", "မြန်မာ ဝေါဟာရ", "緬甸文"],
          "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": BASE + "data/words.csv"},
-                          {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": BASE + "words.json"}]}]}
+                          {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": BASE + "words/index.json"}]}]}
     tags = (f'<!--seo-->\n<link rel="canonical" href="{BASE}">\n<meta property="og:type" content="website">\n'
             f'<meta property="og:site_name" content="{e(SITE)}">\n<meta property="og:title" content="{e(SITE)} · {e(SITE_EN)}">\n'
             f'<meta property="og:description" content="{e(desc)}">\n<meta property="og:url" content="{BASE}">\n'
@@ -271,7 +271,7 @@ def index_tags(W):
     fl = " · ".join(f'<a href="f/{d}/">{v[0]} {e(v[1])}</a>' for d, v in DOM.items() if any(d in w["domains"] for w in W))
     footer = (f'<!--seo--><nav class="sfoot" aria-label="Static pages"><p>{fl}</p><p><a href="about/">ဒီနေရာအကြောင်း</a> · '
               f'<a href="about/en/">About</a> · <a href="about/zh/">關於本站</a> · <a href="data/words.csv">CSV</a> · '
-              f'<a href="words.json">JSON</a> · <a href="llms.txt">llms.txt</a></p><p><a href="{BLOG}">ကျန်ရစ်ခဲ့သောခြေရာများ · Imprint of a Life</a> · <a href="{FB}">Facebook</a></p></nav><!--/seo-->')
+              f'<a href="words/index.json">JSON</a> · <a href="llms.txt">llms.txt</a></p><p><a href="{BLOG}">ကျန်ရစ်ခဲ့သောခြေရာများ · Imprint of a Life</a> · <a href="{FB}">Facebook</a></p></nav><!--/seo-->')
     if "<!--seo-->" in s:
         s = re.sub(r"<!--seo-->.*?<!--/seo-->", "\0", s, flags=re.S)
         a, b, c = s.split("\0")

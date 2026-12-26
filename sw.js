@@ -1,6 +1,6 @@
 // Offline support for မြန်မာလို ဘယ်လိုခေါ်မလဲ: the word list works without a connection once opened.
-const C = "sib-v1";
-const CORE = ["./", "index.html", "words.json", "zg.json", "zhs.json", "manifest.webmanifest",
+const C = "sib-v2";
+const CORE = ["./", "index.html", "words/index.json", "zg.json", "zhs.json", "manifest.webmanifest",
   "assets/fonts/Padauk-Regular.ttf", "assets/fonts/Padauk-Bold.ttf", "assets/icons/icon-192.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())); });

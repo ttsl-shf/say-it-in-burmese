@@ -5,7 +5,7 @@ Run from the repository root after tools/build.py:  python3 tools/build_pdf.py
 Needs Playwright with Chromium (pre-installed in Claude's cloud workspace).
 Uses the Padauk font in assets/fonts, so Burmese is shaped correctly.
 """
-import html, json, os, datetime
+import html, json, os, sys, datetime
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -39,7 +39,7 @@ td{{border-bottom:.5px solid #d9dce3;padding:4px;vertical-align:top}}tr{{break-i
 </body></html>"""
 
 def main():
-    W = json.load(open(os.path.join(ROOT, "words.json"), encoding="utf-8"))
+    sys.path.insert(0, os.path.join(ROOT, "tools")); import words; W = words.load()
     out = os.path.join(ROOT, "pdf"); os.makedirs(out, exist_ok=True)
     jobs = [("all", "ဝေါဟာရ အားလုံး", "All words", W)] + \
            [(d, my, en, [w for w in W if d in w["domains"]]) for d, (my, en) in DOM.items()]

@@ -1,0 +1,8846 @@
+[
+{
+"id": "z",
+"en": "z",
+"zh": "Z",
+"zh_cn": "",
+"term": "အထွတ်အထိပ်",
+"others": [
+"အမြင့်ဆုံးအမှတ်",
+"စိတ်အားထက်သန်မှု",
+"လုံ့လ",
+"စိတ်အားထက်သန်သော",
+"လုံ့လရှိသော",
+"မြင်းကျား",
+"သုည",
+"သုညသို့ ညှိသည်",
+"ဇစ်",
+"ဇစ်ပိတ်သည်",
+"ဇုန်",
+"ဒေသ",
+"နယ်မြေ",
+"နယ်မြေ သတ်မှတ်သည်",
+"တိရစ္ဆာန်ဥယျာဉ်",
+"အင်္ဂလိပ်အက္ခရာစဉ်၏ နောက်ဆုံးအက္ခရာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အထွတ်အထိပ်, အမြင့်ဆုံးအမှတ်",
+"def_en": "",
+"def_zh": "英文字母。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=z"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "z-dna",
+"en": "z-dna",
+"zh": "Z 型 DNA",
+"zh_cn": "",
+"term": "ဘယ်လှည့်ဒီအန်အေပုံစံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဘယ်လှည့်ဒီအန်အေပုံစံ။",
+"def_en": "",
+"def_zh": "左旋 DNA。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=z-dna"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "z-list",
+"en": "z-list",
+"zh": "Z 咖",
+"zh_cn": "",
+"term": "အရေးမပါသော သို့မဟုတ် လူသိပ်မသိသော နာမည်ပျက်စာရင်းဝင်များ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေးမပါသော သို့မဟုတ် လူသိပ်မသိသော နာမည်ပျက်စာရင်းဝင်များ။",
+"def_en": "",
+"def_zh": "不入流名人。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=z-list"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "z-plasty",
+"en": "z-plasty",
+"zh": "Z 字成形術",
+"zh_cn": "",
+"term": "အရေပြားခွဲစိတ်ကုသခြင်းတစ်မျိုးဖြစ်ပြီး အမာရွတ်တစ်ခု၏ အနေအထားကို ပြောင်းလဲရန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေပြားခွဲစိတ်ကုသခြင်းတစ်မျိုးဖြစ်ပြီး အမာရွတ်တစ်ခု၏ အနေအထားကို ပြောင်းလဲရန်၊ အရေပြားတင်းအားကို လျှော့ချရန် သို့မဟုတ် အရေပြားအပိုများထည့်ရန်အတွက် အသုံးပြုသည်။",
+"def_en": "",
+"def_zh": "Z 形整形。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=z-plasty"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "za-atar",
+"en": "za'atar",
+"zh": "扎塔香料",
+"zh_cn": "",
+"term": "ဇာတာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇာတာ (အရှေ့အလယ်ပိုင်းဒေသမှ ဟင်းခတ်အမွှေးအကြိုင်တစ်မျိုး)",
+"def_en": "",
+"def_zh": "中東百里香混合。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=za%27atar"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zabaglione",
+"en": "zabaglione",
+"zh": "沙巴雍",
+"zh_cn": "",
+"term": "ဥအကာနှင့် ဝိုင်ချိုတို့ဖြင့် ပြုလုပ်ထားသော အီတလီ အချိုပွဲတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဥအကာနှင့် ဝိုင်ချိုတို့ဖြင့် ပြုလုပ်ထားသော အီတလီ အချိုပွဲတစ်မျိုး။",
+"def_en": "",
+"def_zh": "義式蛋黃酒醬。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zabaglione"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zabra",
+"en": "zabra",
+"zh": "西班牙小帆船",
+"zh_cn": "",
+"term": "စပိန်ပြည်ကမ်းခြေသွား သင်္ဘောငယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စပိန်ပြည်ကမ်းခြေသွား သင်္ဘောငယ်။",
+"def_en": "",
+"def_zh": "沿岸小船。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zabra"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zabrus",
+"en": "zabrus",
+"zh": "步行蟲",
+"zh_cn": "",
+"term": "ချေးပိုးထိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ချေးပိုးထိုး။",
+"def_en": "",
+"def_zh": "穀物害蟲。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zabrus"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zabrze",
+"en": "zabrze",
+"zh": "扎布熱",
+"zh_cn": "",
+"term": "ပိုလန်နိုင်ငံတောင်ပိုင်း ဆိုင်လီးရှားပြည်နယ်ရှိ မြို့တစ်မြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပိုလန်နိုင်ငံတောင်ပိုင်း ဆိုင်လီးရှားပြည်နယ်ရှိ မြို့တစ်မြို့။",
+"def_en": "",
+"def_zh": "波蘭城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zabrze"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zacatecas",
+"en": "zacatecas",
+"zh": "薩卡特卡斯",
+"zh_cn": "",
+"term": "မက္ကဆီကိုနိုင်ငံ အလယ်ပိုင်းရှိ ပြည်နယ်တစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မက္ကဆီကိုနိုင်ငံ အလယ်ပိုင်းရှိ ပြည်နယ်တစ်ခု။",
+"def_en": "",
+"def_zh": "墨西哥州名。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zacatecas"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zaddy",
+"en": "zaddy",
+"zh": "性感大叔",
+"zh_cn": "",
+"term": "ဆွဲဆောင်မှုရှိပြီး စတိုင်ကျသော အမျိုးသားတစ်ဦးကို ရည်ညွှန်းသည့် အသုံးအနှုန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆွဲဆောင်မှုရှိပြီး စတိုင်ကျသော အမျိုးသားတစ်ဦးကို ရည်ညွှန်းသည့် အသုံးအနှုန်း။",
+"def_en": "",
+"def_zh": "有型熟男（俚）。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zaddy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zaftig",
+"en": "zaftig",
+"zh": "豐滿的",
+"zh_cn": "",
+"term": "သွယ်လျသောခါးနှင့် ရင်သားနှင့် တင်ပါး အချိုးအစား ပြည့်ဖြိုးသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွယ်လျသောခါးနှင့် ရင်သားနှင့် တင်ပါး အချိုးအစား ပြည့်ဖြိုးသော (အမျိုးသမီး)",
+"def_en": "",
+"def_zh": "豐腴的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zaftig"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zag",
+"en": "zag",
+"zh": "急轉",
+"zh_cn": "",
+"term": "ထောင့်ချိုး",
+"others": [
+"ဇတ်ခတ်ပုံစံ",
+"ထောင့်ချိုးအတိုင်းရွေ့လျားသည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ထောင့်ချိုး၊ ဇတ်ခတ်ပုံစံ။",
+"def_en": "",
+"def_zh": "之字形。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zag"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zagazig",
+"en": "zagazig",
+"zh": "宰加濟格",
+"zh_cn": "",
+"term": "ဇာဂါဇစ်မြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇာဂါဇစ်မြို့ (အီဂျစ်နိုင်ငံ)",
+"def_en": "",
+"def_zh": "埃及城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zagazig"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zagreb",
+"en": "zagreb",
+"zh": "札格瑞布",
+"zh_cn": "",
+"term": "ဇာဂရက်မြို့",
+"others": [
+"ဇဂရက် မြို့"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇာဂရက်မြို့။",
+"def_en": "the capital of Croatia",
+"def_zh": "克羅埃西亞首都。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zagreb"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zaibatsu",
+"en": "zaibatsu",
+"zh": "財閥",
+"zh_cn": "",
+"term": "ဇိုင်ဘတ်စု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုင်ဘတ်စု (ဂျပန်နိုင်ငံရှိ စီးပွားရေးလုပ်ငန်းစုကြီးများ)",
+"def_en": "",
+"def_zh": "日本財閥。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zaibatsu"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zaire",
+"en": "zaire",
+"zh": "薩伊",
+"zh_cn": "",
+"term": "ဇာအဲနိုင်ငံ",
+"others": [
+"ဇိုင်အာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇာအဲနိုင်ငံ (ယခု ကွန်ဂိုနိုင်ငံ)။",
+"def_en": "the basic unit of money in Zaire",
+"def_zh": "剛果舊稱。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zaire"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zairean",
+"en": "zairean",
+"zh": "薩伊人",
+"zh_cn": "",
+"term": "ဇိုင်ရဲနိုင်ငံသား",
+"others": [
+"ဇိုင်ရဲနိုင်ငံနှင့်ဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုင်ရဲနိုင်ငံသား",
+"def_en": "",
+"def_zh": "薩伊的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zairean"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zakat",
+"en": "zakat",
+"zh": "天課",
+"zh_cn": "",
+"term": "မွတ်စလင်တို့၏ မသင်မနေရ ဒါနကြေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မွတ်စလင်တို့၏ မသင်မနေရ ဒါနကြေး။ ဥစ္စာဓန ပြည့်စုံသူတို့က ဆင်းရဲနွမ်းပါးသူများအား ထောက်ပံ့ပေးကမ်းရသော အစ္စလာမ်ဘာသာ၏ အခြေခံအကျဆုံး တာဝန်တစ်ရပ်။",
+"def_en": "",
+"def_zh": "伊斯蘭濟貧稅。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zakat"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zakuska",
+"en": "zakuska",
+"zh": "開胃小菜",
+"zh_cn": "",
+"term": "ရုရှားအစားအစာတွင် အစာမစားမီ စားလေ့ရှိသော အအေးစာများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရုရှားအစားအစာတွင် အစာမစားမီ စားလေ့ရှိသော အအေးစာများ။",
+"def_en": "",
+"def_zh": "俄式前菜。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zakuska"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zambezi",
+"en": "zambezi",
+"zh": "尚比西河",
+"zh_cn": "",
+"term": "အာဖရိက ရှိ ဇာဘီဇီ မြစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အာဖရိက ရှိ ဇာဘီဇီ မြစ်။",
+"def_en": "an African river; flows into the Indian Ocean",
+"def_zh": "非洲河流。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zambezi"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zambia",
+"en": "zambia",
+"zh": "尚比亞",
+"zh_cn": "",
+"term": "ဇမ်ဘီယာနိုင်ငံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇမ်ဘီယာနိုင်ငံ။",
+"def_en": "a republic in central Africa; formerly controlled by Great Britain and called Northern Rhodesia until it gained independence within the commonwealth in 1964",
+"def_zh": "非洲國家。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zambia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zambian",
+"en": "zambian",
+"zh": "尚比亞的",
+"zh_cn": "",
+"term": "ဇမ်ဘီယာနိုင်ငံသား ဇမ်ဘီယာလူမျိုး",
+"others": [
+"ဇမ်ဘီယာနိုင်ငံနှင့်ဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇမ်ဘီယာနိုင်ငံသား (သို့) ဇမ်ဘီယာလူမျိုး။",
+"def_en": "",
+"def_zh": "尚比亞人。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zambian"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zambo",
+"en": "zambo",
+"zh": "桑博人（舊稱）",
+"zh_cn": "",
+"term": "ကပ္ပလသွေး ၄ပုံ၃ပုံ ပါသူ",
+"others": [
+"ကပ္ပလီနှင့် ကပ္ပလီကပြား စပ်ကျသူ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကပ္ပလသွေး ၄ပုံ၃ပုံ ပါသူ။ ကပ္ပလီနှင့် ကပ္ပလီကပြား စပ်ကျသူ။",
+"def_en": "",
+"def_zh": "非洲與美洲原住民混血。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zambo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zamboanga",
+"en": "zamboanga",
+"zh": "三寶顏",
+"zh_cn": "",
+"term": "ဖိလစ်ပိုင်နိုင်ငံ မင်ဒါနအိုကျွန်းရှိ ဆိပ်ကမ်းမြို့တစ်မြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဖိလစ်ပိုင်နိုင်ငံ မင်ဒါနအိုကျွန်းရှိ ဆိပ်ကမ်းမြို့တစ်မြို့။",
+"def_en": "",
+"def_zh": "菲律賓城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zamboanga"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zamboni",
+"en": "zamboni",
+"zh": "整冰車",
+"zh_cn": "",
+"term": "ရေခဲပြင် ညှိစက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေခဲပြင် ညှိစက်",
+"def_en": "",
+"def_zh": "冰面整理機。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zamboni"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zamia",
+"en": "zamia",
+"zh": "鳳尾蕉",
+"zh_cn": "",
+"term": "ဇမီးယားပင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇမီးယားပင် (အပူပိုင်းဒေသတွင် ပေါက်ရောက်သော အဆိပ်ရှိသည့် စိုက်ပင်တစ်မျိုး)",
+"def_en": "",
+"def_zh": "蘇鐵類。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zamia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zamindar",
+"en": "zamindar",
+"zh": "地主",
+"zh_cn": "",
+"term": "အိန္ဒိယနိုင်ငံ မြေပိုင်ရှင်",
+"others": [
+"မြေရှင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အိန္ဒိယနိုင်ငံ မြေပိုင်ရှင်။",
+"def_en": "",
+"def_zh": "柴明達爾。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zamindar"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zamindari",
+"en": "zamindari",
+"zh": "地主制",
+"zh_cn": "",
+"term": "အိန္ဒိယနှင့် ပါကစ္စတန်နိုင်ငံတို့တွင် အစိုးရက အခွန်ကောက်ခံခွင့် အပ်နှင်းထားသော မြေပိုင်ရှင်စနစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အိန္ဒိယနှင့် ပါကစ္စတန်နိုင်ငံတို့တွင် အစိုးရက အခွန်ကောက်ခံခွင့် အပ်နှင်းထားသော မြေပိုင်ရှင်စနစ်။",
+"def_en": "",
+"def_zh": "柴明達爾制。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zamindari"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zamouse",
+"en": "zamouse",
+"zh": "西非短角牛",
+"zh_cn": "",
+"term": "အာဖရိကအနောက်ပိုင်းရှိ ဦးချိုတိုသော ကျွဲမျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အာဖရိကအနောက်ပိုင်းရှိ ဦးချိုတိုသော ကျွဲမျိုး။",
+"def_en": "",
+"def_zh": "水牛品種。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zamouse"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zampogna",
+"en": "zampogna",
+"zh": "義大利風笛",
+"zh_cn": "",
+"term": "အီတာလျှံပလွေ",
+"others": [
+"ဇမ်ပိုညာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အီတာလျှံပလွေ။",
+"def_en": "",
+"def_zh": "風笛。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zampogna"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zande",
+"en": "zande",
+"zh": "贊德人",
+"zh_cn": "",
+"term": "အလယ်ပိုင်းအာဖရိကရှိလူမျိုးစုတစ်စု",
+"others": [
+"ထိုလူမျိုးစု၏ဘာသာစကား"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အလယ်ပိုင်းအာဖရိကရှိလူမျိုးစုတစ်စု၊ ထိုလူမျိုးစု၏ဘာသာစကား။",
+"def_en": "",
+"def_zh": "阿贊德人。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zande"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zanella",
+"en": "zanella",
+"zh": "傘布",
+"zh_cn": "",
+"term": "ဖဲထီးထုပ်သည့်ပိတ်",
+"others": [
+"ဇနဲလား"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဖဲထီးထုပ်သည့်ပိတ်။",
+"def_en": "",
+"def_zh": "斜紋綢。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zanella"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zante",
+"en": "zante",
+"zh": "扎金索斯",
+"zh_cn": "",
+"term": "ဂရိနိုင်ငံရှိ ဇကင်သိုစ့်ကျွန်း ၏ အီတလီအမည်",
+"others": [
+"ဂရိနိုင်ငံရှိ ဇကင်သိုကျွန်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂရိနိုင်ငံရှိ ဇကင်သိုစ့်ကျွန်း (Zakynthos) ၏ အီတလီအမည်။",
+"def_en": "",
+"def_zh": "希臘島嶼。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zante"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zanu",
+"en": "zanu",
+"zh": "辛巴威非洲民族聯盟",
+"zh_cn": "",
+"term": "ဇင်ဘာဘွေ အာဖရိက အမျိုးသားသမဂ္ဂ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇင်ဘာဘွေ အာဖရိက အမျိုးသားသမဂ္ဂ (Zimbabwe African National Union)",
+"def_en": "",
+"def_zh": "ZANU。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zanu"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zany",
+"en": "zany",
+"zh": "滑稽的",
+"zh_cn": "",
+"term": "လူရွှင်တော်",
+"others": [
+"လူပြက်",
+"လူနောက်",
+"ရူးနှမ်းသော",
+"ရယ်စရာကောင်းသော",
+"ထူးဆန်းသော",
+"ပုံမှန်မဟုတ်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လူရွှင်တော်။ လူပြက်၊ လူနောက်။",
+"def_en": "a buffoon in one of the old comedies; imitates others for ludicrous effect",
+"def_zh": "小丑。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zany"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zanzibar",
+"en": "zanzibar",
+"zh": "桑吉巴",
+"zh_cn": "",
+"term": "ဇန်ဇီဘာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇန်ဇီဘာ (အာဖရိကတိုက် အရှေ့ဘက်ကမ်းရိုးတန်းအနီးရှိ ကျွန်းနှင့် ကျွန်းစု)",
+"def_en": "",
+"def_zh": "坦尚尼亞島嶼。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zanzibar"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zanzibari",
+"en": "zanzibari",
+"zh": "桑吉巴人",
+"zh_cn": "",
+"term": "ဇန်ဇီဘာလူမျိုး ဇန်ဇီဘာမှလူ",
+"others": [
+"ဇန်ဇီဘာနှင့်ဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇန်ဇီဘာလူမျိုး (သို့) ဇန်ဇီဘာမှလူ",
+"def_en": "",
+"def_zh": "桑吉巴的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zanzibari"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zaozhuang",
+"en": "zaozhuang",
+"zh": "棗莊",
+"zh_cn": "",
+"term": "တရုတ်ပြည်",
+"others": [
+"ရှန်တုံပြည်နယ်ရှိ မြို့တစ်မြို့"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တရုတ်ပြည်၊ ရှန်တုံပြည်နယ်ရှိ မြို့တစ်မြို့။",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zaozhuang"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zap",
+"en": "zap",
+"zh": "突襲",
+"zh_cn": "",
+"term": "တိုက်ခိုက်သည်",
+"others": [
+"သတ်ဖြတ်သည်",
+"လျှပ်စစ်ဖြင့်ရိုက်ခြင်း",
+"အားပြင်းသော လျှပ်စစ်စီးကြောင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိုက်ခိုက်သည်။ သတ်ဖြတ်သည်။",
+"def_en": "a sudden event that imparts energy or excitement, usually with a dramatic impact",
+"def_zh": "快速移動。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zap"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zapateado",
+"en": "zapateado",
+"zh": "踢踏舞",
+"zh_cn": "",
+"term": "စပိန်နှင့်လက်တင်အမေရိကမှအကတစ်မျိုးဖြစ်ပြီး ဖိနပ်သံကိုမြည်အောင် ခုန်ပေါက် ကခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စပိန်နှင့်လက်တင်အမေရိကမှအကတစ်မျိုးဖြစ်ပြီး ဖိနပ်သံကိုမြည်အောင် ခုန်ပေါက် ကခြင်း။",
+"def_en": "",
+"def_zh": "佛朗明哥踏腳舞。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zapateado"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zapatista",
+"en": "zapatista",
+"zh": "薩帕塔主義者",
+"zh_cn": "",
+"term": "ဇာပါတစ္စတာ",
+"others": [
+"ဇာပါတစ္စတာနှင့်သက်ဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇာပါတစ္စတာ (မက္ကဆီကိုနိုင်ငံရှိ တော်လှန်သော လက်ဝဲအုပ်စု)",
+"def_en": "",
+"def_zh": "墨西哥游擊隊。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zapatista"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zapotec",
+"en": "zapotec",
+"zh": "薩波特克人",
+"zh_cn": "",
+"term": "ဇာပိုတက်လူမျိုး ဘာသာစကား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇာပိုတက်လူမျိုး (သို့) ဘာသာစကား။ မက္ကဆီကိုတောင်ပိုင်းဒေသတွင်နေထိုင်သော အင်ဒီးယန်းလူမျိုးများ နှင့် ၎င်းတို့၏ ဘာသာစကားအုပ်စု။",
+"def_en": "",
+"def_zh": "墨西哥原住民。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zapotec"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zapper",
+"en": "zapper",
+"zh": "遙控器",
+"zh_cn": "",
+"term": "လျှပ်စစ်ပစ္စည်း သို့မဟုတ် လျှပ်စစ်ရှော့တိုက်သည့်အရာတစ်ခုခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လျှပ်စစ်ပစ္စည်း သို့မဟုတ် လျှပ်စစ်ရှော့တိုက်သည့်အရာတစ်ခုခု။",
+"def_en": "",
+"def_zh": "電蚊拍。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zapper"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zappy",
+"en": "zappy",
+"zh": "活潑的",
+"zh_cn": "",
+"term": "သွက်လက်တက်ကြွသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွက်လက်တက်ကြွသော။",
+"def_en": "",
+"def_zh": "有活力的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zappy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zaragoza",
+"en": "zaragoza",
+"zh": "薩拉戈薩",
+"zh_cn": "",
+"term": "စပိန်နိုင်ငံ အာရဂွန်ပြည်နယ်၏ မြို့တော်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စပိန်နိုင်ငံ အာရဂွန်ပြည်နယ်၏ မြို့တော်",
+"def_en": "",
+"def_zh": "西班牙城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zaragoza"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zarathustra",
+"en": "zarathustra",
+"zh": "查拉圖斯特拉",
+"zh_cn": "",
+"term": "ဂရိတို့ပေးထားသောအမည်ဖြစ်ပြီး ပါးရှင်းအတွေးအခေါ်ပညာရှင် ဇိုရိုအက်စတာကို ရည်ညွှန်းသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂရိတို့ပေးထားသောအမည်ဖြစ်ပြီး ပါးရှင်းအတွေးအခေါ်ပညာရှင် ဇိုရိုအက်စတာကို ရည်ညွှန်းသည်။",
+"def_en": "",
+"def_zh": "瑣羅亞斯德。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zarathustra"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zarathustrian",
+"en": "zarathustrian",
+"zh": "瑣羅亞斯德教的",
+"zh_cn": "",
+"term": "ဇရသုသရ ဘာသာဝင်တစ်ဦး",
+"others": [
+"ဇရသုသရဘာသာနှင့်ဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇရသုသရ ဘာသာဝင်တစ်ဦး။",
+"def_en": "",
+"def_zh": "祆教徒。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zarathustrian"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zareba",
+"en": "zareba",
+"zh": "荊棘圍欄",
+"zh_cn": "",
+"term": "ရွာကိုပတ်ထားသော ဆူးကပ်",
+"others": [
+"ဆူးပင်များ စိုက်ထားသော ခြံစည်းရိုး",
+"ခံတပ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရွာကိုပတ်ထားသော ဆူးကပ်။",
+"def_en": "",
+"def_zh": "柵欄。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zareba"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zarf",
+"en": "zarf",
+"zh": "杯托",
+"zh_cn": "",
+"term": "ကော်ဖီအိုးထည့်သည့် အလှခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကော်ဖီအိုးထည့်သည့် အလှခြင်း။",
+"def_en": "an ornamental metal cup-shaped holder for a hot coffee cup",
+"def_zh": "咖啡杯座。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zarf"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zari",
+"en": "zari",
+"zh": "金銀線刺繡",
+"zh_cn": "",
+"term": "ဇာရီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇာရီ (အဝတ်အထည်များတွင် အသုံးပြုသော ရွှေချည်ငွေချည်ကြိုး)",
+"def_en": "",
+"def_zh": "扎里繡。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zari"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zaria",
+"en": "zaria",
+"zh": "扎里亞",
+"zh_cn": "",
+"term": "နိုင်ဂျီးရီးယားနိုင်ငံမြောက်ပိုင်း ကဒူးနာပြည်နယ်ရှိ မြို့တစ်မြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နိုင်ဂျီးရီးယားနိုင်ငံမြောက်ပိုင်း ကဒူးနာပြည်နယ်ရှိ မြို့တစ်မြို့။",
+"def_en": "",
+"def_zh": "奈及利亞城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zaria"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zariba",
+"en": "zariba",
+"zh": "荊棘圍欄",
+"zh_cn": "",
+"term": "အာဖရိကရှိ ခရီးသည်များအား အကာအကွယ်ပေးရန် ဆောက်ထားသော ဆူးပင်များဖြင့်ကာရံထားသည့် ခြံစည်းရိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အာဖရိကရှိ ခရီးသည်များအား အကာအကွယ်ပေးရန် ဆောက်ထားသော ဆူးပင်များဖြင့်ကာရံထားသည့် ခြံစည်းရိုး",
+"def_en": "",
+"def_zh": "營寨。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zariba"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zarqa",
+"en": "zarqa",
+"zh": "扎爾卡",
+"zh_cn": "",
+"term": "အရှေ့အလယ်ပိုင်းရှိ ဂျော်ဒန်နိုင်ငံတွင် တည်ရှိသော မြို့တစ်မြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရှေ့အလယ်ပိုင်းရှိ ဂျော်ဒန်နိုင်ငံတွင် တည်ရှိသော မြို့တစ်မြို့။",
+"def_en": "",
+"def_zh": "約旦城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zarqa"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zarzuela",
+"en": "zarzuela",
+"zh": "說唱劇",
+"zh_cn": "",
+"term": "စပိန်ရိုးရာဟာသပြဇာတ်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စပိန်ရိုးရာဟာသပြဇာတ်တစ်မျိုး",
+"def_en": "",
+"def_zh": "西班牙輕歌劇。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zarzuela"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zayin",
+"en": "zayin",
+"zh": "扎因",
+"zh_cn": "",
+"term": "ဟီဘရူးအက္ခရာများ၏ အက္ခရာစဉ်တွင် သတ္တမမြောက်အက္ခရာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဟီဘရူးအက္ခရာများ၏ အက္ခရာစဉ်တွင် သတ္တမမြောက်အက္ခရာ",
+"def_en": "",
+"def_zh": "希伯來字母。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zayin"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zazen",
+"en": "zazen",
+"zh": "坐禪",
+"zh_cn": "",
+"term": "ထိုင်ပြီး တရားထိုင်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ထိုင်ပြီး တရားထိုင်ခြင်း (ဗုဒ္ဓဘာသာ)",
+"def_en": "",
+"def_zh": "打坐。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zazen"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zb",
+"en": "zb",
+"zh": "皆位元組",
+"zh_cn": "",
+"term": "ဇစ်တိုဘိုက် ၏ သင်္ကေတ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇစ်တိုဘိုက် (zeptobyte) ၏ သင်္ကေတ",
+"def_en": "",
+"def_zh": "ZB。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zb"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeal",
+"en": "zeal",
+"zh": "熱忱",
+"zh_cn": "",
+"term": "စိတ်အားထက်သန်မူ",
+"others": [
+"စိတ်အားထက်သန်မှု",
+"လုံ့လဝီရိယ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိတ်အားထက်သန်မူ။",
+"def_en": "a feeling of strong eagerness (usually in favor of a person or cause)",
+"def_zh": "熱心。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeal"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zealand",
+"en": "zealand",
+"zh": "西蘭島",
+"zh_cn": "",
+"term": "နယူးဇီလန်နိုင်ငံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နယူးဇီလန်နိုင်ငံ (New Zealand)",
+"def_en": "",
+"def_zh": "丹麥島嶼。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zealand"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zealless",
+"en": "zealless",
+"zh": "缺乏熱忱的",
+"zh_cn": "",
+"term": "ဇွဲလုံ့လ ဝီရိယ မရှိသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇွဲလုံ့လ ဝီရိယ မရှိသော။",
+"def_en": "",
+"def_zh": "沒有幹勁的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zealless"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeallessly",
+"en": "zeallessly",
+"zh": "缺乏熱忱地",
+"zh_cn": "",
+"term": "ဇွဲလုံ့လ ဝီရိယ ကင်းမဲ့စွာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇွဲလုံ့လ ဝီရိယ ကင်းမဲ့စွာ။",
+"def_en": "",
+"def_zh": "沒有幹勁地。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeallessly"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zealot",
+"en": "zealot",
+"zh": "狂熱者",
+"zh_cn": "",
+"term": "အလွန်စိတ်အားထက်သန်နေသူ",
+"others": [
+"ဘာသာရေး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အလွန်စိတ်အားထက်သန်နေသူ။",
+"def_en": "a member of an ancient Jewish sect in Judea in the first century who fought to the death against the Romans and who killed or persecuted Jews who collaborated with the Romans",
+"def_zh": "激進分子。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zealot"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zealotry",
+"en": "zealotry",
+"zh": "狂熱",
+"zh_cn": "",
+"term": "ဘာသာရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဘာသာရေး၊ နိုင်ငံရေး စသည့်တို့၌ အလွန်အမင်း စိတ်ထက်သန်ခြင်း။",
+"def_en": "",
+"def_zh": "盲信。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zealotry"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zealous",
+"en": "zealous",
+"zh": "熱心的",
+"zh_cn": "",
+"term": "စိတ်အားထက်သန်သော",
+"others": [
+"လုံ့လရှိသော",
+"ဇွဲကောင်းသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိတ်အားထက်သန်သော။",
+"def_en": "marked by active interest and enthusiasm",
+"def_zh": "狂熱的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zealous"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zealously",
+"en": "zealously",
+"zh": "熱心地",
+"zh_cn": "",
+"term": "စိတ်အားထက်သန်စွာ",
+"others": [
+"လုံ့လဝီရိယရှိစွာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စိတ်အားထက်သန်စွာ။",
+"def_en": "in a zealous manner",
+"def_zh": "狂熱地。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zealously"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeaxanthin",
+"en": "zeaxanthin",
+"zh": "玉米黃素",
+"zh_cn": "",
+"term": "ဇီဇန်သင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇီဇန်သင်း (လူ၏မျက်လုံးနှင့်အခြားခန္ဓာကိုယ်အစိတ်အပိုင်းများတွင်တွေ့ရသော ကာရိုတနွိုက်အရောင်)",
+"def_en": "",
+"def_zh": "類胡蘿蔔素。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeaxanthin"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zebec",
+"en": "zebec",
+"zh": "三桅帆船",
+"zh_cn": "",
+"term": "ရှေးခေတ်သုံးရွက်လှေ အသေးတစ်မျိုး",
+"others": [
+"မြေထဲပင်လယ်သုံး ရွက်သင်္ဘောတစ်မျိုး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရှေးခေတ်သုံးရွက်လှေ အသေးတစ်မျိုး။",
+"def_en": "",
+"def_zh": "地中海小帆船。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zebec"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zebra",
+"en": "zebra",
+"zh": "斑馬",
+"zh_cn": "",
+"term": "မြင်းကျား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြင်းကျား။",
+"def_en": "any of several fleet black-and-white striped African equines",
+"def_zh": "斑馬線。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zebra"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zebra-crossing",
+"en": "zebra-crossing",
+"zh": "斑馬線",
+"zh_cn": "",
+"term": "လမ်းဖြတ်ကူးသည့် မျဉ်းကျား",
+"others": [
+"လူသွားမျဉ်းကြား"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လမ်းဖြတ်ကူးသည့် မျဉ်းကျား။",
+"def_en": "",
+"def_zh": "行人穿越道。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zebra-crossing"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zebrawood",
+"en": "zebrawood",
+"zh": "斑馬木",
+"zh_cn": "",
+"term": "အာဖရိကအလယ်ပိုင်းနှင့် အနောက်ပိုင်းဒေသများတွင် တွေ့ရသော အစင်းကြောင်းထင်းရှူးသား အမျိုးအစားဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အာဖရိကအလယ်ပိုင်းနှင့် အနောက်ပိုင်းဒေသများတွင် တွေ့ရသော အစင်းကြောင်းထင်းရှူးသား အမျိုးအစားဖြစ်သည်။",
+"def_en": "",
+"def_zh": "斑紋木。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zebrawood"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zebu",
+"en": "zebu",
+"zh": "瘤牛",
+"zh_cn": "",
+"term": "ဘို့ပါသည့်အိန္ဒိယနွား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဘို့ပါသည့်အိန္ဒိယနွား။",
+"def_en": "domesticated ox having a humped back and long horns and a large dewlap; used chiefly as a draft animal in India and east Asia",
+"def_zh": "印度牛。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zebu"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zebulun",
+"en": "zebulun",
+"zh": "西布倫",
+"zh_cn": "",
+"term": "ဇေဗုလုန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇေဗုလုန် (ယာကုပ်၏သားတော်တစ်ပါး)",
+"def_en": "",
+"def_zh": "以色列支派。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zebulun"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zechariah",
+"en": "zechariah",
+"zh": "撒迦利亞書",
+"zh_cn": "",
+"term": "ဇာခရိအနာဂတ္တိ",
+"others": [
+"ဇာခရိ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇာခရိအနာဂတ္တိ။",
+"def_en": "a Hebrew minor prophet of the late 6th century BC",
+"def_zh": "舊約先知。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zechariah"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zed",
+"en": "zed",
+"zh": "字母 Z",
+"zh_cn": "",
+"term": "Z စာလုံး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "Z စာလုံး။",
+"def_en": "the 26th letter of the Roman alphabet",
+"def_zh": "Z。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zed"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zedekiah",
+"en": "zedekiah",
+"zh": "西底家",
+"zh_cn": "",
+"term": "ဇေဒကိ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇေဒကိ (ဟေဗြဲဘုရင်)",
+"def_en": "",
+"def_zh": "猶大王。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zedekiah"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zedoary",
+"en": "zedoary",
+"zh": "莪朮",
+"zh_cn": "",
+"term": "ဇေဒွါရီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇေဒွါရီ (အရှေ့အိန္ဒိယမှ နနွင်းနှင့်တူသော အပင်တစ်မျိုး)။",
+"def_en": "",
+"def_zh": "蓬莪朮。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zedoary"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zein",
+"en": "zein",
+"zh": "玉米蛋白",
+"zh_cn": "",
+"term": "ပြောင်းဖူးမှရသော ပရိုတိန်းတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပြောင်းဖူးမှရသော ပရိုတိန်းတစ်မျိုး။",
+"def_en": "",
+"def_zh": "玉米醇溶蛋白。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zein"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeitgeber",
+"en": "zeitgeber",
+"zh": "授時因子",
+"zh_cn": "",
+"term": "ဇီဝနာရီကို ပြင်ပအချက်အလက်များနှင့် ထပ်တူပြုခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇီဝနာရီကို ပြင်ပအချက်အလက်များနှင့် ထပ်တူပြုခြင်း (ဥပမာ- အလင်းရောင် သို့မဟုတ် အပူချိန်)",
+"def_en": "",
+"def_zh": "生理時鐘調節因子。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeitgeber"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeitgeist",
+"en": "zeitgeist",
+"zh": "時代精神",
+"zh_cn": "",
+"term": "သမိုင်းခေတ် တစ်ခေတ်၏ အတွေးအခေါ်",
+"others": [
+"ယုံကြည်မှုစသည်တို့၏ ထူး ခြား သော လက္ခဏာ",
+"ခေတ်၏စိတ်ဓာတ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "(German) ,သမိုင်းခေတ် တစ်ခေတ်၏ အတွေးအခေါ်၊ ယုံကြည်မှုစသည်တို့၏ ထူး ခြား သော လက္ခဏာ။",
+"def_en": "the spirit of the time; the spirit characteristic of an age or generation",
+"def_zh": "時代思潮。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeitgeist"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeitgeisty",
+"en": "zeitgeisty",
+"zh": "時代精神的",
+"zh_cn": "",
+"term": "ခေတ်ကာလ၏ ဝိညာဉ် သို့မဟုတ် လက္ခဏာကို ဖမ်းယူနိုင်သော သို့မဟုတ် လက္ခဏာဆောင်သော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခေတ်ကာလ၏ ဝိညာဉ် သို့မဟုတ် လက္ခဏာကို ဖမ်းယူနိုင်သော သို့မဟုတ် လက္ခဏာဆောင်သော",
+"def_en": "",
+"def_zh": "反映潮流的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeitgeisty"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zel",
+"en": "zel",
+"zh": "鐃鈸",
+"zh_cn": "",
+"term": "လင်းကွင်း",
+"others": [
+"စိတ်အားထက်သန်မှု",
+"လုံ့လဝီရိယ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လင်းကွင်း။",
+"def_en": "",
+"def_zh": "銅鈸。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zel"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zelkova",
+"en": "zelkova",
+"zh": "櫸木",
+"zh_cn": "",
+"term": "ဇယ်လ်ကိုဗာပင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇယ်လ်ကိုဗာပင် (အာရှတိုက်အရှေ့ပိုင်းဒေသနှင့် ကော့ကေးဆပ်ဒေသတွင် ပေါက်ရောက်သော အပင်ကြီးမျိုးရင်း)",
+"def_en": "",
+"def_zh": "光葉櫸。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zelkova"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zemstvo",
+"en": "zemstvo",
+"zh": "地方自治會",
+"zh_cn": "",
+"term": "၁၈၆၄ ခုနှစ်တွင် ရုရှားနိုင်ငံ၌ စတင်တည်ထောင်ခဲ့သော ဒေသန္တရ အုပ်ချုပ်ရေးအဖွဲ့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "၁၈၆၄ ခုနှစ်တွင် ရုရှားနိုင်ငံ၌ စတင်တည်ထောင်ခဲ့သော ဒေသန္တရ အုပ်ချုပ်ရေးအဖွဲ့။",
+"def_en": "",
+"def_zh": "沙俄地方議會。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zemstvo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zen",
+"en": "zen",
+"zh": "禪",
+"zh_cn": "",
+"term": "ဇင်ဘာသာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇင်ဘာသာ (ဂျပန်ပြည်တွင် ထွန်းကားသည့် ဗုဒ္ဓဘာသာ)။",
+"def_en": "school of Mahayana Buddhism asserting that enlightenment can come through meditation and intuition rather than faith; China and Japan",
+"def_zh": "禪宗。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zen"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zenana",
+"en": "zenana",
+"zh": "閨房",
+"zh_cn": "",
+"term": "မိန်းမများနေရာအဆောင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "(အိန္ဒိယပြည်နှင့် ပါရှား၌) မိန်းမများနေရာအဆောင်။",
+"def_en": "",
+"def_zh": "內室。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zenana"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zend-avesta",
+"en": "zend-avesta",
+"zh": "阿維斯塔",
+"zh_cn": "",
+"term": "ရှေးပါးရှင်းလူမျိုးတို့၏ ဘာသာရေးစာပေများ စုစည်းမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇend-Avesta (အေဗက်စတာကျမ်းစာ)။ ရှေးပါးရှင်းလူမျိုးတို့၏ ဘာသာရေးစာပေများ စုစည်းမှု။",
+"def_en": "",
+"def_zh": "祆教經典。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zend-avesta"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zener",
+"en": "zener",
+"zh": "齊納二極體",
+"zh_cn": "",
+"term": "ဇင်နာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇင်နာ (လျှပ်စစ်ဗို့အား တည်ငြိမ်စေသော semiconductor diode အမျိုးအစား)",
+"def_en": "",
+"def_zh": "稽納。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zener"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zenist",
+"en": "zenist",
+"zh": "禪修者",
+"zh_cn": "",
+"term": "ဈင်ဝါဒီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဈင်ဝါဒီ။",
+"def_en": "",
+"def_zh": "禪宗信徒。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zenist"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zenith",
+"en": "zenith",
+"zh": "頂點",
+"zh_cn": "",
+"term": "အထွတ်အထိပ်",
+"others": [
+"အမြင့်ဆုံးအရပ်",
+"ထိပ်ဖျား",
+"ထိပ်ဆုံးအမှတ်",
+"ကောင်းကင်ထိပ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အထွတ်အထိပ်။ အမြင့်ဆုံးအရပ်။ ထိပ်ဖျား။",
+"def_en": "the point above the observer that is directly opposite the nadir on the imaginary sphere against which celestial bodies appear to be projected",
+"def_zh": "天頂。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zenith"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeno",
+"en": "zeno",
+"zh": "芝諾",
+"zh_cn": "",
+"term": "ဇီနို",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇီနို (ဂရိအတွေးအခေါ်ပညာရှင်)",
+"def_en": "",
+"def_zh": "古希臘哲學家。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeno"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zenobia",
+"en": "zenobia",
+"zh": "芝諾比婭",
+"zh_cn": "",
+"term": "တတိယရာစုတွင် ပါးလ်မိုင်ရာကို အုပ်ချုပ်ခဲ့သော ဘုရင်မတစ်ပါး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တတိယရာစုတွင် ပါးလ်မိုင်ရာကို အုပ်ချုပ်ခဲ့သော ဘုရင်မတစ်ပါး",
+"def_en": "",
+"def_zh": "帕米拉女王。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zenobia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeolite",
+"en": "zeolite",
+"zh": "沸石",
+"zh_cn": "",
+"term": "ရေဓာတ်ပါသော အလူမီနိုဆီလီကိတ် တွင်းထွက်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေဓာတ်ပါသော အလူမီနိုဆီလီကိတ် တွင်းထွက်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "分子篩。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeolite"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zephaniah",
+"en": "zephaniah",
+"zh": "西番雅書",
+"zh_cn": "",
+"term": "ဇေဖအနာဂတ္တိ",
+"others": [
+"ဇေဖနိ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇေဖအနာဂတ္တိ။",
+"def_en": "a Hebrew minor prophet of the late 7th century BC",
+"def_zh": "舊約先知。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zephaniah"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zephyr",
+"en": "zephyr",
+"zh": "和風",
+"zh_cn": "",
+"term": "ညင်သာစွာ တိုက်ခတ်သောလေ",
+"others": [
+"ညင်းလေ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ညင်သာစွာ တိုက်ခတ်သောလေ။",
+"def_en": "a slight wind (usually refreshing)",
+"def_zh": "西風。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zephyr"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeppelin",
+"en": "zeppelin",
+"zh": "齊柏林飛船",
+"zh_cn": "",
+"term": "လေသင်္ဘော",
+"others": [
+"ဇက်ပလင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လေသင်္ဘော။",
+"def_en": "German inventor who designed and built the first rigid motorized dirigible (1838-1917)",
+"def_zh": "飛艇。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeppelin"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zepto",
+"en": "zepto-",
+"zh": "（字首）介",
+"zh_cn": "",
+"term": "ဆယ်စုကိန်း သန်း ထရီလီယံ ပုံတစ်ပုံ ၏ သင်္ကေတ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆယ်စုကိန်း သန်း ထရီလီယံ ပုံတစ်ပုံ ၏ သင်္ကေတ",
+"def_en": "",
+"def_zh": "10 的負 21 次方。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zepto-"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zermatt",
+"en": "zermatt",
+"zh": "策馬特",
+"zh_cn": "",
+"term": "ဆွစ်ဇာလန်နိုင်ငံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆွစ်ဇာလန်နိုင်ငံ၊ ဗယ်လိုင်းစ်ပြည်နယ်ရှိ တောင်တက်အားကစားနှင့် စကီးစီးအားကစားတို့ကြောင့် လူသိများသော မြို့။",
+"def_en": "",
+"def_zh": "瑞士小鎮。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zermatt"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero",
+"en": "zero",
+"zh": "零",
+"zh_cn": "",
+"term": "သုည",
+"others": [
+"ဇီးရိုး",
+"ဗလာနတ္ထိ",
+"အမှတ်မရှိ",
+"သုညသို့လျှော့ချ",
+"ချိန်ညှိ"
+],
+"status": "rec",
+"domains": [
+"daily"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဘာမှ မရှိတဲ့ ကိန်း၊ ၀။",
+"def_en": "The number 0; nothing.",
+"def_zh": "數字 0；沒有。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Myanmar Open Wordnet (MOW) 0.1.3, CC BY 4.0",
+"url": "https://github.com/myanmaropenwordnet/mow"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-tillage",
+"en": "zero tillage",
+"zh": "不整地耕作",
+"zh_cn": "",
+"term": "ထွန်ရေးမဲ့စိုက်ပျိုးခြင်း",
+"others": [
+"no-till"
+],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြေကို မထွန်ဘဲ သီးနှံ စိုက်ခြင်း။",
+"def_en": "Growing a crop without ploughing the soil.",
+"def_zh": "不翻耕土壤就種植作物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ထွန်ရေးမဲ့စိုက်ပျိုးခြင်း",
+"url": "https://www.greenwaymyanmar.com/articles/agriknowledge/agricultural_knowledge_october_2026"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-based",
+"en": "zero-based",
+"zh": "零基的",
+"zh_cn": "",
+"term": "သုညကိုအခြေခံသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သုညကိုအခြေခံသော",
+"def_en": "",
+"def_zh": "零基預算的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-based"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-carbon",
+"en": "zero-carbon",
+"zh": "零碳的",
+"zh_cn": "",
+"term": "ကာဗွန်ထုတ်လွှတ်မှု လုံးဝမရှိသော",
+"others": [
+"သုည ကာဗွန်ထုတ်လွှတ်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကာဗွန်ထုတ်လွှတ်မှု လုံးဝမရှိသော၊ သုည ကာဗွန်ထုတ်လွှတ်သော",
+"def_en": "",
+"def_zh": "零碳排的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-carbon"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-coupon",
+"en": "zero-coupon",
+"zh": "零息的",
+"zh_cn": "",
+"term": "ကာလတလျှောက်လုံး အတိုးမပေးဘဲ သက်တမ်းကုန်ဆုံးချိန်တွင်မှ ငွေရင်းနှင့် အတိုးကို တစ်ပေါင်းတည်း ပြန်လည်ပေးချေသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကာလတလျှောက်လုံး အတိုးမပေးဘဲ သက်တမ်းကုန်ဆုံးချိန်တွင်မှ ငွေရင်းနှင့် အတိုးကို တစ်ပေါင်းတည်း ပြန်လည်ပေးချေသော (ငွေချေးစာချုပ် သို့မဟုတ် အခြားအလားတူ စာချုပ်စာတမ်းများ)",
+"def_en": "",
+"def_zh": "零息債券。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-coupon"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-day",
+"en": "zero-day",
+"zh": "零時差的",
+"zh_cn": "",
+"term": "ထုတ်လုပ်သူမှ မသိရှိသေးသော သို့မဟုတ် ဖြေရှင်းခြင်းမပြုရသေးသော ကွန်ပျူတာဆော့ဖ်ဝဲလ်တွင် ချို့ယွင်းချက် သို့မဟုတ် အားနည်းချက် တစ်ခုဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ထုတ်လုပ်သူမှ မသိရှိသေးသော သို့မဟုတ် ဖြေရှင်းခြင်းမပြုရသေးသော ကွန်ပျူတာဆော့ဖ်ဝဲလ်တွင် ချို့ယွင်းချက် သို့မဟုတ် အားနည်းချက် တစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "零日漏洞。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-day"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-defect",
+"en": "zero-defect",
+"zh": "零缺點的",
+"zh_cn": "",
+"term": "ချို့ယွင်းချက်မရှိသော အခြေအနေ",
+"others": [
+"လုံးဝအပြစ်အနာအဆာကင်းသော အခြေအနေ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ချို့ယွင်းချက်မရှိသော အခြေအနေ၊ လုံးဝအပြစ်အနာအဆာကင်းသော အခြေအနေ။",
+"def_en": "",
+"def_zh": "零瑕疵。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-defect"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-emission",
+"en": "zero-emission",
+"zh": "零排放的",
+"zh_cn": "",
+"term": "ညစ်ညမ်းမှု လုံးဝမရှိသော သို့မဟုတ် အလွန်နည်းသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ညစ်ညမ်းမှု လုံးဝမရှိသော သို့မဟုတ် အလွန်နည်းသော (အထူးသဖြင့် မော်တော်ယာဉ်များအကြောင်း)",
+"def_en": "",
+"def_zh": "零碳排。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-emission"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-graze",
+"en": "zero-graze",
+"zh": "零放牧",
+"zh_cn": "",
+"term": "အစာကျွေးရန်အတွက် မြက်ခင်းမှ မြက်များကို ဖြတ်တောက်ပြီး တိရစ္ဆာန်များအား ကျွေးမွေးသောစနစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အစာကျွေးရန်အတွက် မြက်ခင်းမှ မြက်များကို ဖြတ်တောက်ပြီး တိရစ္ဆာန်များအား ကျွေးမွေးသောစနစ်။",
+"def_en": "",
+"def_zh": "舍飼。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-graze"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-hours",
+"en": "zero-hours",
+"zh": "零工時的",
+"zh_cn": "",
+"term": "အချိန်သတ်မှတ်ထားခြင်းမရှိသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အချိန်သတ်မှတ်ထားခြင်းမရှိသော",
+"def_en": "",
+"def_zh": "零時契約的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-hours"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-point",
+"en": "zero-point",
+"zh": "零點的",
+"zh_cn": "",
+"term": "စွမ်းအင်အနည်းဆုံးအခြေအနေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စွမ်းအင်အနည်းဆုံးအခြေအနေ။",
+"def_en": "",
+"def_zh": "零點能。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-point"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-sum",
+"en": "zero-sum",
+"zh": "零和的",
+"zh_cn": "",
+"term": "စုစုပေါင်းရလဒ် သုညဖြစ်သော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စုစုပေါင်းရလဒ် သုညဖြစ်သော",
+"def_en": "",
+"def_zh": "你輸我贏的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-sum"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-waste",
+"en": "zero-waste",
+"zh": "零廢棄的",
+"zh_cn": "",
+"term": "စွန့်ပစ်ပစ္စည်း လုံးဝမရှိသော",
+"others": [
+"အမှိုက် လုံးဝမရှိသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စွန့်ပစ်ပစ္စည်း လုံးဝမရှိသော၊ အမှိုက် လုံးဝမရှိသော။",
+"def_en": "",
+"def_zh": "零浪費。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-waste"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeroth",
+"en": "zeroth",
+"zh": "第零的",
+"zh_cn": "",
+"term": "သုညမြောက်",
+"others": [
+"အစ",
+"ပထမ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သုညမြောက်; အစ; ပထမ",
+"def_en": "",
+"def_zh": "零階的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeroth"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zest",
+"en": "zest",
+"zh": "熱情",
+"zh_cn": "",
+"term": "အားတိုးစေသောအရာ",
+"others": [
+"အလွန်ပြင် စိတ်ဝင်စားမူ",
+"စိတ်ပါထက်သန်စွာ ပြုလုပ်ဆောင်ရွက်ခြင်း",
+"စိတ်အားထက်သန်မှု",
+"ဇွဲ",
+"အင်အားအပြည့်ရှိခြင်း",
+"အသီးခွံ၏ အပေါ်ဆုံးအရောင်ပါသော အလွှာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အားတိုးစေသောအရာ။ အလွန်ပြင် စိတ်ဝင်စားမူ။ စိတ်ပါထက်သန်စွာ ပြုလုပ်ဆောင်ရွက်ခြင်း။",
+"def_en": "vigorous and enthusiastic enjoyment",
+"def_zh": "果皮。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zest"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zester",
+"en": "zester",
+"zh": "刨皮器",
+"zh_cn": "",
+"term": "အသီးခွံပါးပါးခြစ်သည့်ကိရိယာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အသီးခွံပါးပါးခြစ်သည့်ကိရိယာ",
+"def_en": "",
+"def_zh": "柑橘刨絲器。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zester"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zestful",
+"en": "zestful",
+"zh": "熱情的",
+"zh_cn": "",
+"term": "ဟင်းခတ် အမွှေးအကြိုင် လိမ္မော်ခွံ",
+"others": [
+"သံပရာခွံ",
+"စိတ်အားထက်သန်သော",
+"တက်ကြွသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဟင်းခတ် အမွှေးအကြိုင် လိမ္မော်ခွံ ၊ သံပရာခွံ။",
+"def_en": "marked by spirited enjoyment",
+"def_zh": "有滋味的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zestful"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeta",
+"en": "zeta",
+"zh": "希臘字母 ζ",
+"zh_cn": "",
+"term": "ဂရိဘာသာ၏ နောက်ဆုံးအက္ခရာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂရိဘာသာ၏ နောက်ဆုံးအက္ခရာ။",
+"def_en": "the 6th letter of the Greek alphabet",
+"def_zh": "澤塔。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeta"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zetetic",
+"en": "zetetic",
+"zh": "探究的",
+"zh_cn": "",
+"term": "စူးစမ်းရှာဖွေသော",
+"others": [
+"စုံစမ်းစစ်ဆေးသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စူးစမ်းရှာဖွေသော၊ စုံစမ်းစစ်ဆေးသော။",
+"def_en": "",
+"def_zh": "懷疑論者。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zetetic"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zettabyte",
+"en": "zettabyte",
+"zh": "皆位元組",
+"zh_cn": "",
+"term": "ဇက်တာဘိုက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇက်တာဘိုက် (ကွန်ပျူတာ သိုလှောင်မှုပမာဏ တစ်ယူနစ်။ ၂ ၏ ဘိုက် နှင့် ညီမျှသည်။)",
+"def_en": "",
+"def_zh": "ZB。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zettabyte"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeugma",
+"en": "zeugma",
+"zh": "軛式修辭",
+"zh_cn": "",
+"term": "ဝါကျတစ်ခုတွင် ကြိယာတစ်ခု သို့မဟုတ် နာမဝိသေသနတစ်ခုကို နာမ်နှစ်ခုနှင့် ဆက်စပ်အသုံးပြုခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဝါကျတစ်ခုတွင် ကြိယာတစ်ခု သို့မဟုတ် နာမဝိသေသနတစ်ခုကို နာမ်နှစ်ခုနှင့် ဆက်စပ်အသုံးပြုခြင်း။ (ဥပမာ။ She arrived in a taxi and in tears.)",
+"def_en": "",
+"def_zh": "一語雙敘。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeugma"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeus",
+"en": "zeus",
+"zh": "宙斯",
+"zh_cn": "",
+"term": "ဂရိလူမျိုးတို့ ကိုးကွယ်သည့် နတ်ဘုရားကြီး",
+"others": [
+"ဂရိဒဏ္ဍာရီလာ နတ်ဘုရားများ၏ အကြီးအကဲ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂရိလူမျိုးတို့ ကိုးကွယ်သည့် နတ်ဘုရားကြီး။",
+"def_en": "(Greek mythology) the supreme god of ancient Greek mythology; son of Rhea and Cronus whom he dethroned; husband and brother of Hera; brother of Poseidon and Hades; father of many gods; counterpart of Roman Jupiter",
+"def_zh": "天神。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeus"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zhangjiakou",
+"en": "zhangjiakou",
+"zh": "張家口",
+"zh_cn": "",
+"term": "တရုတ်နိုင်ငံ",
+"others": [
+"ဟူပေပြည်နယ်ရှိ မြို့တစ်မြို့"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တရုတ်နိုင်ငံ၊ ဟူပေပြည်နယ်ရှိ မြို့တစ်မြို့။",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zhangjiakou"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zhanjiang",
+"en": "zhanjiang",
+"zh": "湛江",
+"zh_cn": "",
+"term": "ကျန်ကျန်းမြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျန်ကျန်းမြို့ (တရုတ်ပြည်တောင်ပိုင်း ကွမ်တုံပြည်နယ်ရှိ မြို့)",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zhanjiang"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zhengzhou",
+"en": "zhengzhou",
+"zh": "鄭州",
+"zh_cn": "",
+"term": "ကျိန်းကျိုးမြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျိန်းကျိုးမြို့ (တရုတ်ပြည်အလယ်ပိုင်း ဟော်နန်ပြည်နယ်၏ မြို့တော်)",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zhengzhou"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zhenjiang",
+"en": "zhenjiang",
+"zh": "鎮江",
+"zh_cn": "",
+"term": "ကျန်းဆူးပြည်နယ်ရှိ စီရင်စုအဆင့် မြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျန်းဆူးပြည်နယ်ရှိ စီရင်စုအဆင့် မြို့။",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zhenjiang"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zhongshan",
+"en": "zhongshan",
+"zh": "中山",
+"zh_cn": "",
+"term": "ကျုံးရှန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျုံးရှန် (တရုတ်နိုင်ငံ၊ ကွမ်တုံပြည်နယ်ရှိ မြို့)",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zhongshan"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zhou",
+"en": "zhou",
+"zh": "周",
+"zh_cn": "",
+"term": "တရုတ်ပြည်သမိုင်းတွင် အရေးပါသော မင်းဆက်တစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တရုတ်ပြည်သမိုင်းတွင် အရေးပါသော မင်းဆက်တစ်ခု (ဘီစီ ၁၀၄၆-၂၅၆)",
+"def_en": "",
+"def_zh": "周朝。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zhou"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zhuzh",
+"en": "zhuzh",
+"zh": "稍加打扮",
+"zh_cn": "",
+"term": "ပို၍ စတိုင်ကျအောင် ပြုလုပ်သည်",
+"others": [
+"ပိုမိုစိတ်ဝင်စားဖွယ်ဖြစ်အောင် ပြုပြင်သည်",
+"စတိုင်ကျအောင် ပြုပြင်ခြင်း",
+"ပိုမိုကောင်းမွန်အောင် ပြုလုပ်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပို၍ စတိုင်ကျအောင် ပြုလုပ်သည်၊ ပိုမိုစိတ်ဝင်စားဖွယ်ဖြစ်အောင် ပြုပြင်သည်",
+"def_en": "",
+"def_zh": "整理一下。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zhuzh"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zhuzhy",
+"en": "zhuzhy",
+"zh": "時髦的",
+"zh_cn": "",
+"term": "အဓိပ္ပါယ်ဖွင့်ဆိုချက်မရှိပါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဓိပ္ပါယ်ဖွင့်ဆိုချက်မရှိပါ။",
+"def_en": "",
+"def_zh": "花俏的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zhuzhy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zhytomyr",
+"en": "zhytomyr",
+"zh": "日托米爾",
+"zh_cn": "",
+"term": "ယူကရိန်းနိုင်ငံ အနောက်မြောက်ပိုင်းရှိ ဇီတိုမီယာ အုပ်ချုပ်နယ်မြေ၏ မြို့တော်",
+"others": [
+"ယူကရိန်းနိုင်ငံမြောက်ပိုင်းရှိ ဂျီတိုမီယာ အုပ်ချုပ်နယ်မြေ၏ အုပ်ချုပ်ရေးဗဟိုဌာနဖြစ်သည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ယူကရိန်းနိုင်ငံ အနောက်မြောက်ပိုင်းရှိ ဇီတိုမီယာ အုပ်ချုပ်နယ်မြေ၏ မြို့တော်။",
+"def_en": "",
+"def_zh": "烏克蘭城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zhytomyr"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zibeline",
+"en": "zibeline",
+"zh": "紫貂皮",
+"zh_cn": "",
+"term": "ဇေဘလင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇေဘလင်း (ရွှေရောင်အဆင်းရှိသော အဖိုးတန် ဆတ်မျိုး)",
+"def_en": "",
+"def_zh": "厚呢。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zibeline"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zibo",
+"en": "zibo",
+"zh": "淄博",
+"zh_cn": "",
+"term": "တရုတ်နိုင်ငံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တရုတ်နိုင်ငံ၊ ရှန်တုံပြည်နယ်ရှိ စီရင်စုအဆင့် မြို့တစ်မြို့။",
+"def_en": "",
+"def_zh": "中國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zibo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zidovudine",
+"en": "zidovudine",
+"zh": "齊多夫定",
+"zh_cn": "",
+"term": "ဇီဒိုဗျူဒင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇီဒိုဗျူဒင်း (အိတ်ခ်ျအိုင်ဗွီပိုး ကူးစက်ခံထားရသူများတွင် အသုံးပြုသော ဆေးတစ်မျိုး)",
+"def_en": "",
+"def_zh": "AZT。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zidovudine"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zig",
+"en": "zig",
+"zh": "急轉",
+"zh_cn": "",
+"term": "ထောင့်ချိုးအတက်အကျမျဉ်း",
+"others": [
+"ထောင့်ချိုးအတက်အကျပုံစံရွေ့လျား"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ထောင့်ချိုးအတက်အကျမျဉ်း",
+"def_en": "",
+"def_zh": "之字形前進。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zig"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ziggurat",
+"en": "ziggurat",
+"zh": "金字形神塔",
+"zh_cn": "",
+"term": "ရှေးခေတ်အာရှတိုက် အထူးသဖြင့် မက်ဆိုပိုတေးမီးယားဒေသရှိ ဘုရားကျောင်းနှင့် တူသော အထပ်ထပ်ပါသည့် ပိရမစ်ပုံ အဆောက်အအုံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရှေးခေတ်အာရှတိုက် အထူးသဖြင့် မက်ဆိုပိုတေးမီးယားဒေသရှိ ဘုရားကျောင်းနှင့် တူသော အထပ်ထပ်ပါသည့် ပိရမစ်ပုံ အဆောက်အအုံ။",
+"def_en": "",
+"def_zh": "塔廟。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ziggurat"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zigzag",
+"en": "zigzag",
+"zh": "之字形",
+"zh_cn": "",
+"term": "အကွေ့အကောက်",
+"others": [
+"တွန့်လိမ်ကောက်ကွေးသော",
+"ကွေ့ကွေ့ကောက်ကောက်",
+"ထောင့်ချိုးများဖြင့် ဆက်တိုက်သွားသည်",
+"ထောင့်ချိုးများဖြင့် ဆက်တိုက်ဖြစ်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တွန့်လိမ်ကောက်ကွေးသော။",
+"def_en": "an angular shape characterized by sharp turns in alternating directions",
+"def_zh": "曲折。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zigzag"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zilch",
+"en": "zilch",
+"zh": "零",
+"zh_cn": "",
+"term": "တန်ဖိုးမရှိ",
+"others": [
+"အလျှင်းမရှိ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တန်ဖိုးမရှိ။",
+"def_en": "a quantity of no importance",
+"def_zh": "一點也沒有。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zilch"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zillion",
+"en": "zillion",
+"zh": "無數",
+"zh_cn": "",
+"term": "သန်းပေါင်းများစွာဖြစ်သော",
+"others": [
+"အသင်္ချေအနန္တ",
+"များစွာ့များစွာ",
+"အလွန်များပြားသောအရေအတွက်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အသင်္ချေအနန္တ၊ များစွာ့များစွာ ။",
+"def_en": "a very large indefinite number (usually hyperbole)",
+"def_zh": "極大數目。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zillion"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zillionaire",
+"en": "zillionaire",
+"zh": "超級富豪",
+"zh_cn": "",
+"term": "အလွန်အမင်းချမ်းသာကြွယ်ဝသူ",
+"others": [
+"အလွန်အမင်းငွေများပိုင်ဆိုင်သူ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အလွန်အမင်းချမ်းသာကြွယ်ဝသူ၊ အလွန်အမင်းငွေများပိုင်ဆိုင်သူ။",
+"def_en": "",
+"def_zh": "億萬富翁。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zillionaire"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zillionth",
+"en": "zillionth",
+"zh": "無數分之一",
+"zh_cn": "",
+"term": "အလွန်များပြားသောအရေအတွက်၏ အစိတ်အပိုင်းတစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အလွန်များပြားသောအရေအတွက်၏ အစိတ်အပိုင်းတစ်ခု သို့မဟုတ် အဆင့်တစ်ခု။",
+"def_en": "",
+"def_zh": "第無數個。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zillionth"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zimbabwe",
+"en": "zimbabwe",
+"zh": "辛巴威",
+"zh_cn": "",
+"term": "ဇင်ဘာဘွေနိုင်ငံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇင်ဘာဘွေနိုင်ငံ။",
+"def_en": "a landlocked republic in south central Africa formerly called Rhodesia; achieved independence from the United Kingdom in 1980",
+"def_zh": "非洲國家。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zimbabwe"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zimbabwean",
+"en": "zimbabwean",
+"zh": "辛巴威的",
+"zh_cn": "",
+"term": "ဇင်ဘာဘွေနိုင်ငံသား",
+"others": [
+"ဇင်ဘာဘွေနိုင်ငံနှင့်ဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇင်ဘာဘွေနိုင်ငံသား",
+"def_en": "",
+"def_zh": "辛巴威人。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zimbabwean"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zimmerman",
+"en": "zimmerman",
+"zh": "齊默曼",
+"zh_cn": "",
+"term": "ဇင်မာမန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇင်မာမန် (အမေရိကန် မိသားစုအမည်)",
+"def_en": "",
+"def_zh": "助行器（英）。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zimmerman"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zin",
+"en": "zin",
+"zh": "金粉黛",
+"zh_cn": "",
+"term": "ဇင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇင့် (ဓာတုဗေဒ သင်္ကေတ Zn)",
+"def_en": "",
+"def_zh": "仙粉黛紅酒。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zin"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zinc",
+"en": "zinc",
+"zh": "鋅",
+"term": "သွပ်",
+"status": "rec",
+"domains": [
+"chem"
+],
+"form": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinc"
+}
+],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [
+"သွပ်နှင့်ဆိုင်သော",
+"သွပ်ပါသော",
+"သွပ်ရည်စိမ်သည်"
+],
+"reviewed": false,
+"added": "",
+"examples": [],
+"zh_cn": "",
+"def_my": "အပင်ကြီးထွားဖို့ အနည်းငယ် လိုအပ်တဲ့ သတ္တု ဒြပ်စင်။",
+"def_en": "A metal element plants need in small amounts to grow.",
+"def_zh": "植物生長需要少量的金屬元素（鋅）。",
+"sense": 0
+},
+{
+"id": "zinciferous",
+"en": "zinciferous",
+"zh": "含鋅的",
+"zh_cn": "",
+"term": "သွပ်ထွက်သော",
+"others": [
+"သွပ်ပါဝင်သော",
+"သွပ်ဓာတ်ပါသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွပ်ထွက်သော။",
+"def_en": "",
+"def_zh": "產鋅的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinciferous"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zincite",
+"en": "zincite",
+"zh": "紅鋅礦",
+"zh_cn": "",
+"term": "ဇင့်အောက်ဆိုဒ်ပါဝင်သော အနီရောင်သတ္တုတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇင့်အောက်ဆိုဒ်ပါဝင်သော အနီရောင်သတ္တုတစ်မျိုး။",
+"def_en": "",
+"def_zh": "鋅礦。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zincite"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zinco",
+"en": "zinco",
+"zh": "鋅版",
+"zh_cn": "",
+"term": "သွပ်ပါဝင်သော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွပ်ပါဝင်သော။",
+"def_en": "",
+"def_zh": "鋅版畫。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinco"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zincode",
+"en": "zincode",
+"zh": "鋅極",
+"zh_cn": "",
+"term": "လျှပ်စစ်ဓါတ်ဖိုလွှတ်ဓါတ်ချောင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လျှပ်စစ်ဓါတ်ဖိုလွှတ်ဓါတ်ချောင်း။",
+"def_en": "",
+"def_zh": "陽極。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zincode"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zincograph",
+"en": "zincograph",
+"zh": "鋅版",
+"zh_cn": "",
+"term": "သွပ်ပြားမှပုံနှိပ်သည့် ပုံတူ",
+"others": [
+"သွပ်ပြားဘလောက်",
+"သွပ်ပြားပုံနှိပ်နည်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွပ်ပြားမှပုံနှိပ်သည့် ပုံတူ။ သွပ်ပြားဘလောက်။",
+"def_en": "",
+"def_zh": "鋅版畫。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zincograph"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zincography",
+"en": "zincography",
+"zh": "鋅版術",
+"zh_cn": "",
+"term": "သွပ်ပြားပေါ်တွင်ပုံတူကူးခြင်း",
+"others": [
+"ရိုက်နှိပ်ခြင်းအတတ်",
+"သွပ်ပြားဖြင့် ပုံနှိပ်ခြင်းအနုပညာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွပ်ပြားပေါ်တွင်ပုံတူကူးခြင်း၊ ရိုက်နှိပ်ခြင်းအတတ်။",
+"def_en": "",
+"def_zh": "鋅版印刷。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zincography"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zincoid",
+"en": "zincoid",
+"zh": "鋅似的",
+"zh_cn": "",
+"term": "သွပ်ကဲ့သို့သော",
+"others": [
+"သွပ်နှင့်တူသော",
+"သွပ်နှင့် ဆင်တူသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွပ်ကဲ့သို့သော။ သွပ်နှင့်တူသော။",
+"def_en": "",
+"def_zh": "像鋅的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zincoid"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zine",
+"en": "zine",
+"zh": "獨立誌",
+"zh_cn": "",
+"term": "အပျော်တမ်းမဂ္ဂဇင်းငယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပျော်တမ်းမဂ္ဂဇင်းငယ်",
+"def_en": "",
+"def_zh": "自製小誌。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zine"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zineb",
+"en": "zineb",
+"zh": "鋅乃浦",
+"term": "ဇင့်နက်",
+"status": "open",
+"domains": [
+"chem"
+],
+"form": "",
+"note_zh": "",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zineb"
+}
+],
+"wf": [],
+"note_my": "",
+"note_en": "",
+"sci": "",
+"others": [],
+"reviewed": false,
+"added": "",
+"examples": [],
+"zh_cn": "",
+"def_my": "သွပ် ပါဝင်ပြီး မှိုရောဂါ ကာကွယ်ဖို့ ဖျန်းတဲ့ ဓာတုဆေး။",
+"def_en": "A zinc-based chemical sprayed against fungal disease.",
+"def_zh": "含鋅、噴灑用來防治真菌病害的殺菌劑。",
+"sense": 0
+},
+{
+"id": "zinfandel",
+"en": "zinfandel",
+"zh": "金粉黛",
+"zh_cn": "",
+"term": "အမေရိကန်နိုင်ငံတွင် စိုက်ပျိုးသော စပျစ်နီမျိုးစိတ်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်နိုင်ငံတွင် စိုက်ပျိုးသော စပျစ်နီမျိုးစိတ်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "仙粉黛葡萄。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinfandel"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zing",
+"en": "zing",
+"zh": "活力",
+"zh_cn": "",
+"term": "အင်အား",
+"others": [
+"စွမ်းအား",
+"တက်ကြွမှု",
+"စိတ်ဝင်စားမှု",
+"မြန်မြန်ဆန်ဆန် သွားသည်",
+"တက်ကြွစေသည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အင်အား။ စွမ်းအား။",
+"def_en": "a brief high-pitched buzzing or humming sound",
+"def_zh": "嗖嗖聲。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zing"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zinger",
+"en": "zinger",
+"zh": "妙語",
+"zh_cn": "",
+"term": "သိသိသာသာ ထင်ရှားပေါ်လွင်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သိသိသာသာ ထင်ရှားပေါ်လွင်ခြင်း။",
+"def_en": "a striking or amusing or caustic remark",
+"def_zh": "俏皮話。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinger"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zinjanthropus",
+"en": "zinjanthropus",
+"zh": "鮑氏東非人",
+"zh_cn": "",
+"term": "အရှေ့အာဖရိကတိုက်တွင်တွေ့ရသော ရှေးအကျဆုံး လူသားမျိုးနွယ်ဝင်မျောက်၏ ကျောက်ဖြစ်ရုပ်ကြွင်း အမည်ဖြစ်ပါသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရှေ့အာဖရိကတိုက်တွင်တွေ့ရသော ရှေးအကျဆုံး လူသားမျိုးနွယ်ဝင်မျောက်၏ ကျောက်ဖြစ်ရုပ်ကြွင်း အမည်ဖြစ်ပါသည်။ ယခုအခါ Australopithecus boisei ဟုခေါ်သည်။",
+"def_en": "",
+"def_zh": "東非人猿。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinjanthropus"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zinnia",
+"en": "zinnia",
+"zh": "百日草",
+"zh_cn": "",
+"term": "ဇီနီယာ",
+"others": [
+"ဒေါင်းဖန်ဝါပန်း",
+"ပန်းဇင်းနီးယား"
+],
+"status": "open",
+"domains": [
+"agri"
+],
+"wf": [
+"borrowing"
+],
+"sci": "",
+"form": "",
+"def_my": "အရောင်စုံ ပွင့်တဲ့ ပန်းပင်။",
+"def_en": "A garden plant with bright, many-coloured flowers.",
+"def_zh": "花色鮮豔多彩的庭園花卉。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — ဇီနီယာ",
+"url": "https://greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_144"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinnia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zion",
+"en": "zion",
+"zh": "錫安",
+"zh_cn": "",
+"term": "ဂျူးလူမျိုးတို့၏ ဇာတမြေ",
+"others": [
+"ရှေးခေတ်ဂျေရုဆလင်မြို့",
+"ဇိအုန်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂျူးလူမျိုးတို့၏ ဇာတမြေ။ ရှေးခေတ်ဂျေရုဆလင်မြို့။",
+"def_en": "originally a stronghold captured by David (the 2nd king of the Israelites); above it was built a temple and later the name extended to the whole hill; finally it became a synonym for the city of Jerusalem",
+"def_zh": "天國。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zion"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zionism",
+"en": "zionism",
+"zh": "猶太復國主義",
+"zh_cn": "",
+"term": "ဂျူးများအတွက် နိုင်ငံထူထောင်ရေးဝါဒ",
+"others": [
+"ဇိအုန်ဝါဒ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "(ယခင်က) ဂျူးများအတွက် နိုင်ငံထူထောင်ရေးဝါဒ။",
+"def_en": "a policy for establishing and developing a national homeland for Jews in Palestine",
+"def_zh": "錫安主義。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zionism"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zionist",
+"en": "zionist",
+"zh": "猶太復國主義者",
+"zh_cn": "",
+"term": "အထက်ပါ အယူအဆရှိသူ",
+"others": [
+"ဇိအုံအမျိုးသားရေးဝါဒီ",
+"ဇိအုံအမျိုးသားရေးဝါဒဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အထက်ပါ အယူအဆရှိသူ။",
+"def_en": "a Jewish supporter of Zionism",
+"def_zh": "錫安主義者。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zionist"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zip",
+"en": "zip",
+"zh": "拉鍊",
+"zh_cn": "",
+"term": "ဇစ်",
+"others": [
+"ရွှီးခနဲ",
+"ဝီခနဲ အသံ",
+"ပိတ်သည်",
+"ဇစ်တပ်ထားသည့် အိတ်ကိုဖွင့်သည်",
+"ချိတ်",
+"ဇစ်ပိတ်သည်",
+"ဇစ်ဖွင့်သည်",
+"မြန်မြန်သွားသည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇစ်တပ်ထားသည့် အိတ်ကိုဖွင့်သည်၊ ပိတ်သည်။",
+"def_en": "a quantity of no importance",
+"def_zh": "壓縮。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zip"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zip-up",
+"en": "zip-up",
+"zh": "拉鍊式的",
+"zh_cn": "",
+"term": "ဇစ်ပါသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇစ်ပါသော (အဝတ်အစား)",
+"def_en": "",
+"def_zh": "拉鍊外套。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zip-up"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zipcuff",
+"en": "zipcuff",
+"zh": "塑膠束帶手銬",
+"zh_cn": "",
+"term": "လက်ထိပ်အစားအသုံးပြုသည့် ပလတ်စတစ်ကြိုးဖြင့် ချည်နှောင်သည့်ကိရိယာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လက်ထိပ်အစားအသုံးပြုသည့် ပလတ်စတစ်ကြိုးဖြင့် ချည်နှောင်သည့်ကိရိယာ",
+"def_en": "",
+"def_zh": "束線手銬。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zipcuff"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zipless",
+"en": "zipless",
+"zh": "無拉鍊的",
+"zh_cn": "",
+"term": "ဇစ်မပါသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇစ်မပါသော။",
+"def_en": "",
+"def_zh": "不拖泥帶水的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zipless"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ziplock",
+"en": "ziplock",
+"zh": "夾鏈袋",
+"zh_cn": "",
+"term": "ပလတ်စတစ်အိတ် အမျိုးအစားဖြစ်ပြီး အလွယ်တကူ ဖွင့်ပိတ်နိုင်သော ဇစ်ပါရှိသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပလတ်စတစ်အိတ် အမျိုးအစားဖြစ်ပြီး အလွယ်တကူ ဖွင့်ပိတ်နိုင်သော ဇစ်ပါရှိသည်။",
+"def_en": "",
+"def_zh": "密封袋。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ziplock"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zipper",
+"en": "zipper",
+"zh": "拉鍊",
+"zh_cn": "",
+"term": "ဇစ်ကြိုး",
+"others": [
+"ဇစ်",
+"ဇစ်တပ်သည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇစ်ကြိုး။",
+"def_en": "a fastener for locking together two toothed edges by means of a sliding tab",
+"def_zh": "拉鏈。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zipper"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zipper-quota",
+"en": "zipper quota",
+"zh": "拉鍊式配額",
+"zh_cn": "",
+"term": "ဇစ်ပါစနစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ပါတီ စာရင်းမှာ ကျားမ တလှည့်စီ ဖြစ်ရမယ်လို့ သတ်မှတ်တဲ့ ခွဲတမ်း။",
+"def_en": "A quota requiring a party list to alternate men and women.",
+"def_zh": "規定政黨名單須男女交替的配額（拉鍊式配額）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 155 · CC BY-NC-SA — ဇစ်ပါစနစ်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=155"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zipper-system",
+"en": "zipper system, zipper",
+"zh": "拉鍊式名單",
+"zh_cn": "",
+"term": "ဇစ်စနစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"civic"
+],
+"wf": [
+"compound"
+],
+"sci": "",
+"form": "",
+"def_my": "ပါတီ စာရင်းမှာ ယောက်ျား၊ မိန်းမ တလှည့်စီ စီတဲ့ စနစ်။",
+"def_en": "A party list that alternates men and women.",
+"def_zh": "政黨名單中男女交替排列的制度（拉鍊式名單）。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 155 · CC BY-NC-SA — ဇစ်စနစ်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=155"
+},
+{
+"text": "International IDEA, English–Myanmar Glossary of Democratic Terms (2015), p. 156 · CC BY-NC-SA — ဇစ်စနစ်",
+"url": "https://www.idea.int/sites/default/files/publications/english-myanmar-glossary-of-democratic-terms_0.pdf#page=156"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zipper%20system"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zipperhead",
+"en": "zipperhead",
+"zh": "亞洲佬（冒犯）",
+"zh_cn": "",
+"term": "အာရှလူမျိုးများအား ရည်ညွှန်းသော အမေရိကန်စကားအသုံးအနှုန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အာရှလူမျိုးများအား ရည်ညွှန်းသော အမေရိကန်စကားအသုံးအနှုန်း (အထူးသဖြင့် ဗီယက်နမ်စစ်ပွဲအတွင်း အမေရိကန်စစ်သားများအသုံးပြုခဲ့သော စကားလုံး)။",
+"def_en": "",
+"def_zh": "亞洲人蔑稱。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zipperhead"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zippo",
+"en": "zippo",
+"zh": "打火機",
+"zh_cn": "",
+"term": "ဇစ်ပိုမီးခြစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇစ်ပိုမီးခြစ် (အမေရိကန်လုပ်နာမည်ကျော်မီးခြစ်အမှတ်တံဆိပ်)",
+"def_en": "",
+"def_zh": "什麼都沒有。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zippo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zippy",
+"en": "zippy",
+"zh": "活潑的",
+"zh_cn": "",
+"term": "သွက်လက် ဖျတ်လက်သော",
+"others": [
+"အသက်ပါသော",
+"တောက်ပသော",
+"တကယ်ဖြစ်နေသကဲ့သို့ ပေါ်လွင်နေသော",
+"မြန်ဆန်သွက်လက်သော",
+"စွမ်းအားထက်မြက်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွက်လက် ဖျတ်လက်သော။ အသက်ပါသော။ တကယ်ဖြစ်နေသကဲ့သို့ ပေါ်လွင်နေသော။ (အရောင်) တောက်ပသော။",
+"def_en": "quick and energetic",
+"def_zh": "敏捷的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zippy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zir",
+"en": "zir",
+"zh": "其",
+"zh_cn": "",
+"term": "သူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "(အထူးသဖြင့် အမေရိကန်သုံး) သူ (ကျား၊မ မခွဲခြားဘဲ တစ်ဦးတစ်ယောက်ကို ရည်ညွှန်းသည့် စကားလုံး)",
+"def_en": "",
+"def_zh": "中性代名詞。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zir"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zircaloy",
+"en": "zircaloy",
+"zh": "鋯合金",
+"zh_cn": "",
+"term": "ဆာကိုနီယမ်အလွိုင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆာကိုနီယမ်အလွိုင်း (နျူကလီးယား ဓာတ်ပေါင်းဖိုများတွင် အသုံးပြုသည်)",
+"def_en": "",
+"def_zh": "鋯錫合金。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zircaloy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zircon",
+"en": "zircon",
+"zh": "鋯石",
+"zh_cn": "",
+"term": "ဂော်မိတ်ကျောက်",
+"others": [
+"ဇာကွန်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂော်မိတ်ကျောက်။",
+"def_en": "a common mineral occurring in small crystals; chief source of zirconium; used as a refractory when opaque and as a gem when transparent",
+"def_zh": "鋯英石。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zircon"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zirconia",
+"en": "zirconia",
+"zh": "氧化鋯",
+"zh_cn": "",
+"term": "ဇာကွန်နီယမ် အောက်ဆိုဒ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇာကွန်နီယမ် အောက်ဆိုဒ်။",
+"def_en": "",
+"def_zh": "鋯石。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zirconia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zirconium",
+"en": "zirconium",
+"zh": "鋯",
+"zh_cn": "",
+"term": "ဓါတုဗေဒ အစုအဖွဲ့များ၏ atomic နံပတ် 40 မြောက်",
+"others": [
+"ငွေရောင် သဏ္ဍန်ရှိသော သတ္တု",
+"ဇာကွန်နီယမ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဓါတုဗေဒ အစုအဖွဲ့များ၏ atomic နံပတ် 40 မြောက်။ ငွေရောင် သဏ္ဍန်ရှိသော သတ္တု။",
+"def_en": "a lustrous grey strong metallic element resembling titanium; it is used in nuclear reactors as a neutron absorber; it occurs in baddeleyite but is obtained chiefly from zircon",
+"def_zh": "金屬元素。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zirconium"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zirself",
+"en": "zirself",
+"zh": "其自己",
+"zh_cn": "",
+"term": "သူ့ကိုယ်သူ",
+"others": [
+"ဤစကားလုံးသည် အများအားဖြင့် သူတို့"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "(စိတ်ကူးယဉ် လိင်သတ်မှတ်မထားသော တစ်စုံတစ်ဦး) သူ့ကိုယ်သူ။ ဤစကားလုံးသည် အများအားဖြင့် သူတို့/သူမ၏ ဝိသေသနာကို အသုံးပြုလိုသူတစ်ဦးကို ရည်ညွှန်းရန်အတွက် တီထွင်ထားသော စကားလုံးဖြစ်သည်။",
+"def_en": "",
+"def_zh": "中性反身代詞。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zirself"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zit",
+"en": "zit",
+"zh": "青春痘",
+"zh_cn": "",
+"term": "အသားရည်ပေါ်ရှိ ဝက်ခြံ",
+"others": [
+"ဝက်ခြံ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အသားရည်ပေါ်ရှိ ဝက်ခြံ။",
+"def_en": "a small inflamed elevation of the skin; a pustule or papule; common symptom in acne",
+"def_zh": "面皰。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zit"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zither",
+"en": "zither",
+"zh": "齊特琴",
+"zh_cn": "",
+"term": "ဗျတ်စောင်းတစ်မျိုး",
+"others": [
+"ဒုံမင်းတစ်မျိုး",
+"ဇစ်သာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဗျတ်စောင်းတစ်မျိုး။",
+"def_en": "a musical stringed instrument with strings stretched over a flat sounding board; it is laid flat and played with a plectrum and with fingers",
+"def_zh": "古箏類樂器。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zither"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ziti",
+"en": "ziti",
+"zh": "粗管麵",
+"zh_cn": "",
+"term": "ဇီတီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇီတီ (အီတလီခေါက်ဆွဲပြားတစ်မျိုး)",
+"def_en": "",
+"def_zh": "義大利管麵。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ziti"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zizz",
+"en": "zizz",
+"zh": "小睡",
+"zh_cn": "",
+"term": "ခဏတာ အိပ်စက်ခြင်း",
+"others": [
+"တရေးအိပ်ခြင်း",
+"ခဏတာ အိပ်စက်သည်",
+"တရေးအိပ်သည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခဏတာ အိပ်စက်ခြင်း၊ တရေးအိပ်ခြင်း",
+"def_en": "",
+"def_zh": "嗡嗡聲。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zizz"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zloty",
+"en": "zloty",
+"zh": "茲羅提",
+"zh_cn": "",
+"term": "ပိုလန်နိုင်ငံသုံးငွေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပိုလန်နိုင်ငံသုံးငွေ",
+"def_en": "",
+"def_zh": "波蘭貨幣。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zloty"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zn",
+"en": "zn",
+"zh": "鋅",
+"zh_cn": "",
+"term": "သွပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သွပ် (ဒြပ်စင်)",
+"def_en": "",
+"def_zh": "Zn。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zn"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zo",
+"en": "zo-",
+"zh": "（字首）動物",
+"zh_cn": "",
+"term": "အီတလီစကားလုံးများတွင် သေးငယ်သော သို့မဟုတ် ချစ်စရာကောင်းသော အရာများကို ဖော်ပြရန်သုံးသော စကားလုံးနောက်ဆက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အီတလီစကားလုံးများတွင် သေးငယ်သော သို့မဟုတ် ချစ်စရာကောင်းသော အရာများကို ဖော်ပြရန်သုံးသော စကားလုံးနောက်ဆက်",
+"def_en": "",
+"def_zh": "生物。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zo-"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoantharia",
+"en": "zoantharia",
+"zh": "六放珊瑚亞綱",
+"zh_cn": "",
+"term": "ခရုသဏ္ဌာန်အူကောင်များပါဝင်သော သန္တာ၏အမျိုးအစားခွဲတစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခရုသဏ္ဌာန်အူကောင်များပါဝင်သော ၏အမျိုးအစားခွဲတစ်ခု",
+"def_en": "",
+"def_zh": "海葵類。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoantharia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zocalo",
+"en": "zocalo",
+"zh": "中央廣場",
+"zh_cn": "",
+"term": "မက္ကဆီကိုနှင့် အခြားသော စပိန်စကားပြောနိုင်ငံများရှိ မြို့များ၏ အဓိကရင်ပြင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မက္ကဆီကိုနှင့် အခြားသော စပိန်စကားပြောနိုင်ငံများရှိ မြို့များ၏ အဓိကရင်ပြင်။",
+"def_en": "",
+"def_zh": "墨西哥廣場。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zocalo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zodiac",
+"en": "zodiac",
+"zh": "黃道帶",
+"zh_cn": "",
+"term": "၁၂ရာသီခွင်",
+"others": [
+"ရာသီခွင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "၁၂ရာသီခွင်။",
+"def_en": "a belt-shaped region in the heavens on either side to the ecliptic; divided into 12 constellations or signs for astrological purposes",
+"def_zh": "十二宮圖。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zodiac"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zodiacal",
+"en": "zodiacal",
+"zh": "黃道帶的",
+"zh_cn": "",
+"term": "၁၂ရာသီခွင်နှင့်ဆိုင်သော",
+"others": [
+"ရာသီခွင်နှင့်ဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "၁၂ရာသီခွင်နှင့်ဆိုင်သော။",
+"def_en": "relating to or included in the zodiac",
+"def_zh": "十二宮的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zodiacal"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zodo",
+"en": "zodo",
+"zh": "犏牛",
+"zh_cn": "",
+"term": "တိဗက်နွားမျိုး နှင့် ရိုးရိုးနွားမှ စပ်၍ရသောနွားမျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိဗက်နွားမျိုး နှင့် ရိုးရိုးနွားမှ စပ်၍ရသောနွားမျိုး။",
+"def_en": "",
+"def_zh": "犛牛與牛的雜交種。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zodo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoea",
+"en": "zoea",
+"zh": "溞狀幼體",
+"zh_cn": "",
+"term": "ပင်လယ်ကဏန်း",
+"others": [
+"ပုစွန် စသည့်တို့၏ ပထမအဆင့် လောင်းကောင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပင်လယ်ကဏန်း၊ ပုစွန် စသည့်တို့၏ ပထမအဆင့် လောင်းကောင်",
+"def_en": "",
+"def_zh": "蟹幼體。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoea"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoetrope",
+"en": "zoetrope",
+"zh": "走馬燈",
+"zh_cn": "",
+"term": "ပန်းစကြာ မှန်ပြောင်း",
+"others": [
+"ရုပ်ရှင်ပြစက်တစ်မျိုး",
+"ရုပ်ရှင်ကိရိယာတစ်မျိုး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပန်းစကြာ မှန်ပြောင်း။ ရုပ်ရှင်ပြစက်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "西洋鏡。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoetrope"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoisite",
+"en": "zoisite",
+"zh": "黝簾石",
+"zh_cn": "",
+"term": "အဆောက်အဦးများတွင်အသုံးပြုသော ကျောက်မျက်ရတနာတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အဆောက်အဦးများတွင်အသုံးပြုသော ကျောက်မျက်ရတနာတစ်မျိုး။",
+"def_en": "",
+"def_zh": "丹泉石。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoisite"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zollverein",
+"en": "zollverein",
+"zh": "關稅同盟",
+"zh_cn": "",
+"term": "၁၈၃၄ ခုနှစ်တွင် ဖွဲ့စည်းခဲ့သော ဂျာမန်ပြည်နယ်များ၏ အကောက်ခွန်သမဂ္ဂ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "၁၈၃၄ ခုနှစ်တွင် ဖွဲ့စည်းခဲ့သော ဂျာမန်ပြည်နယ်များ၏ အကောက်ခွန်သမဂ္ဂ",
+"def_en": "",
+"def_zh": "德意志關稅同盟。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zollverein"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zombie",
+"en": "zombie",
+"zh": "殭屍",
+"zh_cn": "",
+"term": "ထိုင်းမိှုင်းသူ",
+"others": [
+"ဖုတ်ကောင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ထိုင်းမိှုင်းသူ။",
+"def_en": "a dead body that has been brought back to life by a supernatural force",
+"def_zh": "行屍走肉。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zombie"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zombify",
+"en": "zombify",
+"zh": "使殭屍化",
+"zh_cn": "",
+"term": "ဖုတ်ကောင်အဖြစ်ပြောင်းလဲစေသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဖုတ်ကောင်အဖြစ်ပြောင်းလဲစေသည်။",
+"def_en": "",
+"def_zh": "使麻木。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zombify"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zomg",
+"en": "zomg",
+"zh": "天啊",
+"zh_cn": "",
+"term": "အံ့သြခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အံ့သြခြင်း၊ စိတ်လှုပ်ရှားခြင်း သို့မဟုတ် ထိတ်လန့်ခြင်းကို ဖော်ပြသည့် အသုံးအနှုန်း။",
+"def_en": "",
+"def_zh": "OMG 誇張版。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zomg"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zonal",
+"en": "zonal",
+"zh": "地區的",
+"zh_cn": "",
+"term": "အပိုင်း",
+"others": [
+"နယ်ပယ်နှင့်ဆိုင်သော",
+"ဇုန်နယ်နှင့် စပ်လျဉ်းသော",
+"ဇုန် သို့မဟုတ် ဒေသဆိုင်ရာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပိုင်း၊ နယ်ပယ်နှင့်ဆိုင်သော။ ဇုန်နယ်နှင့် စပ်လျဉ်းသော။",
+"def_en": "relating to or of the nature of a zone",
+"def_zh": "帶狀的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zonal"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zonation",
+"en": "zonation",
+"zh": "分帶",
+"zh_cn": "",
+"term": "ဇုန်များခွဲခြားခြင်း",
+"others": [
+"ဇုန်အလိုက် ကွဲပြားခြားနားမှု"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇုန်များခွဲခြားခြင်း၊ ဇုန်အလိုက် ကွဲပြားခြားနားမှု",
+"def_en": "",
+"def_zh": "分區。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zonation"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zone",
+"en": "zone",
+"zh": "區域",
+"zh_cn": "",
+"term": "အပတ်အစည်း",
+"others": [
+"အပိုင်းအခြား",
+"နယ်ပယ်ဒေသ",
+"အပိုင်းပိုင်းထားသည်",
+"နယ်မြေ",
+"ဒေသ",
+"ဇုန်",
+"ဇုန်သတ်မှတ်သည်",
+"နယ်မြေကန့်သတ်သည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပတ်အစည်း။ အပိုင်းအခြား။ နယ်ပယ်ဒေသ။",
+"def_en": "a locally circumscribed place characterized by some distinctive features",
+"def_zh": "地帶。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zone"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zonk",
+"en": "zonk",
+"zh": "使昏睡",
+"zh_cn": "",
+"term": "မေ့မြောသွားသည်",
+"others": [
+"အိပ်မောကျခြင်း",
+"သတိလစ်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မေ့မြောသွားသည်။",
+"def_en": "",
+"def_zh": "猛擊。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zonk"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zonked",
+"en": "zonked",
+"zh": "筋疲力盡的",
+"zh_cn": "",
+"term": "ဆေးစွသော",
+"others": [
+"အရက်စွသော",
+"မူးဝေနေသော",
+"ထုံထိုင်းနေသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆေးစွသော။ အရက်စွသော။",
+"def_en": "",
+"def_zh": "爛醉的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zonked"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zonkey",
+"en": "zonkey",
+"zh": "斑驢",
+"zh_cn": "",
+"term": "မြည်းအထီးနှင့် မြင်းကျားမတို့မှ မွေးဖွားသောတိရစ္ဆာန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြည်းအထီးနှင့် မြင်းကျားမတို့မှ မွေးဖွားသောတိရစ္ဆာန်",
+"def_en": "",
+"def_zh": "斑馬驢混種。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zonkey"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zonule",
+"en": "zonule",
+"zh": "小帶",
+"zh_cn": "",
+"term": "မျက်စိမှန်ကို နေရာတကျ ထိန်းထားပေးသော အမျှင်လေးများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မျက်စိမှန်ကို နေရာတကျ ထိန်းထားပေးသော အမျှင်လေးများ",
+"def_en": "",
+"def_zh": "睫狀小帶。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zonule"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zonulet",
+"en": "zonulet",
+"zh": "小腰帶",
+"zh_cn": "",
+"term": "ခါးစည်းကြိုးလေး",
+"others": [
+"အလွန်သေးငယ်သောဇုန်တစ်ခု"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခါးစည်းကြိုးလေး။",
+"def_en": "",
+"def_zh": "小帶。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zonulet"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoo",
+"en": "zoo",
+"zh": "動物園",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်ဥယျာဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်ဥယျာဉ်။",
+"def_en": "the facility where wild animals are housed for exhibition",
+"def_zh": "混亂的地方。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoo"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoo-orn",
+"en": "zoo-",
+"zh": "（字首）動物",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်",
+"def_en": "",
+"def_zh": "動物的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoo-"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoogenic",
+"en": "zoogenic",
+"zh": "動物源的",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်များမှဖြစ်ပေါ်သော သို့မဟုတ် တိရစ္ဆာန်များကြောင့်ဖြစ်သော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်များမှဖြစ်ပေါ်သော သို့မဟုတ် တိရစ္ဆာန်များကြောင့်ဖြစ်သော။",
+"def_en": "",
+"def_zh": "動物引起的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoogenic"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoogeography",
+"en": "zoogeography",
+"zh": "動物地理學",
+"zh_cn": "",
+"term": "ကမ္ဘာ့တိရစ္ဆာန် အမျိုးအစားမျိုးစုံတို့ ပေါက်ဖွား ကျက်စားရာ ဒေသ",
+"others": [
+"တိရစ္ဆာန် ပထဝီဝင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကမ္ဘာ့တိရစ္ဆာန် အမျိုးအစားမျိုးစုံတို့ ပေါက်ဖွား ကျက်စားရာ ဒေသ။",
+"def_en": "",
+"def_zh": "動物分布學。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoogeography"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoography",
+"en": "zoography",
+"zh": "動物誌",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်များ၏ ပုံသဏ္ဌာန်နှင့် အလေ့အကျင့်များကို ဖော်ပြခြင်းအတတ်",
+"others": [
+"တိရစ္ဆာန်များ၏ ဖော်ပြချက်ဆိုင်ရာ ဘာသာရပ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်များ၏ ပုံသဏ္ဌာန်နှင့် အလေ့အကျင့်များကို ဖော်ပြခြင်းအတတ်။",
+"def_en": "",
+"def_zh": "動物描述學。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoography"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zooid",
+"en": "zooid",
+"zh": "個員",
+"zh_cn": "",
+"term": "တစ်ဦးတည်း သို့မဟုတ် ကိုလိုနီတွင်နေထိုင်သော တိရစ္ဆာန်တစ်ကောင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တစ်ဦးတည်း သို့မဟုတ် ကိုလိုနီတွင်နေထိုင်သော တိရစ္ဆာန်တစ်ကောင်၊ အထူးသဖြင့် ဘရိုင်အိုဇိုးဝါး သို့မဟုတ် တူနီကိတ်ကဲ့သို့သော အရာများ။",
+"def_en": "",
+"def_zh": "游動體。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zooid"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zookeeper",
+"en": "zookeeper",
+"zh": "動物管理員",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်ဥယျာဉ်ဝန်ထမ်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်ဥယျာဉ်ဝန်ထမ်း",
+"def_en": "",
+"def_zh": "飼育員。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zookeeper"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoolatry",
+"en": "zoolatry",
+"zh": "動物崇拜",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်ကို ကိုးကွယ်ခြင်း",
+"others": [
+"တိရစ္ဆာန်ကိုးကွယ်မှု"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်ကို ကိုးကွယ်ခြင်း။",
+"def_en": "the worship of animals",
+"def_zh": "拜獸教。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoolatry"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoological",
+"en": "zoological",
+"zh": "動物學的",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်ဗေဒနှင့်ဆိုင်သော",
+"others": [
+"တိရစ္ဆာန်ဗေဒဆိုင်ရာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်ဗေဒနှင့်ဆိုင်သော။",
+"def_en": "concerning the study of animals and their classification and properties",
+"def_zh": "動物的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoological"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoologist",
+"en": "zoologist",
+"zh": "動物學家",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်ဗေဒကျွမ်းကျင်သူ",
+"others": [
+"တိရစ္ဆာန်ဗေဒပညာရှင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်ဗေဒကျွမ်းကျင်သူ။",
+"def_en": "a specialist in the branch of biology dealing with animals",
+"def_zh": "動物研究者。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoologist"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoology",
+"en": "zoology",
+"zh": "動物學",
+"zh_cn": "",
+"term": "သတ္တဗေဒ",
+"others": [
+"တိရစ္ဆာန်ဗေဒ"
+],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "သတ္တဝါတွေကို လေ့လာတဲ့ ပညာ။",
+"def_en": "The study of animals.",
+"def_zh": "研究動物的學科。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သတ္တဗေဒ",
+"url": "https://www.greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_223"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoology"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သတ္တဗေဒ",
+"url": "https://greenwaymyanmar.com/articles/Opinion/basic_agricultural_science_part_223"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — သတ္တဗေဒ",
+"url": "https://greenwaymyanmar.com/articles/Opinion/Basic_agricultural_science_part_five"
+}
+],
+"reviewed": false,
+"added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoom",
+"en": "zoom",
+"zh": "變焦",
+"zh_cn": "",
+"term": "လေယာဉ်ပျံ တက်သည့်အသံ",
+"others": [
+"အရာဝတ္ထုများကို အနီးကပ်ဆွဲကြည့်သည်",
+"အလွန်လျင်မြန်စွာရွေ့လျားခြင်း",
+"အွန်လိုင်းဗီဒီယိုကွန်ဖရင့်ဆော့ဖ်ဝဲတစ်ခု"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရာဝတ္ထုများကို အနီးကပ်ဆွဲကြည့်သည်။",
+"def_en": "a rapid rise",
+"def_zh": "急速上升。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoom"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoomer",
+"en": "zoomer",
+"zh": "Z 世代",
+"zh_cn": "",
+"term": "မျက်နှာပြင်ကို အသုံးပြုရာတွင် အလွန်ကျွမ်းကျင်သော မျိုးဆက်သစ်လူငယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မျက်နှာပြင်ကို အသုံးပြုရာတွင် အလွန်ကျွမ်းကျင်သော မျိုးဆက်သစ်လူငယ် (Gen Z မျိုးဆက်ကို ရည်ညွှန်းသည်။)",
+"def_en": "",
+"def_zh": "熟齡時尚族。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoomer"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoomies",
+"en": "zoomies",
+"zh": "暴衝",
+"zh_cn": "",
+"term": "ခွေး",
+"others": [
+"ခုန်ပေါက်ခြင်းများ ပြုလုပ်သည့် အပြုအမူ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခွေး၊ ကြောင် စသည့် အိမ်မွေးတိရစ္ဆာန်များ အလွန်အမင်း ပျော်ရွှင်မှု သို့မဟုတ် စိတ်လှုပ်ရှားမှုကြောင့် ရုတ်တရက် အရှိန်ပြင်းစွာ ပြေးလွှားခြင်း၊ ခုန်ပေါက်ခြင်းများ ပြုလုပ်သည့် အပြုအမူ။",
+"def_en": "",
+"def_zh": "寵物瘋跑。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoomies"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoomorphic",
+"en": "zoomorphic",
+"zh": "獸形的",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်ပုံသဏ္ဍာန်ရှိသော",
+"others": [
+"တိရစ္ဆာန်နှင့် ပုံသဏ္ဍာန်တူသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်ပုံသဏ္ဍာန်ရှိသော၊ တိရစ္ဆာန်နှင့် ပုံသဏ္ဍာန်တူသော",
+"def_en": "",
+"def_zh": "動物形態的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoomorphic"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoomorphism",
+"en": "zoomorphism",
+"zh": "獸形化",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်ပုံသဏ္ဌာန် ယူဆောင်ထားသည့် နတ်ဘုရား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်ပုံသဏ္ဌာန် ယူဆောင်ထားသည့် နတ်ဘုရား။",
+"def_en": "the attribution of animal forms or qualities to a god",
+"def_zh": "動物形態。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoomorphism"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoonosis",
+"en": "zoonosis",
+"zh": "人畜共通傳染病",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်မှ လူသို့ ကူးစက်သော ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်မှ လူသို့ ကူးစက်သော ရောဂါ။",
+"def_en": "",
+"def_zh": "動物傳染病。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoonosis"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoophagous",
+"en": "zoophagous",
+"zh": "食肉的",
+"zh_cn": "",
+"term": "အသားစားသော",
+"others": [
+"တိရစ္ဆာန်ကိုစားသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အသားစားသော၊ တိရစ္ဆာန်ကိုစားသော။",
+"def_en": "",
+"def_zh": "食動物的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoophagous"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoophile",
+"en": "zoophile",
+"zh": "戀獸者",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်များနှင့် လိင်စိတ်ဖြေဖျောက်သူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်များနှင့် လိင်စိတ်ဖြေဖျောက်သူ။",
+"def_en": "",
+"def_zh": "愛動物者。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoophile"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoophilist",
+"en": "zoophilist",
+"zh": "愛護動物者",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်များကို နှစ်သက်သူ",
+"others": [
+"တိရစ္ဆာန်ကို ချစ်မြတ်နိုးသူ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်များကို နှစ်သက်သူ။",
+"def_en": "",
+"def_zh": "動物愛好者。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoophilist"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoophobia",
+"en": "zoophobia",
+"zh": "動物恐懼症",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်များကို ကြောက်တတ်သည့် စိတ်ရောဂာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်များကို ကြောက်တတ်သည့် စိတ်ရောဂာ။",
+"def_en": "a morbid fear of animals",
+"def_zh": "畏獸症。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoophobia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoophyte",
+"en": "zoophyte",
+"zh": "植蟲",
+"zh_cn": "",
+"term": "အပင်နှင့်တူသော ပင်လယ်နေသတ္တဝါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အပင်နှင့်တူသော ပင်လယ်နေသတ္တဝါ (ဥပမာ- ပင်လယ်ပန်း)",
+"def_en": "",
+"def_zh": "植形動物。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoophyte"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zooplankton",
+"en": "zooplankton",
+"zh": "浮游動物",
+"zh_cn": "",
+"term": "အကောင်မျှော",
+"others": [],
+"status": "rec",
+"domains": [
+"agri"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေထဲမှာ မျောနေတဲ့ သတ္တဝါ အသေးလေးတွေ။",
+"def_en": "Tiny animals that drift in water.",
+"def_zh": "漂浮在水中的微小動物。",
+"note_my": "",
+"note_en": "",
+"note_zh": "",
+"refs": [
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အကောင်မျှော",
+"url": "https://www.greenwaymyanmar.com/articles/environment/Lampi_Island_Marine_National_Park"
+},
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zooplankton"
+},
+{
+"text": "အသုံးပြုပုံ · Usage: Green Way (အစိမ်းရောင်လမ်း) — အကောင်မျှော",
+"url": "https://greenwaymyanmar.com/articles/environment/Lampi_Island_Marine_National_Park"
+}
+],
+"reviewed": false,
+"added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoosporangium",
+"en": "zoosporangium",
+"zh": "游動孢子囊",
+"zh_cn": "",
+"term": "ရွေ့လျားမျိုးအိမ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရွေ့လျားမျိုးအိမ်",
+"def_en": "",
+"def_zh": "動孢子囊。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoosporangium"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoospore",
+"en": "zoospore",
+"zh": "游動孢子",
+"zh_cn": "",
+"term": "ရွေ့လျားနိုင်သော ဆဲလ်တစ်ခု ဖြစ်ပြီး ရေတွင်ကူးခတ်ကာ မျိုးပွားနိုင်သော ဆဲလ်တစ်ခုဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရွေ့လျားနိုင်သော ဆဲလ်တစ်ခု (အထူးသဖြင့် မှို၊ ရေညှိနှင့် ပရိုတိုဇွာကဲ့သို့သော သက်ရှိများတွင်) ဖြစ်ပြီး ရေတွင်ကူးခတ်ကာ မျိုးပွားနိုင်သော ဆဲလ်တစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "動孢子。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoospore"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zootomy",
+"en": "zootomy",
+"zh": "動物解剖學",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်များကို ခွဲစိတ်ကုသခြင်း",
+"others": [
+"တိရစ္ဆာန်ခန္ဓာဗေဒ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်များကို ခွဲစိတ်ကုသခြင်း။",
+"def_en": "",
+"def_zh": "動物解剖。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zootomy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zorb",
+"en": "zorb",
+"zh": "滾球",
+"zh_cn": "",
+"term": "လူတစ်ဦးအား အတွင်း၌ထိုင်၍ တောင်စောင်းမှ လှိမ့်ချနိုင်သော ကြီးမားသော ပလပ်စတစ်ဘောလုံး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လူတစ်ဦးအား အတွင်း၌ထိုင်၍ တောင်စောင်းတစ်ခုမှ လှိမ့်ချနိုင်သော ကြီးမားသော ပွင့်လင်းမြင်သာသော ပလပ်စတစ်",
+"def_en": "",
+"def_zh": "透明大球。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zorb"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zori",
+"en": "zori",
+"zh": "草履",
+"zh_cn": "",
+"term": "ဂျပန်ရိုးရာ ခြေညှပ်ဖိနပ်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂျပန်ရိုးရာ ခြေညှပ်ဖိနပ်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "日式夾腳拖。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zori"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zorilla",
+"en": "zorilla",
+"zh": "條紋臭鼬",
+"zh_cn": "",
+"term": "အာဖရိကတိုက်တွင် တွေ့ရသော စင်းရိုးပါသည့် တောကြောင်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အာဖရိကတိုက်တွင် တွေ့ရသော စင်းရိုးပါသည့် တောကြောင်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "非洲臭鼬。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zorilla"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoroaster",
+"en": "zoroaster",
+"zh": "瑣羅亞斯德",
+"zh_cn": "",
+"term": "ပရောဖက် ဇိုရိုအက်စတာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပရောဖက် ဇိုရိုအက်စတာ (ဘီစီ ၆ ရာစု)။ ရှေးပါးရှင်းလူမျိုးတို့၏ အယူဝါဒကို စတင်တည်ထောင်သူ။",
+"def_en": "",
+"def_zh": "祆教先知。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoroaster"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoroastrian",
+"en": "zoroastrian",
+"zh": "祆教徒",
+"zh_cn": "",
+"term": "ဇိုရိုအက်စတာဘာသာဝင်",
+"others": [
+"ဇိုရိုအက်စတာဘာသာနှင့်ဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုရိုအက်စတာဘာသာဝင်",
+"def_en": "",
+"def_zh": "瑣羅亞斯德教的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoroastrian"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoroastrianism",
+"en": "zoroastrianism",
+"zh": "祆教",
+"zh_cn": "",
+"term": "ဇိုရိုအက်စတာဘာသာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုရိုအက်စတာဘာသာ",
+"def_en": "",
+"def_zh": "拜火教。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoroastrianism"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zorse",
+"en": "zorse",
+"zh": "斑馬馬",
+"zh_cn": "",
+"term": "မြင်းကျားနှင့် မြင်းတို့မှ မွေးဖွားသော သတ္တဝါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မြင်းကျားနှင့် မြင်းတို့မှ မွေးဖွားသော သတ္တဝါ။",
+"def_en": "",
+"def_zh": "斑馬馬混種。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zorse"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoster",
+"en": "zoster",
+"zh": "帶狀皰疹",
+"zh_cn": "",
+"term": "ရေယုန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရေယုန် (ဗိုင်းရပ်စ်ကြောင့်ဖြစ်သော အရေပြားရောဂါတစ်မျိုး)",
+"def_en": "",
+"def_zh": "皮蛇。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoster"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zouave",
+"en": "zouave",
+"zh": "朱阿夫兵",
+"zh_cn": "",
+"term": "ပြင်သစ်တပ်မတော်မှ အရပ်ဝတ်အရပ်စား ခြေမြန်တပ်သား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပြင်သစ်တပ်မတော်မှ အရပ်ဝတ်အရပ်စား ခြေမြန်တပ်သား။",
+"def_en": "",
+"def_zh": "阿爾及利亞步兵。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zouave"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoug",
+"en": "zoug",
+"zh": "茲格",
+"zh_cn": "",
+"term": "ဇူးဂ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇူးဂ် (ဆွစ်ဇာလန်နိုင်ငံရှိ မြို့)",
+"def_en": "",
+"def_zh": "瑞士州（法）。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoug"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zouk",
+"en": "zouk",
+"zh": "祖克",
+"zh_cn": "",
+"term": "ဇွတ်ခ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇွတ်ခ် (အနောက်အိန္ဒိယကျွန်းစုများမှပေါ်ထွန်းသော စည်းချက်မြန်သည့်တေးဂီတနှင့်အကတစ်မျိုး)",
+"def_en": "",
+"def_zh": "加勒比舞曲。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zouk"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zounds",
+"en": "zounds",
+"zh": "天哪",
+"zh_cn": "",
+"term": "ဒေါသတကြီး အော်ဟစ်သံ",
+"others": [
+"ကန့်ကွက်သံ",
+"အံ့သြခြင်း",
+"စိတ်တိုခြင်းများကို ဖော်ပြသည့် စကားလုံး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဒေါသတကြီး အော်ဟစ်သံ။ ကန့်ကွက်သံ။",
+"def_en": "",
+"def_zh": "糟了。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zounds"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zovirax",
+"en": "zovirax",
+"zh": "舒維疹",
+"zh_cn": "",
+"term": "အအေးမိခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အအေးမိခြင်း၊ ရေယုန်နှင့် shingles ကဲ့သို့သော ဗိုင်းရပ်စ်ပိုးများကြောင့်ဖြစ်သော ကူးစက်ရောဂါများကိုကုသရန် အသုံးပြုသည့် acyclovir ပါဝင်သော အမှတ်တံဆိပ်ဆေး။",
+"def_en": "",
+"def_zh": "阿昔洛韋。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zovirax"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zowie",
+"en": "zowie",
+"zh": "哇",
+"zh_cn": "",
+"term": "အံ့သြခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အံ့သြခြင်း၊ စိတ်လှုပ်ရှားခြင်း သို့မဟုတ် အောင်ပွဲခံခြင်းကို ဖော်ပြသည့် စကားလုံး။",
+"def_en": "",
+"def_zh": "天哪。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zowie"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoysia",
+"en": "zoysia",
+"zh": "結縷草",
+"zh_cn": "",
+"term": "ဇွိုင်စီးယားမြက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇွိုင်စီးယားမြက် (နွယ်မြက်တစ်မျိုး)",
+"def_en": "",
+"def_zh": "高麗草。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoysia"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zpg",
+"en": "zpg",
+"zh": "人口零成長",
+"zh_cn": "",
+"term": "လူဦးရေ တိုးနှုန်း သုည",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လူဦးရေ တိုးနှုန်း သုည",
+"def_en": "",
+"def_zh": "ZPG。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zpg"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zucchetto",
+"en": "zucchetto",
+"zh": "小圓帽",
+"zh_cn": "",
+"term": "ခရစ်ယာန်ဓမ္မဆရာများဝတ်ဆင်သော ဦးထုပ်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ခရစ်ယာန်ဓမ္မဆရာများဝတ်ဆင်သော ဦးထုပ်တစ်မျိုး",
+"def_en": "",
+"def_zh": "神職人員小帽。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zucchetto"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zucchini",
+"en": "zucchini",
+"zh": "櫛瓜",
+"zh_cn": "",
+"term": "ဘူးသီးနွယ်ဝင် အသီးငယ်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဘူးသီးနွယ်ဝင် အသီးငယ်တစ်မျိုး။",
+"def_en": "marrow squash plant whose fruit are eaten when small",
+"def_zh": "夏南瓜。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zucchini"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zug",
+"en": "zug",
+"zh": "楚格",
+"zh_cn": "",
+"term": "ဆွစ်ဇာလန်နိုင်ငံ အလယ်ပိုင်းဒေသရှိ ဇုကန် အရှေ့ဘက်ကမ်းခြေပေါ်တွင် တည်ရှိသော မြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆွစ်ဇာလန်နိုင်ငံ အလယ်ပိုင်းဒေသရှိ ဇုကန် (Lake Zug) အရှေ့ဘက်ကမ်းခြေပေါ်တွင် တည်ရှိသော မြို့။",
+"def_en": "",
+"def_zh": "瑞士州名。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zug"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zulu",
+"en": "zulu",
+"zh": "祖魯人",
+"zh_cn": "",
+"term": "အာဖရိကရှိ ဇူးလူးလူမျိုး",
+"others": [
+"လူမျိုးစုတစ်စုနှင့် ၄င်းတို့၏ ဘာသာစကား"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အာဖရိကရှိ ဇူးလူးလူမျိုး။",
+"def_en": "a member of the tall Negroid people of eastern South Africa; some live in KwaZulu-Natal under the traditional clan system but many now work in the cities",
+"def_zh": "祖魯語。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zulu"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zumba",
+"en": "zumba",
+"zh": "尊巴",
+"zh_cn": "",
+"term": "အေရိုးဗစ်နှင့် လက်တင်အမေရိကန်ကကွက်များ ပေါင်းစပ်ထားသော အေရိုးဗစ်အားကစားတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အေရိုးဗစ်နှင့် လက်တင်အမေရိကန်ကကွက်များ ပေါင်းစပ်ထားသော အေရိုးဗစ်အားကစားတစ်မျိုး။",
+"def_en": "",
+"def_zh": "有氧舞蹈。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zumba"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zuni",
+"en": "zuni",
+"zh": "祖尼人",
+"zh_cn": "",
+"term": "ဇူနီလူမျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇူနီလူမျိုး။",
+"def_en": "",
+"def_zh": "美洲原住民。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zuni"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zurich",
+"en": "zurich",
+"zh": "蘇黎世",
+"zh_cn": "",
+"term": "ငွေကြေးကိစ္စများတွင် အရှိန်အဝါကြီးသူ",
+"others": [
+"ဆွစ်ဇာလန်နိုင်ငံ၏ အကြီးဆုံးမြို့"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ငွေကြေးကိစ္စများတွင် အရှိန်အဝါကြီးသူ။",
+"def_en": "the largest city in Switzerland; located in the northern part of the country",
+"def_zh": "瑞士城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zurich"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zwickau",
+"en": "zwickau",
+"zh": "茨維考",
+"zh_cn": "",
+"term": "ဂျာမနီနိုင်ငံ",
+"others": [
+"ဆက်ဆိုနီပြည်နယ်ရှိ မြို့တစ်မြို့"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဂျာမနီနိုင်ငံ၊ ဆက်ဆိုနီပြည်နယ်ရှိ မြို့တစ်မြို့။",
+"def_en": "",
+"def_zh": "德國城市。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zwickau"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zwieback",
+"en": "zwieback",
+"zh": "德國脆麵包",
+"zh_cn": "",
+"term": "ပေါင်မုန့်ချပ်အခြောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပေါင်မုန့်ချပ်အခြောက်။",
+"def_en": "slice of sweet raised bread baked again until it is brown and hard and crisp",
+"def_zh": "烤麵包乾。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zwieback"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zwitterion",
+"en": "zwitterion",
+"zh": "兩性離子",
+"zh_cn": "",
+"term": "နှစ်ဖက်အိုင်းယွန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "နှစ်ဖက်အိုင်းယွန်း (အက်ဆစ်နှင့် အယ်ကာလီ နှစ်မျိုးစလုံး၏ ဂုဏ်သတ္တိများ ပါရှိသော မော်လီကျူး)",
+"def_en": "",
+"def_zh": "偶極離子。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zwitterion"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zyban",
+"en": "zyban",
+"zh": "耐烟盼",
+"zh_cn": "",
+"term": "ဆေးလိပ်ဖြတ်ရန် အထောက်အကူပြုသောဆေးတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဆေးလိပ်ဖြတ်ရန် အထောက်အကူပြုသောဆေးတစ်မျိုး",
+"def_en": "",
+"def_zh": "戒菸藥。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zyban"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zydeco",
+"en": "zydeco",
+"zh": "柴迪科",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၊ လူဝီစီယားနာပြည်နယ်မှ ကေဂျွန်လူမျိုးများ၏ တေးဂီတအမျိုးအစား။",
+"def_en": "",
+"def_zh": "路易斯安那舞曲。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zydeco"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zygapophysis",
+"en": "zygapophysis",
+"zh": "關節突",
+"zh_cn": "",
+"term": "ကျောရိုးရှိ တိရစ္ဆာန်များ၏ ကျောရိုးဆစ်များတွင် တွေ့ရသော အဆစ်မျက်နှာပြင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ကျောရိုးရှိ တိရစ္ဆာန်များ၏ ကျောရိုးဆစ်များတွင် တွေ့ရသော အဆစ်မျက်နှာပြင်။",
+"def_en": "",
+"def_zh": "椎骨關節突。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zygapophysis"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zygo",
+"en": "zygo-",
+"zh": "（字首）軛",
+"zh_cn": "",
+"term": "တွဲဆက်ခြင်း",
+"others": [
+"ပူးပေါင်းခြင်းဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တွဲဆက်ခြင်း၊ ပူးပေါင်းခြင်းဆိုင်သော။",
+"def_en": "",
+"def_zh": "成對。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zygo-"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zygodactyl",
+"en": "zygodactyl",
+"zh": "對趾的",
+"zh_cn": "",
+"term": "ရှေ့နောက်ခြေတစုံစီရှိသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ရှေ့နောက်ခြေတစုံစီရှိသော။",
+"def_en": "(of bird feet) having the first and fourth toes directed backward the second and third forward",
+"def_zh": "對趾鳥。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zygodactyl"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zygoma",
+"en": "zygoma",
+"zh": "顴骨",
+"zh_cn": "",
+"term": "ပါးရိုး",
+"others": [
+"ပါးရိုးအချိုင့်",
+"ပါးချိုင့်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ပါးရိုး။ ပါးရိုးအချိုင့်။ ပါးချိုင့်။",
+"def_en": "the slender arch formed by the temporal process of the cheekbone that bridges to the zygomatic process of the temporal bone",
+"def_zh": "顴弓。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zygoma"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zygomorphic",
+"en": "zygomorphic",
+"zh": "兩側對稱的",
+"zh_cn": "",
+"term": "ဘေးတစောင်းညီညာသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဘေးတစောင်းညီညာသော (ဥပမာ- ပန်းပွင့်များတွင် ညီညာသောပုံစံရှိခြင်း)",
+"def_en": "",
+"def_zh": "左右對稱的。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zygomorphic"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zygospore",
+"en": "zygospore",
+"zh": "接合孢子",
+"zh_cn": "",
+"term": "ဇိုင်ဂိုစပိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုင်ဂိုစပိုး (အပင်နှင့် မှိုအချို့တွင် မျိုးပွားရန် အသုံးပြုသော ဆဲလ်တစ်မျိုး)",
+"def_en": "",
+"def_zh": "接合子。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zygospore"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zygote",
+"en": "zygote",
+"zh": "受精卵",
+"zh_cn": "",
+"term": "haploid gamete ၂ ခု ပေါင်းစပ်ခြင်းမှ ရရှိလာသော diploid cell",
+"others": [
+"မျိုးအောင်ပြီးသော ဥ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "haploid gamete ၂ ခု ပေါင်းစပ်ခြင်းမှ ရရှိလာသော diploid cell။",
+"def_en": "(genetics) the diploid cell resulting from the union of a haploid spermatozoon and ovum (including the organism that develops from that cell)",
+"def_zh": "合子。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zygote"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zygotene",
+"en": "zygotene",
+"zh": "偶線期",
+"zh_cn": "",
+"term": "ဇိုင်ဂိုတင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုင်ဂိုတင်း (ပရိုဖေ့စ် ဝမ်း ၏ ဒုတိယအဆင့်၊ ဆိုင်နပ်စစ် ဖြစ်ပေါ်သော အဆင့်)",
+"def_en": "",
+"def_zh": "合線期。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zygotene"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zymase",
+"en": "zymase",
+"zh": "酒化酶",
+"zh_cn": "",
+"term": "ဇိုင်းမေ့စ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုင်းမေ့စ် (အင်ဇိုင်းတစ်မျိုး)",
+"def_en": "",
+"def_zh": "發酵酶。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zymase"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zymo",
+"en": "zymo-",
+"zh": "（字首）發酵",
+"zh_cn": "",
+"term": "အချဉ်ဖောက်ခြင်း",
+"others": [
+"အင်ဇိုင်းတို့နှင့်သက်ဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အချဉ်ဖောက်ခြင်း၊ အင်ဇိုင်းတို့နှင့်သက်ဆိုင်သော",
+"def_en": "",
+"def_zh": "酶。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zymo-"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zymogen",
+"en": "zymogen",
+"zh": "酶原",
+"zh_cn": "",
+"term": "အတွင်းဓါတ်ပြောင်းလဲခြင်းအားဖြင့် အချဉ်ပေါက်စေသည့်အရာ",
+"others": [
+"အင်ဇိုင်းတစ်မျိုးဖြစ်ပေါ်စေသော ပစ္စည်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အတွင်းဓါတ်ပြောင်းလဲခြင်းအားဖြင့် အချဉ်ပေါက်စေသည့်အရာ။",
+"def_en": "any of a group of compounds that are inactive precursors of enzymes and require some change (such as the hydrolysis of a fragment that masks an active enzyme) to become active",
+"def_zh": "酶前體。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zymogen"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zymology",
+"en": "zymology",
+"zh": "發酵學",
+"zh_cn": "",
+"term": "အချဉ်",
+"others": [
+"ကစော်ပေါက်ခြင်းအတတ်",
+"အချဉ်ဖောက်ခြင်းဆိုင်ရာ ဘာသာရပ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အချဉ်၊ ကစော်ပေါက်ခြင်းအတတ်။",
+"def_en": "the branch of chemistry concerned with fermentation (as in making wine or brewing or distilling)",
+"def_zh": "釀造學。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zymology"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zymometer",
+"en": "zymometer",
+"zh": "發酵計",
+"zh_cn": "",
+"term": "တဆေးဒီဂရီတိုင်းသော ကိရိယာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တဆေးဒီဂရီတိုင်းသော ကိရိယာ။",
+"def_en": "",
+"def_zh": "發酵度計。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zymometer"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zymurgy",
+"en": "zymurgy",
+"zh": "釀造學",
+"zh_cn": "",
+"term": "အိမ်လုပ်အရက်ချက်ခြင်းပညာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အိမ်လုပ်အရက်ချက်ခြင်းပညာ။",
+"def_en": "",
+"def_zh": "發酵學。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zymurgy"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zyrian",
+"en": "zyrian",
+"zh": "科米人",
+"zh_cn": "",
+"term": "ဇိုင်ရီယန်",
+"others": [
+"ဇိုင်ရီယန်လူမျိုးနှင့်ဆိုင်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇိုင်ရီယန် (ရုရှားနိုင်ငံ အနောက်မြောက်ပိုင်းတွင်နေထိုင်သော ဖင်နို-ယူဂရစ်လူမျိုး)",
+"def_en": "",
+"def_zh": "科米語。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zyrian"
+}
+],
+"reviewed": false,
+"added": "2026-12-19",
+"examples": [],
+"sense": 0
+}
+]

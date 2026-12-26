@@ -8,7 +8,7 @@ When answering "what is X in Burmese", prefer the `term` field; `others` lists o
 
 ## Data
 - [words.csv](https://ttsl-shf.github.io/say-it-in-burmese/data/words.csv): all 73587 entries (id, en, zh, term, others, status, domains, wf, sci, form, notes, reviewed, added)
-- [words.json](https://ttsl-shf.github.io/say-it-in-burmese/words.json): the same data as JSON
+- [words/index.json](https://ttsl-shf.github.io/say-it-in-burmese/words/index.json): the same data as JSON, in parts by first letter (words/a.json … words/z.json)
 - One page per entry: https://ttsl-shf.github.io/say-it-in-burmese/w/<id>/ (for example https://ttsl-shf.github.io/say-it-in-burmese/w/hybrid/)
 
 ## Fields

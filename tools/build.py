@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Check the data, then build everything that comes from words.json.
+"""Check the data, then build everything that comes from the word list (words/).
 
 Run from the repository root:  python3 tools/build.py
-  1. tools/check.py   checks words.json, sorts it, rebuilds data/words.csv
+  1. tools/check.py   checks words/, sorts it, rebuilds data/words.csv
   2. tools/static_pages.py  plain HTML for search engines and AI: w/<id>/ (one page per
                       entry), f/<field>/ (one per field), about/ (needs Playwright),
                       llms.txt, head tags and footer links in index.html, sitemap.xml
@@ -27,7 +27,7 @@ e = lambda s: html.escape(str(s or ""), quote=True)
 def main():
     r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "check.py")])
     if r.returncode: sys.exit(r.returncode)
-    W = json.load(open(os.path.join(ROOT, "words.json"), encoding="utf-8"))
+    sys.path.insert(0, os.path.join(ROOT, "tools")); import words; W = words.load()
     sys.path.insert(0, os.path.join(ROOT, "tools"))
     import static_pages
     static_pages.build(W)
