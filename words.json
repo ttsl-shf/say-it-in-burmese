@@ -9583,7 +9583,7 @@
 {
 "id": "ac",
 "en": "AC (air conditioner)",
-"zh": "",
+"zh": "冷氣",
 "zh_cn": "",
 "term": "အေစီ",
 "others": [
@@ -9965,7 +9965,7 @@
 {
 "id": "academy",
 "en": "academy",
-"zh": "",
+"zh": "學院",
 "zh_cn": "",
 "term": "အကယ်ဒမီ",
 "others": [
@@ -19796,7 +19796,7 @@
 {
 "id": "action-film",
 "en": "action (film)",
-"zh": "",
+"zh": "動作片",
 "zh_cn": "",
 "term": "အက်ရှင်",
 "others": [],
@@ -44287,7 +44287,7 @@
 {
 "id": "aids",
 "en": "AIDS",
-"zh": "",
+"zh": "愛滋病",
 "zh_cn": "",
 "term": "ကိုယ်ခံအားကျဆင်းမှုရောဂါ",
 "others": [
@@ -70281,7 +70281,7 @@
 {
 "id": "amomum-corynostachym",
 "en": "amomum corynostachym",
-"zh": "",
+"zh": "砂仁類",
 "term": "ဂုံမင်း",
 "status": "rec",
 "domains": [
@@ -141804,7 +141804,7 @@
 {
 "id": "auricle",
 "en": "auricle",
-"zh": "",
+"zh": "耳廓",
 "zh_cn": "",
 "term": "နားရွက်",
 "others": [
@@ -145685,7 +145685,7 @@
 {
 "id": "automatic",
 "en": "automatic",
-"zh": "",
+"zh": "自動的",
 "zh_cn": "",
 "term": "အော်တိုမက်တစ်",
 "others": [
@@ -156414,7 +156414,7 @@
 {
 "id": "back",
 "en": "back",
-"zh": "",
+"zh": "背",
 "zh_cn": "",
 "term": "ကျော",
 "others": [
@@ -165841,7 +165841,7 @@
 {
 "id": "ball-football",
 "en": "ball (football)",
-"zh": "",
+"zh": "球",
 "zh_cn": "",
 "term": "ဘော",
 "others": [
@@ -179391,7 +179391,7 @@
 {
 "id": "basil-leaf",
 "en": "basil leaf",
-"zh": "",
+"zh": "羅勒葉",
 "term": "ပင်စိမ်းရွက်",
 "status": "rec",
 "domains": [
@@ -179422,7 +179422,7 @@
 {
 "id": "basil-seed",
 "en": "basil seed",
-"zh": "",
+"zh": "羅勒籽",
 "term": "ပင်စိမ်းစေ့",
 "status": "rec",
 "domains": [
@@ -183166,7 +183166,7 @@
 {
 "id": "battery",
 "en": "battery",
-"zh": "",
+"zh": "電池",
 "zh_cn": "",
 "term": "ဓာတ်ခဲ",
 "others": [
@@ -184638,7 +184638,7 @@
 {
 "id": "bay-laurel-leaf",
 "en": "bay laurel leaf",
-"zh": "",
+"zh": "月桂葉",
 "term": "ကရဝေးရွက်",
 "status": "rec",
 "domains": [
@@ -184677,7 +184677,7 @@
 {
 "id": "bay-leaf",
 "en": "bay leaf",
-"zh": "",
+"zh": "月桂葉",
 "term": "ကရဝေး",
 "status": "rec",
 "domains": [
@@ -186793,7 +186793,7 @@
 {
 "id": "bean-curd",
 "en": "bean curd",
-"zh": "",
+"zh": "豆腐",
 "term": "ပဲပြား",
 "status": "rec",
 "domains": [
@@ -186867,7 +186867,7 @@
 {
 "id": "bean-sprouts",
 "en": "bean sprouts",
-"zh": "",
+"zh": "豆芽",
 "term": "ပဲပင်ပေါက်",
 "status": "rec",
 "domains": [
@@ -210651,7 +210651,7 @@
 {
 "id": "bicycle",
 "en": "bicycle",
-"zh": "",
+"zh": "腳踏車",
 "zh_cn": "",
 "term": "စက်ဘီး",
 "others": [
@@ -213192,7 +213192,7 @@
 {
 "id": "bike",
 "en": "bike",
-"zh": "",
+"zh": "腳踏車",
 "zh_cn": "",
 "term": "ဘိုက်ခ်",
 "others": [
@@ -227084,7 +227084,7 @@
 {
 "id": "black-cumin",
 "en": "black cumin",
-"zh": "",
+"zh": "黑種草籽",
 "term": "ဇီယာစေ့ အနက်",
 "status": "rec",
 "domains": [
@@ -227247,7 +227247,7 @@
 {
 "id": "black-pepper",
 "en": "black pepper",
-"zh": "",
+"zh": "黑胡椒",
 "term": "ငရုတ်ကောင်းစေ့ (အနက်)",
 "status": "rec",
 "domains": [
@@ -234981,7 +234981,7 @@
 {
 "id": "blog",
 "en": "blog",
-"zh": "",
+"zh": "部落格",
 "zh_cn": "",
 "term": "ဘလော့ဂ်",
 "others": [],
@@ -238576,7 +238576,7 @@
 {
 "id": "blue-phaseolus",
 "en": "blue phaseolus",
-"zh": "",
+"zh": "藍菜豆",
 "term": "စွန်တာပြာ",
 "status": "rec",
 "domains": [
@@ -243929,7 +243929,7 @@
 {
 "id": "body-of-a-vehicle",
 "en": "body (of a vehicle)",
-"zh": "",
+"zh": "車身",
 "zh_cn": "",
 "term": "ဘောဒီ",
 "others": [],
@@ -247839,7 +247839,7 @@
 {
 "id": "bomb",
 "en": "bomb",
-"zh": "",
+"zh": "炸彈",
 "zh_cn": "",
 "term": "ဗုံး",
 "others": [
@@ -269335,7 +269335,7 @@
 {
 "id": "breast",
 "en": "breast",
-"zh": "",
+"zh": "乳房",
 "zh_cn": "",
 "term": "ရင်ဘတ်",
 "others": [
@@ -274601,7 +274601,7 @@
 {
 "id": "brinjal",
 "en": "brinjal (egg plant), aubergine",
-"zh": "",
+"zh": "茄子",
 "term": "ခရမ်းသီး",
 "status": "rec",
 "domains": [
@@ -290367,7 +290367,7 @@
 {
 "id": "bumper",
 "en": "bumper",
-"zh": "",
+"zh": "保險桿",
 "zh_cn": "",
 "term": "ဘမ်ပါ",
 "others": [
@@ -292757,7 +292757,7 @@
 {
 "id": "burger",
 "en": "burger",
-"zh": "",
+"zh": "漢堡",
 "zh_cn": "",
 "term": "ဘာဂာ",
 "others": [
@@ -297793,7 +297793,7 @@
 {
 "id": "butter-bean",
 "en": "butter bean",
-"zh": "",
+"zh": "皇帝豆",
 "term": "ထောပတ်ပဲ",
 "status": "rec",
 "domains": [
@@ -303994,7 +303994,7 @@
 {
 "id": "cactus",
 "en": "cactus",
-"zh": "",
+"zh": "仙人掌",
 "zh_cn": "",
 "term": "ရှားစောင်း",
 "others": [
@@ -315734,7 +315734,7 @@
 {
 "id": "cancel",
 "en": "cancel",
-"zh": "",
+"zh": "取消",
 "zh_cn": "",
 "term": "ပယ်ဖျက်",
 "others": [
@@ -315980,7 +315980,7 @@
 {
 "id": "cancer",
 "en": "cancer",
-"zh": "",
+"zh": "癌症",
 "zh_cn": "",
 "term": "ကင်ဆာ",
 "others": [
@@ -317658,7 +317658,7 @@
 {
 "id": "canine",
 "en": "canine",
-"zh": "",
+"zh": "犬齒",
 "zh_cn": "",
 "term": "အစွယ်",
 "others": [
@@ -321010,7 +321010,7 @@
 {
 "id": "cap-hat",
 "en": "cap (hat)",
-"zh": "",
+"zh": "鴨舌帽",
 "zh_cn": "",
 "term": "ကက်",
 "others": [
@@ -324686,7 +324686,7 @@
 {
 "id": "car",
 "en": "car",
-"zh": "",
+"zh": "汽車",
 "zh_cn": "",
 "term": "ကား",
 "others": [
@@ -325661,7 +325661,7 @@
 {
 "id": "caraway-seed",
 "en": "caraway seed",
-"zh": "",
+"zh": "葛縷子籽",
 "term": "ကရဝေးစေ့",
 "status": "rec",
 "domains": [
@@ -325992,7 +325992,7 @@
 {
 "id": "carbine",
 "en": "carbine",
-"zh": "",
+"zh": "卡賓槍",
 "zh_cn": "",
 "term": "ကာဘိုင်",
 "others": [
@@ -327930,7 +327930,7 @@
 {
 "id": "cardamom-seed",
 "en": "cardamom seed",
-"zh": "",
+"zh": "荳蔻籽",
 "term": "ဖာလာစေ့",
 "status": "rec",
 "domains": [
@@ -334903,7 +334903,7 @@
 {
 "id": "cartoon",
 "en": "cartoon",
-"zh": "",
+"zh": "卡通",
 "zh_cn": "",
 "term": "ကာတွန်း",
 "others": [
@@ -339471,7 +339471,7 @@
 {
 "id": "catalogue",
 "en": "catalogue",
-"zh": "",
+"zh": "目錄",
 "zh_cn": "",
 "term": "ကက်တလော့",
 "others": [
@@ -348296,7 +348296,7 @@
 {
 "id": "cell-phone",
 "en": "cell phone",
-"zh": "",
+"zh": "手機",
 "zh_cn": "",
 "term": "ဆဲလ်ဖုန်း",
 "others": [
@@ -351333,7 +351333,7 @@
 {
 "id": "centre",
 "en": "centre",
-"zh": "",
+"zh": "中心",
 "zh_cn": "",
 "term": "စင်တာ",
 "others": [
@@ -352073,7 +352073,7 @@
 {
 "id": "century",
 "en": "century",
-"zh": "",
+"zh": "世紀",
 "zh_cn": "",
 "term": "စင်ကျူရီ",
 "others": [
@@ -373899,7 +373899,7 @@
 {
 "id": "chick-pea",
 "en": "chick pea",
-"zh": "",
+"zh": "鷹嘴豆",
 "term": "ကုလားပဲ",
 "status": "rec",
 "domains": [
@@ -376321,7 +376321,7 @@
 {
 "id": "chilli",
 "en": "chilli",
-"zh": "",
+"zh": "辣椒",
 "term": "ငရုတ်သီး",
 "status": "rec",
 "domains": [
@@ -376657,7 +376657,7 @@
 {
 "id": "chilly",
 "en": "chilly, chilli",
-"zh": "",
+"zh": "辣椒",
 "term": "ငရုတ်သီး",
 "status": "rec",
 "domains": [
@@ -378116,7 +378116,7 @@
 {
 "id": "chinese-potato",
 "en": "Chinese potato",
-"zh": "",
+"zh": "山藥",
 "term": "စိမ်းစားဥ",
 "status": "rec",
 "domains": [
@@ -406975,7 +406975,7 @@
 {
 "id": "clinic",
 "en": "clinic",
-"zh": "",
+"zh": "診所",
 "zh_cn": "",
 "term": "ဆေးခန်း",
 "others": [
@@ -422537,7 +422537,7 @@
 {
 "id": "coffee",
 "en": "coffee",
-"zh": "",
+"zh": "咖啡",
 "zh_cn": "",
 "term": "ကော်ဖီ",
 "others": [
@@ -427377,7 +427377,7 @@
 {
 "id": "collar",
 "en": "collar",
-"zh": "",
+"zh": "衣領",
 "zh_cn": "",
 "term": "ကော်လာ",
 "others": [
@@ -428460,7 +428460,7 @@
 {
 "id": "college",
 "en": "college",
-"zh": "",
+"zh": "學院",
 "zh_cn": "",
 "term": "ကောလိပ်",
 "others": [
@@ -439193,7 +439193,7 @@
 {
 "id": "communist",
 "en": "communist",
-"zh": "",
+"zh": "共產黨員",
 "zh_cn": "",
 "term": "ကွန်မြူနစ်",
 "others": [
@@ -452427,7 +452427,7 @@
 {
 "id": "conference",
 "en": "conference",
-"zh": "",
+"zh": "會議",
 "zh_cn": "",
 "term": "ညီလာခံ",
 "others": [
@@ -456911,7 +456911,7 @@
 {
 "id": "conima-leaves",
 "en": "conima leaves, concinna leaves",
-"zh": "",
+"zh": "藤金合歡葉",
 "term": "ဆူးပုတ်ရွက်",
 "status": "rec",
 "domains": [
@@ -533168,7 +533168,7 @@
 {
 "id": "cycle-motorcycle",
 "en": "cycle (motorcycle)",
-"zh": "",
+"zh": "機車",
 "zh_cn": "",
 "term": "ဆိုင်ကယ်",
 "others": [],
@@ -572447,7 +572447,7 @@
 {
 "id": "democracy",
 "en": "democracy",
-"zh": "",
+"zh": "民主",
 "zh_cn": "",
 "term": "ဒီမိုကရေစီ",
 "others": [
@@ -611132,7 +611132,7 @@
 {
 "id": "director",
 "en": "director",
-"zh": "",
+"zh": "導演",
 "zh_cn": "",
 "term": "ညွှန်ကြားရေးမှူး",
 "others": [
@@ -635704,7 +635704,7 @@
 {
 "id": "doctor",
 "en": "doctor",
-"zh": "",
+"zh": "醫生",
 "zh_cn": "",
 "term": "ဆရာဝန်",
 "others": [
@@ -639408,7 +639408,7 @@
 {
 "id": "dollar",
 "en": "dollar",
-"zh": "",
+"zh": "美元",
 "zh_cn": "",
 "term": "ဒေါ်လာ",
 "others": [
@@ -680139,7 +680139,7 @@
 {
 "id": "ecg",
 "en": "ECG",
-"zh": "",
+"zh": "心電圖",
 "zh_cn": "",
 "term": "နှလုံးလှိုင်း",
 "others": [
@@ -699280,7 +699280,7 @@
 {
 "id": "elephant-grans-fruit",
 "en": "elephant grans fruit",
-"zh": "",
+"zh": "象草果",
 "term": "ကိုင်းဥ",
 "status": "rec",
 "domains": [
@@ -716661,7 +716661,7 @@
 {
 "id": "engine",
 "en": "engine",
-"zh": "",
+"zh": "引擎",
 "zh_cn": "",
 "term": "စက်",
 "others": [
@@ -716705,7 +716705,7 @@
 {
 "id": "engineer",
 "en": "engineer",
-"zh": "",
+"zh": "工程師",
 "zh_cn": "",
 "term": "အင်ဂျင်နီယာ",
 "others": [
@@ -746560,7 +746560,7 @@
 {
 "id": "euro",
 "en": "euro",
-"zh": "",
+"zh": "歐元",
 "zh_cn": "",
 "term": "ယူရို",
 "others": [
@@ -825298,7 +825298,7 @@
 {
 "id": "flower-reproductive-structure",
 "en": "flower (reproductive structure)",
-"zh": "",
+"zh": "花",
 "zh_cn": "",
 "term": "ပန်း",
 "others": [
@@ -888551,7 +888551,7 @@
 {
 "id": "gear",
 "en": "gear",
-"zh": "",
+"zh": "齒輪",
 "zh_cn": "",
 "term": "ဂီယာ",
 "others": [
@@ -927330,7 +927330,7 @@
 {
 "id": "grade",
 "en": "grade",
-"zh": "",
+"zh": "年級",
 "zh_cn": "",
 "term": "ဂရိတ်",
 "others": [
@@ -950241,7 +950241,7 @@
 {
 "id": "guitar",
 "en": "guitar",
-"zh": "",
+"zh": "吉他",
 "zh_cn": "",
 "term": "ဂီတာ",
 "others": [
@@ -955029,7 +955029,7 @@
 {
 "id": "gym",
 "en": "gym",
-"zh": "",
+"zh": "健身房",
 "zh_cn": "",
 "term": "ဂျင်မ်",
 "others": [
@@ -958102,7 +958102,7 @@
 {
 "id": "hack",
 "en": "hack",
-"zh": "",
+"zh": "駭入",
 "zh_cn": "",
 "term": "ဟက်",
 "others": [
@@ -958299,7 +958299,7 @@
 {
 "id": "hacker",
 "en": "hacker",
-"zh": "",
+"zh": "駭客",
 "zh_cn": "",
 "term": "ဟက်ကာ",
 "others": [
@@ -964655,7 +964655,7 @@
 {
 "id": "hall",
 "en": "hall",
-"zh": "",
+"zh": "大廳",
 "zh_cn": "",
 "term": "ခန်းမ",
 "others": [
@@ -1013146,7 +1013146,7 @@
 {
 "id": "hip-hop",
 "en": "hip hop",
-"zh": "",
+"zh": "嘻哈",
 "zh_cn": "",
 "term": "ဟဟ်ဟော့",
 "others": [],
@@ -1016406,7 +1016406,7 @@
 {
 "id": "hiv",
 "en": "HIV",
-"zh": "",
+"zh": "愛滋病毒",
 "zh_cn": "",
 "term": "အိတ်ချ်အိုင်ဗွီ",
 "others": [
@@ -1063238,7 +1063238,7 @@
 {
 "id": "idol",
 "en": "idol",
-"zh": "",
+"zh": "偶像",
 "zh_cn": "",
 "term": "အိုင်ဒိုးလ်",
 "others": [
@@ -1093339,7 +1093339,7 @@
 {
 "id": "indian-nightshade",
 "en": "Indian nightshade",
-"zh": "",
+"zh": "印度茄",
 "term": "ခရမ်းကစော့သီး",
 "status": "rec",
 "domains": [
@@ -1117127,7 +1117127,7 @@
 {
 "id": "inspector",
 "en": "inspector",
-"zh": "",
+"zh": "督察",
 "zh_cn": "",
 "term": "စစ်ဆေးရေးမှူး",
 "others": [
@@ -1156922,7 +1156922,7 @@
 {
 "id": "jeans",
 "en": "jeans",
-"zh": "",
+"zh": "牛仔褲",
 "zh_cn": "",
 "term": "ဂျင်း",
 "others": [
@@ -1158549,7 +1158549,7 @@
 {
 "id": "jersey",
 "en": "jersey",
-"zh": "",
+"zh": "球衣",
 "zh_cn": "",
 "term": "ဂျာဆီ",
 "others": [
@@ -1187857,7 +1187857,7 @@
 {
 "id": "kilometre",
 "en": "kilometre",
-"zh": "",
+"zh": "公里",
 "zh_cn": "",
 "term": "ကီလိုမီတာ",
 "others": [],
@@ -1216299,7 +1216299,7 @@
 {
 "id": "laptop",
 "en": "laptop",
-"zh": "",
+"zh": "筆電",
 "zh_cn": "",
 "term": "လက်ပ်တော့",
 "others": [
@@ -1216841,7 +1216841,7 @@
 {
 "id": "large-intestine",
 "en": "large intestine",
-"zh": "",
+"zh": "大腸",
 "zh_cn": "",
 "term": "အူမကြီး",
 "others": [],
@@ -1240724,7 +1240724,7 @@
 {
 "id": "liberal",
 "en": "liberal",
-"zh": "",
+"zh": "自由派",
 "zh_cn": "",
 "term": "လစ်ဘရယ်",
 "others": [
@@ -1246272,7 +1246272,7 @@
 {
 "id": "like-social-media",
 "en": "like (social media)",
-"zh": "",
+"zh": "按讚",
 "zh_cn": "",
 "term": "လိုက်ခ်",
 "others": [
@@ -1271004,7 +1271004,7 @@
 {
 "id": "loudspeaker",
 "en": "loudspeaker",
-"zh": "",
+"zh": "擴音器",
 "zh_cn": "",
 "term": "အသံချဲ့စက်",
 "others": [
@@ -1287091,7 +1287091,7 @@
 {
 "id": "machine-gun",
 "en": "machine gun",
-"zh": "",
+"zh": "機關槍",
 "zh_cn": "",
 "term": "မရှင်းဂန်း",
 "others": [
@@ -1296953,7 +1296953,7 @@
 {
 "id": "makeup",
 "en": "makeup",
-"zh": "",
+"zh": "化妝",
 "zh_cn": "",
 "term": "မိတ်ကပ်",
 "others": [
@@ -1304344,7 +1304344,7 @@
 {
 "id": "mandolin",
 "en": "mandolin",
-"zh": "",
+"zh": "曼陀林",
 "zh_cn": "",
 "term": "မယ်ဒလင်",
 "others": [
@@ -1310716,7 +1310716,7 @@
 {
 "id": "marathon",
 "en": "marathon",
-"zh": "",
+"zh": "馬拉松",
 "zh_cn": "",
 "term": "မာရသွန်",
 "others": [],
@@ -1347426,7 +1347426,7 @@
 {
 "id": "metre",
 "en": "metre",
-"zh": "",
+"zh": "公尺",
 "zh_cn": "",
 "term": "မီတာ",
 "others": [
@@ -1353443,7 +1353443,7 @@
 {
 "id": "microphone",
 "en": "microphone",
-"zh": "",
+"zh": "麥克風",
 "zh_cn": "",
 "term": "မိုက်ကရိုဖုန်း",
 "others": [
@@ -1358593,7 +1358593,7 @@
 {
 "id": "mile",
 "en": "mile",
-"zh": "",
+"zh": "英里",
 "zh_cn": "",
 "term": "မိုင်",
 "others": [
@@ -1363924,7 +1363924,7 @@
 {
 "id": "mine-explosive",
 "en": "mine (explosive)",
-"zh": "",
+"zh": "地雷",
 "zh_cn": "",
 "term": "မိုင်း",
 "others": [],
@@ -1378883,7 +1378883,7 @@
 {
 "id": "model-fashion-product",
 "en": "model (fashion, product)",
-"zh": "",
+"zh": "模特兒",
 "zh_cn": "",
 "term": "မော်ဒယ်",
 "others": [],
@@ -1399239,7 +1399239,7 @@
 {
 "id": "motorboat",
 "en": "motorboat",
-"zh": "",
+"zh": "汽艇",
 "zh_cn": "",
 "term": "မော်တော်ဘုတ်",
 "others": [
@@ -1399355,7 +1399355,7 @@
 {
 "id": "motorcar",
 "en": "motorcar",
-"zh": "",
+"zh": "汽車",
 "zh_cn": "",
 "term": "မော်တော်ကား",
 "others": [],
@@ -1435739,7 +1435739,7 @@
 {
 "id": "necktie",
 "en": "necktie",
-"zh": "",
+"zh": "領帶",
 "zh_cn": "",
 "term": "လည်စည်း",
 "others": [
@@ -1460411,7 +1460411,7 @@
 {
 "id": "nodding-clerodendron",
 "en": "nodding clerodendron",
-"zh": "",
+"zh": "垂花大青",
 "term": "ငါးရံ့ပတူရွက်",
 "status": "rec",
 "domains": [
@@ -1507869,7 +1507869,7 @@
 {
 "id": "olympic",
 "en": "olympic",
-"zh": "",
+"zh": "奧運的",
 "zh_cn": "",
 "term": "အိုလံပစ်",
 "others": [
@@ -1521523,7 +1521523,7 @@
 {
 "id": "order-purchase",
 "en": "order (purchase)",
-"zh": "",
+"zh": "訂購",
 "zh_cn": "",
 "term": "အော်ဒါ",
 "others": [],
@@ -1602565,7 +1602565,7 @@
 {
 "id": "pension",
 "en": "pension",
-"zh": "",
+"zh": "退休金",
 "zh_cn": "",
 "term": "ပင်စင်",
 "others": [
@@ -1605894,7 +1605894,7 @@
 {
 "id": "percent",
 "en": "percent",
-"zh": "",
+"zh": "百分比",
 "zh_cn": "",
 "term": "ရာခိုင်နှုန်း",
 "others": [
@@ -1642266,7 +1642266,7 @@
 {
 "id": "ping-pong",
 "en": "ping pong",
-"zh": "",
+"zh": "乒乓球",
 "zh_cn": "",
 "term": "ပိန်ပေါင်",
 "others": [
@@ -1646879,7 +1646879,7 @@
 {
 "id": "pistol",
 "en": "pistol",
-"zh": "",
+"zh": "手槍",
 "zh_cn": "",
 "term": "ပစ်တို",
 "others": [
@@ -1649030,7 +1649030,7 @@
 {
 "id": "pizza",
 "en": "pizza",
-"zh": "",
+"zh": "披薩",
 "zh_cn": "",
 "term": "ပီဇာ",
 "others": [
@@ -1656424,7 +1656424,7 @@
 {
 "id": "plaza",
 "en": "plaza",
-"zh": "",
+"zh": "廣場",
 "zh_cn": "",
 "term": "ပလာဇာ",
 "others": [
@@ -1660459,7 +1660459,7 @@
 {
 "id": "plug-electric",
 "en": "plug (electric)",
-"zh": "",
+"zh": "插頭",
 "zh_cn": "",
 "term": "ပလပ်ဂ်",
 "others": [
@@ -1668495,7 +1668495,7 @@
 {
 "id": "polish-shoe",
 "en": "polish (shoe)",
-"zh": "",
+"zh": "鞋油",
 "zh_cn": "",
 "term": "ပေါလစ်ရှ်",
 "others": [
@@ -1719158,7 +1719158,7 @@
 {
 "id": "profile",
 "en": "profile",
-"zh": "",
+"zh": "個人檔案",
 "zh_cn": "",
 "term": "ပရိုဖိုင်း",
 "others": [
@@ -1737077,7 +1737077,7 @@
 {
 "id": "psycho",
 "en": "psycho",
-"zh": "",
+"zh": "神經病（粗俗）",
 "zh_cn": "",
 "term": "ဆိုက်ကို",
 "others": [
@@ -1768629,7 +1768629,7 @@
 {
 "id": "radio",
 "en": "radio",
-"zh": "",
+"zh": "收音機",
 "zh_cn": "",
 "term": "ရေဒီယို",
 "others": [
@@ -1796730,7 +1796730,7 @@
 {
 "id": "red-phaseolus",
 "en": "red phaseolus",
-"zh": "",
+"zh": "紅菜豆",
 "term": "စွန်တာနီ",
 "status": "rec",
 "domains": [
@@ -1843602,7 +1843602,7 @@
 {
 "id": "rifle",
 "en": "rifle",
-"zh": "",
+"zh": "步槍",
 "zh_cn": "",
 "term": "ရိုင်ဖယ်",
 "others": [
@@ -1851760,7 +1851760,7 @@
 {
 "id": "rocket",
 "en": "rocket",
-"zh": "",
+"zh": "火箭",
 "zh_cn": "",
 "term": "ဒုံးပျံ",
 "others": [
@@ -1868282,7 +1868282,7 @@
 {
 "id": "rupee",
 "en": "rupee",
-"zh": "",
+"zh": "盧比",
 "zh_cn": "",
 "term": "ရူးပီး",
 "others": [
@@ -1919608,7 +1919608,7 @@
 {
 "id": "seed",
 "en": "seed",
-"zh": "",
+"zh": "種子",
 "zh_cn": "",
 "term": "အစေ့",
 "others": [
@@ -1963869,7 +1963869,7 @@
 {
 "id": "shirt",
 "en": "shirt",
-"zh": "",
+"zh": "襯衫",
 "zh_cn": "",
 "term": "အင်္ကျီ",
 "others": [
@@ -1965573,7 +1965573,7 @@
 {
 "id": "shock",
 "en": "shock",
-"zh": "",
+"zh": "震驚",
 "zh_cn": "",
 "term": "ရှော့",
 "others": [
@@ -1966287,7 +1966287,7 @@
 {
 "id": "shoes",
 "en": "shoes",
-"zh": "",
+"zh": "鞋子",
 "zh_cn": "",
 "term": "ဖိနပ်",
 "others": [
@@ -1966966,7 +1966966,7 @@
 {
 "id": "shooting",
 "en": "shooting",
-"zh": "",
+"zh": "槍擊",
 "zh_cn": "",
 "term": "ရှူတင်း",
 "others": [
@@ -1970230,7 +1970230,7 @@
 {
 "id": "show-performance",
 "en": "show (performance)",
-"zh": "",
+"zh": "表演",
 "zh_cn": "",
 "term": "ရှိုး",
 "others": [
@@ -2004032,7 +2004032,7 @@
 {
 "id": "small-intestine",
 "en": "small intestine",
-"zh": "",
+"zh": "小腸",
 "zh_cn": "",
 "term": "အူသိမ်",
 "others": [],
@@ -2014127,7 +2014127,7 @@
 {
 "id": "soap-acacia-leaves",
 "en": "soap acacia leaves",
-"zh": "",
+"zh": "藤金合歡葉",
 "term": "ကင်ပွန်းရွက်",
 "status": "rec",
 "domains": [
@@ -2014153,7 +2014153,7 @@
 {
 "id": "soap-nut",
 "en": "soap nut",
-"zh": "",
+"zh": "無患子",
 "term": "ကင်ပွန်းသီး",
 "status": "rec",
 "domains": [
@@ -2015267,7 +2015267,7 @@
 {
 "id": "socialist",
 "en": "socialist",
-"zh": "",
+"zh": "社會主義者",
 "zh_cn": "",
 "term": "ဆိုရှယ်လစ်",
 "others": [
@@ -2019375,7 +2019375,7 @@
 {
 "id": "solar",
 "en": "solar",
-"zh": "",
+"zh": "太陽能的",
 "zh_cn": "",
 "term": "နေရောင်ခြည်သုံး",
 "others": [
@@ -2035167,7 +2035167,7 @@
 {
 "id": "speaker-audio",
 "en": "speaker (audio)",
-"zh": "",
+"zh": "喇叭",
 "zh_cn": "",
 "term": "စပီကာ",
 "others": [
@@ -2047534,7 +2047534,7 @@
 {
 "id": "sponsor",
 "en": "sponsor",
-"zh": "",
+"zh": "贊助商",
 "zh_cn": "",
 "term": "စပွန်ဆာ",
 "others": [
@@ -2060739,7 +2060739,7 @@
 {
 "id": "star-celebrity",
 "en": "star (celebrity)",
-"zh": "",
+"zh": "明星",
 "zh_cn": "",
 "term": "စတား",
 "others": [],
@@ -2079070,7 +2079070,7 @@
 {
 "id": "store",
 "en": "store",
-"zh": "",
+"zh": "商店",
 "zh_cn": "",
 "term": "စတိုးဆိုင်",
 "others": [
@@ -2089019,7 +2089019,7 @@
 {
 "id": "studio",
 "en": "studio",
-"zh": "",
+"zh": "工作室",
 "zh_cn": "",
 "term": "စတူဒီယို",
 "others": [
@@ -2090694,7 +2090694,7 @@
 {
 "id": "style",
 "en": "style",
-"zh": "",
+"zh": "風格",
 "zh_cn": "",
 "term": "စတိုင်",
 "others": [
@@ -2109499,7 +2109499,7 @@
 {
 "id": "super",
 "en": "super",
-"zh": "",
+"zh": "超級",
 "zh_cn": "",
 "term": "ဆူပါ",
 "others": [
@@ -2112801,7 +2112801,7 @@
 {
 "id": "supermarket",
 "en": "supermarket",
-"zh": "",
+"zh": "超市",
 "zh_cn": "",
 "term": "ဆူပါမားကက်",
 "others": [
@@ -2119386,7 +2119386,7 @@
 {
 "id": "survey",
 "en": "survey",
-"zh": "",
+"zh": "調查",
 "zh_cn": "",
 "term": "စစ်တမ်း",
 "others": [
@@ -2135005,7 +2135005,7 @@
 {
 "id": "t-shirt",
 "en": "t-shirt",
-"zh": "",
+"zh": "T恤",
 "zh_cn": "",
 "term": "တီရှပ်",
 "others": [
@@ -2135999,7 +2135999,7 @@
 {
 "id": "tablet-computer",
 "en": "tablet (computer)",
-"zh": "",
+"zh": "平板電腦",
 "zh_cn": "",
 "term": "တက်ဘလက်",
 "others": [],
@@ -2150406,7 +2150406,7 @@
 {
 "id": "tattoo",
 "en": "tattoo",
-"zh": "",
+"zh": "刺青",
 "zh_cn": "",
 "term": "တက်တူး",
 "others": [
@@ -2151514,7 +2151514,7 @@
 {
 "id": "taxi",
 "en": "taxi",
-"zh": "",
+"zh": "計程車",
 "zh_cn": "",
 "term": "တက်စီ",
 "others": [
@@ -2152182,7 +2152182,7 @@
 {
 "id": "tb",
 "en": "TB",
-"zh": "",
+"zh": "結核病",
 "zh_cn": "",
 "term": "တီဘီ",
 "others": [
@@ -2163393,7 +2163393,7 @@
 {
 "id": "tennis",
 "en": "tennis",
-"zh": "",
+"zh": "網球",
 "zh_cn": "",
 "term": "တင်းနစ်",
 "others": [
@@ -2168835,7 +2168835,7 @@
 {
 "id": "test-exam",
 "en": "test (exam)",
-"zh": "",
+"zh": "考試",
 "zh_cn": "",
 "term": "တက်စ်",
 "others": [
@@ -2214224,7 +2214224,7 @@
 {
 "id": "tower",
 "en": "tower",
-"zh": "",
+"zh": "塔",
 "zh_cn": "",
 "term": "မျှော်စင်",
 "others": [
@@ -2258514,7 +2258514,7 @@
 {
 "id": "tyre",
 "en": "tyre",
-"zh": "",
+"zh": "輪胎",
 "zh_cn": "",
 "term": "တိုင်ယာ",
 "others": [
@@ -2262697,7 +2262697,7 @@
 {
 "id": "ultrasound",
 "en": "ultrasound",
-"zh": "",
+"zh": "超音波",
 "zh_cn": "",
 "term": "အသံလှိုင်းဓာတ်မှန်",
 "others": [
@@ -2295630,7 +2295630,7 @@
 {
 "id": "uniform",
 "en": "uniform",
-"zh": "",
+"zh": "制服",
 "zh_cn": "",
 "term": "ယူနီဖောင်း",
 "others": [
@@ -2335015,7 +2335015,7 @@
 {
 "id": "uterus",
 "en": "uterus",
-"zh": "",
+"zh": "子宮",
 "zh_cn": "",
 "term": "သားအိမ်",
 "others": [],
@@ -2363307,7 +2363307,7 @@
 {
 "id": "vinyl",
 "en": "vinyl",
-"zh": "",
+"zh": "乙烯基",
 "zh_cn": "",
 "term": "ဗိုင်နဲလ်",
 "others": [
@@ -2367380,7 +2367380,7 @@
 {
 "id": "vitamin",
 "en": "vitamin",
-"zh": "",
+"zh": "維生素",
 "zh_cn": "",
 "term": "ဗီတာမင်",
 "others": [
@@ -2371547,7 +2371547,7 @@
 {
 "id": "volleyball",
 "en": "volleyball",
-"zh": "",
+"zh": "排球",
 "zh_cn": "",
 "term": "ဘော်လီဘော",
 "others": [
@@ -2385859,7 +2385859,7 @@
 {
 "id": "water-cress",
 "en": "water cress, rabbit green, morning glory",
-"zh": "",
+"zh": "空心菜",
 "term": "ကန်စွန်းရွက်",
 "status": "rec",
 "domains": [
@@ -2386759,7 +2386759,7 @@
 {
 "id": "watercooler",
 "en": "watercooler",
-"zh": "",
+"zh": "飲水機",
 "zh_cn": "",
 "term": "ဝါတာကူလာ",
 "others": [],
@@ -2406600,7 +2406600,7 @@
 {
 "id": "wi-fi",
 "en": "wi-fi",
-"zh": "",
+"zh": "Wi-Fi",
 "zh_cn": "",
 "term": "ဝိုင်ဖိုင်",
 "others": [
@@ -2414542,7 +2414542,7 @@
 {
 "id": "wiper",
 "en": "wiper",
-"zh": "",
+"zh": "雨刷",
 "zh_cn": "",
 "term": "ဝိုက်ပါ",
 "others": [
@@ -2439503,7 +2439503,7 @@
 {
 "id": "yoga",
 "en": "yoga",
-"zh": "",
+"zh": "瑜伽",
 "zh_cn": "",
 "term": "ယောဂ",
 "others": [
@@ -2441906,7 +2441906,7 @@
 {
 "id": "yuan",
 "en": "yuan",
-"zh": "",
+"zh": "人民幣元",
 "zh_cn": "",
 "term": "ယွန်",
 "others": [
@@ -2446175,7 +2446175,7 @@
 {
 "id": "zero",
 "en": "zero",
-"zh": "",
+"zh": "零",
 "zh_cn": "",
 "term": "သုည",
 "others": [
