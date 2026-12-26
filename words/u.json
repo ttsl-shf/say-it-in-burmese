@@ -35,41 +35,6 @@
 "sense": 0
 },
 {
-"id": "u-turn-2",
-"en": "u - turn",
-"zh": "",
-"zh_cn": "",
-"term": "ယာဉ်ကို လမ်းကြောင်းပြောင်းပြန်လှည့်ခြင်း",
-"others": [
-"လမ်းကြောင်းပြောင်းပြန်လှည့်သည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "ယာဉ်ကို လမ်းကြောင်းပြောင်းပြန်လှည့်ခြင်း",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=u%20-%20turn"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
 "id": "u-boat",
 "en": "u-boat",
 "zh": "德國潛艇",
@@ -169,7 +134,9 @@
 "zh_cn": "",
 "term": "ဂငယ်ကွေ့",
 "others": [
-"အချိုး လုံးဝပြောင်းသွားခြင်း"
+"အချိုး လုံးဝပြောင်းသွားခြင်း",
+"ယာဉ်ကို လမ်းကြောင်းပြောင်းပြန်လှည့်ခြင်း",
+"လမ်းကြောင်းပြောင်းပြန်လှည့်သည်"
 ],
 "status": "rec",
 "domains": [
@@ -198,7 +165,7 @@
 {
 "id": "u-c",
 "en": "u.c.",
-"zh": "",
+"zh": "大寫",
 "zh_cn": "",
 "term": "အထက်ပါအတိုင်း",
 "others": [],
@@ -211,7 +178,7 @@
 "form": "",
 "def_my": "အထက်ပါအတိုင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "upper case。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -291,7 +258,7 @@
 {
 "id": "ubanghi-shari",
 "en": "ubanghi shari",
-"zh": "",
+"zh": "烏班吉沙立",
 "zh_cn": "",
 "term": "အာဖရိကအလယ်ပိုင်းရှိ မြစ်တစ်စင်းဖြစ်သည်",
 "others": [],
@@ -306,7 +273,7 @@
 "form": "",
 "def_my": "အာဖရိကအလယ်ပိုင်းရှိ မြစ်တစ်စင်းဖြစ်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "中非舊稱。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -324,7 +291,7 @@
 {
 "id": "ubangi-river",
 "en": "ubangi river",
-"zh": "",
+"zh": "烏班吉河",
 "zh_cn": "",
 "term": "အာဖရိကအလယ်ပိုင်းရှိ မြစ်တစ်စင်း",
 "others": [
@@ -341,7 +308,7 @@
 "form": "",
 "def_my": "အာဖရိကအလယ်ပိုင်းရှိ မြစ်တစ်စင်း။ ကွန်ဂိုမြစ်၏ အကြီးဆုံး မြစ်လက်တက်ဖြစ်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "中非河流。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -616,7 +583,7 @@
 {
 "id": "ucayali-river",
 "en": "ucayali river",
-"zh": "",
+"zh": "烏卡亞利河",
 "zh_cn": "",
 "term": "အမေဇုန်မြစ်၏ အဓိက မြစ်လက်တက်တစ်ခုဖြစ်ပြီး ပီရူးနိုင်ငံတွင် တည်ရှိသည်",
 "others": [],
@@ -631,7 +598,7 @@
 "form": "",
 "def_my": "အမေဇုန်မြစ်၏ အဓိက မြစ်လက်တက်တစ်ခုဖြစ်ပြီး ပီရူးနိုင်ငံတွင် တည်ရှိသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "祕魯河流。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1060,7 +1027,7 @@
 {
 "id": "ugg-boot",
 "en": "ugg boot",
-"zh": "",
+"zh": "雪靴",
 "zh_cn": "",
 "term": "သြစတြေးလျမှ သိုးရေဖြင့်ပြုလုပ်ထားသော ခြေကျင်းဝတ်အထိဖုံးသော ဘွတ်ဖိနပ်အမျိုးအစား",
 "others": [],
@@ -1075,7 +1042,7 @@
 "form": "",
 "def_my": "သြစတြေးလျမှ သိုးရေဖြင့်ပြုလုပ်ထားသော ခြေကျင်းဝတ်အထိဖုံးသော ဘွတ်ဖိနပ်အမျိုးအစား။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "UGG 靴。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1128,7 +1095,7 @@
 {
 "id": "ugli-fruit",
 "en": "ugli fruit",
-"zh": "",
+"zh": "醜橘",
 "zh_cn": "",
 "term": "ရှောက်မျိုးနွယ်ဝင် အသီးတစ်မျိုး",
 "others": [],
@@ -1143,7 +1110,7 @@
 "form": "",
 "def_my": "ရှောက်မျိုးနွယ်ဝင် အသီးတစ်မျိုး",
 "def_en": "",
-"def_zh": "",
+"def_zh": "牙買加柑橘。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1269,7 +1236,7 @@
 {
 "id": "ugly-american",
 "en": "ugly american",
-"zh": "",
+"zh": "醜陋的美國人",
 "zh_cn": "",
 "term": "မိမိနိုင်ငံ၏ ယဉ်ကျေးမှုထက် အခြားယဉ်ကျေးမှုများက နိမ့်ကျသည်ဟု ယူဆကာ ရိုင်းပျစွာ ဆက်ဆံတတ်သော အမေရိကန်လူမျိုး",
 "others": [],
@@ -1284,7 +1251,7 @@
 "form": "",
 "def_my": "မိမိနိုင်ငံ၏ ယဉ်ကျေးမှုထက် အခြားယဉ်ကျေးမှုများက နိမ့်ကျသည်ဟု ယူဆကာ ရိုင်းပျစွာ ဆက်ဆံတတ်သော အမေရိကန်လူမျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "傲慢美國人。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1302,7 +1269,7 @@
 {
 "id": "ugly-customer",
 "en": "ugly customer",
-"zh": "",
+"zh": "難纏的傢伙",
 "zh_cn": "",
 "term": "ရုပ်ဆိုးသော ဖောက်သည်",
 "others": [
@@ -1319,7 +1286,7 @@
 "form": "",
 "def_my": "ရုပ်ဆိုးသော ဖောက်သည်၊ ဆက်ဆံရေးခက်ခဲသော ဖောက်သည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "不好惹的人。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1337,7 +1304,7 @@
 {
 "id": "ugly-duckling",
 "en": "ugly duckling",
-"zh": "",
+"zh": "醜小鴨",
 "zh_cn": "",
 "term": "အရုပ်ဆိုးအကျည်းတန်သော ငှက်ငယ်ဘဝမှ လှပသောငန်းအဖြစ်သို့ ပြောင်းလဲသွားသောသူ",
 "others": [],
@@ -1352,7 +1319,7 @@
 "form": "",
 "def_my": "အရုပ်ဆိုးအကျည်းတန်သော ငှက်ငယ်ဘဝမှ လှပသောငန်းအဖြစ်သို့ ပြောင်းလဲသွားသောသူ၊ အစပိုင်းတွင် ဆိုးဝါးနှိမ့်ချခံရသော်လည်း နောက်ပိုင်းတွင် အောင်မြင်ကျော်ကြားလာသူ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "醜小鴨變天鵝。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1781,7 +1748,7 @@
 {
 "id": "uillean-pipes",
 "en": "uillean pipes",
-"zh": "",
+"zh": "愛爾蘭風笛",
 "zh_cn": "",
 "term": "အိုင်ယာလန်နိုင်ငံ၏ တူရိယာတစ်မျိုး",
 "others": [],
@@ -1796,7 +1763,7 @@
 "form": "",
 "def_my": "အိုင်ယာလန်နိုင်ငံ၏ တူရိယာတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "肘風笛。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1814,7 +1781,7 @@
 {
 "id": "uinta-mountains",
 "en": "uinta mountains",
-"zh": "",
+"zh": "尤因塔山脈",
 "zh_cn": "",
 "term": "ယူအင်တာတောင်တန်း",
 "others": [],
@@ -1829,7 +1796,7 @@
 "form": "",
 "def_my": "ယူအင်တာတောင်တန်း (အမေရိကန်ပြည်ထောင်စု၊ ယူတားပြည်နယ်နှင့် ဝိုင်အိုမင်းပြည်နယ်တို့တွင် တည်ရှိသော တောင်တန်း)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "猶他山脈。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2002,7 +1969,7 @@
 {
 "id": "ujung-pandang",
 "en": "ujung pandang",
-"zh": "",
+"zh": "烏戎潘當",
 "zh_cn": "",
 "term": "အင်ဒိုနီးရှားနိုင်ငံ",
 "others": [],
@@ -2017,7 +1984,7 @@
 "form": "",
 "def_my": "အင်ဒိုနီးရှားနိုင်ငံ၊ ဆူလာဝေစီကျွန်း၏ အနောက်တောင်ဘက်ကမ်းရိုးတန်းရှိ မကာဆာမြို့၏ ယခင်အမည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "望加錫舊稱。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2621,7 +2588,7 @@
 {
 "id": "ullage-rocket",
 "en": "ullage rocket",
-"zh": "",
+"zh": "沉底火箭",
 "zh_cn": "",
 "term": "အာကာသယာဉ်အတွင်းရှိ လောင်စာများကို တွန်းပို့ပေးသော ဒုံးပျံငယ်",
 "others": [],
@@ -2636,7 +2603,7 @@
 "form": "",
 "def_my": "အာကာသယာဉ်အတွင်းရှိ လောင်စာများကို တွန်းပို့ပေးသော ဒုံးပျံငယ်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "燃料沉底發動機。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2780,7 +2747,7 @@
 {
 "id": "ulster-county",
 "en": "ulster county",
-"zh": "",
+"zh": "阿爾斯特郡",
 "zh_cn": "",
 "term": "အမေရိကန်ပြည်ထောင်စု",
 "others": [
@@ -2797,7 +2764,7 @@
 "form": "",
 "def_my": "အမေရိကန်ပြည်ထောင်စု၊ နယူးယောက်ပြည်နယ်ရှိ ကောင်တီတစ်ခု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "紐約郡。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2877,7 +2844,7 @@
 {
 "id": "ult",
 "en": "ult.",
-"zh": "",
+"zh": "上月",
 "zh_cn": "",
 "term": "အများအားဖြင့် ရလဒ် သို့မဟုတ် လုပ်ဆောင်မှုတစ်ခုကို ညွှန်ပြသော ဝေါဟာရ၏အဆုံး၌ ပါသော စာလုံးများ",
 "others": [],
@@ -2890,7 +2857,7 @@
 "form": "",
 "def_my": "အများအားဖြင့် ရလဒ် သို့မဟုတ် လုပ်ဆောင်မှုတစ်ခုကို ညွှန်ပြသော ဝေါဟာရ၏အဆုံး၌ ပါသော စာလုံးများ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "ultimo 縮寫。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2943,7 +2910,7 @@
 {
 "id": "ultima-thule",
 "en": "ultima thule",
-"zh": "",
+"zh": "天涯海角",
 "zh_cn": "",
 "term": "ကမ္ဘာမြေမှ အလွန်ဝေးကွာသော အရပ်ဒေသ",
 "others": [
@@ -2960,7 +2927,7 @@
 "form": "",
 "def_my": "ကမ္ဘာမြေမှ အလွန်ဝေးကွာသော အရပ်ဒေသ; သိရှိပြီးကမ္ဘာ၏ အပြင်ဘက်အကျဆုံးဒေသ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "極北之地。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -3017,7 +2984,7 @@
 {
 "id": "ultimate-frisbee",
 "en": "ultimate frisbee",
-"zh": "",
+"zh": "極限飛盤",
 "zh_cn": "",
 "term": "အူလ်တီမိတ် ဖရစ်စဘီ",
 "others": [],
@@ -3032,7 +2999,7 @@
 "form": "",
 "def_my": "အူလ်တီမိတ် ဖရစ်စဘီ (အဖွဲ့လိုက် ကစားရသော ဖရစ်စဘီပြား လက်ဆင့်ကမ်း ပစ်ကစားနည်း)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "飛盤賽。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -3278,7 +3245,7 @@
 {
 "id": "ultra-vires",
 "en": "ultra vires",
-"zh": "",
+"zh": "越權",
 "zh_cn": "",
 "term": "လုပ်ပိုင်ခွင့်အာဏာထက်ကျော်လွန်သော",
 "others": [],
@@ -3293,7 +3260,7 @@
 "form": "",
 "def_my": "လုပ်ပိုင်ခွင့်အာဏာထက်ကျော်လွန်သော",
 "def_en": "",
-"def_zh": "",
+"def_zh": "超越權限。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -3729,7 +3696,7 @@
 {
 "id": "ultrahigh-frequency",
 "en": "ultrahigh frequency",
-"zh": "",
+"zh": "超高頻",
 "zh_cn": "",
 "term": "အလွန်မြင့်မားသောကြိမ်နှုန်း",
 "others": [],
@@ -3744,7 +3711,7 @@
 "form": "",
 "def_my": "အလွန်မြင့်မားသောကြိမ်နှုန်း (UHF)။ ရေဒီယိုလှိုင်းများအတွက် 300 MHz နှင့် 3 GHz ကြားရှိ ကြိမ်နှုန်းများဖြစ်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "UHF。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -4456,7 +4423,7 @@
 {
 "id": "ultraviolet-lamp",
 "en": "ultraviolet lamp",
-"zh": "",
+"zh": "紫外線燈",
 "zh_cn": "",
 "term": "ခရမ်းလွန်ရောင်ခြည်ထုတ်ပေးသော မီးအိမ်",
 "others": [],
@@ -4471,7 +4438,7 @@
 "form": "",
 "def_my": "ခရမ်းလွန်ရောင်ခြည်ထုတ်ပေးသော မီးအိမ်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "UV 燈。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -4620,7 +4587,7 @@
 {
 "id": "ulyanov-vladimir-ilich",
 "en": "ulyanov, vladimir ilich",
-"zh": "",
+"zh": "烏里揚諾夫",
 "zh_cn": "",
 "term": "ဗလာဒီမာ အီလီယာ့ခ်ျ အူလျာနော့ဗ် ၏ အမည်",
 "others": [],
@@ -4635,7 +4602,7 @@
 "form": "",
 "def_my": "ဗလာဒီမာ အီလီယာ့ခ်ျ အူလျာနော့ဗ် (လီနင်) ၏ အမည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "列寧本名。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -4912,7 +4879,7 @@
 {
 "id": "umbilical-cord",
 "en": "umbilical cord",
-"zh": "",
+"zh": "臍帶",
 "zh_cn": "",
 "term": "ချက်ကြိုး",
 "others": [],
@@ -4927,7 +4894,7 @@
 "form": "",
 "def_my": "ချက်ကြိုး",
 "def_en": "",
-"def_zh": "",
+"def_zh": "臍帶連結。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5270,7 +5237,7 @@
 {
 "id": "umbrella-bird",
 "en": "umbrella bird",
-"zh": "",
+"zh": "傘鳥",
 "zh_cn": "",
 "term": "ထီးငှက်",
 "others": [],
@@ -5285,7 +5252,7 @@
 "form": "",
 "def_my": "ထီးငှက် (တောင်အမေရိကတိုက် အပူပိုင်းဒေသတွင် တွေ့ရသော အမောက်ထောင်ထောင်နှင့် လည်ပင်းတွင် အမွေးများတွဲလွဲကျနေသော ငှက်ကြီးမျိုး)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "傘鳥類。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5303,7 +5270,7 @@
 {
 "id": "umbrella-pine",
 "en": "umbrella pine",
-"zh": "",
+"zh": "傘松",
 "zh_cn": "",
 "term": "ထီးပုံသဏ္ဌာန်ရှိသော အခက်အလက်များရှိသည့် ထင်းရှူးပင်မျိုး",
 "others": [],
@@ -5318,7 +5285,7 @@
 "form": "",
 "def_my": "ထီးပုံသဏ္ဌာန်ရှိသော အခက်အလက်များရှိသည့် ထင်းရှူးပင်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "義大利石松。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5336,7 +5303,7 @@
 {
 "id": "umbrella-plant",
 "en": "umbrella plant",
-"zh": "",
+"zh": "傘草",
 "zh_cn": "",
 "term": "ထီးရွက်ပင်",
 "others": [],
@@ -5351,7 +5318,7 @@
 "form": "",
 "def_my": "ထီးရွက်ပင်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "輪傘莎草。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5369,7 +5336,7 @@
 {
 "id": "umbrella-stand",
 "en": "umbrella stand",
-"zh": "",
+"zh": "傘架",
 "zh_cn": "",
 "term": "ထီးထောင်ခုံ",
 "others": [],
@@ -5384,7 +5351,7 @@
 "form": "",
 "def_my": "ထီးထောင်ခုံ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "雨傘架。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5402,7 +5369,7 @@
 {
 "id": "umbrella-tree",
 "en": "umbrella tree",
-"zh": "",
+"zh": "傘樹",
 "zh_cn": "",
 "term": "ထီးပင်",
 "others": [],
@@ -5417,7 +5384,7 @@
 "form": "",
 "def_my": "ထီးပင်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "鵝掌藤。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5625,7 +5592,7 @@
 {
 "id": "umm-al-qaiwain",
 "en": "umm al-qaiwain",
-"zh": "",
+"zh": "烏姆蓋萬",
 "zh_cn": "",
 "term": "အုမ္မ်အယ်လ်ကူဝိန်းမြို့",
 "others": [],
@@ -5640,7 +5607,7 @@
 "form": "",
 "def_my": "အုမ္မ်အယ်လ်ကူဝိန်းမြို့ (အာရပ်စော်ဘွားများပြည်ထောင်စုရှိ အီမရိတ်ခုနစ်ခုထဲမှ တစ်ခု)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "阿聯酋酋長國。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6021,47 +5988,15 @@
 "sense": 0
 },
 {
-"id": "un-american-2",
-"en": "un- american",
-"zh": "",
-"zh_cn": "",
-"term": "အမေရိကန်ဆန်သော သဘောမပါသော",
-"others": [
-"အမေရိကန်နှင့် ဆန့်ကျင်ဘက်ဖြစ်သော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "အမေရိကန်ဆန်သော သဘောမပါသော; အမေရိကန်နှင့် ဆန့်ကျင်ဘက်ဖြစ်သော",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=un-%20american"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
 "id": "un-american",
 "en": "un-american",
 "zh": "非美國的",
 "zh_cn": "",
 "term": "အမေရိကန်တို့၏ အကျိုးစီးပွားကို ထိခိုက်စေသော",
-"others": [],
+"others": [
+"အမေရိကန်ဆန်သော သဘောမပါသော",
+"အမေရိကန်နှင့် ဆန့်ကျင်ဘက်ဖြစ်သော"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -6186,7 +6121,7 @@
 {
 "id": "una-corda",
 "en": "una corda",
-"zh": "",
+"zh": "弱音踏板",
 "zh_cn": "",
 "term": "ပီယာနိုတွင် အသံကိုလျော့စေသောဘယ်ဘက်နင်းခုံကိုသုံး၍တီးခတ်ခြင်း",
 "others": [],
@@ -6201,7 +6136,7 @@
 "form": "",
 "def_my": "(ဂီတ) ပီယာနိုတွင် အသံကိုလျော့စေသောဘယ်ဘက်နင်းခုံကိုသုံး၍တီးခတ်ခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "柔音。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8780,7 +8715,8 @@
 "term": "စားချင်စဖွယ်မရှိသော",
 "others": [
 "စားချင်စိတ်မရှိအောင်ဖြစ်စေသော",
-"စားလို့မကောင်းသော"
+"စားလို့မကောင်းသော",
+"-အဖြစ်ပြောင်းလဲခြင်း"
 ],
 "status": "rec",
 "domains": [
@@ -8803,41 +8739,6 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "unappetizing-ising",
-"en": "unappetizing, -ising",
-"zh": "",
-"zh_cn": "",
-"term": "စားချင်စိတ်မရှိအောင်ဖြစ်စေသော",
-"others": [
-"-အဖြစ်ပြောင်းလဲခြင်း"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "စားချင်စိတ်မရှိအောင်ဖြစ်စေသော",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=unappetizing%2C%20-ising"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -9931,41 +9832,6 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "unauthorized-ised",
-"en": "unauthorized, -ised",
-"zh": "",
-"zh_cn": "",
-"term": "ခွင့်ပြုချက်မရှိသော",
-"others": [
-"တရားဝင်ခွင့်ပြုချက်မရရှိထားသော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "ခွင့်ပြုချက်မရှိသော၊ တရားဝင်ခွင့်ပြုချက်မရရှိထားသော။",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=unauthorized%2C%20-ised"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -12453,7 +12319,7 @@
 {
 "id": "uncanny-valley",
 "en": "uncanny valley",
-"zh": "",
+"zh": "恐怖谷",
 "zh_cn": "",
 "term": "လူသားနဲ့ အရမ်းတူတဲ့ အရာဝတ္ထု တွေကို လူတွေက မနှစ်မြို့ဖွယ် ထိတ်လန့်စရာလို့ ခံစားရတဲ့အခါ ဖြစ်ပေါ်လာတဲ့ စိတ်ခံစားမှု",
 "others": [],
@@ -12468,7 +12334,7 @@
 "form": "",
 "def_my": "လူသားနဲ့ အရမ်းတူတဲ့ အရာဝတ္ထု (ဥပမာ-ရုပ်ရှင်ထဲက ကွန်ပျူတာနဲ့ဖန်တီးထားတဲ့ ဇာတ်ကောင်) တွေကို လူတွေက မနှစ်မြို့ဖွယ် (သို့) ထိတ်လန့်စရာလို့ ခံစားရတဲ့အခါ ဖြစ်ပေါ်လာတဲ့ စိတ်ခံစားမှု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "詭異谷理論。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13075,7 +12941,7 @@
 {
 "id": "uncertainty-principle",
 "en": "uncertainty principle",
-"zh": "",
+"zh": "測不準原理",
 "zh_cn": "",
 "term": "Uncertainty principle သည် quantum mechanics တွင် တိုင်းတာ၍မရနိုင်သော အရာများ ကို တိကျစွာ တိုင်းတာရန် မဖြစ်နိုင်ကြောင်း ဖော်ပြသည့် သဘောတရားဖြစ်သည်",
 "others": [],
@@ -13090,7 +12956,7 @@
 "form": "",
 "def_my": "Uncertainty principle သည် quantum mechanics တွင် တိုင်းတာ၍မရနိုင်သော အရာများ (ဥပမာ တည်နေရာနှင့် အဟုန်) ကို တိကျစွာ တိုင်းတာရန် မဖြစ်နိုင်ကြောင်း ဖော်ပြသည့် သဘောတရားဖြစ်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "不確定性原理。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -14097,41 +13963,6 @@
 "sense": 0
 },
 {
-"id": "uncivilized-ised",
-"en": "uncivilized, -ised",
-"zh": "",
-"zh_cn": "",
-"term": "ယဉ်ကျေးမှုမရှိသော",
-"others": [
-"ခေတ်မမီသော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "ယဉ်ကျေးမှုမရှိသော၊ ခေတ်မမီသော",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=uncivilized%2C%20-ised"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
 "id": "unclad",
 "en": "unclad",
 "zh": "裸體的",
@@ -14366,7 +14197,7 @@
 {
 "id": "uncle-sam",
 "en": "uncle sam",
-"zh": "",
+"zh": "山姆大叔",
 "zh_cn": "",
 "term": "အမေရိကန်ပြည်ထောင်စု၏ ပုံဆောင်သင်္ကေတ",
 "others": [],
@@ -14381,7 +14212,7 @@
 "form": "",
 "def_my": "အမေရိကန်ပြည်ထောင်စု၏ ပုံဆောင်သင်္ကေတ (ဦးလေးဆမ်)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "美國政府。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -14399,7 +14230,7 @@
 {
 "id": "uncle-tom",
 "en": "uncle tom",
-"zh": "",
+"zh": "湯姆叔叔（冒犯）",
 "zh_cn": "",
 "term": "မိမိလူမျိုးအပေါ် သစ္စာမရှိသူ",
 "others": [],
@@ -14414,7 +14245,7 @@
 "form": "",
 "def_my": "မိမိလူမျိုးအပေါ် သစ္စာမရှိသူ၊ လူဖြူကြိုက်ဖြစ်အောင် ပုံစံပြောင်းနေထိုင်သူ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "討好白人的黑人。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -16602,7 +16433,7 @@
 {
 "id": "unconscious-bias",
 "en": "unconscious bias",
-"zh": "",
+"zh": "無意識偏見",
 "zh_cn": "",
 "term": "မိမိကိုယ်ကို သတိမထားမိဘဲ စွဲလမ်းသော အတွေးအခေါ် သို့မဟုတ် ခံယူချက်",
 "others": [],
@@ -16617,7 +16448,7 @@
 "form": "",
 "def_my": "မိမိကိုယ်ကို သတိမထားမိဘဲ စွဲလမ်းသော အတွေးအခေါ် သို့မဟုတ် ခံယူချက်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "隱性偏見。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19530,42 +19361,9 @@
 "sense": 0
 },
 {
-"id": "under-age",
-"en": "under age",
-"zh": "",
-"zh_cn": "",
-"term": "အရွယ်မရောက်သေးသော",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "အရွယ်မရောက်သေးသော",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=under%20age"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
 "id": "under-lock-and-key",
 "en": "under lock and key",
-"zh": "",
+"zh": "鎖起來",
 "zh_cn": "",
 "term": "လုံခြုံစွာ သိမ်းဆည်းထားခြင်း",
 "others": [
@@ -19582,7 +19380,7 @@
 "form": "",
 "def_my": "လုံခြုံစွာ သိမ်းဆည်းထားခြင်း၊ သော့ခတ်ပြီး လုံခြုံအောင် ထားခြင်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "妥善保管。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19600,7 +19398,7 @@
 {
 "id": "under-the-aegis-of",
 "en": "under the aegis of",
-"zh": "",
+"zh": "在…的保護下",
 "zh_cn": "",
 "term": "၏အကာအကွယ်အောက်တွင်",
 "others": [
@@ -19617,7 +19415,7 @@
 "form": "",
 "def_my": "၏အကာအကွယ်အောက်တွင်၊ ၏ကြီးကြပ်မှုအောက်တွင်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "由…主辦。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19635,7 +19433,7 @@
 {
 "id": "under-the-banner",
 "en": "under the banner",
-"zh": "",
+"zh": "在…旗幟下",
 "zh_cn": "",
 "term": "အလံအောက်တွင်",
 "others": [
@@ -19653,7 +19451,7 @@
 "form": "",
 "def_my": "အလံအောက်တွင်၊ ခေါင်းစဉ်အောက်တွင်၊ ဦးဆောင်မှုအောက်တွင်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "以…名義。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19671,7 +19469,7 @@
 {
 "id": "under-the-counter",
 "en": "under the counter",
-"zh": "",
+"zh": "私下交易",
 "zh_cn": "",
 "term": "ခိုးကြောင်ခိုးဝှက်",
 "others": [
@@ -19688,7 +19486,7 @@
 "form": "",
 "def_my": "ခိုးကြောင်ခိုးဝှက်၊ တရားမဝင်သောနည်းဖြင့်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "黑市。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19706,7 +19504,7 @@
 {
 "id": "under-the-name-of-sth",
 "en": "under the name( of )sth",
-"zh": "",
+"zh": "以…的名義",
 "zh_cn": "",
 "term": "အမည်ခံ၍",
 "others": [
@@ -19723,7 +19521,7 @@
 "form": "",
 "def_my": "အမည်ခံ၍၊ အမည်အားဖြင့်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "化名。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -21802,7 +21600,9 @@
 "others": [
 "ခြေရင်း၌",
 "နင်းမိလုနီးပါးဖြစ်သော",
-"ခြေထောက်အောက်ရောက်လုနီးပါးဖြစ်သော"
+"ခြေထောက်အောက်ရောက်လုနီးပါးဖြစ်သော",
+"ခြေအောက်၌",
+"ခြေထောက်အောက်ရောက်နေသော"
 ],
 "status": "rec",
 "domains": [
@@ -21825,42 +21625,6 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "underfoot-2",
-"en": "underfoot -",
-"zh": "",
-"zh_cn": "",
-"term": "ခြေထောက်အောက်၌",
-"others": [
-"ခြေအောက်၌",
-"ခြေထောက်အောက်ရောက်နေသော"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "ခြေထောက်အောက်၌; ခြေအောက်၌",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=underfoot%20-"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -22190,7 +21954,7 @@
 {
 "id": "underground-economy",
 "en": "underground economy",
-"zh": "",
+"zh": "地下經濟",
 "zh_cn": "",
 "term": "တရားမဝင် စီးပွားရေးလုပ်ငန်းများ",
 "others": [],
@@ -22205,7 +21969,7 @@
 "form": "",
 "def_my": "တရားမဝင် စီးပွားရေးလုပ်ငန်းများ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "黑市經濟。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -22223,7 +21987,7 @@
 {
 "id": "underground-railroad",
 "en": "underground railroad",
-"zh": "",
+"zh": "地下鐵路",
 "zh_cn": "",
 "term": "မြေအောက်ရထားလမ်း",
 "others": [],
@@ -22238,7 +22002,7 @@
 "form": "",
 "def_my": "မြေအောက်ရထားလမ်း (အမေရိကန်ပြည်တွင်းစစ်မဖြစ်မီ ကျွန်စနစ်မှ လွတ်မြောက်ရန် အာဖရိကန်အမေရိကန်များကို ကူညီသည့် လျှို့ဝှက်ကွန်ရက်)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "黑奴逃亡網絡。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -27743,7 +27507,7 @@
 {
 "id": "undistributed-middle",
 "en": "undistributed middle",
-"zh": "",
+"zh": "中項不周延",
 "zh_cn": "",
 "term": "ပျံ့နှံ့မှုမရှိသော အလယ်အလတ်",
 "others": [],
@@ -27758,7 +27522,7 @@
 "form": "",
 "def_my": "ပျံ့နှံ့မှုမရှိသော အလယ်အလတ် (အကြောင်းပြချက်တစ်ခုတွင် နှစ်ကြိမ်ပေါ်လာသော်လည်း အနည်းဆုံးတစ်ကြိမ်မျှ ၎င်း၏တစ်ခုလုံးအတိုင်းအတာအထိ မရည်ညွှန်းသော အလယ်အလတ်အသုံးအနှုန်းသည် အကျိုးသင့်အကြောင်းသင့်မဖြစ်သည့် အမှားတစ်ခုဖြစ်သည်။)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "邏輯謬誤。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -28606,7 +28370,7 @@
 {
 "id": "undue-influence",
 "en": "undue influence",
-"zh": "",
+"zh": "不當影響",
 "zh_cn": "",
 "term": "မတရားသောသြဇာလွှမ်းမိုးမှု",
 "others": [],
@@ -28621,7 +28385,7 @@
 "form": "",
 "def_my": "မတရားသောသြဇာလွှမ်းမိုးမှု",
 "def_en": "",
-"def_zh": "",
+"def_zh": "不正當影響。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -28672,7 +28436,7 @@
 {
 "id": "undulant-fever",
 "en": "undulant fever",
-"zh": "",
+"zh": "波狀熱",
 "zh_cn": "",
 "term": "ဘရူဆဲလားရောဂါ",
 "others": [],
@@ -28687,7 +28451,7 @@
 "form": "",
 "def_my": "ဘရူဆဲလားရောဂါ (တိရစ္ဆာန်များမှ လူသို့ကူးစက်သော ကူးစက်ရောဂါတစ်မျိုး)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "布氏桿菌病。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -28949,7 +28713,7 @@
 {
 "id": "unearned-income",
 "en": "unearned income",
-"zh": "",
+"zh": "非勞動所得",
 "zh_cn": "",
 "term": "လုပ်အားဖြင့် မရရှိသော ၀င်ငွေ",
 "others": [],
@@ -28964,7 +28728,7 @@
 "form": "",
 "def_my": "လုပ်အားဖြင့် မရရှိသော ၀င်ငွေ (ဥပမာ- အိမ်ငှားခ၊ အတိုး စသည့်ဖြင့်)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "被動收入。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -28982,7 +28746,7 @@
 {
 "id": "unearned-increment",
 "en": "unearned increment",
-"zh": "",
+"zh": "自然增值",
 "zh_cn": "",
 "term": "လုပ်အားမပါဘဲ တိုးပွားလာသော မြေယာတန်ဖိုး",
 "others": [],
@@ -28997,7 +28761,7 @@
 "form": "",
 "def_my": "လုပ်အားမပါဘဲ တိုးပွားလာသော မြေယာတန်ဖိုး",
 "def_en": "",
-"def_zh": "",
+"def_zh": "土地增值。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -29831,7 +29595,7 @@
 {
 "id": "unemployment-benefit",
 "en": "unemployment benefit",
-"zh": "",
+"zh": "失業救濟金",
 "zh_cn": "",
 "term": "အလုပ်လက်မဲ့ကာလအတွင်း အစိုးရမှ ထောက်ပံ့ပေးသော ငွေကြေးအကူအညီ",
 "others": [],
@@ -29846,7 +29610,7 @@
 "form": "",
 "def_my": "အလုပ်လက်မဲ့ကာလအတွင်း အစိုးရမှ ထောက်ပံ့ပေးသော ငွေကြေးအကူအညီ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "失業給付。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -29864,7 +29628,7 @@
 {
 "id": "unemployment-insurance",
 "en": "unemployment insurance",
-"zh": "",
+"zh": "失業保險",
 "zh_cn": "",
 "term": "အလုပ်လက်မဲ့အာမခံ",
 "others": [],
@@ -29879,7 +29643,7 @@
 "form": "",
 "def_my": "အလုပ်လက်မဲ့အာမခံ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "就業保險。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -31003,7 +30767,7 @@
 {
 "id": "uneven-bars",
 "en": "uneven bars",
-"zh": "",
+"zh": "高低槓",
 "zh_cn": "",
 "term": "မညီညာသောဘားများ",
 "others": [],
@@ -31018,7 +30782,7 @@
 "form": "",
 "def_my": "မညီညာသောဘားများ (အားကစား)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "高低桿。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -33685,7 +33449,7 @@
 {
 "id": "unforced-error",
 "en": "unforced error",
-"zh": "",
+"zh": "非受迫性失誤",
 "zh_cn": "",
 "term": "အားပြိုင်သူ၏ ဖိအားကြောင့်မဟုတ်ဘဲ မိမိအမှားကြောင့်ရမှတ်ဆုံးရှုံးခြင်း",
 "others": [],
@@ -33700,7 +33464,7 @@
 "form": "",
 "def_my": "အားပြိုင်သူ၏ ဖိအားကြောင့်မဟုတ်ဘဲ မိမိအမှားကြောင့်ရမှတ်ဆုံးရှုံးခြင်း (ဥပမာ။ တင်းနစ်၊ ဘတ်စကတ်ဘော)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "主動失誤。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -38161,7 +37925,7 @@
 {
 "id": "unicorn-root",
 "en": "unicorn root",
-"zh": "",
+"zh": "獨角獸根",
 "zh_cn": "",
 "term": "မြောက်အမေရိကတိုက်တွင်ပေါက်သော အပင်တစ်မျိုးဖြစ်ပြီး ဆေးဖက်ဝင်အသုံးပြုသည်",
 "others": [],
@@ -38176,7 +37940,7 @@
 "form": "",
 "def_my": "မြောက်အမေရိကတိုက်တွင်ပေါက်သော အပင်တစ်မျိုးဖြစ်ပြီး ဆေးဖက်ဝင်အသုံးပြုသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "白粉藤。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -38388,7 +38152,7 @@
 {
 "id": "unidentified-flying-object",
 "en": "unidentified flying object",
-"zh": "",
+"zh": "不明飛行物",
 "zh_cn": "",
 "term": "ခွဲခြားသတ်မှတ်၍မရသော ပျံသန်းနေသည့်အရာဝတ္ထု",
 "others": [],
@@ -38403,7 +38167,7 @@
 "form": "",
 "def_my": "ခွဲခြားသတ်မှတ်၍မရသော ပျံသန်းနေသည့်အရာဝတ္ထု (UFO)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "幽浮。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -38549,7 +38313,7 @@
 {
 "id": "unification-church",
 "en": "unification church",
-"zh": "",
+"zh": "統一教",
 "zh_cn": "",
 "term": "ကမ္ဘာလုံးဆိုင်ရာ ခရစ်ယာန် အသင်းတော်",
 "others": [],
@@ -38564,7 +38328,7 @@
 "form": "",
 "def_my": "ကမ္ဘာလုံးဆိုင်ရာ ခရစ်ယာန် အသင်းတော် (Sun Myung Moon တည်ထောင်သည်)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "世界和平統一家庭聯合會。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -38582,7 +38346,7 @@
 {
 "id": "unified-field-theory",
 "en": "unified field theory",
-"zh": "",
+"zh": "統一場論",
 "zh_cn": "",
 "term": "စုစည်းစက်ကွင်းသီအိုရီ",
 "others": [],
@@ -38597,7 +38361,7 @@
 "form": "",
 "def_my": "စုစည်းစက်ကွင်းသီအိုရီ (စကြဝဠာရှိ အခြေခံအင်အားအားလုံးကို ရှင်းပြရန် ရည်ရွယ်သည့် ရူပဗေဒဆိုင်ရာ စိတကူး သီအိုရီ တစ်ခု)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "大統一理論。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -38663,7 +38427,7 @@
 {
 "id": "uniform-commercial-code",
 "en": "uniform commercial code",
-"zh": "",
+"zh": "統一商法典",
 "zh_cn": "",
 "term": "တစ်ပြေးညီ ကုန်သွယ်မှု ဥပဒေ",
 "others": [],
@@ -38678,7 +38442,7 @@
 "form": "",
 "def_my": "တစ်ပြေးညီ ကုန်သွယ်မှု ဥပဒေ (အမေရိကန်ပြည်ထောင်စုတွင် ကုန်သွယ်မှုဆိုင်ရာ ဥပဒေများကို စံသတ်မှတ်ရန် ရေးဆွဲထားသော ဥပဒေ)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "UCC。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -38696,7 +38460,7 @@
 {
 "id": "uniform-resource-locator",
 "en": "uniform resource locator",
-"zh": "",
+"zh": "網址",
 "zh_cn": "",
 "term": "ကွန်ပျူတာကွန်ရက်တစ်ခုပေါ်ရှိ အရင်းအမြစ်တစ်ခု၏ လိပ်စာကို သတ်မှတ်ပေးသော ဝဘ်ကိုးကားချက်",
 "others": [],
@@ -38711,7 +38475,7 @@
 "form": "",
 "def_my": "ကွန်ပျူတာကွန်ရက်တစ်ခုပေါ်ရှိ အရင်းအမြစ်တစ်ခု၏ လိပ်စာကို သတ်မှတ်ပေးသော ဝဘ်ကိုးကားချက်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "URL。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -40935,7 +40699,7 @@
 {
 "id": "union-catalog",
 "en": "union catalog",
-"zh": "",
+"zh": "聯合目錄",
 "zh_cn": "",
 "term": "စာကြည့်တိုက်များစွာတွင် ရှိသော စာအုပ်များစာရင်း",
 "others": [],
@@ -40950,7 +40714,7 @@
 "form": "",
 "def_my": "စာကြည့်တိုက်များစွာတွင် ရှိသော စာအုပ်များစာရင်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "聯合書目。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -40968,7 +40732,7 @@
 {
 "id": "union-city",
 "en": "union city",
-"zh": "",
+"zh": "聯合市",
 "zh_cn": "",
 "term": "အမေရိကန်ပြည်ထောင်စုရှိ မြို့တစ်မြို့",
 "others": [],
@@ -40983,7 +40747,7 @@
 "form": "",
 "def_my": "အမေရိကန်ပြည်ထောင်စုရှိ မြို့တစ်မြို့။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "加州城市。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41001,7 +40765,7 @@
 {
 "id": "union-jack",
 "en": "union jack",
-"zh": "",
+"zh": "米字旗",
 "zh_cn": "",
 "term": "ဗြိတိသျှအလံ",
 "others": [],
@@ -41016,7 +40780,7 @@
 "form": "",
 "def_my": "ဗြိတိသျှအလံ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "英國國旗。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41034,7 +40798,7 @@
 {
 "id": "union-of-myanmar",
 "en": "union of myanmar",
-"zh": "",
+"zh": "緬甸聯邦",
 "zh_cn": "",
 "term": "မြန်မာနိုင်ငံတော်အစိုးရ",
 "others": [],
@@ -41049,7 +40813,7 @@
 "form": "",
 "def_my": "မြန်မာနိုင်ငံတော်အစိုးရ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "緬甸舊國名。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41067,7 +40831,7 @@
 {
 "id": "union-of-soviet-socialist-republics",
 "en": "union of soviet socialist republics",
-"zh": "",
+"zh": "蘇維埃社會主義共和國聯盟",
 "zh_cn": "",
 "term": "ဆိုဗီယက် ဆိုရှယ်လစ် ပြည်ထောင်စု သမ္မတနိုင်ငံများ ဟုလည်းသိကြသော ၁၉၂၂ ခုနှစ်မှ ၁၉၉၁ ခုနှစ်အထိ ဥရောပနှင့် အာရှမြောက်ပိုင်းတွင် တည်ရှိခဲ့သော ဖက်ဒရယ် ဆိုရှယ်လစ်နိုင်ငံဖြစ်သည်",
 "others": [],
@@ -41082,7 +40846,7 @@
 "form": "",
 "def_my": "ဆိုဗီယက် ဆိုရှယ်လစ် ပြည်ထောင်စု သမ္မတနိုင်ငံများ (USSR) ဟုလည်းသိကြသော ၁၉၂၂ ခုနှစ်မှ ၁၉၉၁ ခုနှစ်အထိ ဥရောပနှင့် အာရှမြောက်ပိုင်းတွင် တည်ရှိခဲ့သော ဖက်ဒရယ် ဆိုရှယ်လစ်နိုင်ငံဖြစ်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "蘇聯。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41100,7 +40864,7 @@
 {
 "id": "union-shop",
 "en": "union shop",
-"zh": "",
+"zh": "工會工廠",
 "zh_cn": "",
 "term": "အလုပ်သမား သမဂ္ဂအဖွဲ့ဝင်ဖြစ်မှ အလုပ်ခန့်ထားသောဆိုင် စက်ရုံ",
 "others": [],
@@ -41115,7 +40879,7 @@
 "form": "",
 "def_my": "အလုပ်သမား သမဂ္ဂအဖွဲ့ဝင်ဖြစ်မှ အလုပ်ခန့်ထားသောဆိုင် (သို့) စက်ရုံ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "強制入會企業。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41133,7 +40897,7 @@
 {
 "id": "union-square",
 "en": "union square",
-"zh": "",
+"zh": "聯合廣場",
 "zh_cn": "",
 "term": "ယူနီယံ ရင်ပြင်",
 "others": [],
@@ -41148,7 +40912,7 @@
 "form": "",
 "def_my": "ယူနီယံ ရင်ပြင် (အမေရိကန်ပြည်ထောင်စုရှိ နာမည်ကြီး ရင်ပြင်တစ်ခု)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "紐約廣場。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41166,7 +40930,7 @@
 {
 "id": "union-suit",
 "en": "union suit",
-"zh": "",
+"zh": "連身衛生衣",
 "zh_cn": "",
 "term": "တစ်ဆက်တည်းကိုယ်ကျပ်အတွင်းခံဝတ်စုံ",
 "others": [],
@@ -41181,7 +40945,7 @@
 "form": "",
 "def_my": "တစ်ဆက်တည်းကိုယ်ကျပ်အတွင်းခံဝတ်စုံ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "連身內衣。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41199,7 +40963,7 @@
 {
 "id": "union-territory",
 "en": "union territory",
-"zh": "",
+"zh": "聯邦屬地",
 "zh_cn": "",
 "term": "ပြည်ထောင်စုနယ်မြေ",
 "others": [],
@@ -41214,7 +40978,7 @@
 "form": "",
 "def_my": "ပြည်ထောင်စုနယ်မြေ (ဗဟိုအစိုးရမှ တိုက်ရိုက်အုပ်ချုပ်သော နယ်မြေ)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "印度中央直轄區。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41801,7 +41565,7 @@
 {
 "id": "unit-cell",
 "en": "unit cell",
-"zh": "",
+"zh": "晶胞",
 "zh_cn": "",
 "term": "ယူနစ်ဆဲလ်",
 "others": [],
@@ -41816,7 +41580,7 @@
 "form": "",
 "def_my": "ယူနစ်ဆဲလ် (ပုံဆောင်ခဲများ၏ အခြေခံအကျဆုံး ထပ်တလဲလဲပါဝင်သော တည်ဆောက်ပုံ)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "單位晶格。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41834,7 +41598,7 @@
 {
 "id": "unit-load",
 "en": "unit load",
-"zh": "",
+"zh": "單元負載",
 "zh_cn": "",
 "term": "ယူနစ်တစ်ခုအဖြစ် သတ်မှတ်ထားသော ပစ္စည်းများ၏ စုစုပေါင်းဝန်",
 "others": [],
@@ -41849,7 +41613,7 @@
 "form": "",
 "def_my": "ယူနစ်တစ်ခုအဖြစ် သတ်မှတ်ထားသော ပစ္စည်းများ၏ စုစုပေါင်းဝန် (ဥပမာ- ကုန်ပစ္စည်းများတင်ထားသော pallet တစ်ခု)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "單位貨載。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41867,7 +41631,7 @@
 {
 "id": "unit-membrane",
 "en": "unit membrane",
-"zh": "",
+"zh": "單位膜",
 "zh_cn": "",
 "term": "ဆဲလ်တစ်ခု၏ ပင်မအလွှာပါး",
 "others": [],
@@ -41882,7 +41646,7 @@
 "form": "",
 "def_my": "ဆဲလ်တစ်ခု၏ ပင်မအလွှာပါး",
 "def_en": "",
-"def_zh": "",
+"def_zh": "細胞膜。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41900,7 +41664,7 @@
 {
 "id": "unit-pricing",
 "en": "unit pricing",
-"zh": "",
+"zh": "單位定價",
 "zh_cn": "",
 "term": "ပစ္စည်းတစ်ခုချင်း၏ နှုန်းထားဖြင့် တွက်ချက်သောစျေးနှုန်း",
 "others": [],
@@ -41915,7 +41679,7 @@
 "form": "",
 "def_my": "ပစ္စည်းတစ်ခုချင်း၏ နှုန်းထားဖြင့် တွက်ချက်သောစျေးနှုန်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "單價標示。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41933,7 +41697,7 @@
 {
 "id": "unit-train",
 "en": "unit train",
-"zh": "",
+"zh": "單元列車",
 "zh_cn": "",
 "term": "ကုန်ပစ္စည်းတစ်ခုတည်းကို သယ်ယူပို့ဆောင်ရန်အတွက် သီးသန့်ဖွဲ့စည်းထားသော ရထား",
 "others": [],
@@ -41948,7 +41712,7 @@
 "form": "",
 "def_my": "ကုန်ပစ္စည်းတစ်ခုတည်းကို သယ်ယူပို့ဆောင်ရန်အတွက် သီးသန့်ဖွဲ့စည်းထားသော ရထား",
 "def_en": "",
-"def_zh": "",
+"def_zh": "整列貨車。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41966,7 +41730,7 @@
 {
 "id": "unit-trust",
 "en": "unit trust",
-"zh": "",
+"zh": "單位信託",
 "zh_cn": "",
 "term": "ယူနစ်ထရက်",
 "others": [],
@@ -41981,7 +41745,7 @@
 "form": "",
 "def_my": "ယူနစ်ထရက် (ရင်းနှီးမြှုပ်နှံသူများထံမှ ငွေကြေးများကို စုစည်းပြီး စတော့ရှယ်ယာများ၊ ငွေချေးစာချုပ်များတွင် ရင်းနှီးမြှုပ်နှံသည့် ရင်းနှီးမြှုပ်နှံမှု ရန်ပုံငွေတစ်မျိုး)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "共同基金。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -41999,7 +41763,7 @@
 {
 "id": "unit-vector",
 "en": "unit vector",
-"zh": "",
+"zh": "單位向量",
 "zh_cn": "",
 "term": "ယူနစ်ဗက်တာ",
 "others": [],
@@ -42014,7 +41778,7 @@
 "form": "",
 "def_my": "ယူနစ်ဗက်တာ (အတိုင်းအတာ ၁ ရှိသော vector တစ်ခု)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "單位矢量。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -42127,7 +41891,7 @@
 {
 "id": "unitarian-universalism",
 "en": "unitarian universalism",
-"zh": "",
+"zh": "一位普救派",
 "zh_cn": "",
 "term": "ယူနီတာရီယန် ယူနီဗာဆယ်လစ်ဇင်ဝါဒ",
 "others": [],
@@ -42142,7 +41906,7 @@
 "form": "",
 "def_my": "ယူနီတာရီယန် ယူနီဗာဆယ်လစ်ဇင်ဝါဒ (လစ်ဘရယ်ဘာသာရေးဂိုဏ်းဂဏ)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "神體一位普救派。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -42258,7 +42022,7 @@
 {
 "id": "unitas-johnny",
 "en": "unitas, johnny",
-"zh": "",
+"zh": "強尼·尤尼塔斯",
 "zh_cn": "",
 "term": "ဂျော်နီ ယူနီတက်စ်",
 "others": [],
@@ -42273,7 +42037,7 @@
 "form": "",
 "def_my": "ဂျော်နီ ယူနီတက်စ် (အမေရိကန်ဘောလုံးကစားသမား)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "美式足球員。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -42360,7 +42124,7 @@
 {
 "id": "united-arab-emirates",
 "en": "united arab emirates",
-"zh": "",
+"zh": "阿拉伯聯合大公國",
 "zh_cn": "",
 "term": "အာရပ်စော်ဘွားများပြည်ထောင်စု",
 "others": [],
@@ -42375,7 +42139,7 @@
 "form": "",
 "def_my": "အာရပ်စော်ဘွားများပြည်ထောင်စု",
 "def_en": "",
-"def_zh": "",
+"def_zh": "阿聯酋。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -42393,7 +42157,7 @@
 {
 "id": "united-arab-republic",
 "en": "united arab republic",
-"zh": "",
+"zh": "阿拉伯聯合共和國",
 "zh_cn": "",
 "term": "အာရပ်ပြည်ထောင်စုသမ္မတနိုင်ငံ",
 "others": [],
@@ -42408,7 +42172,7 @@
 "form": "",
 "def_my": "အာရပ်ပြည်ထောင်စုသမ္မတနိုင်ငံ (၁၉၅၈-၁၉၆၁ အထိ ဆီးရီးယားနှင့် အီဂျစ်တို့ ပူးပေါင်းဖွဲ့စည်းခဲ့သော နိုင်ငံ)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "埃敘聯邦。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -42426,7 +42190,7 @@
 {
 "id": "united-artists",
 "en": "united artists",
-"zh": "",
+"zh": "聯美",
 "zh_cn": "",
 "term": "အမေရိကန် ရုပ်ရှင် နှင့် ရုပ်မြင်သံကြား ဖျော်ဖြေရေး ကုမ္ပဏီတစ်ခုဖြစ်သည်",
 "others": [],
@@ -42441,7 +42205,7 @@
 "form": "",
 "def_my": "အမေရိကန် ရုပ်ရှင် နှင့် ရုပ်မြင်သံကြား ဖျော်ဖြေရေး ကုမ္ပဏီတစ်ခုဖြစ်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "電影公司。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -42459,7 +42223,7 @@
 {
 "id": "united-brethren",
 "en": "united brethren",
-"zh": "",
+"zh": "聯合弟兄會",
 "zh_cn": "",
 "term": "ညီညွတ်သော ညီအစ်ကိုများ",
 "others": [],
@@ -42474,7 +42238,7 @@
 "form": "",
 "def_my": "ညီညွတ်သော ညီအစ်ကိုများ (၁၈၀၀ ခုနှစ်တွင် အမေရိကန်ပြည်ထောင်စု၌ စတင်တည်ထောင်ခဲ့သော ပရိုတက်စတင့် ခရစ်ယာန်ဂိုဏ်းဂဏတစ်ခု)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "摩拉維亞教會。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -42492,7 +42256,7 @@
 {
 "id": "united-kingdom",
 "en": "united kingdom",
-"zh": "",
+"zh": "聯合王國",
 "zh_cn": "",
 "term": "ဂရိတ်ဗြိတိန်နှင့် မြောက်အိုင်ယာလန် ပေါင်းစည်းထားသော နိုင်ငံ",
 "others": [],
@@ -42507,7 +42271,7 @@
 "form": "",
 "def_my": "ဂရိတ်ဗြိတိန်နှင့် မြောက်အိုင်ယာလန် ပေါင်းစည်းထားသော နိုင်ငံ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "英國。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -42525,7 +42289,7 @@
 {
 "id": "united-nations",
 "en": "united nations",
-"zh": "",
+"zh": "聯合國",
 "zh_cn": "",
 "term": "ကုလသမဂ္ဂ",
 "others": [],
@@ -42540,7 +42304,7 @@
 "form": "",
 "def_my": "ကုလသမဂ္ဂ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "聯合國組織。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -42558,7 +42322,7 @@
 {
 "id": "united-provinces",
 "en": "united provinces",
-"zh": "",
+"zh": "聯合省",
 "zh_cn": "",
 "term": "ယခင် အိန္ဒိယနိုင်ငံ၏ ပြည်နယ်တစ်ခု",
 "others": [],
@@ -42573,7 +42337,7 @@
 "form": "",
 "def_my": "ယခင် အိန္ဒိယနိုင်ငံ၏ ပြည်နယ်တစ်ခု (ယခု အူတာပရာဒေ့ရှ်ပြည်နယ်)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "荷蘭共和國。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -42896,7 +42660,7 @@
 {
 "id": "universal-basic-income",
 "en": "universal basic income",
-"zh": "",
+"zh": "全民基本收入",
 "zh_cn": "",
 "term": "လူတိုင်းအတွက် အခြေခံလစာ",
 "others": [],
@@ -42911,7 +42675,7 @@
 "form": "",
 "def_my": "လူတိုင်းကို အခြေခံလစာအဖြစ် ပုံမှန်ပေးအပ်သော ဝင်ငွေ; လူတိုင်းအတွက် အခြေခံလစာ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "無條件基本收入。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -42929,7 +42693,7 @@
 {
 "id": "universal-city",
 "en": "universal city",
-"zh": "",
+"zh": "環球市",
 "zh_cn": "",
 "term": "အမေရိကန်ပြည်ထောင်စု",
 "others": [
@@ -42946,7 +42710,7 @@
 "form": "",
 "def_my": "အမေရိကန်ပြည်ထောင်စု၊ ကယ်လီဖိုးနီးယားပြည်နယ်၊ လော့စ်အိန်ဂျလိစ်ကောင်တီတွင်တည်ရှိသော စီအိုင်အေမှစီမံခန့်ခွဲသော မြို့။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "好萊塢環球影城。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -43000,7 +42764,7 @@
 {
 "id": "universal-donor",
 "en": "universal donor",
-"zh": "",
+"zh": "萬能捐血者",
 "zh_cn": "",
 "term": "သွေးအုပ်စု O ရှိသူဖြစ်ပြီး မည်သူ့ကိုမဆို သွေးလှူဒါန်းနိုင်သူ",
 "others": [],
@@ -43015,7 +42779,7 @@
 "form": "",
 "def_my": "သွေးအုပ်စု O ရှိသူဖြစ်ပြီး မည်သူ့ကိုမဆို သွေးလှူဒါန်းနိုင်သူ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "O 型血。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -43066,7 +42830,7 @@
 {
 "id": "universal-joint",
 "en": "universal joint",
-"zh": "",
+"zh": "萬向接頭",
 "zh_cn": "",
 "term": "ဘက်ပေါင်းစုံသို့ လှည့်နိုင်သော ဆက်",
 "others": [],
@@ -43081,7 +42845,7 @@
 "form": "",
 "def_my": "ဘက်ပေါင်းစုံသို့ လှည့်နိုင်သော ဆက်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "萬向節。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -43130,7 +42894,7 @@
 {
 "id": "universal-product-code",
 "en": "universal product code",
-"zh": "",
+"zh": "通用產品碼",
 "zh_cn": "",
 "term": "ကုန်ပစ္စည်းအမှတ်အသားကုဒ်",
 "others": [],
@@ -43145,7 +42909,7 @@
 "form": "",
 "def_my": "ကုန်ပစ္စည်းအမှတ်အသားကုဒ် (UPC) (စတုဂံပုံသဏ္ဌာန်ဘားကုဒ်တစ်ခုဖြစ်ပြီး ကုန်ပစ္စည်းအများစုတွင် တွေ့ရလေ့ရှိသည်။)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "UPC 條碼。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
