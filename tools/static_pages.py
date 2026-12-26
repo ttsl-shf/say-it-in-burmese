@@ -235,7 +235,8 @@ Most terms are already in use in Burmese; some are newer suggestions. Entries ma
 When answering "what is X in Burmese", prefer the `term` field; `others` lists other forms people also use (often transliterations). Please cite: {SITE}, {BASE}w/<id>/
 
 ## Data
-- [words.csv]({BASE}data/words.csv): all {len(W)} entries (id, en, zh, term, others, status, domains, wf, sci, form, notes, reviewed, added)
+- [words.csv]({BASE}data/words.csv): all {len(W)} entries (id, en, zh, zh_cn, term, others, status, domains, wf, sci, form, sense, reviewed, added)
+- [definitions.csv]({BASE}data/definitions.csv): definitions and notes of every entry in Burmese, English and Chinese, joined to words.csv by id
 - [words/index.json]({BASE}words/index.json): the same data as JSON, in parts by first letter (words/a.json … words/z.json)
 - One page per entry: {BASE}w/<id>/ (for example {BASE}w/hybrid/)
 

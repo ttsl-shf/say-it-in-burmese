@@ -62,11 +62,16 @@ def main():
     words.save(W)
     words.finish_join()
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
-    cols = ["id", "en", "zh", "zh_cn", "term", "others", "status", "domains", "wf", "sci", "form", "def_my", "def_en", "def_zh", "note_my", "note_en", "note_zh", "sense", "reviewed", "added"]
+    # Two CSV files, each under GitHub's 50 MB warning: the words, and their definitions and notes (joined by id).
+    cols = ["id", "en", "zh", "zh_cn", "term", "others", "status", "domains", "wf", "sci", "form", "sense", "reviewed", "added"]
     with open(os.path.join(ROOT, "data", "words.csv"), "w", encoding="utf-8-sig", newline="") as f:
         wr = csv.writer(f); wr.writerow(cols)
         for w in W: wr.writerow([";".join(w[c]) if isinstance(w[c], list) else w[c] for c in cols])
-    print(f"OK: {len(W)} entries. words/ sorted, data/words.csv rebuilt.")
+    cols = ["id", "def_my", "def_en", "def_zh", "note_my", "note_en", "note_zh"]
+    with open(os.path.join(ROOT, "data", "definitions.csv"), "w", encoding="utf-8-sig", newline="") as f:
+        wr = csv.writer(f); wr.writerow(cols)
+        for w in W: wr.writerow([w[c] for c in cols])
+    print(f"OK: {len(W)} entries. words/ sorted, data/words.csv and data/definitions.csv rebuilt.")
 
 if __name__ == "__main__":
     main()
