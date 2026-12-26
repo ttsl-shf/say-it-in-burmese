@@ -35,7 +35,7 @@
 {
 "id": "t-a",
 "en": "t & a",
-"zh": "",
+"zh": "露骨性感（粗俗）",
 "zh_cn": "",
 "term": "တီအန်အေဟု အတိုကောက်ခေါ်သော တီဗွီ သို့မဟုတ် ရုပ်ရှင်များတွင် အမျိုးသမီးများ၏ ရုပ်ရည်ကို အဓိကထား ပြသခြင်း",
 "others": [],
@@ -50,7 +50,7 @@
 "form": "",
 "def_my": "တီအန်အေဟု အတိုကောက်ခေါ်သော တီဗွီ သို့မဟုတ် ရုပ်ရှင်များတွင် အမျိုးသမီးများ၏ ရုပ်ရည်ကို အဓိကထား ပြသခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "胸部與臀部。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -68,7 +68,7 @@
 {
 "id": "t-cell",
 "en": "t cell",
-"zh": "",
+"zh": "T 細胞",
 "zh_cn": "",
 "term": "ကိုယ်ခံအားစနစ်တွင်ပါဝင်သော သွေးဖြူဥတစ်မျိုး",
 "others": [],
@@ -83,7 +83,7 @@
 "form": "",
 "def_my": "ကိုယ်ခံအားစနစ်တွင်ပါဝင်သော သွေးဖြူဥတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "T 淋巴球。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -101,7 +101,7 @@
 {
 "id": "t-lymphocyte",
 "en": "t lymphocyte",
-"zh": "",
+"zh": "T 淋巴球",
 "zh_cn": "",
 "term": "T ဆဲလ်များ သို့မဟုတ် T လင့်ဖိုဆိုက်များသည် ခုခံအားစနစ်အတွင်း ဗိုင်းရပ်စ်နှင့် ကင်ဆာဆဲလ်များကို တိုက်ထုတ်ရာတွင် အဓိကကျသော သွေးဖြူဥဆဲလ်များ ဖြစ်သည်",
 "others": [],
@@ -116,7 +116,7 @@
 "form": "",
 "def_my": "T ဆဲလ်များ သို့မဟုတ် T လင့်ဖိုဆိုက်များသည် ခုခံအားစနစ်အတွင်း ဗိုင်းရပ်စ်နှင့် ကင်ဆာဆဲလ်များကို တိုက်ထုတ်ရာတွင် အဓိကကျသော သွေးဖြူဥဆဲလ်များ ဖြစ်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "T 細胞。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -165,7 +165,7 @@
 {
 "id": "t-1",
 "en": "t-1",
-"zh": "",
+"zh": "T1 專線",
 "zh_cn": "",
 "term": "ဒစ်ဂျစ်တယ်ဆက်သွယ်ရေးစနစ်တစ်မျိုး",
 "others": [],
@@ -178,7 +178,7 @@
 "form": "",
 "def_my": "ဒစ်ဂျစ်တယ်ဆက်သွယ်ရေးစနစ်တစ်မျိုး၊ ဒေတာပို့ဆောင်ရာတွင် အသုံးပြုသော လိုင်းတစ်ခု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "數位專線。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -626,7 +626,7 @@
 {
 "id": "t-b",
 "en": "t.b.",
-"zh": "",
+"zh": "結核病",
 "zh_cn": "",
 "term": "တီဘီ",
 "others": [],
@@ -639,7 +639,7 @@
 "form": "",
 "def_my": "တီဘီ (ဆေးပညာတွင် တီဘီဟု ခေါ်သော ရောဂါ)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "tuberculosis。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -657,7 +657,7 @@
 {
 "id": "t-g",
 "en": "t.g.",
-"zh": "",
+"zh": "轉換語法",
 "zh_cn": "",
 "term": "တနင်္ဂနွေ ကိုရည်ညွှန်းသောအတိုကောက်",
 "others": [],
@@ -670,7 +670,7 @@
 "form": "",
 "def_my": "တနင်္ဂနွေ (Sunday) ကိုရည်ညွှန်းသောအတိုကောက်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "transformational grammar。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -688,7 +688,7 @@
 {
 "id": "t-i-d",
 "en": "t.i.d.",
-"zh": "",
+"zh": "一日三次",
 "zh_cn": "",
 "term": "ဆေးညွှန်းတွင် တစ်နေ့လျှင် သုံးကြိမ်",
 "others": [],
@@ -701,7 +701,7 @@
 "form": "",
 "def_my": "ဆေးညွှန်းတွင် တစ်နေ့လျှင် သုံးကြိမ် (တစ်နေ့တွင် သုံးကြိမ် သောက်ရန် ညွှန်းခြင်း)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "ter in die。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -719,7 +719,7 @@
 {
 "id": "t-l",
 "en": "t.l.",
-"zh": "",
+"zh": "全損",
 "zh_cn": "",
 "term": "တင်စား",
 "others": [
@@ -734,7 +734,7 @@
 "form": "",
 "def_my": "တင်စား (တင်စား စကား)၊ နောက်တွဲ (နောက်တွဲ စကား)။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "total loss。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -752,7 +752,7 @@
 {
 "id": "t-l-o",
 "en": "t.l.o.",
-"zh": "",
+"zh": "僅賠全損",
 "zh_cn": "",
 "term": "တည်နေရာ",
 "others": [],
@@ -765,7 +765,7 @@
 "form": "",
 "def_my": "တည်နေရာ၊ အချိန်နှင့် ဖြစ်ရပ်ကို ရည်ညွှန်းသည့် အတိုကောက်။ (Time, Location, Occasion)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "total loss only。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -783,7 +783,7 @@
 {
 "id": "t-m",
 "en": "t.m.",
-"zh": "",
+"zh": "商標",
 "zh_cn": "",
 "term": "တရားဝင်အထောက်အထားစာ",
 "others": [
@@ -798,7 +798,7 @@
 "form": "",
 "def_my": "တရားဝင်အထောက်အထားစာ၊ လက်မှတ် စသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "trademark。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -816,7 +816,7 @@
 {
 "id": "t-o",
 "en": "t.o.",
-"zh": "",
+"zh": "總機",
 "zh_cn": "",
 "term": "တစ်ဦးစီသို့",
 "others": [
@@ -833,7 +833,7 @@
 "form": "",
 "def_my": "တစ်ဦးစီသို့ (to), ခရီးစဉ်အစီအစဉ် (turnover), ဧည့်သည် (trade out), လက်ထပ် (time out) စသည်ဖြင့် အဓိပ္ပာယ်များစွာရှိသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "turnover/telephone office。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -851,7 +851,7 @@
 {
 "id": "t-p",
 "en": "t.p.",
-"zh": "",
+"zh": "題名頁",
 "zh_cn": "",
 "term": "တယ်လီဖုန်းနံပါတ်",
 "others": [
@@ -866,7 +866,7 @@
 "form": "",
 "def_my": "တယ်လီဖုန်းနံပါတ် (Telephone number) ၊ လက်မှတ်စက္ကူ (Toilet paper) စသည့် အတိုကောက်စာလုံး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "title page。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1119,7 +1119,7 @@
 {
 "id": "tabacco-plant",
 "en": "tabacco plant",
-"zh": "",
+"zh": "菸草",
 "zh_cn": "",
 "term": "ဆေးရွက်ကြီးပင်",
 "others": [],
@@ -1134,7 +1134,7 @@
 "form": "",
 "def_my": "ဆေးရွက်ကြီးပင်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "tobacco 誤拼。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1389,7 +1389,7 @@
 {
 "id": "tabes-dorsalis",
 "en": "tabes dorsalis",
-"zh": "",
+"zh": "脊髓癆",
 "zh_cn": "",
 "term": "အာရုံကြောဆိုင်ရာရောဂါတစ်မျိုး",
 "others": [],
@@ -1404,7 +1404,7 @@
 "form": "",
 "def_my": "အာရုံကြောဆိုင်ရာရောဂါတစ်မျိုး၊ ဆီးခုံအာရုံကြောမကြီးပျက်စီးခြင်းကြောင့်ဖြစ်ပေါ်လာသောရောဂါ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "背髓癆。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1596,10 +1596,12 @@
 {
 "id": "table-d-hote",
 "en": "table d hote",
-"zh": "",
+"zh": "套餐",
 "zh_cn": "",
 "term": "စားသောက်ဆိုင်များတွင် သတ်မှတ်ထားသော ဈေးနှုန်းတစ်ခုဖြင့် ရရှိနိုင်သည့် အစားအစာများ",
-"others": [],
+"others": [
+"အစားသောက်စာရင်းတွင် တစ်နပ်လုံးအတွက် သတ်မှတ်ထားသော စျေးနှုန်းဖြင့် စားသောက်နိုင်သည့် အစားအစာများ"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -1611,7 +1613,7 @@
 "form": "",
 "def_my": "စားသောက်ဆိုင်များတွင် သတ်မှတ်ထားသော ဈေးနှုန်းတစ်ခုဖြင့် ရရှိနိုင်သည့် အစားအစာများ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "定食。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1627,42 +1629,9 @@
 "sense": 0
 },
 {
-"id": "table-d-hote-2",
-"en": "table d'hôte",
-"zh": "",
-"zh_cn": "",
-"term": "အစားသောက်စာရင်းတွင် တစ်နပ်လုံးအတွက် သတ်မှတ်ထားသော စျေးနှုန်းဖြင့် စားသောက်နိုင်သည့် အစားအစာများ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "အစားသောက်စာရင်းတွင် တစ်နပ်လုံးအတွက် သတ်မှတ်ထားသော စျေးနှုန်းဖြင့် စားသောက်နိုင်သည့် အစားအစာများ။",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=table%20d%27h%C3%B4te"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
 "id": "table-lamp",
 "en": "table lamp",
-"zh": "",
+"zh": "檯燈",
 "zh_cn": "",
 "term": "စားပွဲတင်မီးအိမ်",
 "others": [],
@@ -1677,7 +1646,7 @@
 "form": "",
 "def_my": "စားပွဲတင်မီးအိမ်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "桌燈。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1695,7 +1664,7 @@
 {
 "id": "table-linen",
 "en": "table linen",
-"zh": "",
+"zh": "桌布",
 "zh_cn": "",
 "term": "စားပွဲခင်းအတွက် အသုံးပြုသော ပိတ်စ",
 "others": [
@@ -1712,7 +1681,7 @@
 "form": "",
 "def_my": "စားပွဲခင်းအတွက် အသုံးပြုသော ပိတ်စ၊ ဇာတ်စသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "餐巾類。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1730,7 +1699,7 @@
 {
 "id": "table-manners",
 "en": "table manners",
-"zh": "",
+"zh": "餐桌禮儀",
 "zh_cn": "",
 "term": "စားပွဲတွင်အပြုအမူနှင့်ဆက်ဆံရေးဆိုင်ရာကောင်းမွန်သောအလေ့အကျင့်များ",
 "others": [],
@@ -1745,7 +1714,7 @@
 "form": "",
 "def_my": "စားပွဲတွင်အပြုအမူနှင့်ဆက်ဆံရေးဆိုင်ရာကောင်းမွန်သောအလေ့အကျင့်များ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "吃相。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1763,7 +1732,7 @@
 {
 "id": "table-mountain",
 "en": "table mountain",
-"zh": "",
+"zh": "桌山",
 "zh_cn": "",
 "term": "တောင်တန်းတစ်ခု၏ ပုံစံသည် စားပွဲပုံသဏ္ဍာန်ရှိသော တောင်ကြီး",
 "others": [],
@@ -1778,7 +1747,7 @@
 "form": "",
 "def_my": "တောင်တန်းတစ်ခု၏ ပုံစံသည် စားပွဲပုံသဏ္ဍာန်ရှိသော တောင်ကြီး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "平頂山。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1796,7 +1765,7 @@
 {
 "id": "table-read",
 "en": "table read",
-"zh": "",
+"zh": "劇本圍讀",
 "zh_cn": "",
 "term": "စားပွဲ",
 "others": [
@@ -1820,7 +1789,7 @@
 "form": "",
 "def_my": "စားပွဲ၊ ဇယား၊ ဇယားကွက်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "讀本。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1838,7 +1807,7 @@
 {
 "id": "table-salt",
 "en": "table salt",
-"zh": "",
+"zh": "食鹽",
 "zh_cn": "",
 "term": "ဆားပုလင်း",
 "others": [
@@ -1855,7 +1824,7 @@
 "form": "",
 "def_my": "ဆားပုလင်း၊ စားပွဲတွင်သုံးသောဆား။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "精鹽。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1873,7 +1842,7 @@
 {
 "id": "table-saw",
 "en": "table saw",
-"zh": "",
+"zh": "檯鋸",
 "zh_cn": "",
 "term": "စားပွဲခုံပေါ်တွင်တပ်ဆင်ထားသော သစ်သားဖြတ်စက်",
 "others": [],
@@ -1888,7 +1857,7 @@
 "form": "",
 "def_my": "စားပွဲခုံပေါ်တွင်တပ်ဆင်ထားသော သစ်သားဖြတ်စက်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "圓鋸機。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1906,7 +1875,7 @@
 {
 "id": "table-soccer",
 "en": "table soccer",
-"zh": "",
+"zh": "手足球",
 "zh_cn": "",
 "term": "ပြားနှင့် လက်ကိုင်တံများဖြင့် ကစားရသော ဘောလုံးကစားနည်း",
 "others": [],
@@ -1921,7 +1890,7 @@
 "form": "",
 "def_my": "ပြားနှင့် လက်ကိုင်တံများဖြင့် ကစားရသော ဘောလုံးကစားနည်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "桌上足球。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1939,7 +1908,7 @@
 {
 "id": "table-sugar",
 "en": "table sugar",
-"zh": "",
+"zh": "砂糖",
 "zh_cn": "",
 "term": "သုံးဆောင်ရန်အတွက် စားပွဲတွင်ထားသော သကြား",
 "others": [],
@@ -1954,7 +1923,7 @@
 "form": "",
 "def_my": "သုံးဆောင်ရန်အတွက် စားပွဲတွင်ထားသော သကြား။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "蔗糖。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -1972,7 +1941,7 @@
 {
 "id": "table-talk",
 "en": "table talk",
-"zh": "",
+"zh": "席間閒談",
 "zh_cn": "",
 "term": "စားပွဲဝိုင်းစကား",
 "others": [
@@ -1989,7 +1958,7 @@
 "form": "",
 "def_my": "စားပွဲဝိုင်းစကား၊ လူစုလူဝေးတွင် ပြောဆိုသောစကား။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "茶餘飯後。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2007,7 +1976,7 @@
 {
 "id": "table-tennis",
 "en": "table tennis",
-"zh": "",
+"zh": "桌球",
 "zh_cn": "",
 "term": "စားပွဲတင်တင်းနစ်",
 "others": [
@@ -2024,7 +1993,7 @@
 "form": "",
 "def_my": "စားပွဲတင်တင်းနစ်၊ စားပွဲပေါ်တွင်ကစားရသော တင်းနစ်ကစားနည်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "乒乓球。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2042,7 +2011,7 @@
 {
 "id": "table-wine",
 "en": "table wine",
-"zh": "",
+"zh": "佐餐酒",
 "zh_cn": "",
 "term": "သာမန်အဆင့် ဝိုင်အမျိုးအစား နေ့စဉ်သောက်သုံးရန် ဝိုင်",
 "others": [],
@@ -2057,7 +2026,7 @@
 "form": "",
 "def_my": "သာမန်အဆင့် ဝိုင်အမျိုးအစား (သို့) နေ့စဉ်သောက်သုံးရန် ဝိုင်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "餐酒。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2144,7 +2113,7 @@
 {
 "id": "tableau-vivant",
 "en": "tableau vivant",
-"zh": "",
+"zh": "活人畫",
 "zh_cn": "",
 "term": "သက်ရှိပုံရိပ်များဖြင့် ဖန်တီးထားသော ပန်းချီကားတစ်ခု",
 "others": [],
@@ -2159,7 +2128,7 @@
 "form": "",
 "def_my": "သက်ရှိပုံရိပ်များဖြင့် ဖန်တီးထားသော ပန်းချီကားတစ်ခု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "靜態戲劇。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2476,7 +2445,7 @@
 {
 "id": "tabletop-game",
 "en": "tabletop game",
-"zh": "",
+"zh": "桌上遊戲",
 "zh_cn": "",
 "term": "စားပွဲပေါ်တွင်ကစားရသော ဂိမ်းများ",
 "others": [],
@@ -2491,7 +2460,7 @@
 "form": "",
 "def_my": "စားပွဲပေါ်တွင်ကစားရသော ဂိမ်းများ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "桌遊。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2509,7 +2478,7 @@
 {
 "id": "tabletop-gaming",
 "en": "tabletop gaming",
-"zh": "",
+"zh": "玩桌遊",
 "zh_cn": "",
 "term": "စားပွဲပေါ်တွင်ကစားရသော စားပွဲတင်ဂိမ်းများ",
 "others": [],
@@ -2524,7 +2493,7 @@
 "form": "",
 "def_my": "စားပွဲပေါ်တွင်ကစားရသော စားပွဲတင်ဂိမ်းများ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "桌遊。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2850,7 +2819,7 @@
 {
 "id": "tabriz-rug",
 "en": "tabriz rug",
-"zh": "",
+"zh": "大不里士地毯",
 "zh_cn": "",
 "term": "အီရန်နိုင်ငံ",
 "others": [],
@@ -2865,7 +2834,7 @@
 "form": "",
 "def_my": "အီရန်နိုင်ငံ၊ တဘ်ရီးဇ်မြို့မှ ထွက်ရှိသော အမြင့်စားကော်ဇောများ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "波斯地毯。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -2883,7 +2852,7 @@
 {
 "id": "tabula-rasa",
 "en": "tabula rasa",
-"zh": "",
+"zh": "白板",
 "zh_cn": "",
 "term": "စိတ်ကူးသစ်",
 "others": [
@@ -2900,7 +2869,7 @@
 "form": "",
 "def_my": "စိတ်ကူးသစ်၊ အတွေးအခေါ်သစ်၊ သို့မဟုတ် အသိပညာသစ်များကို လက်ခံနိုင်သော စိတ်အခြေအနေ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "心如白紙。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -3824,7 +3793,7 @@
 {
 "id": "tack-coat",
 "en": "tack coat",
-"zh": "",
+"zh": "黏層",
 "zh_cn": "",
 "term": "ကြားခံအလွှာ",
 "others": [],
@@ -3839,7 +3808,7 @@
 "form": "",
 "def_my": "ကြားခံအလွှာ (အုတ်မြစ် သို့မဟုတ် လမ်းမျက်နှာပြင်တွင် ပစ္စည်းများကိုကပ်ရန် အသုံးပြုသော ကြားခံအလွှာ)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "瀝青黏層。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -3857,7 +3826,7 @@
 {
 "id": "tack-on",
 "en": "tack on",
-"zh": "",
+"zh": "附加",
 "zh_cn": "",
 "term": "အပိုထပ်ဆောင်းထည့်သည်",
 "others": [],
@@ -3872,7 +3841,7 @@
 "form": "",
 "def_my": "အပိုထပ်ဆောင်းထည့်သည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "加上。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -3890,7 +3859,7 @@
 {
 "id": "tack-room",
 "en": "tack room",
-"zh": "",
+"zh": "馬具室",
 "zh_cn": "",
 "term": "ခြင်းတောင်း",
 "others": [
@@ -3907,7 +3876,7 @@
 "form": "",
 "def_my": "ခြင်းတောင်း၊ ပစ္စည်းများသိမ်းဆည်းရာနေရာ၊ အထူးသဖြင့် မြင်းစီးခြင်းဆိုင်ရာပစ္စည်းများသိမ်းဆည်းရာနေရာ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "鞍具室。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -3964,7 +3933,7 @@
 {
 "id": "tackle-block",
 "en": "tackle block",
-"zh": "",
+"zh": "滑車組",
 "zh_cn": "",
 "term": "ကြိုးတန်းတွင် ကြိုးများကို ဆွဲတင်ရန် အသုံးပြုသော ဘလောက် စက်ပစ္စည်း",
 "others": [],
@@ -3979,7 +3948,7 @@
 "form": "",
 "def_my": "ကြိုးတန်းတွင် ကြိုးများကို ဆွဲတင်ရန် အသုံးပြုသော ဘလောက် (သို့) စက်ပစ္စည်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "滑輪組。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -3997,7 +3966,7 @@
 {
 "id": "tackle-fall",
 "en": "tackle fall",
-"zh": "",
+"zh": "滑車索",
 "zh_cn": "",
 "term": "ကျခြင်းကို ကာကွယ်ရန် သို့မဟုတ် ရပ်တန့်ရန် အားထုတ်ခြင်း",
 "others": [],
@@ -4012,7 +3981,7 @@
 "form": "",
 "def_my": "ကျခြင်းကို ကာကွယ်ရန် သို့မဟုတ် ရပ်တန့်ရန် အသုံးပြုသော ကိရိယာတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "吊繩。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -4134,7 +4103,7 @@
 {
 "id": "taco-chip",
 "en": "taco chip",
-"zh": "",
+"zh": "玉米片",
 "zh_cn": "",
 "term": "တာကိုးချစ်ပ်",
 "others": [],
@@ -4149,7 +4118,7 @@
 "form": "",
 "def_my": "တာကိုးချစ်ပ်၊ အစာစားရာတွင် အသုံးပြုသည့် မုန့်ဖုတ်ချပ်ပါးလေး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "墨西哥脆片。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -4198,7 +4167,7 @@
 {
 "id": "taconic-mountains",
 "en": "taconic mountains",
-"zh": "",
+"zh": "塔科尼克山脈",
 "zh_cn": "",
 "term": "တကောနစ်တောင်တန်းများ",
 "others": [],
@@ -4213,7 +4182,7 @@
 "form": "",
 "def_my": "တကောနစ်တောင်တန်းများ (အမေရိကန်ပြည်ထောင်စုရှိ တောင်တန်းတစ်ခု)။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "新英格蘭山脈。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -4844,7 +4813,7 @@
 {
 "id": "taedium-vitae",
 "en": "taedium vitae",
-"zh": "",
+"zh": "厭世",
 "zh_cn": "",
 "term": "ဘဝအပေါ် ငြီးငွေ့မှု",
 "others": [
@@ -4861,7 +4830,7 @@
 "form": "",
 "def_my": "ဘဝအပေါ် ငြီးငွေ့မှု၊ ဘဝကိုပျင်းရိခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "生活倦怠。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5167,7 +5136,7 @@
 {
 "id": "taffy-pull",
 "en": "taffy pull",
-"zh": "",
+"zh": "拉糖派對",
 "zh_cn": "",
 "term": "တက်ဖီဆွဲပွဲ",
 "others": [
@@ -5184,7 +5153,7 @@
 "form": "",
 "def_my": "တက်ဖီဆွဲပွဲ (သကြားလုံး ပျော့ပျောင်းစေရန် ဆွဲဆန့်ရသော လှုပ်ရှားမှု)၊ လူအများစုဝင်သည့် ပျော်ပွဲစား အခမ်းအနား။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "拉太妃糖。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5233,7 +5202,7 @@
 {
 "id": "taft-william-howard",
 "en": "taft, william howard",
-"zh": "",
+"zh": "塔夫脫",
 "zh_cn": "",
 "term": "အမေရိကန်ပြည်ထောင်စု၏ ၂၇ ဦးမြောက်သမ္မတ",
 "others": [],
@@ -5248,7 +5217,7 @@
 "form": "",
 "def_my": "အမေရိကန်ပြည်ထောင်စု၏ ၂၇ ဦးမြောက်သမ္မတ (၁၉၀၉-၁၉၁၃)။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "美國總統。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5316,7 +5285,7 @@
 {
 "id": "tag-along",
 "en": "tag along",
-"zh": "",
+"zh": "跟著",
 "zh_cn": "",
 "term": "အတူတကွ လိုက်ပါသွားသည်",
 "others": [],
@@ -5331,7 +5300,7 @@
 "form": "",
 "def_my": "အတူတကွ လိုက်ပါသွားသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "跟班。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5349,7 +5318,7 @@
 {
 "id": "tag-cloud",
 "en": "tag cloud",
-"zh": "",
+"zh": "標籤雲",
 "zh_cn": "",
 "term": "ဝဘ်စာမျက်နှာတစ်ခုရှိ ကြိမ်နှုန်းအများဆုံးစာလုံးများ သို့မဟုတ် ခေါင်းစဉ်များကို ပုံဖော်ထားသော ပုံစံတစ်မျိုး",
 "others": [],
@@ -5364,7 +5333,7 @@
 "form": "",
 "def_my": "ဝဘ်စာမျက်နှာတစ်ခုရှိ ကြိမ်နှုန်းအများဆုံးစာလုံးများ သို့မဟုတ် ခေါင်းစဉ်များကို ပုံဖော်ထားသော ပုံစံတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "文字雲。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5382,7 +5351,7 @@
 {
 "id": "tag-day",
 "en": "tag day",
-"zh": "",
+"zh": "募捐日",
 "zh_cn": "",
 "term": "အလှူငွေကောက်ခံရန် အမှတ်အသားတံဆိပ်ကပ်ပေးသောနေ့",
 "others": [],
@@ -5397,7 +5366,7 @@
 "form": "",
 "def_my": "အလှူငွေကောက်ခံရန် အမှတ်အသားတံဆိပ်ကပ်ပေးသောနေ့။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "義賣日。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5415,7 +5384,7 @@
 {
 "id": "tag-end",
 "en": "tag end",
-"zh": "",
+"zh": "尾端",
 "zh_cn": "",
 "term": "အဆုံးသတ်",
 "others": [
@@ -5432,7 +5401,7 @@
 "form": "",
 "def_my": "အဆုံးသတ်၊ နောက်ဆုံးအပိုင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "殘餘。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5450,7 +5419,7 @@
 {
 "id": "tag-line",
 "en": "tag line",
-"zh": "",
+"zh": "標語",
 "zh_cn": "",
 "term": "ကြော်ငြာတွင် အဓိက ဆွဲဆောင်မှုဖြစ်စေရန် သုံးသော စကားလုံးများ",
 "others": [],
@@ -5465,7 +5434,7 @@
 "form": "",
 "def_my": "ကြော်ငြာတွင် အဓိက ဆွဲဆောင်မှုဖြစ်စေရန် သုံးသော စကားလုံးများ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "廣告詞。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5483,7 +5452,7 @@
 {
 "id": "tag-on",
 "en": "tag on",
-"zh": "",
+"zh": "附加",
 "zh_cn": "",
 "term": "နောက်ဆက်တွဲပါဝင်သည်",
 "others": [
@@ -5500,7 +5469,7 @@
 "form": "",
 "def_my": "နောက်ဆက်တွဲပါဝင်သည်၊ ပူးတွဲပါလာသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "加上。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5518,7 +5487,7 @@
 {
 "id": "tag-question",
 "en": "tag question",
-"zh": "",
+"zh": "附加問句",
 "zh_cn": "",
 "term": "မေးခွန်းပုံစံတစ်မျိုး",
 "others": [],
@@ -5533,7 +5502,7 @@
 "form": "",
 "def_my": "မေးခွန်းပုံစံတစ်မျိုး။ စာကြောင်းတစ်ခု၏အဆုံးတွင်မေးခွန်းတစ်ခုထည့်သွင်းခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "反意疑問句。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5551,7 +5520,7 @@
 {
 "id": "tag-sale",
 "en": "tag sale",
-"zh": "",
+"zh": "舊貨拍賣",
 "zh_cn": "",
 "term": "အိမ်တွင်းပစ္စည်းများရောင်းချသည့် အရောင်းပွဲ",
 "others": [],
@@ -5566,7 +5535,7 @@
 "form": "",
 "def_my": "အိမ်တွင်းပစ္စည်းများရောင်းချသည့် အရောင်းပွဲ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "車庫拍賣。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5584,7 +5553,7 @@
 {
 "id": "tag-team",
 "en": "tag team",
-"zh": "",
+"zh": "雙人組",
 "zh_cn": "",
 "term": "နှစ်ယောက်တွဲ၍ ပူးပေါင်းလုပ်ဆောင်သည်",
 "others": [],
@@ -5599,7 +5568,7 @@
 "form": "",
 "def_my": "အားကစားတွင် နှစ်ယောက်တွဲ၍ ပူးပေါင်းပါဝင်သောအဖွဲ့။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "輪換搭檔。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5617,7 +5586,7 @@
 {
 "id": "tag-wrestling",
 "en": "tag wrestling",
-"zh": "",
+"zh": "雙打摔角",
 "zh_cn": "",
 "term": "တစ်ဖက်မှ သက်ဆိုင်ရာလက်ရွေးစင်ကို ထိတွေ့ကာ ပြိုင်ပွဲတွင် အစားထိုးဝင်ရောက်ခွင့်ပြုသည့် နည်းစနစ်ဖြင့် ပြိုင်ပွဲကျင်းပခြင်း",
 "others": [],
@@ -5632,7 +5601,7 @@
 "form": "",
 "def_my": "တစ်ဖက်မှ သက်ဆိုင်ရာလက်ရွေးစင်ကို ထိတွေ့ကာ ပြိုင်ပွဲတွင် အစားထိုးဝင်ရောက်ခွင့်ပြုသည့် နည်းစနစ်ဖြင့် ပြိုင်ပွဲကျင်းပခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "輪換摔角。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5900,7 +5869,7 @@
 {
 "id": "tagore-rabindranath",
 "en": "tagore, rabindranath",
-"zh": "",
+"zh": "泰戈爾",
 "zh_cn": "",
 "term": "ရာဘင်ဒရာနာသ တဂိုး",
 "others": [
@@ -5919,7 +5888,7 @@
 "form": "",
 "def_my": "ရာဘင်ဒရာနာသ တဂိုး၊ ဘင်္ဂလီ ကဗျာဆရာ၊ စာရေးဆရာ၊ ဂီတပညာရှင်နှင့် အနုပညာရှင်တစ်ဦး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "印度詩人。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -5937,7 +5906,7 @@
 {
 "id": "tagua-nut",
 "en": "tagua nut",
-"zh": "",
+"zh": "象牙果",
 "zh_cn": "",
 "term": "ပန်းပုလက်ရာများ",
 "others": [
@@ -5956,7 +5925,7 @@
 "form": "",
 "def_my": "တောင်အမေရိကတိုက်တွင် ပေါက်ရောက်သော ထင်းရှူးပင်မျိုးမှရသော အခွံမာသီး။ ဤသီးကို အစိမ်းရောင်ဖြစ်စေ၊ အခြောက်လှမ်းပြီးဖြစ်စေ သုံးနိုင်သည်။ ပန်းပုလက်ရာများ၊ ခြယ်သလက်ရာများ ပြုလုပ်ရာတွင် အသုံးပြုသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "植物象牙。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6104,7 +6073,7 @@
 {
 "id": "tahoe-lake",
 "en": "tahoe, lake",
-"zh": "",
+"zh": "太浩湖",
 "zh_cn": "",
 "term": "အမေရိကန်ပြည်ထောင်စု",
 "others": [],
@@ -6119,7 +6088,7 @@
 "form": "",
 "def_my": "အမေရိကန်ပြည်ထောင်စု၊ ကယ်လီဖိုးနီးယားနှင့် နီဗားဒါးပြည်နယ်များအကြား တည်ရှိသော ကြီးမားသည့် ရေကန်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "加州湖泊。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6201,7 +6170,7 @@
 {
 "id": "tai-chi",
 "en": "tai chi",
-"zh": "",
+"zh": "太極拳",
 "zh_cn": "",
 "term": "တရုတ်ရိုးရာ ကိုယ်လက်လှုပ်ရှားမှုနှင့် အနားယူခြင်းဆိုင်ရာ အနုပညာတစ်မျိုး",
 "others": [],
@@ -6216,7 +6185,7 @@
 "form": "",
 "def_my": "တရုတ်ရိုးရာ ကိုယ်လက်လှုပ်ရှားမှုနှင့် အနားယူခြင်းဆိုင်ရာ အနုပညာတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "太極。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6234,7 +6203,7 @@
 {
 "id": "tai-yue-shan",
 "en": "tai yue shan",
-"zh": "",
+"zh": "大嶼山",
 "zh_cn": "",
 "term": "တရုတ်နိုင်ငံ",
 "others": [
@@ -6251,7 +6220,7 @@
 "form": "",
 "def_my": "တရုတ်နိုင်ငံ၊ ဟောင်ကောင်ရှိ တောင်တစ်ခု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "香港島嶼。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6468,7 +6437,7 @@
 {
 "id": "tail-away",
 "en": "tail away",
-"zh": "",
+"zh": "逐漸減弱",
 "zh_cn": "",
 "term": "တဖြည်းဖြည်းလျော့နည်းသွားသည်",
 "others": [],
@@ -6483,7 +6452,7 @@
 "form": "",
 "def_my": "တဖြည်းဖြည်းလျော့နည်းသွားသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "漸弱。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6499,42 +6468,9 @@
 "sense": 0
 },
 {
-"id": "tail-back",
-"en": "tail back",
-"zh": "",
-"zh_cn": "",
-"term": "ယာဉ်တန်းရှည်လျားစွာရပ်နေခြင်း",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "ယာဉ်တန်းရှည်လျားစွာရပ်နေခြင်း",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=tail%20back"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
 "id": "tail-covert",
 "en": "tail covert",
-"zh": "",
+"zh": "尾覆羽",
 "zh_cn": "",
 "term": "ငှက်တို့၏ အမြီးအောက်ခံအတောင်များ",
 "others": [],
@@ -6549,7 +6485,7 @@
 "form": "",
 "def_my": "ငှက်တို့၏ အမြီးအောက်ခံအတောင်များ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "尾羽。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6567,7 +6503,7 @@
 {
 "id": "tail-end-2",
 "en": "tail end",
-"zh": "",
+"zh": "末尾",
 "zh_cn": "",
 "term": "အဆုံးပိုင်း",
 "others": [
@@ -6584,7 +6520,7 @@
 "form": "",
 "def_my": "အဆုံးပိုင်း၊ နောက်ဆုံးအပိုင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "尾端。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6602,7 +6538,7 @@
 {
 "id": "tail-fin",
 "en": "tail fin",
-"zh": "",
+"zh": "尾鰭",
 "zh_cn": "",
 "term": "ငါး",
 "others": [],
@@ -6617,7 +6553,7 @@
 "form": "",
 "def_my": "ငါး၊ လေယာဉ် စသည့်အရာများ၏ အမြီးတွင်တပ်ဆင်ထားသော ပြားချပ်ချပ်အစိတ်အပိုင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "尾翼。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6635,7 +6571,7 @@
 {
 "id": "tail-gas",
 "en": "tail gas",
-"zh": "",
+"zh": "尾氣",
 "zh_cn": "",
 "term": "ဓာတုစက်ရုံများမှ ထွက်ရှိသော အဆိပ်ရှိသော ဓာတ်ငွေ့အညစ်အကြေး",
 "others": [],
@@ -6650,7 +6586,7 @@
 "form": "",
 "def_my": "ဓာတုစက်ရုံများမှ ထွက်ရှိသော အဆိပ်ရှိသော ဓာတ်ငွေ့အညစ်အကြေး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "廢氣。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6668,7 +6604,7 @@
 {
 "id": "tail-rotor",
 "en": "tail rotor",
-"zh": "",
+"zh": "尾旋翼",
 "zh_cn": "",
 "term": "ဟယ်လီကော်ပတာတွင် ပင့်တင်အားကို မျှတစေရန် နောက်ဘက်တွင် တပ်ဆင်ထားသော လည်ပတ်နေသည့် ပစ္စည်း",
 "others": [],
@@ -6683,7 +6619,7 @@
 "form": "",
 "def_my": "ဟယ်လီကော်ပတာတွင် ပင့်တင်အားကို မျှတစေရန် နောက်ဘက်တွင် တပ်ဆင်ထားသော လည်ပတ်နေသည့် ပစ္စည်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "尾槳。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6701,7 +6637,7 @@
 {
 "id": "tail-skid",
 "en": "tail skid",
-"zh": "",
+"zh": "尾橇",
 "zh_cn": "",
 "term": "လေယာဉ်၏နောက်ပိုင်းတွင် တပ်ဆင်ထားသော ကာကွယ်ရေးပစ္စည်း",
 "others": [],
@@ -6716,7 +6652,7 @@
 "form": "",
 "def_my": "လေယာဉ်၏နောက်ပိုင်းတွင် တပ်ဆင်ထားသော ကာကွယ်ရေးပစ္စည်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "尾滑橇。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6734,7 +6670,7 @@
 {
 "id": "tail-slide",
 "en": "tail slide",
-"zh": "",
+"zh": "尾滑",
 "zh_cn": "",
 "term": "လေယာဉ်၏အမြီးအောက်ခြေမှ ဆင်းသက်ခြင်း",
 "others": [
@@ -6751,7 +6687,7 @@
 "form": "",
 "def_my": "လေယာဉ်၏အမြီးအောက်ခြေမှ ဆင်းသက်ခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "機尾滑落。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -6759,39 +6695,6 @@
 {
 "text": "Ornagai English–Myanmar dictionary",
 "url": "https://www.ornagai.com/search?q=tail%20slide"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "tail-wind",
-"en": "tail wind",
-"zh": "",
-"zh_cn": "",
-"term": "လေယာဉ် သို့မဟုတ် သင်္ဘော၏ ဦးတည်ရာအတိုင်း တိုက်ခတ်သောလေ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "လေယာဉ် သို့မဟုတ် သင်္ဘော၏ ဦးတည်ရာအတိုင်း တိုက်ခတ်သောလေ",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=tail%20wind"
 }
 ],
 "reviewed": false,
@@ -6874,7 +6777,9 @@
 "zh": "交通阻塞",
 "zh_cn": "",
 "term": "ရှေ့မတိုးနိုင်သောကားတန်းရှည်ကြီး",
-"others": [],
+"others": [
+"ယာဉ်တန်းရှည်လျားစွာရပ်နေခြင်း"
+],
 "status": "rec",
 "domains": [
 "general"
@@ -7131,7 +7036,7 @@
 {
 "id": "tailleferre-germaine",
 "en": "tailleferre, germaine",
-"zh": "",
+"zh": "塔耶芙爾",
 "zh_cn": "",
 "term": "ပြင်သစ်တေးရေးဆရာမ",
 "others": [],
@@ -7146,7 +7051,7 @@
 "form": "",
 "def_my": "ပြင်သစ်တေးရေးဆရာမ၊ ပီယာနိုတီးခတ်သူ နှင့် ပြင်သစ်ဂီတအနုပညာရှင်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "法國作曲家。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -7261,7 +7166,7 @@
 {
 "id": "tailor-s-chalk",
 "en": "tailor's chalk",
-"zh": "",
+"zh": "畫粉",
 "zh_cn": "",
 "term": "အဝတ်အစားချုပ်ရာတွင် အမှတ်အသားပြုလုပ်ရန် အသုံးပြုသော မြေဖြူခဲ",
 "others": [],
@@ -7276,7 +7181,7 @@
 "form": "",
 "def_my": "အဝတ်အစားချုပ်ရာတွင် အမှတ်အသားပြုလုပ်ရန် အသုံးပြုသော မြေဖြူခဲ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "裁縫粉筆。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -7728,7 +7633,8 @@
 "others": [
 "လေစုန်",
 "လေပြင်း သို့မဟုတ် လေတိုက်နေသောလေဖိအား",
-"ယာဉ်တစ်ခု၏ ရွေ့လျားမှုကို အားပေးသောလေ"
+"ယာဉ်တစ်ခု၏ ရွေ့လျားမှုကို အားပေးသောလေ",
+"လေယာဉ် သို့မဟုတ် သင်္ဘော၏ ဦးတည်ရာအတိုင်း တိုက်ခတ်သောလေ"
 ],
 "status": "rec",
 "domains": [
@@ -7788,7 +7694,7 @@
 {
 "id": "taimyr-peninsula",
 "en": "taimyr peninsula",
-"zh": "",
+"zh": "泰梅爾半島",
 "zh_cn": "",
 "term": "တိုင်မီးယားကျွန်းဆွယ်",
 "others": [],
@@ -7803,7 +7709,7 @@
 "form": "",
 "def_my": "တိုင်မီးယားကျွန်းဆွယ်၊ ဆိုက်ဘေးရီးယားဒေသတွင် တည်ရှိသော ကမ္ဘာ့မြောက်ဘက်အကျဆုံး ကျွန်းဆွယ်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "西伯利亞半島。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8181,7 +8087,7 @@
 {
 "id": "taj-mahal",
 "en": "taj mahal",
-"zh": "",
+"zh": "泰姬瑪哈陵",
 "zh_cn": "",
 "term": "အိန်ဒိယနိုငျငံ",
 "others": [],
@@ -8196,7 +8102,7 @@
 "form": "",
 "def_my": "အိန်ဒိယနိုငျငံ၊ အာဂရာမွို့တှငျ တညျရှိသော နာမညျကျော် သချႋငျးဂူအဆောကျအဦး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "印度陵墓。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8444,7 +8350,7 @@
 {
 "id": "take-a-back-seat",
 "en": "take a back seat",
-"zh": "",
+"zh": "退居次位",
 "zh_cn": "",
 "term": "အခန်းကဏ္ဍ လျှော့ချခြင်း",
 "others": [],
@@ -8459,7 +8365,7 @@
 "form": "",
 "def_my": "အခန်းကဏ္ဍ လျှော့ချခြင်း၊ တက်ကြွမှုလျော့ကျစေခြင်း သို့မဟုတ် အရေးပါမှုနည်းပါးစေခြင်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "讓位。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8477,7 +8383,7 @@
 {
 "id": "take-a-liking-to",
 "en": "take a liking to",
-"zh": "",
+"zh": "喜歡上",
 "zh_cn": "",
 "term": "သဘောကျနှစ်သက်လာသည်",
 "others": [],
@@ -8492,7 +8398,7 @@
 "form": "",
 "def_my": "သဘောကျနှစ်သက်လာသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "開始喜歡。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8510,7 +8416,7 @@
 {
 "id": "take-a-long-cool-hard-look-at-sth",
 "en": "take a long (cool/hard) look at sth",
-"zh": "",
+"zh": "仔細審視某事",
 "zh_cn": "",
 "term": "တစ်စုံတစ်ခုကို သေချာစွာ",
 "others": [
@@ -8527,7 +8433,7 @@
 "form": "",
 "def_my": "တစ်စုံတစ်ခုကို သေချာစွာ၊ အချိန်ယူ၍ စဉ်းစားသုံးသပ်ခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "認真考慮。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8545,7 +8451,7 @@
 {
 "id": "take-aback",
 "en": "take aback",
-"zh": "",
+"zh": "使吃驚",
 "zh_cn": "",
 "term": "အံ့အားသင့်သွားသည်",
 "others": [],
@@ -8560,7 +8466,7 @@
 "form": "",
 "def_my": "အံ့အားသင့်သွားသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "嚇一跳。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8578,7 +8484,7 @@
 {
 "id": "take-advantage-of",
 "en": "take advantage of",
-"zh": "",
+"zh": "利用",
 "zh_cn": "",
 "term": "အခွင့်ကောင်းယူသည်",
 "others": [
@@ -8595,7 +8501,7 @@
 "form": "",
 "def_my": "အခွင့်ကောင်းယူသည်၊ အမြတ်ထုတ်သည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "佔便宜。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8613,7 +8519,7 @@
 {
 "id": "take-after",
 "en": "take after",
-"zh": "",
+"zh": "長得像",
 "zh_cn": "",
 "term": "ရုပ်ချင်း",
 "others": [
@@ -8631,7 +8537,7 @@
 "form": "",
 "def_my": "ရုပ်ချင်း/အမူအကျင့်ချင်း တူသည်၊ မိဘအမွေခံသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "像（父母）。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8649,7 +8555,7 @@
 {
 "id": "take-apart",
 "en": "take apart",
-"zh": "",
+"zh": "拆開",
 "zh_cn": "",
 "term": "ဖြုတ်",
 "others": [
@@ -8667,7 +8573,7 @@
 "form": "",
 "def_my": "ဖြုတ်/ခွဲ/စိတ်ပစ်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "拆解。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8685,7 +8591,7 @@
 {
 "id": "take-away-2",
 "en": "take away",
-"zh": "",
+"zh": "拿走",
 "zh_cn": "",
 "term": "ယူဆောင်သွားသည်",
 "others": [
@@ -8704,7 +8610,7 @@
 "form": "",
 "def_my": "ယူဆောင်သွားသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "外帶。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8722,7 +8628,7 @@
 {
 "id": "take-away-from",
 "en": "take away from",
-"zh": "",
+"zh": "減損",
 "zh_cn": "",
 "term": "လျော့နည်းစေသည်",
 "others": [
@@ -8740,7 +8646,7 @@
 "form": "",
 "def_my": "လျော့နည်းစေသည်; တန်ဖိုး/ဂုဏ်သိက္ခာ ကျဆင်းစေသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "削弱。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8758,7 +8664,7 @@
 {
 "id": "take-back",
 "en": "take back",
-"zh": "",
+"zh": "收回",
 "zh_cn": "",
 "term": "ပြန်ယူသည်",
 "others": [
@@ -8777,7 +8683,7 @@
 "form": "",
 "def_my": "ပြန်ယူသည်; ပြန်လည်ရုပ်သိမ်းသည်; ပြောခဲ့တာကိုပြန်ရုပ်သိမ်းသည်; အရင်လိုပြန်ဖြစ်သည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "退貨。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8795,7 +8701,7 @@
 {
 "id": "take-down",
 "en": "take down",
-"zh": "",
+"zh": "記下",
 "zh_cn": "",
 "term": "ဖြုတ်ချခြင်း",
 "others": [
@@ -8813,7 +8719,7 @@
 "form": "",
 "def_my": "ဖြုတ်ချခြင်း၊ ချရေးခြင်း၊ မှတ်တမ်းတင်ခြင်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "拆除。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8831,7 +8737,7 @@
 {
 "id": "take-down-a-peg",
 "en": "take down a peg",
-"zh": "",
+"zh": "挫其銳氣",
 "zh_cn": "",
 "term": "တစ်စုံတစ်ယောက်ကို မာနကြီးခြင်း သို့မဟုတ် ထောင်လွှားခြင်းအတွက် အရှက်ခွဲခြင်း သို့မဟုတ် နှိမ့်ချခြင်း",
 "others": [],
@@ -8846,7 +8752,7 @@
 "form": "",
 "def_my": "တစ်စုံတစ်ယောက်ကို မာနကြီးခြင်း သို့မဟုတ် ထောင်လွှားခြင်းအတွက် အရှက်ခွဲခြင်း သို့မဟုတ် နှိမ့်ချခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "殺殺威風。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8864,7 +8770,7 @@
 {
 "id": "take-from-the-top",
 "en": "take from the top",
-"zh": "",
+"zh": "從頭開始",
 "zh_cn": "",
 "term": "အပေါ်ဆုံးမှယူပါ",
 "others": [],
@@ -8879,7 +8785,7 @@
 "form": "",
 "def_my": "အပေါ်ဆုံးမှယူပါ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "重來一遍。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8897,7 +8803,7 @@
 {
 "id": "take-heart",
 "en": "take heart",
-"zh": "",
+"zh": "振作",
 "zh_cn": "",
 "term": "အားပေးသည်",
 "others": [
@@ -8915,7 +8821,7 @@
 "form": "",
 "def_my": "အားပေးသည်, စိတ်ဓာတ်မကျစေရန် အားပေးသည်, နှလုံးအားရှိစေသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "鼓起勇氣。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8933,7 +8839,7 @@
 {
 "id": "take-in",
 "en": "take in",
-"zh": "",
+"zh": "吸收",
 "zh_cn": "",
 "term": "နားလည်သဘောပေါက်သည်",
 "others": [
@@ -8952,7 +8858,7 @@
 "form": "",
 "def_my": "နားလည်သဘောပေါက်သည်, လက်ခံသည်, လှည့်စားသည်, အဝတ်အစားကိုအရွယ်သေးအောင်ချုပ်သည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "收留、欺騙。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -8970,7 +8876,7 @@
 {
 "id": "take-issue-with",
 "en": "take issue with",
-"zh": "",
+"zh": "不同意",
 "zh_cn": "",
 "term": "သဘောမတူခြင်း",
 "others": [
@@ -8987,7 +8893,7 @@
 "form": "",
 "def_my": "သဘောမတူခြင်း၊ ကန့်ကွက်ခြင်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "提出異議。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9005,7 +8911,7 @@
 {
 "id": "take-it",
 "en": "take it",
-"zh": "",
+"zh": "忍受",
 "zh_cn": "",
 "term": "ယူပါ",
 "others": [],
@@ -9020,7 +8926,7 @@
 "form": "",
 "def_my": "ယူပါ။ (တစ်စုံတစ်ခုကို လက်ခံရယူခြင်း သို့မဟုတ် ခံယူခြင်းကို ရည်ညွှန်းသည်။)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "認為。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9038,7 +8944,7 @@
 {
 "id": "take-it-from-me",
 "en": "take it from me",
-"zh": "",
+"zh": "相信我",
 "zh_cn": "",
 "term": "ကျွန်ုပ်ကိုယုံပါ",
 "others": [
@@ -9055,7 +8961,7 @@
 "form": "",
 "def_my": "ကျွန်ုပ်ကိုယုံပါ; ကျွန်ုပ်ပြောတာကိုယုံပါ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "聽我的。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9073,7 +8979,7 @@
 {
 "id": "take-it-on",
 "en": "take it on",
-"zh": "",
+"zh": "承擔",
 "zh_cn": "",
 "term": "တာဝန်ယူသည်",
 "others": [
@@ -9090,7 +8996,7 @@
 "form": "",
 "def_my": "တာဝန်ယူသည်, စိန်ခေါ်မှုကိုလက်ခံသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "接受挑戰。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9108,7 +9014,7 @@
 {
 "id": "take-it-or-leave-it",
 "en": "take it or leave it",
-"zh": "",
+"zh": "要不要隨你",
 "zh_cn": "",
 "term": "ယူမလား",
 "others": [
@@ -9125,7 +9031,7 @@
 "form": "",
 "def_my": "ယူမလား၊ ပစ်မလား (ဒါပဲရှိတယ်၊ မကြိုက်ရင်မယူနဲ့)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "接受或拒絕。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9143,7 +9049,7 @@
 {
 "id": "take-it-things-easy",
 "en": "take it/things easy",
-"zh": "",
+"zh": "放輕鬆",
 "zh_cn": "",
 "term": "စိတ်အေးအေးထား",
 "others": [
@@ -9162,7 +9068,7 @@
 "form": "",
 "def_my": "စိတ်အေးအေးထား၊ အပန်းဖြေပါ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "慢慢來。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9180,7 +9086,7 @@
 {
 "id": "take-off-2",
 "en": "take off",
-"zh": "",
+"zh": "起飛",
 "zh_cn": "",
 "term": "ချွတ်သည်",
 "others": [
@@ -9199,7 +9105,7 @@
 "form": "",
 "def_my": "ချွတ်သည်၊ ဖယ်ရှားသည်၊ ပျံတက်သည်၊ အောင်မြင်သည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "脫下、走紅。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9217,7 +9123,7 @@
 {
 "id": "take-on",
 "en": "take on",
-"zh": "",
+"zh": "承擔",
 "zh_cn": "",
 "term": "စတင်လုပ်ဆောင်သည်",
 "others": [
@@ -9238,7 +9144,7 @@
 "form": "",
 "def_my": "စတင်လုပ်ဆောင်သည်။ တာဝန်ယူသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "雇用、挑戰。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9256,7 +9162,7 @@
 {
 "id": "take-one-s-medicine",
 "en": "take one's medicine",
-"zh": "",
+"zh": "接受懲罰",
 "zh_cn": "",
 "term": "မိမိ၏လုပ်ရပ်ကြောင့်ဖြစ်သော ဆိုးကျိုးကို ခံယူသည်",
 "others": [],
@@ -9271,7 +9177,7 @@
 "form": "",
 "def_my": "မိမိ၏လုပ်ရပ်ကြောင့်ဖြစ်သော ဆိုးကျိုးကို ခံယူသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "自食其果。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9289,7 +9195,7 @@
 {
 "id": "take-one-s-sb-s-mind-off-sth",
 "en": "take one's/sb's mind off sth",
-"zh": "",
+"zh": "轉移注意力",
 "zh_cn": "",
 "term": "စိတ်ပြောင်းပေးသည်",
 "others": [],
@@ -9304,7 +9210,7 @@
 "form": "",
 "def_my": "တစ်စုံတစ်ခုအကြောင်းကို ခဏမေ့သွားအောင် လုပ်သည်။ စိတ်ပြောင်းပေးသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "分心。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9322,7 +9228,7 @@
 {
 "id": "take-ones-time",
 "en": "take ones time",
-"zh": "",
+"zh": "慢慢來",
 "zh_cn": "",
 "term": "မလောတလောလုပ်သည်",
 "others": [
@@ -9340,7 +9246,7 @@
 "form": "",
 "def_my": "မလောတလောလုပ်သည်; အချိန်ယူလုပ်ဆောင်သည်; ဖြည်းဖြည်းလုပ်သည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "不急。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9358,7 +9264,7 @@
 {
 "id": "take-out",
 "en": "take out",
-"zh": "",
+"zh": "取出",
 "zh_cn": "",
 "term": "အပြင်သို့ထုတ်သည်",
 "others": [
@@ -9376,7 +9282,7 @@
 "form": "",
 "def_my": "အပြင်သို့ထုတ်သည်၊ ထုတ်ပစ်သည်၊ (စားသောက်ဆိုင်မှ) အိမ်သို့ယူဆောင်သွားသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "帶出去、外帶。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9394,7 +9300,7 @@
 {
 "id": "take-out-of-themselves",
 "en": "take out of themselves",
-"zh": "",
+"zh": "使忘卻煩惱",
 "zh_cn": "",
 "term": "မိမိတို့ကိုယ်ကို စွန့်လွှတ်ခြင်း",
 "others": [
@@ -9411,7 +9317,7 @@
 "form": "",
 "def_my": "မိမိတို့ကိုယ်ကို စွန့်လွှတ်ခြင်း၊ မိမိတို့၏ ပုံမှန်အပြုအမူမှ သွေဖည်ခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "解悶。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9429,7 +9335,7 @@
 {
 "id": "take-over-2",
 "en": "take over",
-"zh": "",
+"zh": "接管",
 "zh_cn": "",
 "term": "တာဝန်ယူသည်",
 "others": [
@@ -9449,7 +9355,7 @@
 "form": "",
 "def_my": "တာဝန်ယူသည်; အုပ်ချုပ်မှုကို သိမ်းယူသည်; ဆက်ခံသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "接手。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9467,7 +9373,7 @@
 {
 "id": "take-personally",
 "en": "take personally",
-"zh": "",
+"zh": "往心裡去",
 "zh_cn": "",
 "term": "စိတ်ထဲထည့်သည်",
 "others": [
@@ -9485,7 +9391,7 @@
 "form": "",
 "def_my": "စိတ်ထဲထည့်သည်၊ ဂရုစိုက်သည်၊ ကိုယ်ရေးကိုယ်တာကိစ္စလို သဘောထားသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "當作針對自己。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9503,7 +9409,7 @@
 {
 "id": "take-sb-s-name-in-vain",
 "en": "take sb's name in vain",
-"zh": "",
+"zh": "妄稱某人之名",
 "zh_cn": "",
 "term": "ဘုရားသခင်ကိုပြစ်မှားသောအားဖြင့် လေးစားမှုမရှိသောနည်းလမ်းဖြင့် ဘုရားသခင်ကိုရည်ညွှန်းသည်",
 "others": [],
@@ -9518,7 +9424,7 @@
 "form": "",
 "def_my": "ဘုရားသခင်ကိုပြစ်မှားသောအားဖြင့် (သို့) လေးစားမှုမရှိသောနည်းလမ်းဖြင့် ဘုရားသခင်ကိုရည်ညွှန်းသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "濫用名字。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9536,7 +9442,7 @@
 {
 "id": "take-some",
 "en": "take some",
-"zh": "",
+"zh": "很難",
 "zh_cn": "",
 "term": "အနည်းငယ်ယူပါ",
 "others": [],
@@ -9551,7 +9457,7 @@
 "form": "",
 "def_my": "အနည်းငယ်ယူပါ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "費力。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -9569,451 +9475,11 @@
 {
 "id": "take-sth",
 "en": "take sth",
-"zh": "",
+"zh": "接受某事",
 "zh_cn": "",
 "term": "တစ်ခုခုယူ",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "တစ်ခုခုယူ",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20sth"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-sth-hard",
-"en": "take sth hard",
-"zh": "",
-"zh_cn": "",
-"term": "စိတ်ထိခိုက်သွားသည်",
 "others": [
-"ခံစားရခက်သည်",
-"ခံနိုင်ရည်မရှိဖြစ်ရသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "စိတ်ထိခိုက်သွားသည်၊ ခံစားရခက်သည်၊ ခံနိုင်ရည်မရှိဖြစ်ရသည်",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20sth%20hard"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-sth-to-heart",
-"en": "take sth to heart",
-"zh": "",
-"zh_cn": "",
-"term": "ဂရုစိုက်သည်",
-"others": [
-"အလေးအနက်ထားသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "ဂရုစိုက်သည်၊ အလေးအနက်ထားသည်",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20sth%20to%20heart"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-the-air",
-"en": "take the air",
-"zh": "",
-"zh_cn": "",
-"term": "အပြင်ထွက်၍ လေကောင်းလေသန့် ရှူရှိုက်သည်",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "အပြင်ထွက်၍ လေကောင်းလေသန့် ရှူရှိုက်သည်။",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20the%20air"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-the-bad-with-the-good",
-"en": "take the bad with the good",
-"zh": "",
-"zh_cn": "",
-"term": "အဆိုးအကောင်း ဒွန်တွဲနေတာကို လက်ခံသည်",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "ကောင်းတာရော ဆိုးတာရော နှစ်ခုလုံးကို လက်ခံသည်; အဆိုးအကောင်း ဒွန်တွဲနေတာကို လက်ခံသည်",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20the%20bad%20with%20the%20good"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-the-easy-way-out",
-"en": "take the easy way out",
-"zh": "",
-"zh_cn": "",
-"term": "လွယ်ကူတဲ့နည်းလမ်းကို ရွေးချယ်ခြင်း",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "ခက်ခဲတဲ့ပြဿနာကို ရင်မဆိုင်ဘဲ ရှောင်ဖယ်ခြင်း၊ လွယ်ကူတဲ့နည်းလမ်းကို ရွေးချယ်ခြင်း",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20the%20easy%20way%20out"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-the-gilt-off-the-gingerbread",
-"en": "take the gilt off the gingerbread",
-"zh": "",
-"zh_cn": "",
-"term": "အလွန်ကောင်းမွန်သည်ဟုထင်ရသော အရာတစ်ခု၏တန်ဖိုးကို လျော့ကျစေသည်",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "အလွန်ကောင်းမွန်သည်ဟုထင်ရသော အရာတစ်ခု၏တန်ဖိုးကို လျော့ကျစေသည်။",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20the%20gilt%20off%20the%20gingerbread"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-the-law-into-one-s-own-hands",
-"en": "take the law into one's own hands",
-"zh": "",
-"zh_cn": "",
-"term": "ဥပဒေကို မိမိဘာသာ အကောင်အထည်ဖော်ဆောင်ရွက်သည်",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "ဥပဒေကို မိမိဘာသာ အကောင်အထည်ဖော်ဆောင်ရွက်သည်။ (တရားဥပဒေစိုးမိုးမှုကို လျစ်လျူရှုပြီး ကိုယ်တိုင် တရားစီရင်ခြင်း သို့မဟုတ် လက်တုံ့ပြန်ခြင်းကို ဆိုလိုသည်။)",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20the%20law%20into%20one%27s%20own%20hands"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-the-long-view",
-"en": "take the long view",
-"zh": "",
-"zh_cn": "",
-"term": "ရေရှည်ကိုမျှော်တွေးသည်",
-"others": [
-"အဝေးမြင်အမြင်ရှိသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "ရေရှည်ကိုမျှော်တွေးသည်၊ အဝေးမြင်အမြင်ရှိသည်",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20the%20long%20view"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-the-piss",
-"en": "take the piss",
-"zh": "",
-"zh_cn": "",
-"term": "နောက်ပြောင်သည်",
-"others": [
-"လှောင်ပြောင်သည်",
-"ပြက်ရယ်ပြုသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "နောက်ပြောင်သည်၊ လှောင်ပြောင်သည်၊ ပြက်ရယ်ပြုသည်",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20the%20piss"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-the-trouble",
-"en": "take the trouble",
-"zh": "",
-"zh_cn": "",
-"term": "အားထုတ်လုပ်ဆောင်သည်",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "အားထုတ်လုပ်ဆောင်သည်။",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20the%20trouble"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-through",
-"en": "take through",
-"zh": "",
-"zh_cn": "",
-"term": "ရှင်းပြသည်",
-"others": [
-"လမ်းညွှန်ပြသပေးသည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "ရှင်းပြသည်၊ လမ်းညွှန်ပြသပေးသည်၊ လုပ်ငန်းစဉ်တစ်ခုကို ဖြတ်သန်းအောင် ကူညီသည်။",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20through"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-trouble-over-sth",
-"en": "take trouble over sth",
-"zh": "",
-"zh_cn": "",
-"term": "တစ်စုံတစ်ခုအတွက် အချိန်နှင့်အားအကုန်ခံ၍ ဂရုတစိုက်လုပ်ဆောင်သည်",
-"others": [],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [
-"phrase"
-],
-"sci": "",
-"form": "",
-"def_my": "တစ်စုံတစ်ခုအတွက် အချိန်နှင့်အားအကုန်ခံ၍ ဂရုတစိုက်လုပ်ဆောင်သည်။",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20trouble%20over%20sth"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
-"examples": [],
-"sense": 0
-},
-{
-"id": "take-tsth",
-"en": "take tsth",
-"zh": "",
-"zh_cn": "",
-"term": "ယူ",
-"others": [
+"ယူ",
 "ဆောင်ယူ",
 "ခံယူ",
 "ရယူ",
@@ -10046,16 +9512,424 @@
 ],
 "sci": "",
 "form": "",
-"def_my": "ယူ, ဆောင်ယူ, ခံယူ, ရယူ, စားသုံး, သောက်သုံး, ငှားရမ်း, မှတ်ယူ, မှတ်တမ်းတင်, ရိုက်ကူး, တိုင်းတာ, လိုက်ပို့, ခေါ်သွား, လုပ်ဆောင်, ဆောင်ရွက်, လေ့လာသင်ယူ, တာဝန်ယူ, ထည့်သွင်းစဉ်းစား, အချိန်ယူ, ကြာမြင့်",
+"def_my": "တစ်ခုခုယူ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "忍受。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
 "refs": [
 {
 "text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=take%20tsth"
+"url": "https://www.ornagai.com/search?q=take%20sth"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-sth-hard",
+"en": "take sth hard",
+"zh": "難以接受",
+"zh_cn": "",
+"term": "စိတ်ထိခိုက်သွားသည်",
+"others": [
+"ခံစားရခက်သည်",
+"ခံနိုင်ရည်မရှိဖြစ်ရသည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စိတ်ထိခိုက်သွားသည်၊ ခံစားရခက်သည်၊ ခံနိုင်ရည်မရှိဖြစ်ရသည်",
+"def_en": "",
+"def_zh": "深受打擊。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20sth%20hard"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-sth-to-heart",
+"en": "take sth to heart",
+"zh": "耿耿於懷",
+"zh_cn": "",
+"term": "ဂရုစိုက်သည်",
+"others": [
+"အလေးအနက်ထားသည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဂရုစိုက်သည်၊ အလေးအနက်ထားသည်",
+"def_en": "",
+"def_zh": "放在心上。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20sth%20to%20heart"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-the-air",
+"en": "take the air",
+"zh": "去散步",
+"zh_cn": "",
+"term": "အပြင်ထွက်၍ လေကောင်းလေသန့် ရှူရှိုက်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အပြင်ထွက်၍ လေကောင်းလေသန့် ရှူရှိုက်သည်။",
+"def_en": "",
+"def_zh": "呼吸新鮮空氣。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20the%20air"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-the-bad-with-the-good",
+"en": "take the bad with the good",
+"zh": "好壞照單全收",
+"zh_cn": "",
+"term": "အဆိုးအကောင်း ဒွန်တွဲနေတာကို လက်ခံသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကောင်းတာရော ဆိုးတာရော နှစ်ခုလုံးကို လက်ခံသည်; အဆိုးအကောင်း ဒွန်တွဲနေတာကို လက်ခံသည်",
+"def_en": "",
+"def_zh": "逆來順受。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20the%20bad%20with%20the%20good"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-the-easy-way-out",
+"en": "take the easy way out",
+"zh": "走捷徑",
+"zh_cn": "",
+"term": "လွယ်ကူတဲ့နည်းလမ်းကို ရွေးချယ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ခက်ခဲတဲ့ပြဿနာကို ရင်မဆိုင်ဘဲ ရှောင်ဖယ်ခြင်း၊ လွယ်ကူတဲ့နည်းလမ်းကို ရွေးချယ်ခြင်း",
+"def_en": "",
+"def_zh": "逃避。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20the%20easy%20way%20out"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-the-gilt-off-the-gingerbread",
+"en": "take the gilt off the gingerbread",
+"zh": "大煞風景",
+"zh_cn": "",
+"term": "အလွန်ကောင်းမွန်သည်ဟုထင်ရသော အရာတစ်ခု၏တန်ဖိုးကို လျော့ကျစေသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလွန်ကောင်းမွန်သည်ဟုထင်ရသော အရာတစ်ခု၏တန်ဖိုးကို လျော့ကျစေသည်။",
+"def_en": "",
+"def_zh": "掃興。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20the%20gilt%20off%20the%20gingerbread"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-the-law-into-one-s-own-hands",
+"en": "take the law into one's own hands",
+"zh": "私自執法",
+"zh_cn": "",
+"term": "ဥပဒေကို မိမိဘာသာ အကောင်အထည်ဖော်ဆောင်ရွက်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥပဒေကို မိမိဘာသာ အကောင်အထည်ဖော်ဆောင်ရွက်သည်။ (တရားဥပဒေစိုးမိုးမှုကို လျစ်လျူရှုပြီး ကိုယ်တိုင် တရားစီရင်ခြင်း သို့မဟုတ် လက်တုံ့ပြန်ခြင်းကို ဆိုလိုသည်။)",
+"def_en": "",
+"def_zh": "私刑。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20the%20law%20into%20one%27s%20own%20hands"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-the-long-view",
+"en": "take the long view",
+"zh": "從長遠看",
+"zh_cn": "",
+"term": "ရေရှည်ကိုမျှော်တွေးသည်",
+"others": [
+"အဝေးမြင်အမြင်ရှိသည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရေရှည်ကိုမျှော်တွေးသည်၊ အဝေးမြင်အမြင်ရှိသည်",
+"def_en": "",
+"def_zh": "放眼未來。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20the%20long%20view"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-the-piss",
+"en": "take the piss",
+"zh": "取笑（粗俗）",
+"zh_cn": "",
+"term": "နောက်ပြောင်သည်",
+"others": [
+"လှောင်ပြောင်သည်",
+"ပြက်ရယ်ပြုသည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "နောက်ပြောင်သည်၊ လှောင်ပြောင်သည်၊ ပြက်ရယ်ပြုသည်",
+"def_en": "",
+"def_zh": "嘲弄。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20the%20piss"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-the-trouble",
+"en": "take the trouble",
+"zh": "費心",
+"zh_cn": "",
+"term": "အားထုတ်လုပ်ဆောင်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အားထုတ်လုပ်ဆောင်သည်။",
+"def_en": "",
+"def_zh": "不辭勞苦。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20the%20trouble"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-through",
+"en": "take through",
+"zh": "帶領瀏覽",
+"zh_cn": "",
+"term": "ရှင်းပြသည်",
+"others": [
+"လမ်းညွှန်ပြသပေးသည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရှင်းပြသည်၊ လမ်းညွှန်ပြသပေးသည်၊ လုပ်ငန်းစဉ်တစ်ခုကို ဖြတ်သန်းအောင် ကူညီသည်။",
+"def_en": "",
+"def_zh": "逐步說明。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20through"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "take-trouble-over-sth",
+"en": "take trouble over sth",
+"zh": "對某事用心",
+"zh_cn": "",
+"term": "တစ်စုံတစ်ခုအတွက် အချိန်နှင့်အားအကုန်ခံ၍ ဂရုတစိုက်လုပ်ဆောင်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်စုံတစ်ခုအတွက် အချိန်နှင့်အားအကုန်ခံ၍ ဂရုတစိုက်လုပ်ဆောင်သည်။",
+"def_en": "",
+"def_zh": "不厭其煩。",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=take%20trouble%20over%20sth"
 }
 ],
 "reviewed": false,
@@ -10066,7 +9940,7 @@
 {
 "id": "take-umbrage",
 "en": "take umbrage",
-"zh": "",
+"zh": "生氣",
 "zh_cn": "",
 "term": "မကျေမနပ်ဖြစ်သည်",
 "others": [
@@ -10083,7 +9957,7 @@
 "form": "",
 "def_my": "မကျေမနပ်ဖြစ်သည်၊ စိတ်ဆိုးသည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "不悅。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -10101,7 +9975,7 @@
 {
 "id": "take-up-2",
 "en": "take up",
-"zh": "",
+"zh": "開始從事",
 "zh_cn": "",
 "term": "နေရာယူသည်",
 "others": [
@@ -10121,7 +9995,7 @@
 "form": "",
 "def_my": "နေရာယူသည်၊ စတင်လုပ်ကိုင်သည်၊ ဆက်လက်လုပ်ကိုင်သည်၊ ကောက်ယူသည်၊ တိုအောင် (အဝတ်အစား) လုပ်သည်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "佔用、接受。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -10139,7 +10013,7 @@
 {
 "id": "take-up-on",
 "en": "take up on",
-"zh": "",
+"zh": "接受提議",
 "zh_cn": "",
 "term": "ကမ်းလှမ်းချက်",
 "others": [
@@ -10157,7 +10031,7 @@
 "form": "",
 "def_my": "ကမ်းလှမ်းချက်၊ စိန်ခေါ်ချက် စသည်ကို လက်ခံခြင်း၊ သဘောတူခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "質問。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -10175,7 +10049,7 @@
 {
 "id": "take-up-with",
 "en": "take up with",
-"zh": "",
+"zh": "與某人交往",
 "zh_cn": "",
 "term": "ပေါင်းသင်းဆက်ဆံသည်",
 "others": [],
@@ -10190,7 +10064,7 @@
 "form": "",
 "def_my": "ပေါင်းသင်းဆက်ဆံသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "提出。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -10208,7 +10082,7 @@
 {
 "id": "take-up-throw-down-the-gauntlet",
 "en": "take up/throw down the gauntlet",
-"zh": "",
+"zh": "應戰／挑戰",
 "zh_cn": "",
 "term": "စိန်ခေါ်မှုကို လက်ခံခြင်း",
 "others": [
@@ -10225,7 +10099,7 @@
 "form": "",
 "def_my": "စိန်ခေါ်မှုကို လက်ခံခြင်း/စိန်ခေါ်ခြင်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "接受挑戰。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -10280,7 +10154,7 @@
 {
 "id": "take-home-pay",
 "en": "take-home pay",
-"zh": "",
+"zh": "實得工資",
 "zh_cn": "",
 "term": "လစာမှ ကြေး",
 "others": [
@@ -10297,7 +10171,7 @@
 "form": "",
 "def_my": "လစာမှ ကြေး၊ အခွန်၊ ပရီမီယံ စသည်တို့ကို နုတ်ပြီးရရှိသော လက်ကျန် လစာ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "稅後薪資。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -10623,7 +10497,7 @@
 {
 "id": "takeout-double",
 "en": "takeout double",
-"zh": "",
+"zh": "求援加倍",
 "zh_cn": "",
 "term": "အပြင်ထွက်စားရန် အတွက် ဖြစ်သော",
 "others": [],
@@ -10638,7 +10512,7 @@
 "form": "",
 "def_my": "အပြင်ထွက်စားရန် အတွက် အစားအစာများ မှာယူခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "橋牌加倍。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -10724,7 +10598,7 @@
 {
 "id": "takeshita-noboru",
 "en": "takeshita, noboru",
-"zh": "",
+"zh": "竹下登",
 "zh_cn": "",
 "term": "ဂျပန်နိုင်ငံ၏ ဝန်ကြီးချုပ်ဟောင်း",
 "others": [],
@@ -10739,7 +10613,7 @@
 "form": "",
 "def_my": "ဂျပန်နိုင်ငံ၏ ဝန်ကြီးချုပ်ဟောင်း (၁၉၈၇-၁၉၈၉)။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "日本首相。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -10883,7 +10757,7 @@
 {
 "id": "taklimakan-desert",
 "en": "taklimakan desert",
-"zh": "",
+"zh": "塔克拉瑪干沙漠",
 "zh_cn": "",
 "term": "တာကလီမကန် သဲကန္တာရ သည် တရုတ်နိုင်ငံ အနောက်ပိုင်းရှိ ကြီးမားသော သဲကန္တာရတစ်ခုဖြစ်သည်",
 "others": [],
@@ -10898,7 +10772,7 @@
 "form": "",
 "def_my": "တာကလီမကန် သဲကန္တာရ သည် တရုတ်နိုင်ငံ အနောက်ပိုင်းရှိ ကြီးမားသော သဲကန္တာရတစ်ခုဖြစ်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "新疆沙漠。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -10947,7 +10821,7 @@
 {
 "id": "takotsubo-cardiomyopathy",
 "en": "takotsubo cardiomyopathy",
-"zh": "",
+"zh": "心碎症候群",
 "zh_cn": "",
 "term": "နှလုံးကြွက်သားရောင်ရမ်းမှုကြောင့် နှလုံးလုပ်ဆောင်မှုထိခိုက်သည့် ရောဂါတစ်မျိုး",
 "others": [],
@@ -10962,7 +10836,7 @@
 "form": "",
 "def_my": "နှလုံးကြွက်သားရောင်ရမ်းမှုကြောင့် နှလုံးလုပ်ဆောင်မှုထိခိုက်သည့် ရောဂါတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "章魚壺心肌病。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -11298,7 +11172,7 @@
 {
 "id": "talcum-powder",
 "en": "talcum powder",
-"zh": "",
+"zh": "爽身粉",
 "zh_cn": "",
 "term": "ကလေးများ သို့မဟုတ် ခန္ဓာကိုယ်ကို ချောမွေ့စေရန်အတွက် အသုံးပြုသော အမှုန့်",
 "others": [],
@@ -11313,7 +11187,7 @@
 "form": "",
 "def_my": "talk (မဂ္ဂနီဆီယမ်ဆီလီကိတ်) အမှုန့်၊ ကလေးများ သို့မဟုတ် ခန္ဓာကိုယ်ကို ချောမွေ့စေရန်အတွက် အသုံးပြုသော အမှုန့်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "滑石粉。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -11495,7 +11369,7 @@
 {
 "id": "talent-scout-2",
 "en": "talent scout",
-"zh": "",
+"zh": "星探",
 "zh_cn": "",
 "term": "ပညာရှင်ရှာဖွေရေးသမား",
 "others": [],
@@ -11510,7 +11384,7 @@
 "form": "",
 "def_my": "အရည်အချင်းရှိသူများကို ရှာဖွေရန် တာဝန်ရှိသူ၊ ပညာရှင်ရှာဖွေရေးသမား။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "球探。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -11528,7 +11402,7 @@
 {
 "id": "talent-show",
 "en": "talent show",
-"zh": "",
+"zh": "才藝表演",
 "zh_cn": "",
 "term": "ပညာရှင်",
 "others": [],
@@ -11543,7 +11417,7 @@
 "form": "",
 "def_my": "ပညာရှင်၊ အရည်အချင်းရှိသူများ ပြသရန်အတွက် ကျင်းပသည့်ပွဲ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "選秀節目。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -11561,7 +11435,7 @@
 {
 "id": "talent-spotter",
 "en": "talent spotter",
-"zh": "",
+"zh": "星探",
 "zh_cn": "",
 "term": "ထူးချွန်သူများကို ရှာဖွေတွေ့ရှိသူ",
 "others": [
@@ -11579,7 +11453,7 @@
 "form": "",
 "def_my": "ထူးချွန်သူများကို ရှာဖွေတွေ့ရှိသူ၊ အထူးသဖြင့် အားကစား၊ ဂီတ စသည်တို့တွင်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "人才發掘者。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12085,7 +11959,7 @@
 {
 "id": "talk-at",
 "en": "talk at",
-"zh": "",
+"zh": "對某人說教",
 "zh_cn": "",
 "term": "တစ်ဖက်လူကို နားထောင်ရန် အခွင့်မပေးဘဲ တစ်ဦးတည်း ဆက်တိုက်ပြောဆိုခြင်း",
 "others": [],
@@ -12100,7 +11974,7 @@
 "form": "",
 "def_my": "တစ်ဖက်လူကို နားထောင်ရန် အခွင့်မပေးဘဲ တစ်ဦးတည်း ဆက်တိုက်ပြောဆိုခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "自顧自說。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12118,7 +11992,7 @@
 {
 "id": "talk-back",
 "en": "talk back",
-"zh": "",
+"zh": "頂嘴",
 "zh_cn": "",
 "term": "ပြန်ပြောသည်",
 "others": [],
@@ -12133,7 +12007,7 @@
 "form": "",
 "def_my": "ပြန်ပြောသည် (အထူးသဖြင့် ရိုရိုသေသေမရှိသောသဘောဖြင့် မိဘ၊ ဆရာစသူတို့ကို ပြန်ပြောဆိုသည်)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "回嘴。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12151,7 +12025,7 @@
 {
 "id": "talk-down",
 "en": "talk down",
-"zh": "",
+"zh": "說服放棄",
 "zh_cn": "",
 "term": "အထင်သေးသောလေသံဖြင့်ပြောဆိုခြင်း",
 "others": [],
@@ -12166,7 +12040,7 @@
 "form": "",
 "def_my": "အထင်သေးသောလေသံဖြင့်ပြောဆိုခြင်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "引導降落。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12184,7 +12058,7 @@
 {
 "id": "talk-down-tsb",
 "en": "talk down tsb",
-"zh": "",
+"zh": "用高人一等的口吻說話",
 "zh_cn": "",
 "term": "အထင်သေးသောလေသံဖြင့်ပြောဆိုခြင်း",
 "others": [],
@@ -12199,7 +12073,7 @@
 "form": "",
 "def_my": "အထင်သေးသောလေသံဖြင့်ပြောဆိုခြင်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "talk down to sb。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12217,7 +12091,7 @@
 {
 "id": "talk-into",
 "en": "talk into",
-"zh": "",
+"zh": "說服",
 "zh_cn": "",
 "term": "စည်းရုံးသိမ်းသွင်းသည်",
 "others": [],
@@ -12232,7 +12106,7 @@
 "form": "",
 "def_my": "စည်းရုံးသိမ်းသွင်းသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "勸說。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12250,7 +12124,7 @@
 {
 "id": "talk-ones-way-out-of-sth",
 "en": "talk ones way out of sth",
-"zh": "",
+"zh": "靠嘴脫身",
 "zh_cn": "",
 "term": "စကားပြောဆိုခြင်းဖြင့် အခက်အခဲမှ လွတ်မြောက်အောင် လုပ်သည်",
 "others": [],
@@ -12265,7 +12139,7 @@
 "form": "",
 "def_my": "စကားပြောဆိုခြင်းဖြင့် အခက်အခဲမှ လွတ်မြောက်အောင် လုပ်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "說服擺脫。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12283,7 +12157,7 @@
 {
 "id": "talk-out",
 "en": "talk out",
-"zh": "",
+"zh": "討論解決",
 "zh_cn": "",
 "term": "ပြေလည်အောင်ဆွေးနွေး",
 "others": [],
@@ -12298,7 +12172,7 @@
 "form": "",
 "def_my": "ပြေလည်အောင်ဆွေးနွေး",
 "def_en": "",
-"def_zh": "",
+"def_zh": "講清楚。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12316,7 +12190,7 @@
 {
 "id": "talk-over",
 "en": "talk over",
-"zh": "",
+"zh": "商量",
 "zh_cn": "",
 "term": "အသေးစိတ်ဆွေးနွေးသည်",
 "others": [],
@@ -12331,7 +12205,7 @@
 "form": "",
 "def_my": "အသေးစိတ်ဆွေးနွေးသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "討論。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12349,7 +12223,7 @@
 {
 "id": "talk-radio",
 "en": "talk radio",
-"zh": "",
+"zh": "談話性廣播",
 "zh_cn": "",
 "term": "အသံလွှင့်ဌာနတစ်ခုဖြစ်ပြီး နိုင်ငံရေး",
 "others": [
@@ -12366,7 +12240,7 @@
 "form": "",
 "def_my": "အသံလွှင့်ဌာနတစ်ခုဖြစ်ပြီး နိုင်ငံရေး၊ လူမှုရေး၊ စီးပွားရေးစသည့် အကြောင်းအရာများကို ဆွေးနွေးခြင်း၊ မေးမြန်းခြင်းများ ပြုလုပ်သည့် အစီအစဉ်များကို ထုတ်လွှင့်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "叩應節目。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12384,7 +12258,7 @@
 {
 "id": "talk-round",
 "en": "talk round",
-"zh": "",
+"zh": "說服",
 "zh_cn": "",
 "term": "ပွစိပွစိပြောသည်",
 "others": [
@@ -12401,7 +12275,7 @@
 "form": "",
 "def_my": "ပွစိပွစိပြောသည်။ တိုက်ရိုက်မပြောဘဲ ရှောင်ပြောသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "拐彎抹角。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12419,7 +12293,7 @@
 {
 "id": "talk-shop",
 "en": "talk shop",
-"zh": "",
+"zh": "談公事",
 "zh_cn": "",
 "term": "အလုပ်အကြောင်းပြောဆိုခြင်း",
 "others": [],
@@ -12434,7 +12308,7 @@
 "form": "",
 "def_my": "အလုပ်အကြောင်းပြောဆိုခြင်း။ (အထူးသဖြင့် လူမှုရေးအရ အချိန်မတန်မကန်ပြောဆိုခြင်း)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "聊工作。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12452,7 +12326,7 @@
 {
 "id": "talk-show",
 "en": "talk show",
-"zh": "",
+"zh": "脫口秀",
 "zh_cn": "",
 "term": "ဖျော်ဖြေရေးအစီအစဉ်တစ်မျိုး",
 "others": [],
@@ -12467,7 +12341,7 @@
 "form": "",
 "def_my": "ဖျော်ဖြေရေးအစီအစဉ်တစ်မျိုး၊ မိတ်ဆက်သူတစ်ဦးက ဧည့်သည်များနှင့် စကားပြောဆိုရသည့် အစီအစဉ်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "談話節目。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12485,7 +12359,7 @@
 {
 "id": "talk-the-hind-legs-off-a-donkey",
 "en": "talk the hind legs off a donkey",
-"zh": "",
+"zh": "喋喋不休",
 "zh_cn": "",
 "term": "အလွန်အကျွံ စကားပြောသည်",
 "others": [
@@ -12502,7 +12376,7 @@
 "form": "",
 "def_my": "အလွန်အကျွံ စကားပြောသည်၊ အများအပြား ပြောဆိုခြင်း (အထူးသဖြင့် ငြီးငွေ့ဖွယ်ကောင်းသော သို့မဟုတ် မလိုအပ်သော အကြောင်းအရာများ)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "話很多。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12520,7 +12394,7 @@
 {
 "id": "talk-through-ones-hat",
 "en": "talk through ones hat",
-"zh": "",
+"zh": "胡說八道",
 "zh_cn": "",
 "term": "ဗဟုသုတမရှိဘဲ",
 "others": [
@@ -12537,7 +12411,7 @@
 "form": "",
 "def_my": "ဗဟုသုတမရှိဘဲ၊ အထောက်အထားမရှိဘဲ ပြောဆိုခြင်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "信口開河。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12555,7 +12429,7 @@
 {
 "id": "talk-time",
 "en": "talk time",
-"zh": "",
+"zh": "通話時間",
 "zh_cn": "",
 "term": "ဖုန်းဖြင့်စကားပြောနိုင်သည့်အချိန်ကာလ",
 "others": [],
@@ -12570,7 +12444,7 @@
 "form": "",
 "def_my": "ဖုန်းဖြင့်စကားပြောနိုင်သည့်အချိန်ကာလ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "待機通話時間。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12588,7 +12462,7 @@
 {
 "id": "talk-turkey",
 "en": "talk turkey",
-"zh": "",
+"zh": "坦率地談",
 "zh_cn": "",
 "term": "ပွင့်ပွင့်လင်းလင်းပြောဆိုခြင်း",
 "others": [],
@@ -12603,7 +12477,7 @@
 "form": "",
 "def_my": "ပွင့်ပွင့်လင်းလင်းပြောဆိုခြင်း, အရေးကြီးတဲ့အကြောင်းအရာကို တိုက်ရိုက်ပြောဆိုခြင်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "直截了當。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12813,7 +12687,7 @@
 {
 "id": "talking-blues",
 "en": "talking blues",
-"zh": "",
+"zh": "說唱藍調",
 "zh_cn": "",
 "term": "အဆိုအနုပညာ၏ ပုံစံတစ်မျိုးဖြစ်ပြီး",
 "others": [],
@@ -12828,7 +12702,7 @@
 "form": "",
 "def_my": "အဆိုအနုပညာ၏ ပုံစံတစ်မျိုးဖြစ်ပြီး၊ စကားပြောသံနှင့် ဘလူးစည်းချက်ကို ပေါင်းစပ်ထားသည့် ဂီတပုံစံ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "說唱藍調。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12846,7 +12720,7 @@
 {
 "id": "talking-book",
 "en": "talking book",
-"zh": "",
+"zh": "有聲書",
 "zh_cn": "",
 "term": "စကားပြောစာအုပ်",
 "others": [
@@ -12863,7 +12737,7 @@
 "form": "",
 "def_my": "စကားပြောစာအုပ်၊ အသံသွင်းထားသောစာအုပ်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "錄音書。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12881,7 +12755,7 @@
 {
 "id": "talking-cure",
 "en": "talking cure",
-"zh": "",
+"zh": "談話治療",
 "zh_cn": "",
 "term": "စိတ်ကုသမှုတစ်မျိုးဖြစ်ပြီး လူနာများကို သူတို့၏ ပြဿနာများကို ပြောပြခြင်းဖြင့် ကုသရသည်",
 "others": [],
@@ -12896,7 +12770,7 @@
 "form": "",
 "def_my": "စိတ်ကုသမှုတစ်မျိုးဖြစ်ပြီး လူနာများကို သူတို့၏ ပြဿနာများကို ပြောပြခြင်းဖြင့် ကုသရသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "心理治療。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12914,7 +12788,7 @@
 {
 "id": "talking-drum",
 "en": "talking drum",
-"zh": "",
+"zh": "說話鼓",
 "zh_cn": "",
 "term": "အနောက်အာဖရိကတွင် အသုံးပြုသော စကားပြောနှစ်ခုပါသည့် ဒရမ်",
 "others": [],
@@ -12929,7 +12803,7 @@
 "form": "",
 "def_my": "အနောက်အာဖရိကတွင် အသုံးပြုသော စကားပြောနှစ်ခုပါသည့် ဒရမ်။ ဤဒရမ်သည် အသံအမြင့်အနိမ့်ကို ပြောင်းလဲနိုင်ပြီး စကားလုံးများကို တုပပြောဆိုနိုင်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "非洲鼓。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12947,7 +12821,7 @@
 {
 "id": "talking-head",
 "en": "talking head",
-"zh": "",
+"zh": "鏡頭前講話的人",
 "zh_cn": "",
 "term": "သတင်းစကားပြောသူ",
 "others": [
@@ -12964,7 +12838,7 @@
 "form": "",
 "def_my": "သတင်းစကားပြောသူ၊ ရုပ်သံလိုင်းတွင် သတင်းဖော်ပြသူ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "評論員。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -12982,7 +12856,7 @@
 {
 "id": "talking-of",
 "en": "talking of",
-"zh": "",
+"zh": "說到",
 "zh_cn": "",
 "term": "အကြောင်းပြောရလျှင်",
 "others": [
@@ -12999,7 +12873,7 @@
 "form": "",
 "def_my": "အကြောင်းပြောရလျှင်၊ စကားစပ်၍ပြောရလျှင်",
 "def_en": "",
-"def_zh": "",
+"def_zh": "談到。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13017,7 +12891,7 @@
 {
 "id": "talking-picture",
 "en": "talking picture",
-"zh": "",
+"zh": "有聲電影",
 "zh_cn": "",
 "term": "စကားပြော ရုပ်ရှင်ကား",
 "others": [],
@@ -13032,7 +12906,7 @@
 "form": "",
 "def_my": "စကားပြော ရုပ်ရှင်ကား။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "有聲片。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13050,7 +12924,7 @@
 {
 "id": "talking-point-2",
 "en": "talking point",
-"zh": "",
+"zh": "論點",
 "zh_cn": "",
 "term": "ဆွေးနွေးမှုတွင် အဓိက အကြောင်းအရာ",
 "others": [
@@ -13067,7 +12941,7 @@
 "form": "",
 "def_my": "ဆွေးနွေးမှုတွင် အဓိက အကြောင်းအရာ၊ အချက်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "話題。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13225,7 +13099,7 @@
 {
 "id": "tall-hat",
 "en": "tall hat",
-"zh": "",
+"zh": "高帽",
 "zh_cn": "",
 "term": "အရပ်ရှည်သောဦးထုပ်",
 "others": [
@@ -13242,7 +13116,7 @@
 "form": "",
 "def_my": "အရပ်ရှည်သောဦးထုပ်၊ အမြင့်ပုံစံဦးထုပ်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "禮帽。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13260,7 +13134,7 @@
 {
 "id": "tall-order",
 "en": "tall order",
-"zh": "",
+"zh": "艱鉅任務",
 "zh_cn": "",
 "term": "လုပ်ရန်ခက်ခဲသောကိစ္စ",
 "others": [
@@ -13277,7 +13151,7 @@
 "form": "",
 "def_my": "လုပ်ရန်ခက်ခဲသောကိစ္စ၊ ပြီးမြောက်ရန်ခက်ခဲသောအရာ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "難以做到的事。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13295,7 +13169,7 @@
 {
 "id": "tall-poppy-syndrome",
 "en": "tall poppy syndrome",
-"zh": "",
+"zh": "高罌粟花症候群",
 "zh_cn": "",
 "term": "အထူးအောင်မြင်သူများကို ဝေဖန်ခြင်း",
 "others": [],
@@ -13310,7 +13184,7 @@
 "form": "",
 "def_my": "အထူးအောင်မြင်သူများကို ဝေဖန်ခြင်း၊ နှိမ့်ချခြင်း သို့မဟုတ် သူတို့၏အောင်မြင်မှုကို နှောင့်ယှက်ခြင်းစိတ်ဓာတ်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "槍打出頭鳥。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13328,7 +13202,7 @@
 {
 "id": "tall-ship",
 "en": "tall ship",
-"zh": "",
+"zh": "高桅帆船",
 "zh_cn": "",
 "term": "ပင်လယ်ကူးသင်္ဘော",
 "others": [],
@@ -13343,7 +13217,7 @@
 "form": "",
 "def_my": "ပင်လယ်ကူးသင်္ဘော၊ မြင့်မားသောရွက်တိုင်များပါရှိသောရှေးခေတ်သင်္ဘောမျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "帆船。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13361,7 +13235,7 @@
 {
 "id": "tall-story",
 "en": "tall story",
-"zh": "",
+"zh": "荒誕故事",
 "zh_cn": "",
 "term": "မယုံနိုင်လောက်အောင် လှပသော တီထွင်ထားသော ဇာတ်လမ်း",
 "others": [],
@@ -13376,7 +13250,7 @@
 "form": "",
 "def_my": "မယုံနိုင်လောက်အောင် လှပသော (သို့) တီထွင်ထားသော ဇာတ်လမ်း",
 "def_en": "",
-"def_zh": "",
+"def_zh": "誇大其詞。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13394,7 +13268,7 @@
 {
 "id": "tall-timber",
 "en": "tall timber",
-"zh": "",
+"zh": "深山老林",
 "zh_cn": "",
 "term": "အရပ်ရှည်ပြီး သစ်ပင်များရှိသော သစ်တောဧရိယာ",
 "others": [],
@@ -13409,7 +13283,7 @@
 "form": "",
 "def_my": "အရပ်ရှည်ပြီး သစ်ပင်များရှိသော သစ်တောဧရိယာ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "原始森林。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13493,7 +13367,7 @@
 {
 "id": "tallapoosa-river",
 "en": "tallapoosa river",
-"zh": "",
+"zh": "塔拉普薩河",
 "zh_cn": "",
 "term": "တဲလာပူးဆာမြစ်သည် အမေရိကန်ပြည်ထောင်စု",
 "others": [],
@@ -13508,7 +13382,7 @@
 "form": "",
 "def_my": "တဲလာပူးဆာမြစ်သည် အမေရိကန်ပြည်ထောင်စု၊ အလာဘားမားပြည်နယ်တွင် တည်ရှိသော မြစ်တစ်စင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "阿拉巴馬河流。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13559,7 +13433,7 @@
 {
 "id": "talleyrand-charles-de",
 "en": "talleyrand, charles de",
-"zh": "",
+"zh": "塔列朗",
 "zh_cn": "",
 "term": "ပြင်သစ်သံတမန်နှင့် နိုင်ငံရေးသမား",
 "others": [],
@@ -13574,7 +13448,7 @@
 "form": "",
 "def_my": "ပြင်သစ်သံတမန်နှင့် နိုင်ငံရေးသမား (၁၇၅၄-၁၈၃၈)။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "法國外交家。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -13858,7 +13732,7 @@
 {
 "id": "talmud-torah",
 "en": "talmud torah",
-"zh": "",
+"zh": "塔木德學校",
 "zh_cn": "",
 "term": "ဂျူးဘာသာရေးပညာရေးစနစ်",
 "others": [],
@@ -13873,7 +13747,7 @@
 "form": "",
 "def_my": "ဂျူးဘာသာရေးပညာရေးစနစ်၊ ဂျူးကျမ်းစာနှင့် ဓမ္မသတ်များကို သင်ကြားခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "猶太宗教學校。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -14419,7 +14293,7 @@
 {
 "id": "tamarind-sherbet",
 "en": "tamarind sherbet",
-"zh": "",
+"zh": "羅望子冰飲",
 "zh_cn": "",
 "term": "သျှင်တမာလ္လာရည်အေး",
 "others": [],
@@ -14434,7 +14308,7 @@
 "form": "",
 "def_my": "သျှင်တမာလ္လာရည်အေး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "酸子汁。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -14931,7 +14805,7 @@
 {
 "id": "tamil-nadu",
 "en": "tamil nadu",
-"zh": "",
+"zh": "泰米爾納德",
 "zh_cn": "",
 "term": "အိန္ဒိယနိုင်ငံ၏ တောင်ပိုင်းရှိပြည်နယ်တစ်ခု",
 "others": [],
@@ -14946,7 +14820,7 @@
 "form": "",
 "def_my": "အိန္ဒိယနိုင်ငံ၏ တောင်ပိုင်းရှိပြည်နယ်တစ်ခု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "印度邦名。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -14964,7 +14838,7 @@
 {
 "id": "tamil-tigers",
 "en": "tamil tigers",
-"zh": "",
+"zh": "泰米爾之虎",
 "zh_cn": "",
 "term": "သီဟိုဠ်ကျွန်းရှိ တမီးလ်လူမျိုးတို့၏ လွတ်လပ်ရေးတိုက်ပွဲဝင် လက်နက်ကိုင်အဖွဲ့အစည်း",
 "others": [],
@@ -14979,7 +14853,7 @@
 "form": "",
 "def_my": "သီဟိုဠ်ကျွန်းရှိ တမီးလ်လူမျိုးတို့၏ လွတ်လပ်ရေးတိုက်ပွဲဝင် လက်နက်ကိုင်အဖွဲ့အစည်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "斯里蘭卡游擊組織。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -14997,7 +14871,7 @@
 {
 "id": "tamla-motown",
 "en": "tamla motown",
-"zh": "",
+"zh": "摩城唱片",
 "zh_cn": "",
 "term": "တမ်လာမိုတောင်းသည် အမေရိကန် ဂီတထုတ်လုပ်ရေးကုမ္ပဏီတစ်ခုဖြစ်ပြီး ၁၉၅၉ ခုနှစ်တွင် ဒက်ထရိုက်မြို့၌ စတင်တည်ထောင်ခဲ့သည်",
 "others": [],
@@ -15012,7 +14886,7 @@
 "form": "",
 "def_my": "တမ်လာမိုတောင်းသည် အမေရိကန် ဂီတထုတ်လုပ်ရေးကုမ္ပဏီတစ်ခုဖြစ်ပြီး ၁၉၅၉ ခုနှစ်တွင် ဒက်ထရိုက်မြို့၌ စတင်တည်ထောင်ခဲ့သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "Motown。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -15061,7 +14935,7 @@
 {
 "id": "tammar-wallaby",
 "en": "tammar wallaby",
-"zh": "",
+"zh": "尤金袋鼠",
 "zh_cn": "",
 "term": "ဩစတြေးလျှတွင် တွေ့ရသော ဝေါလာဘီငှက်တစ်မျိုး",
 "others": [],
@@ -15076,7 +14950,7 @@
 "form": "",
 "def_my": "ဩစတြေးလျှတွင် တွေ့ရသော ဝေါလာဘီငှက်တစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "矮袋鼠。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -15227,7 +15101,7 @@
 {
 "id": "tampa-bay",
 "en": "tampa bay",
-"zh": "",
+"zh": "坦帕灣",
 "zh_cn": "",
 "term": "အမေရိကန်ပြည်ထောင်စု",
 "others": [
@@ -15244,7 +15118,7 @@
 "form": "",
 "def_my": "အမေရိကန်ပြည်ထောင်စု၊ ဖလော်ရီဒါပြည်နယ်ရှိ ပင်လယ်အော်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "佛州海灣。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -15545,7 +15419,7 @@
 {
 "id": "tan-amy",
 "en": "tan, amy",
-"zh": "",
+"zh": "譚恩美",
 "zh_cn": "",
 "term": "အမေတန်",
 "others": [
@@ -15562,7 +15436,7 @@
 "form": "",
 "def_my": "အမေတန်၊ လူပုဂ္ဂိုလ်တစ်ဦး၏ အမည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "美國作家。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -15580,7 +15454,7 @@
 {
 "id": "tana-lake",
 "en": "tana, lake",
-"zh": "",
+"zh": "塔納湖",
 "zh_cn": "",
 "term": "ရေကန်",
 "others": [
@@ -15597,7 +15471,7 @@
 "form": "",
 "def_my": "အီသီယိုးပီးယားနိုင်ငံအထက်ပိုင်းရှိ ရေကန်ကြီးတစ်ခု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "衣索比亞湖泊。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -15646,7 +15520,7 @@
 {
 "id": "tanana-river",
 "en": "tanana river",
-"zh": "",
+"zh": "塔納納河",
 "zh_cn": "",
 "term": "အလက်စကာပြည်နယ်ရှိ မြစ်တစ်စင်း",
 "others": [],
@@ -15661,7 +15535,7 @@
 "form": "",
 "def_my": "အလက်စကာပြည်နယ်ရှိ မြစ်တစ်စင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "阿拉斯加河流。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -15750,7 +15624,7 @@
 {
 "id": "tandem-nursing",
 "en": "tandem nursing",
-"zh": "",
+"zh": "串連哺乳",
 "zh_cn": "",
 "term": "မိခင်တစ်ဦးအနေဖြင့် ကလေးနှစ်ယောက်ကို တစ်ပြိုင်နက် နို့တိုက်ကျွေးခြင်း",
 "others": [],
@@ -15765,7 +15639,7 @@
 "form": "",
 "def_my": "မိခင်တစ်ဦးအနေဖြင့် ကလေးနှစ်ယောက်ကို တစ်ပြိုင်နက် နို့တိုက်ကျွေးခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "同時餵兩個孩子。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -15847,7 +15721,7 @@
 {
 "id": "tandy-jessica",
 "en": "tandy, jessica",
-"zh": "",
+"zh": "潔西卡·坦迪",
 "zh_cn": "",
 "term": "အမည်",
 "others": [],
@@ -15862,7 +15736,7 @@
 "form": "",
 "def_my": "အမည် (လူတစ်ဦးအမည်)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "美國女演員。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -15914,7 +15788,7 @@
 {
 "id": "tang-soo-do",
 "en": "tang soo do",
-"zh": "",
+"zh": "唐手道",
 "zh_cn": "",
 "term": "ကိုရီးယားကိုယ်ခံပညာတစ်မျိုး",
 "others": [],
@@ -15929,7 +15803,7 @@
 "form": "",
 "def_my": "ကိုရီးယားကိုယ်ခံပညာတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "韓國武術。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -15978,7 +15852,7 @@
 {
 "id": "tanganyika-lake",
 "en": "tanganyika, lake",
-"zh": "",
+"zh": "坦干依喀湖",
 "zh_cn": "",
 "term": "အာဖရိကတိုက်ရှိ ကမ္ဘာ့ဒုတိယအကြီးဆုံးရေချိုအိုင်တစ်ခု",
 "others": [],
@@ -15993,7 +15867,7 @@
 "form": "",
 "def_my": "အာဖရိကတိုက်ရှိ ကမ္ဘာ့ဒုတိယအကြီးဆုံးရေချိုအိုင်တစ်ခု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "非洲湖泊。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -16582,7 +16456,7 @@
 {
 "id": "tank-farm",
 "en": "tank farm",
-"zh": "",
+"zh": "儲油槽區",
 "zh_cn": "",
 "term": "ရေနံ",
 "others": [],
@@ -16597,7 +16471,7 @@
 "form": "",
 "def_my": "ရေနံ၊ ဓာတ်ငွေ့ စသည်တို့ကို သိုလှောင်ထားရာ ကြီးမားသော ရေနံတင် ကန်များ စု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "油庫。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -16615,7 +16489,7 @@
 {
 "id": "tank-killer",
 "en": "tank killer",
-"zh": "",
+"zh": "反戰車武器",
 "zh_cn": "",
 "term": "တင့်ကားတိုက်ခိုက်နိုင်သောလက်နက်",
 "others": [
@@ -16632,7 +16506,7 @@
 "form": "",
 "def_my": "တင့်ကားတိုက်ခိုက်နိုင်သောလက်နက်၊ ယာဉ် သို့မဟုတ် လူ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "坦克殺手。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -16650,7 +16524,7 @@
 {
 "id": "tank-top",
 "en": "tank top",
-"zh": "",
+"zh": "背心",
 "zh_cn": "",
 "term": "လက်တို",
 "others": [
@@ -16667,7 +16541,7 @@
 "form": "",
 "def_my": "လက်တို၊ ခါးတို အင်္ကျီတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "無袖上衣。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -16685,7 +16559,7 @@
 {
 "id": "tank-town",
 "en": "tank town",
-"zh": "",
+"zh": "小鎮",
 "zh_cn": "",
 "term": "သေးငယ်တဲ့မြို့",
 "others": [
@@ -16702,7 +16576,7 @@
 "form": "",
 "def_my": "သေးငယ်တဲ့မြို့၊ ရွာ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "加水站小鎮。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -16720,7 +16594,7 @@
 {
 "id": "tank-unit",
 "en": "tank unit",
-"zh": "",
+"zh": "戰車部隊",
 "zh_cn": "",
 "term": "တင့်ကားတပ်ဖွဲ့",
 "others": [],
@@ -16735,7 +16609,7 @@
 "form": "",
 "def_my": "တင့်ကားတပ်ဖွဲ့",
 "def_en": "",
-"def_zh": "",
+"def_zh": "坦克單位。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -17024,7 +16898,7 @@
 {
 "id": "tannhauser",
 "en": "tannhäuser",
-"zh": "",
+"zh": "唐懷瑟",
 "zh_cn": "",
 "term": "တန်ဟောက်ဇာ",
 "others": [
@@ -17039,7 +16913,7 @@
 "form": "",
 "def_my": "တန်ဟောက်ဇာ၊ ဂျာမန်ဒဏ္ဍာရီလာ သီချင်းဆိုသူတစ်ဦး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "華格納歌劇。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -17090,7 +16964,7 @@
 {
 "id": "tannic-acid",
 "en": "tannic acid",
-"zh": "",
+"zh": "單寧酸",
 "zh_cn": "",
 "term": "တန်နစ်အက်ဆစ်",
 "others": [],
@@ -17105,7 +16979,7 @@
 "form": "",
 "def_my": "တန်နစ်အက်ဆစ် (သစ်ခေါက်များတွင် တွေ့ရသော အက်ဆစ်တစ်မျိုး)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "鞣酸。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -17193,7 +17067,7 @@
 {
 "id": "tanning-bed",
 "en": "tanning bed",
-"zh": "",
+"zh": "日光浴床",
 "zh_cn": "",
 "term": "အရေပြားကို နေရောင်ခြည်နှင့်တူသော ခရမ်းလွန်ရောင်ခြည်များဖြင့် အညိုရောင်ရစေရန် အသုံးပြုသော ကိရိယာ",
 "others": [],
@@ -17208,7 +17082,7 @@
 "form": "",
 "def_my": "အရေပြားကို နေရောင်ခြည်နှင့်တူသော ခရမ်းလွန်ရောင်ခြည်များဖြင့် အညိုရောင်ရစေရန် အသုံးပြုသော ကိရိယာ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "美黑床。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -17443,7 +17317,7 @@
 {
 "id": "tant-mieux",
 "en": "tant mieux",
-"zh": "",
+"zh": "那更好",
 "zh_cn": "",
 "term": "ပိုကောင်းတာပေါ့",
 "others": [],
@@ -17458,7 +17332,7 @@
 "form": "",
 "def_my": "ပိုကောင်းတာပေါ့၊ ပိုကောင်းတာပေါ့။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "正好。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -17476,7 +17350,7 @@
 {
 "id": "tant-pis",
 "en": "tant pis",
-"zh": "",
+"zh": "算了",
 "zh_cn": "",
 "term": "မည်သို့ပင်ဖြစ်စေ",
 "others": [],
@@ -17491,7 +17365,7 @@
 "form": "",
 "def_my": "အခက်အခဲတစ်စုံတစ်ရာ ကြုံတွေ့ရသော်လည်း စိတ်မပူပါနှင့်၊ မည်သို့ပင်ဖြစ်စေ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "太可惜。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -17544,7 +17418,10 @@
 "zh_cn": "",
 "term": "ဆွဲဆောင်သည်",
 "others": [
-"စိတ်ဝင်စားအောင်လုပ်သည်"
+"စိတ်ဝင်စားအောင်လုပ်သည်",
+"မျှော်လင့်တကြီးဖြစ်အောင် ဆွပေးသည်",
+"မရမက လိုချင်အောင် စ",
+"နောက်ပြောင်သည်"
 ],
 "status": "rec",
 "domains": [
@@ -17567,40 +17444,6 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
-"examples": [],
-"sense": 0
-},
-{
-"id": "tantalize-ise",
-"en": "tantalize,ise",
-"zh": "",
-"zh_cn": "",
-"term": "မျှော်လင့်တကြီးဖြစ်အောင် ဆွပေးသည်",
-"others": [
-"မရမက လိုချင်အောင် စ",
-"နောက်ပြောင်သည်"
-],
-"status": "rec",
-"domains": [
-"general"
-],
-"wf": [],
-"sci": "",
-"form": "",
-"def_my": "မျှော်လင့်တကြီးဖြစ်အောင် ဆွပေးသည်, မရမက လိုချင်အောင် စ, နောက်ပြောင်သည်",
-"def_en": "",
-"def_zh": "",
-"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
-"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
-"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
-"refs": [
-{
-"text": "Ornagai English–Myanmar dictionary",
-"url": "https://www.ornagai.com/search?q=tantalize%2Cise"
-}
-],
-"reviewed": false,
-"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -18268,7 +18111,7 @@
 {
 "id": "tap-dance-2",
 "en": "tap dance",
-"zh": "",
+"zh": "踢踏舞",
 "zh_cn": "",
 "term": "ခြေဖျားဖြင့်တီးခေါက်ကာ ကပြသည်",
 "others": [],
@@ -18283,7 +18126,7 @@
 "form": "",
 "def_my": "ခြေဖျားဖြင့်တီးခေါက်ကာ ကပြသောအကအမျိုးအစား။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "踢踏。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -18301,7 +18144,7 @@
 {
 "id": "tap-pants",
 "en": "tap pants",
-"zh": "",
+"zh": "寬鬆短褲",
 "zh_cn": "",
 "term": "ခါးတောင်းကျိုက်သော အတွင်းခံဘောင်းဘီတို",
 "others": [],
@@ -18316,7 +18159,7 @@
 "form": "",
 "def_my": "ခါးတောင်းကျိုက်သော အတွင်းခံဘောင်းဘီတို။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "舞蹈短褲。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -18365,7 +18208,7 @@
 {
 "id": "tap-shoe",
 "en": "tap shoe",
-"zh": "",
+"zh": "踢踏舞鞋",
 "zh_cn": "",
 "term": "အကွက်အပြားများတပ်ထားသော ကပွဲဝတ်စုံဖိနပ်",
 "others": [
@@ -18382,7 +18225,7 @@
 "form": "",
 "def_my": "အကွက်အပြားများတပ်ထားသော ကပွဲဝတ်စုံဖိနပ်၊ တပ်ဖိနပ်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "踢踏鞋。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -18400,7 +18243,7 @@
 {
 "id": "tap-water",
 "en": "tap water",
-"zh": "",
+"zh": "自來水",
 "zh_cn": "",
 "term": "ဘုံပိုင်ရေပိုက်မှရရှိသောသောက်သုံးရေ",
 "others": [],
@@ -18415,7 +18258,7 @@
 "form": "",
 "def_my": "ဘုံပိုင်ရေပိုက်မှရရှိသောသောက်သုံးရေ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "水龍頭水。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -18612,7 +18455,7 @@
 {
 "id": "tape-deck",
 "en": "tape deck",
-"zh": "",
+"zh": "卡座",
 "zh_cn": "",
 "term": "တိပ်ခွေဖွင့်စက်ပစ္စည်း",
 "others": [],
@@ -18627,7 +18470,7 @@
 "form": "",
 "def_my": "တိပ်ခွေဖွင့်စက်ပစ္စည်း။ သီချင်းတွေကို ဖွင့်နိုင်တဲ့ စက်ပစ္စည်းတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "錄音座。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -18645,7 +18488,7 @@
 {
 "id": "tape-grass",
 "en": "tape grass",
-"zh": "",
+"zh": "苦草",
 "zh_cn": "",
 "term": "ကန်မြက်ပင်",
 "others": [
@@ -18662,7 +18505,7 @@
 "form": "",
 "def_my": "ကန်မြက်ပင်၊ ရေမြက်ပင်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "扁葉草。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -18680,7 +18523,7 @@
 {
 "id": "tape-machine",
 "en": "tape machine",
-"zh": "",
+"zh": "錄音機",
 "zh_cn": "",
 "term": "တိပ်ခွေများ အသံသွင်းရန် သို့မဟုတ် ဖွင့်ကြည့်ရန် အသုံးပြုသောစက်",
 "others": [],
@@ -18695,7 +18538,7 @@
 "form": "",
 "def_my": "တိပ်ခွေများ အသံသွင်းရန် သို့မဟုတ် ဖွင့်ကြည့်ရန် အသုံးပြုသောစက်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "磁帶機。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -18713,7 +18556,7 @@
 {
 "id": "tape-measure",
 "en": "tape measure",
-"zh": "",
+"zh": "捲尺",
 "zh_cn": "",
 "term": "အရှည်တိုင်းရန်သုံးသော ဖဲကြိုး",
 "others": [
@@ -18730,7 +18573,7 @@
 "form": "",
 "def_my": "အရှည်တိုင်းရန်သုံးသော ဖဲကြိုး၊ တိပ်တိုင်းကြိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "軟尺。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -18748,7 +18591,7 @@
 {
 "id": "tape-recorder",
 "en": "tape recorder",
-"zh": "",
+"zh": "錄音機",
 "zh_cn": "",
 "term": "အသံသွင်းစက်",
 "others": [],
@@ -18763,7 +18606,7 @@
 "form": "",
 "def_my": "အသံသွင်းစက်၊ သီချင်းနှင့်အသံများကို မှတ်တမ်းတင်ရန် အသုံးပြုသောကိရိယာ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "卡帶錄音機。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -18781,7 +18624,7 @@
 {
 "id": "tape-recording",
 "en": "tape recording",
-"zh": "",
+"zh": "錄音",
 "zh_cn": "",
 "term": "တိပ်ခွေပေါ်တွင် အသံသွင်းထားသော အသံဖမ်းစက်",
 "others": [],
@@ -18796,7 +18639,7 @@
 "form": "",
 "def_my": "တိပ်ခွေပေါ်တွင် အသံသွင်းထားသော အသံဖမ်းစက်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "錄音帶。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -18912,7 +18755,7 @@
 {
 "id": "taper-pin",
 "en": "taper pin",
-"zh": "",
+"zh": "錐銷",
 "zh_cn": "",
 "term": "တစ်ဖက်သို့ သေးငယ်သွားသော ချိတ်ဆက်သည့် ပင်ချောင်း",
 "others": [],
@@ -18927,7 +18770,7 @@
 "form": "",
 "def_my": "တစ်ဖက်သို့ သေးငယ်သွားသော ချိတ်ဆက်သည့် ပင်ချောင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "錐形銷。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -18978,7 +18821,7 @@
 {
 "id": "tapestry-moth",
 "en": "tapestry moth",
-"zh": "",
+"zh": "地毯蛾",
 "zh_cn": "",
 "term": "ပန်းချီကားကဲ့သို့ ရက်လုပ်ထားသော အထည်ကို ဖျက်ဆီးတတ်သည့် ပိုးဖလံမျိုး",
 "others": [],
@@ -18993,7 +18836,7 @@
 "form": "",
 "def_my": "ပန်းချီကားကဲ့သို့ ရက်လုပ်ထားသော အထည်ကို ဖျက်ဆီးတတ်သည့် ပိုးဖလံမျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "衣蛾。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19137,7 +18980,7 @@
 {
 "id": "tapioca-milk-tea",
 "en": "tapioca milk tea",
-"zh": "",
+"zh": "珍珠奶茶",
 "zh_cn": "",
 "term": "ထပ်ထည့်ထားသော တာပီယိုကာ ပါဝင်သည့် နို့ဖြင့်ဖျော်ထားသော လက်ဖက်ရည်",
 "others": [],
@@ -19152,7 +18995,7 @@
 "form": "",
 "def_my": "ထပ်ထည့်ထားသော တာပီယိုကာ (ဘောလုံးငယ်များ) ပါဝင်သည့် နို့ဖြင့်ဖျော်ထားသော လက်ဖက်ရည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "波霸奶茶。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19267,7 +19110,7 @@
 {
 "id": "tappan-zee",
 "en": "tappan zee",
-"zh": "",
+"zh": "塔潘齊",
 "zh_cn": "",
 "term": "ဟဒ်ဆန် မြစ်ပေါ်ရှိ အနောက်တောင်ဘက်ရှိ မြစ်ကျယ်ကြီး နှင့် ထိုနေရာတွင် တည်ဆောက်ထားသော တံတား",
 "others": [],
@@ -19282,7 +19125,7 @@
 "form": "",
 "def_my": "ဟဒ်ဆန် မြစ်ပေါ်ရှိ အနောက်တောင်ဘက်ရှိ မြစ်ကျယ်ကြီး နှင့် ထိုနေရာတွင် တည်ဆောက်ထားသော တံတား။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "哈德遜河段。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19527,7 +19370,7 @@
 {
 "id": "tar-baby",
 "en": "tar baby",
-"zh": "",
+"zh": "麻煩事",
 "zh_cn": "",
 "term": "မကောင်းသောအခြေအနေ",
 "others": [],
@@ -19542,7 +19385,7 @@
 "form": "",
 "def_my": "မကောင်းသောအခြေအနေ၊ အခက်အခဲတစ်ခုကို ဖြေရှင်းလိုသည့်အခါ ပို၍အခက်အခဲဖြစ်လာသော အခြေအနေ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "越陷越深的困境。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19560,7 +19403,7 @@
 {
 "id": "tar-ball",
 "en": "tar ball",
-"zh": "",
+"zh": "焦油球",
 "zh_cn": "",
 "term": "ကျောက်မီးသွေးဖြင့်ပြုလုပ်ထားသောအစိုင်အခဲ",
 "others": [],
@@ -19575,7 +19418,7 @@
 "form": "",
 "def_my": "ကျောက်မီးသွေးဖြင့်ပြုလုပ်ထားသောအစိုင်အခဲ၊ ပင်လယ်ရေနက်ပိုင်းမှဆီနှင့်အညစ်အကြေးစီးသောအရာများဖြစ်ပေါ်လာသောအရာ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "油污球。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19593,7 +19436,7 @@
 {
 "id": "tar-heel-state",
 "en": "tar heel state",
-"zh": "",
+"zh": "柏油腳跟州",
 "zh_cn": "",
 "term": "မြောက်ကာရိုလိုင်းနားပြည်နယ်၏ အမည်ပြောင်",
 "others": [],
@@ -19608,7 +19451,7 @@
 "form": "",
 "def_my": "မြောက်ကာရိုလိုင်းနားပြည်နယ်၏ အမည်ပြောင်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "北卡暱稱。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19626,7 +19469,7 @@
 {
 "id": "tar-pit",
 "en": "tar pit",
-"zh": "",
+"zh": "焦油坑",
 "zh_cn": "",
 "term": "ကျောက်ဖယောင်းတွင်းများ",
 "others": [],
@@ -19641,7 +19484,7 @@
 "form": "",
 "def_my": "ကျောက်ဖယောင်းတွင်းများ၊ သဘာဝအတိုင်းဖြစ်ပေါ်သော ကျောက်ဖယောင်းတွင်းများ",
 "def_en": "",
-"def_zh": "",
+"def_zh": "瀝青坑。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19659,7 +19502,7 @@
 {
 "id": "tar-sand",
 "en": "tar sand",
-"zh": "",
+"zh": "油砂",
 "zh_cn": "",
 "term": "သဘာဝဓာတ်ဆီနှင့် သဲရောနှော၍ ဖြစ်ပေါ်သော သတ္တုအမျိုးအစားတစ်မျိုး",
 "others": [],
@@ -19674,7 +19517,7 @@
 "form": "",
 "def_my": "သဘာဝဓာတ်ဆီနှင့် သဲရောနှော၍ ဖြစ်ပေါ်သော သတ္တုအမျိုးအစားတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "瀝青砂。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19692,7 +19535,7 @@
 {
 "id": "tarabulus-al-gharb",
 "en": "tarabulus al-gharb",
-"zh": "",
+"zh": "的黎波里",
 "zh_cn": "",
 "term": "ထရီပိုလီမြို့",
 "others": [],
@@ -19707,7 +19550,7 @@
 "form": "",
 "def_my": "လစ်ဗျားနိုင်ငံ၏မြို့တော်နှင့် အကြီးဆုံးမြို့။ ထရီပိုလီမြို့။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "利比亞首都。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19725,7 +19568,7 @@
 {
 "id": "tarabulus-ash-sham",
 "en": "tarabulus ash-sham",
-"zh": "",
+"zh": "的黎波里",
 "zh_cn": "",
 "term": "ဆီးရီးယားနိုင်ငံရှိ မြို့တစ်မြို့",
 "others": [],
@@ -19740,7 +19583,7 @@
 "form": "",
 "def_my": "ဆီးရီးယားနိုင်ငံရှိ မြို့တစ်မြို့၊ အခြားအသုံးအနှုန်းများတွင် တရီပိုလီဟု လူသိများသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "黎巴嫩城市。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -19890,7 +19733,7 @@
 {
 "id": "tarantino-quentin",
 "en": "tarantino, quentin",
-"zh": "",
+"zh": "昆汀·塔倫提諾",
 "zh_cn": "",
 "term": "ကမ္ဘာကျော်ရုပ်ရှင်ဒါရိုက်တာ",
 "others": [
@@ -19907,7 +19750,7 @@
 "form": "",
 "def_my": "ကမ္ဘာကျော်ရုပ်ရှင်ဒါရိုက်တာ၊ စာရေးဆရာနှင့် သရုပ်ဆောင်တစ်ဦး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "美國導演。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -20023,7 +19866,7 @@
 {
 "id": "tarantula-hawk",
 "en": "tarantula hawk",
-"zh": "",
+"zh": "蛛蜂",
 "zh_cn": "",
 "term": "မျိုးစိတ်တစ်ခုဖြစ်သော ပုရွက်ဆိတ်ကြီးမျိုး",
 "others": [],
@@ -20038,7 +19881,7 @@
 "form": "",
 "def_my": "မျိုးစိတ်တစ်ခုဖြစ်သော ပုရွက်ဆိတ်ကြီးမျိုး၊ သူတို့သည် tarantula ပင့်ကူများကို သားကောင်အဖြစ် အသုံးပြုသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "狼蛛鷹。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -20120,7 +19963,7 @@
 {
 "id": "tarbell-ida-minerva",
 "en": "tarbell, ida minerva",
-"zh": "",
+"zh": "艾達·塔貝爾",
 "zh_cn": "",
 "term": "အမေရိကန် သမိုင်းပညာရှင်",
 "others": [],
@@ -20135,7 +19978,7 @@
 "form": "",
 "def_my": "အမေရိကန် သမိုင်းပညာရှင်၊ စာရေးဆရာမ နှင့် စုံစမ်းစစ်ဆေးရေးသတင်းထောက်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "揭弊記者。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -20375,7 +20218,7 @@
 {
 "id": "tardive-dyskinesia",
 "en": "tardive dyskinesia",
-"zh": "",
+"zh": "遲發性運動障礙",
 "zh_cn": "",
 "term": "အာရုံကြောဆိုင်ရာရောဂါတစ်မျိုး",
 "others": [],
@@ -20390,7 +20233,7 @@
 "form": "",
 "def_my": "အာရုံကြောဆိုင်ရာရောဂါတစ်မျိုး။ များသောအားဖြင့် အာရုံကြောဆေးဝါးများကို ရေရှည်သုံးစွဲပြီးနောက် မျက်နှာ၊ ပါးစပ်နှင့် ခန္ဓာကိုယ်အစိတ်အပိုင်းများတွင် မထိန်းနိုင်သော လှုပ်ရှားမှုများ ဖြစ်ပေါ်လာခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "遲發性異動症。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -20576,7 +20419,7 @@
 {
 "id": "target-audience",
 "en": "target audience",
-"zh": "",
+"zh": "目標受眾",
 "zh_cn": "",
 "term": "ပစ်မှတ်ထားသော ပရိသတ်",
 "others": [
@@ -20593,7 +20436,7 @@
 "form": "",
 "def_my": "ပစ်မှတ်ထားသော ပရိသတ်၊ ထုတ်ကုန်၊ ဝန်ဆောင်မှု စသည်တို့ကို ရောင်းချရန် ရည်ရွယ်ထားသော လူအုပ်စု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "目標觀眾。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -20611,7 +20454,7 @@
 {
 "id": "target-cell",
 "en": "target cell",
-"zh": "",
+"zh": "靶細胞",
 "zh_cn": "",
 "term": "ပစ်မှတ်ဆဲလ်",
 "others": [],
@@ -20626,7 +20469,7 @@
 "form": "",
 "def_my": "ပစ်မှတ်ဆဲလ်။ ဆဲလ်တစ်ခုကို ပစ်မှတ်ထားပြီး ကုသမှု သို့မဟုတ် လေ့လာမှုပြုလုပ်ခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "標的細胞。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -20644,7 +20487,7 @@
 {
 "id": "target-language",
 "en": "target language",
-"zh": "",
+"zh": "目標語言",
 "zh_cn": "",
 "term": "ရည်မှန်းချက်",
 "others": [
@@ -20664,7 +20507,7 @@
 "form": "",
 "def_my": "ရည်မှန်းချက်၊ ပစ်မှတ်၊ ချိန်ရာနေရာ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "譯入語。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -20682,7 +20525,7 @@
 {
 "id": "target-market",
 "en": "target market",
-"zh": "",
+"zh": "目標市場",
 "zh_cn": "",
 "term": "ထုတ်ကုန်တစ်ခုအတွက် ရည်ရွယ်ထားသော စားသုံးသူအုပ်စု",
 "others": [],
@@ -20697,7 +20540,7 @@
 "form": "",
 "def_my": "ထုတ်ကုန်တစ်ခုအတွက် ရည်ရွယ်ထားသော စားသုံးသူအုပ်စု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "鎖定市場。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -20715,7 +20558,7 @@
 {
 "id": "target-of-opportunity",
 "en": "target of opportunity",
-"zh": "",
+"zh": "機會目標",
 "zh_cn": "",
 "term": "အခွင့်အရေးပေါ်လာသည့်အခါ ရုတ်တရက် သတ်မှတ်လိုက်သော ပစ်မှတ်",
 "others": [],
@@ -20730,7 +20573,7 @@
 "form": "",
 "def_my": "အခွင့်အရေးပေါ်လာသည့်အခါ ရုတ်တရက် သတ်မှတ်လိုက်သော ပစ်မှတ်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "臨機目標。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -20748,7 +20591,7 @@
 {
 "id": "target-organ",
 "en": "target organ",
-"zh": "",
+"zh": "標的器官",
 "zh_cn": "",
 "term": "သတ်မှတ်ထားသော ကိုယ်အင်္ဂါအစိတ်အပိုင်း",
 "others": [],
@@ -20763,7 +20606,7 @@
 "form": "",
 "def_my": "သတ်မှတ်ထားသော ကိုယ်အင်္ဂါအစိတ်အပိုင်း၊ ဆေးဝါး သို့မဟုတ် အဆိပ်အတောက်တစ်ခု၏ သက်ရောက်မှုကို အဓိကခံရသော ကိုယ်အင်္ဂါ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "靶器官。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -20878,7 +20721,7 @@
 {
 "id": "tarkington-booth",
 "en": "tarkington, booth",
-"zh": "",
+"zh": "布斯·塔金頓",
 "zh_cn": "",
 "term": "အမည်ရင်းတစ်ခု နာမည်ပေးထားသော စကားလုံး",
 "others": [],
@@ -20893,7 +20736,7 @@
 "form": "",
 "def_my": "အမေရိကန်စာရေးဆရာ Newton Booth Tarkington ၏ နာမည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "美國作家。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -21143,7 +20986,7 @@
 {
 "id": "tarnished-plant-bug",
 "en": "tarnished plant bug",
-"zh": "",
+"zh": "美國牧草盲蝽",
 "zh_cn": "",
 "term": "အပင်များကို ပျက်စီးစေသော အင်းဆက်ပိုးတစ်မျိုး",
 "others": [],
@@ -21158,7 +21001,7 @@
 "form": "",
 "def_my": "အပင်များကို ပျက်စီးစေသော အင်းဆက်ပိုးတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "盲椿象。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -21494,7 +21337,7 @@
 {
 "id": "tarragon-vinegar",
 "en": "tarragon vinegar",
-"zh": "",
+"zh": "龍蒿醋",
 "zh_cn": "",
 "term": "တာရာဂွန်ပင်၏အရသာထည့်ထားသောရှာလကာရည်",
 "others": [],
@@ -21509,7 +21352,7 @@
 "form": "",
 "def_my": "တာရာဂွန်ပင်၏အရသာထည့်ထားသောရှာလကာရည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "香草醋。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -21859,7 +21702,7 @@
 {
 "id": "tartar-emetic",
 "en": "tartar emetic",
-"zh": "",
+"zh": "吐酒石",
 "zh_cn": "",
 "term": "အန်ဆေးတစ်မျိုးအဖြစ် အသုံးပြုသော ဓာတုဒြပ်ပေါင်း",
 "others": [],
@@ -21874,7 +21717,7 @@
 "form": "",
 "def_my": "အန်ဆေးတစ်မျိုးအဖြစ် အသုံးပြုသော ဓာတုဒြပ်ပေါင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "酒石酸銻鉀。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -21892,7 +21735,7 @@
 {
 "id": "tartar-sauce",
 "en": "tartar sauce",
-"zh": "",
+"zh": "塔塔醬",
 "zh_cn": "",
 "term": "ပျားရည်",
 "others": [
@@ -21912,7 +21755,7 @@
 "form": "",
 "def_my": "ငါးနှင့် ပင်လယ်စာများနှင့် တွဲဖက်စားသုံးလေ့ရှိသော ချဉ်ဖတ်ငံပြာရည်၊ မုန့်ဖုတ်ဆီ၊ ကြက်ဥအနှစ်၊ နှမ်းဖွဲ၊ ပျားရည်၊ သံပုရာရည်တို့ဖြင့် ပြုလုပ်ထားသော ဆော့စ်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "韃靼醬。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -21994,7 +21837,7 @@
 {
 "id": "tartaric-acid",
 "en": "tartaric acid",
-"zh": "",
+"zh": "酒石酸",
 "zh_cn": "",
 "term": "အချဉ်ဓာတ်ပါသော အော်ဂဲနစ်အက်ဆစ်တစ်မျိုး",
 "others": [
@@ -22011,7 +21854,7 @@
 "form": "",
 "def_my": "အချဉ်ဓာတ်ပါသော အော်ဂဲနစ်အက်ဆစ်တစ်မျိုး။ စပျစ်သီးတွင်တွေ့ရသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "二羥基丁二酸。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -22091,7 +21934,7 @@
 {
 "id": "tarte-tatin",
 "en": "tarte tatin",
-"zh": "",
+"zh": "反烤蘋果塔",
 "zh_cn": "",
 "term": "ပန်းသီးကို သကြားနှင့် ထောပတ်ဖြင့် ကြော်ပြီး မုန့်ညက်ပေါ်တွင် လှန်တင်ထားသော ပြင်သစ်အချိုပွဲ",
 "others": [],
@@ -22106,7 +21949,7 @@
 "form": "",
 "def_my": "ပန်းသီးကို သကြားနှင့် ထောပတ်ဖြင့် ကြော်ပြီး မုန့်ညက်ပေါ်တွင် လှန်တင်ထားသော ပြင်သစ်အချိုပွဲ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "翻轉蘋果塔。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -22537,7 +22380,7 @@
 {
 "id": "task-force",
 "en": "task force",
-"zh": "",
+"zh": "專案小組",
 "zh_cn": "",
 "term": "အထူးတာဝန်ပေးထားသော အဖွဲ့",
 "others": [
@@ -22554,7 +22397,7 @@
 "form": "",
 "def_my": "အထူးတာဝန်ပေးထားသော အဖွဲ့၊ လုပ်ငန်းစုအဖွဲ့။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "特遣部隊。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -22636,7 +22479,7 @@
 {
 "id": "tasman-sea",
 "en": "tasman sea",
-"zh": "",
+"zh": "塔斯曼海",
 "zh_cn": "",
 "term": "တက်စမန်ပင်လယ်",
 "others": [],
@@ -22651,7 +22494,7 @@
 "form": "",
 "def_my": "တက်စမန်ပင်လယ်၊ ဩစတြေးလျနှင့် နယူးဇီလန်ကြားရှိ ပင်လယ်ကြီး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "紐澳之間海域。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -22669,7 +22512,7 @@
 {
 "id": "tasman-abel",
 "en": "tasman, abel",
-"zh": "",
+"zh": "塔斯曼",
 "zh_cn": "",
 "term": "သမ္မာကျမ်းစာတွင် Adam ၏ဒုတိယသား၏အမည်",
 "others": [],
@@ -22684,7 +22527,7 @@
 "form": "",
 "def_my": "ဒတ်ချ်လူမျိုး သင်္ဘောသားနှင့် စူးစမ်းလေ့လာသူ Abel Tasman ၏ နာမည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "荷蘭航海家。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -22768,7 +22611,7 @@
 {
 "id": "tasmanian-devil",
 "en": "tasmanian devil",
-"zh": "",
+"zh": "袋獾",
 "zh_cn": "",
 "term": "တက်စမေးနီးယားစွန်ပလွံ",
 "others": [],
@@ -22783,7 +22626,7 @@
 "form": "",
 "def_my": "တက်စမေးနီးယားစွန်ပလွံ၊ ဩစတြေးလျတိုက်တွင်တွေ့ရသော အသားစားသတ္တဝါတစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "塔斯馬尼亞惡魔。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -22801,7 +22644,7 @@
 {
 "id": "tasmanian-tiger",
 "en": "tasmanian tiger",
-"zh": "",
+"zh": "袋狼",
 "zh_cn": "",
 "term": "တက်စ်မနီးယား ကျား ထားစ်မနီးယန်းကျား",
 "others": [],
@@ -22816,7 +22659,7 @@
 "form": "",
 "def_my": "တက်စ်မနီးယား ကျား (သို့) ထားစ်မနီးယန်းကျား။ ဤတိရစ္ဆာန်သည် မျိုးသုဉ်းသွားပြီဖြစ်ပြီး သြစတြေးလျတိုက်တွင် နေထိုင်ခဲ့သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "塔斯馬尼亞虎。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -22971,7 +22814,7 @@
 {
 "id": "taste-bud",
 "en": "taste bud",
-"zh": "",
+"zh": "味蕾",
 "zh_cn": "",
 "term": "လျှာပေါ်ရှိ အရသာခံအာရုံခံကိရိယာငယ်များ",
 "others": [],
@@ -22986,7 +22829,7 @@
 "form": "",
 "def_my": "လျှာပေါ်ရှိ အရသာခံအာရုံခံကိရိယာငယ်များ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "味覺細胞。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -23004,7 +22847,7 @@
 {
 "id": "taste-test",
 "en": "taste test",
-"zh": "",
+"zh": "試吃",
 "zh_cn": "",
 "term": "အရသာစမ်းသပ်မှု",
 "others": [
@@ -23022,7 +22865,7 @@
 "form": "",
 "def_my": "အရသာစမ်းသပ်မှု၊ ထုတ်ကုန်တစ်ခု၏ အရသာကို စမ်းသပ်သောစစ်ဆေးမှု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "口味測試。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -23239,7 +23082,7 @@
 {
 "id": "tasting-menu",
 "en": "tasting menu",
-"zh": "",
+"zh": "品嚐套餐",
 "zh_cn": "",
 "term": "အစားအစာများကို အနည်းငယ်စီ စမ်းသပ်စားသုံးနိုင်သော မီနူး",
 "others": [],
@@ -23254,7 +23097,7 @@
 "form": "",
 "def_my": "အစားအစာများကို အနည်းငယ်စီ စမ်းသပ်စားသုံးနိုင်သော မီနူး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "主廚套餐。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -23465,7 +23308,7 @@
 {
 "id": "tate-nahum",
 "en": "tate, nahum",
-"zh": "",
+"zh": "內厄姆·泰特",
 "zh_cn": "",
 "term": "အင်္ဂလိပ်လူမျိုးနာမည်",
 "others": [
@@ -23482,7 +23325,7 @@
 "form": "",
 "def_my": "အင်္ဂလိပ်လူမျိုးနာမည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "英國詩人。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -23531,7 +23374,7 @@
 {
 "id": "tater-tots",
 "en": "tater tots",
-"zh": "",
+"zh": "炸薯球",
 "zh_cn": "",
 "term": "အာလူးကို သေးငယ်တဲ့ ချောင်းလေးများအဖြစ် ပုံဖော်ပြီး ကြော်ထားသော အစားအစာ",
 "others": [],
@@ -23546,7 +23389,7 @@
 "form": "",
 "def_my": "အာလူးကို သေးငယ်တဲ့ ချောင်းလေးများအဖြစ် ပုံဖော်ပြီး ကြော်ထားသော အစားအစာ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "馬鈴薯球。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -23628,7 +23471,7 @@
 {
 "id": "tati-jacques",
 "en": "tati, jacques",
-"zh": "",
+"zh": "賈克·大地",
 "zh_cn": "",
 "term": "ပြင်သစ်ယောက်ျားနာမည်",
 "others": [],
@@ -23643,7 +23486,7 @@
 "form": "",
 "def_my": "ပြင်သစ်ရုပ်ရှင်ဒါရိုက်တာနှင့် သရုပ်ဆောင် Jacques Tati ၏ နာမည်ပြောင်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "法國導演。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -23661,7 +23504,7 @@
 {
 "id": "tatra-mountains",
 "en": "tatra mountains",
-"zh": "",
+"zh": "塔特拉山脈",
 "zh_cn": "",
 "term": "တာထရာတောင်တန်း",
 "others": [],
@@ -23676,7 +23519,7 @@
 "form": "",
 "def_my": "တာထရာတောင်တန်း။ အရှေ့ဥရောပနှင့် အလယ်ဥရောပတို့ကို နယ်နိမိတ်အဖြစ် ပိုင်းခြားထားသော တောင်တန်းစု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "斯洛伐克山脈。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -23926,7 +23769,7 @@
 {
 "id": "tattoo-parlor",
 "en": "tattoo parlor",
-"zh": "",
+"zh": "刺青店",
 "zh_cn": "",
 "term": "တက်တူးထိုးသည့်ဆိုင်",
 "others": [],
@@ -23941,7 +23784,7 @@
 "form": "",
 "def_my": "တက်တူးထိုးသည့်ဆိုင်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "紋身店。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -23992,7 +23835,7 @@
 {
 "id": "tatum-art",
 "en": "tatum, art",
-"zh": "",
+"zh": "亞特·泰坦",
 "zh_cn": "",
 "term": "တစ်ဦးတစ်ယောက်၏အမည်",
 "others": [
@@ -24011,7 +23854,7 @@
 "form": "",
 "def_my": "တစ်ဦးတစ်ယောက်၏အမည် (အထူးသဖြင့် အားကစားသမား သို့မဟုတ် အနုပညာရှင်၏အမည်)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "爵士鋼琴家。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -24060,7 +23903,7 @@
 {
 "id": "tau-cross",
 "en": "tau cross",
-"zh": "",
+"zh": "T 形十字",
 "zh_cn": "",
 "term": "တော ခရစ်ယာန်သင်္ကေတပုံစံတစ်မျိုး",
 "others": [],
@@ -24075,7 +23918,7 @@
 "form": "",
 "def_my": "တော (Tau) ခရစ်ယာန်သင်္ကေတပုံစံတစ်မျိုး၊ T ပုံစံရှိသော လက်ဝါးကပ်တိုင်ပုံစံ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "陶十字。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -24093,7 +23936,7 @@
 {
 "id": "tau-neutrino",
 "en": "tau neutrino",
-"zh": "",
+"zh": "τ 微中子",
 "zh_cn": "",
 "term": "တော်နူထရီနို",
 "others": [
@@ -24110,7 +23953,7 @@
 "form": "",
 "def_my": "တော်နူထရီနို၊ နူထရီနိုအမျိုးအစားသုံးမျိုးအနက် တစ်မျိုး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "陶微中子。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -24259,7 +24102,7 @@
 {
 "id": "taupo-lake",
 "en": "taupo, lake",
-"zh": "",
+"zh": "陶波湖",
 "zh_cn": "",
 "term": "တောင်ပစိဖိတ်သမုဒ္ဒရာရှိ နယူးဇီလန်နိုင်ငံမြောက်ပိုင်းတွင် တည်ရှိသော ကမ္ဘာ့အကြီးဆုံးမီးတောင်ကန်ကြီး",
 "others": [],
@@ -24274,7 +24117,7 @@
 "form": "",
 "def_my": "တောင်ပစိဖိတ်သမုဒ္ဒရာရှိ နယူးဇီလန်နိုင်ငံမြောက်ပိုင်းတွင် တည်ရှိသော ကမ္ဘာ့အကြီးဆုံးမီးတောင်ကန်ကြီး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "紐西蘭湖泊。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -24389,7 +24232,7 @@
 {
 "id": "taurocholic-acid",
 "en": "taurocholic acid",
-"zh": "",
+"zh": "牛磺膽酸",
 "zh_cn": "",
 "term": "တော်ရိုကိုလစ်အက်ဆစ်",
 "others": [],
@@ -24404,7 +24247,7 @@
 "form": "",
 "def_my": "တော်ရိုကိုလစ်အက်ဆစ် (သည်အသည်းမှထွက်သောသည်းခြေရည်တွင်ပါဝင်သည့်အက်စစ်တစ်မျိုး)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "膽酸。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -24490,7 +24333,7 @@
 {
 "id": "taurus-mountains",
 "en": "taurus mountains",
-"zh": "",
+"zh": "托羅斯山脈",
 "zh_cn": "",
 "term": "တောင်အုပ်စုတစ်ခုဖြစ်ပြီး တူရကီနိုင်ငံတောင်ပိုင်းတွင် တည်ရှိသည်",
 "others": [],
@@ -24505,7 +24348,7 @@
 "form": "",
 "def_my": "တောင်အုပ်စုတစ်ခုဖြစ်ပြီး တူရကီနိုင်ငံတောင်ပိုင်းတွင် တည်ရှိသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "土耳其山脈。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25003,7 +24846,7 @@
 {
 "id": "tawny-owl",
 "en": "tawny owl",
-"zh": "",
+"zh": "灰林鴞",
 "zh_cn": "",
 "term": "ညိုဝါရောင်ငှက်မျိုးတစ်မျိုး",
 "others": [],
@@ -25018,7 +24861,7 @@
 "form": "",
 "def_my": "ညိုဝါရောင်ငှက်မျိုးတစ်မျိုး",
 "def_en": "",
-"def_zh": "",
+"def_zh": "褐林鴞。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25036,7 +24879,7 @@
 {
 "id": "tawny-port",
 "en": "tawny port",
-"zh": "",
+"zh": "茶色波特酒",
 "zh_cn": "",
 "term": "ပို့စ်ဝိုင်အညိုရောင်",
 "others": [],
@@ -25051,7 +24894,7 @@
 "form": "",
 "def_my": "ပို့စ်ဝိုင်အညိုရောင် (ပေါ်တူဂီထွက်ဝိုင်တစ်မျိုး)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "陳年波特。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25137,7 +24980,7 @@
 {
 "id": "tax-allowance",
 "en": "tax allowance",
-"zh": "",
+"zh": "免稅額",
 "zh_cn": "",
 "term": "အခွန်ကင်းလွတ်ခွင့် အခွန်လျှော့ပေးသည့်ပမာဏ",
 "others": [],
@@ -25152,7 +24995,7 @@
 "form": "",
 "def_my": "အခွန်ကင်းလွတ်ခွင့် (သို့) အခွန်လျှော့ပေးသည့်ပမာဏ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "稅額扣除。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25170,7 +25013,7 @@
 {
 "id": "tax-avoidance",
 "en": "tax avoidance",
-"zh": "",
+"zh": "避稅",
 "zh_cn": "",
 "term": "အခွန်ရှောင်ခြင်း",
 "others": [],
@@ -25185,7 +25028,7 @@
 "form": "",
 "def_my": "အခွန်ရှောင်ခြင်း။ တရားဝင်နည်းလမ်းများဖြင့် အခွန်ပေးဆောင်ရမည့် ပမာဏကို လျှော့ချခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "節稅。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25203,7 +25046,7 @@
 {
 "id": "tax-bracket",
 "en": "tax bracket",
-"zh": "",
+"zh": "稅級",
 "zh_cn": "",
 "term": "အခွန်နှုန်းထားအဆင့်",
 "others": [],
@@ -25218,7 +25061,7 @@
 "form": "",
 "def_my": "အခွန်နှုန်းထားအဆင့်။ အခွန်ကောက်ခံမှုအတွက် ဝင်ငွေအပိုင်းအခြားအလိုက် သတ်မှတ်ထားသော အခွန်နှုန်းများ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "稅率級距。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25236,7 +25079,7 @@
 {
 "id": "tax-break",
 "en": "tax break",
-"zh": "",
+"zh": "租稅減免",
 "zh_cn": "",
 "term": "အခွန်လျှော့ပေါ့ခွင့်",
 "others": [
@@ -25253,7 +25096,7 @@
 "form": "",
 "def_my": "အခွန်လျှော့ပေါ့ခွင့်၊ အခွန်လျှော့ပေးခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "稅務優惠。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25271,7 +25114,7 @@
 {
 "id": "tax-credit",
 "en": "tax credit",
-"zh": "",
+"zh": "稅額抵減",
 "zh_cn": "",
 "term": "အခွန်လျှော့ပေးခြင်း",
 "others": [
@@ -25288,7 +25131,7 @@
 "form": "",
 "def_my": "အခွန်လျှော့ပေးခြင်း၊ အခွန်မှဖယ်ထုတ်ပေးသောငွေကြေး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "稅收抵免。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25306,7 +25149,7 @@
 {
 "id": "tax-evasion",
 "en": "tax evasion",
-"zh": "",
+"zh": "逃稅",
 "zh_cn": "",
 "term": "အခွန်ရှောင်ခြင်း",
 "others": [],
@@ -25321,7 +25164,7 @@
 "form": "",
 "def_my": "အခွန်ရှောင်ခြင်း။ တရားမဝင်နည်းလမ်းဖြင့် အခွန်မပေးချေဘဲ ရှောင်တိမ်းခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "漏稅。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25339,7 +25182,7 @@
 {
 "id": "tax-exile",
 "en": "tax exile",
-"zh": "",
+"zh": "避稅移民",
 "zh_cn": "",
 "term": "အခွန်ကောက်ခံမှုမှ လွတ်ကင်းရန် နိုင်ငံပြင်ပသို့ သွားရောက်နေထိုင်သူ",
 "others": [],
@@ -25354,7 +25197,7 @@
 "form": "",
 "def_my": "အခွန်ကောက်ခံမှုမှ လွတ်ကင်းရန် နိုင်ငံပြင်ပသို့ သွားရောက်နေထိုင်သူ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "稅務流亡者。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25372,7 +25215,7 @@
 {
 "id": "tax-haven",
 "en": "tax haven",
-"zh": "",
+"zh": "避稅天堂",
 "zh_cn": "",
 "term": "အခွန်ကောက်ခံမှုနည်းပါးသော သို့မဟုတ် လုံးဝမရှိသော နိုင်ငံ သို့မဟုတ် ဒေသ",
 "others": [],
@@ -25387,7 +25230,7 @@
 "form": "",
 "def_my": "အခွန်ကောက်ခံမှုနည်းပါးသော သို့မဟုတ် လုံးဝမရှိသော နိုင်ငံ သို့မဟုတ် ဒေသ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "租稅天堂。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25405,7 +25248,7 @@
 {
 "id": "tax-loss",
 "en": "tax loss",
-"zh": "",
+"zh": "稅損",
 "zh_cn": "",
 "term": "အခွန်ဆိုင်ရာ ဆုံးရှုံးမှု",
 "others": [],
@@ -25420,7 +25263,7 @@
 "form": "",
 "def_my": "အခွန်ဆိုင်ရာ ဆုံးရှုံးမှု (ကုမ္ပဏီတစ်ခုသည် အခွန်ပေးရန်ရှိသော ဝင်ငွေထက် ပိုမိုသော ကုန်ကျစရိတ်များရှိခြင်း)",
 "def_en": "",
-"def_zh": "",
+"def_zh": "可抵稅虧損。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25438,7 +25281,7 @@
 {
 "id": "tax-relief",
 "en": "tax relief",
-"zh": "",
+"zh": "減稅",
 "zh_cn": "",
 "term": "အခွန်လျှော့ပေါ့ခြင်း",
 "others": [
@@ -25455,7 +25298,7 @@
 "form": "",
 "def_my": "အခွန်လျှော့ပေါ့ခြင်း၊ အခွန်အတုတ်ကို လျှော့ချပေးခြင်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "稅務減免。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25473,7 +25316,7 @@
 {
 "id": "tax-return",
 "en": "tax return",
-"zh": "",
+"zh": "報稅單",
 "zh_cn": "",
 "term": "အခွန်ထုတ်ပြန်ခြင်း",
 "others": [],
@@ -25488,7 +25331,7 @@
 "form": "",
 "def_my": "အခွန်ထုတ်ပြန်ခြင်း၊ အခွန်ဆိုင်ရာသတင်းအချက်အလက်များကိုပြည်တွင်းအခွန်ဌာနသို့တင်သွင်းရန်ဖိုင်တစ်ခု။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "納稅申報。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25506,7 +25349,7 @@
 {
 "id": "tax-shelter",
 "en": "tax shelter",
-"zh": "",
+"zh": "避稅手段",
 "zh_cn": "",
 "term": "အခွန်ရှောင်ရာနေရာ",
 "others": [],
@@ -25521,7 +25364,7 @@
 "form": "",
 "def_my": "အခွန်ရှောင်ရာနေရာ၊ အခွန်ကိုလျှော့ချရန်အတွက် ဥပဒေနှင့်အညီအသုံးပြုသော ဘဏ္ဍာရေးနည်းလမ်း။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "節稅方案。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25753,7 +25596,7 @@
 {
 "id": "taxi-dancer",
 "en": "taxi dancer",
-"zh": "",
+"zh": "伴舞女郎",
 "zh_cn": "",
 "term": "ကပွဲခန်းများတွင် ငွေကြေးအခကြေးငွေယူ၍ ဧည့်သည်များနှင့် ကပေးသော အမျိုးသမီး",
 "others": [],
@@ -25768,7 +25611,7 @@
 "form": "",
 "def_my": "ကပွဲခန်းများတွင် ငွေကြေးအခကြေးငွေယူ၍ ဧည့်သည်များနှင့် ကပေးသော အမျိုးသမီး။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "舞小姐。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25786,7 +25629,7 @@
 {
 "id": "taxi-squad",
 "en": "taxi squad",
-"zh": "",
+"zh": "候補陣容",
 "zh_cn": "",
 "term": "အသင့်ပြင်ဆင်ထားသော အရန်ကစားသမားများ သို့မဟုတ် အဖွဲ့ဝင်များ",
 "others": [],
@@ -25801,7 +25644,7 @@
 "form": "",
 "def_my": "အသင့်ပြင်ဆင်ထားသော အရန်ကစားသမားများ သို့မဟုတ် အဖွဲ့ဝင်များ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "練習隊。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -25819,7 +25662,7 @@
 {
 "id": "taxi-stand",
 "en": "taxi stand",
-"zh": "",
+"zh": "計程車招呼站",
 "zh_cn": "",
 "term": "တက္ကစီစီးနင်းရာနေရာ",
 "others": [
@@ -25836,7 +25679,7 @@
 "form": "",
 "def_my": "တက္ကစီစီးနင်းရာနေရာ၊ တက္ကစီရပ်နားရာနေရာ။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "排班站。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -26344,7 +26187,7 @@
 {
 "id": "tay-firth-of",
 "en": "tay, firth of",
-"zh": "",
+"zh": "泰灣",
 "zh_cn": "",
 "term": "တေး မြစ်ဝှမ်း သည် စကော့တလန်နိုင်ငံရှိ မြစ်ဝှမ်းတစ်ခုဖြစ်ပြီး မြောက်ပိုင်းပင်လယ်သို့ စီးဝင်သည်",
 "others": [],
@@ -26359,7 +26202,7 @@
 "form": "",
 "def_my": "တေး မြစ်ဝှမ်း သည် စကော့တလန်နိုင်ငံရှိ မြစ်ဝှမ်းတစ်ခုဖြစ်ပြီး မြောက်ပိုင်းပင်လယ်သို့ စီးဝင်သည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "蘇格蘭海灣。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
@@ -26410,7 +26253,7 @@
 {
 "id": "taylor-series",
 "en": "taylor series",
-"zh": "",
+"zh": "泰勒級數",
 "zh_cn": "",
 "term": "ဖန်ရှင်တစ်ခုကို အနီးစပ်ဆုံးခန့်မှန်းရန် အသုံးပြုသည်",
 "others": [],
@@ -26425,7 +26268,7 @@
 "form": "",
 "def_my": "ဂဏန်းသင်္ချာတွက်ချက်မှုတွင် အသုံးပြုသော အဆင့်မြင့်သင်္ချာနည်းလမ်း၊ ဖန်ရှင်တစ်ခုကို အနီးစပ်ဆုံးခန့်မှန်းရန် အသုံးပြုသည်။",
 "def_en": "",
-"def_zh": "",
+"def_zh": "泰勒展開。",
 "note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
 "note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
 "note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
