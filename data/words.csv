@@ -100176,9 +100176,9 @@ voice-channel,voice channel,語音頻道,,အသံလွှင့်စနစ�
 voice-coil,voice coil,音圈,,အသံထုတ်စက်အတွင်းရှိ လျှပ်စစ်သံလိုက်ကွိုင်,,rec,general,phrase,,,0,False,2026-12-27
 voice-of-america,voice of america,美國之音,,အမေရိကန်ပြည်ထောင်စု၏ နိုင်ငံတကာထုတ်လွှင့်မှုဌာန,,rec,general,phrase,,,0,False,2026-12-27
 voice-over-internet-protocol,voice over internet protocol,網路電話,,အင်တာနက်ပရိုတိုကောကို အသုံးပြု၍ အသံဖြင့် ဆက်သွယ်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-voice-recognition-technology,voice recognition technology,,,အသံမှတ်သားနိုင်သောနည်းပညာ,,rec,general,phrase,,,0,False,2026-12-27
-voice-to-text,voice to text,,,အသံကို စာသားအဖြစ်ပြောင်းလဲပေးသော နည်းပညာ,,rec,general,phrase,,,0,False,2026-12-27
-voice-vote,voice vote,,,နှုတ်ဖြင့်မဲပေးခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+voice-recognition-technology,voice recognition technology,語音辨識技術,,အသံမှတ်သားနိုင်သောနည်းပညာ,,rec,general,phrase,,,0,False,2026-12-27
+voice-to-text,voice to text,語音轉文字,,အသံကို စာသားအဖြစ်ပြောင်းလဲပေးသော နည်းပညာ,,rec,general,phrase,,,0,False,2026-12-27
+voice-vote,voice vote,口頭表決,,နှုတ်ဖြင့်မဲပေးခြင်း,,rec,general,phrase,,,0,False,2026-12-27
 voice-activated,voice-activated,聲控的,,အသံဖြင့် ထိန်းချုပ်သည့်,အသံဖြင့် အသက်သွင်းသည့်,rec,general,,,,0,False,2026-12-19
 voice-over,voice-over,旁白,,ရုပ်ရှင်,အသံထပ်ထည့်သွင်းခြင်း,rec,general,,,,0,False,2026-12-19
 voiceful,voiceful,有聲的,,အသံထွက်သော,အသံပါသော;စကားပြောတတ်သော,rec,general,,,,0,False,2026-12-19
@@ -100191,24 +100191,24 @@ voidance,voidance,撤銷,,ပျက်ပြယ်ခြင်း,ဖယ်ရ�
 voila,voila,瞧,,ဟော...ဒါပဲ,ဟော...တွေ့ပြီ,rec,general,,,,0,False,2026-12-19
 voile,voile,巴里紗,,ဝိုင် ခေါ် ရှံသားပါးပါး,,rec,general,,,,0,False,2026-12-19
 voip,voip,網路電話,,အင်တာနက်လိုင်းမှတစ်ဆင့် ဖုန်းခေါ်ဆိုခြင်း,,rec,general,,,,0,False,2026-12-19
-voir-dire,voir dire,,,တရားရုံးတွင် ဂျူရီလူကြီးအဖြစ် ရွေးချယ်ခံရမည့်သူများအား မေးခွန်းထုတ်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-voix-celeste,voix celeste,,,အသံကောင်းတစ်ခုထုတ်လုပ်ရန် အတူတကွချိန်ညှိထားသော အင်္ဂါနှစ်ခုပါရှိသော အသံမှတ်ပုံတင်တစ်ခု,,rec,general,phrase,,,0,False,2026-12-27
+voir-dire,voir dire,陪審員資格審查,,တရားရုံးတွင် ဂျူရီလူကြီးအဖြစ် ရွေးချယ်ခံရမည့်သူများအား မေးခွန်းထုတ်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+voix-celeste,voix celeste,天籟音栓,,အသံကောင်းတစ်ခုထုတ်လုပ်ရန် အတူတကွချိန်ညှိထားသော အင်္ဂါနှစ်ခုပါရှိသော အသံမှတ်ပုံတင်တစ်ခု,,rec,general,phrase,,,0,False,2026-12-27
 vojvodina,vojvodina,伏伊伏丁那,,ဗိုဗိုဒီနာ,,rec,general,,,,0,False,2026-12-19
 vol,vol,卷,,အတွဲ,,rec,general,,,,0,False,2026-12-19
 vol-au-vent,vol-au-vent,酥皮盒,,အသား,ငါး,rec,general,,,,0,False,2026-12-19
 volans,volans,飛魚座,,ဗိုလန်ကြယ်စု,,rec,general,,,,0,False,2026-12-19
 volant,volant,飛的,,ပျံသန်းနိုင်သော,ပျံဝဲနေသော;လျင်မြန်သော,rec,general,,,,0,False,2026-12-19
-volapuk,volapük,,,၁၈၇၉-ခုနှစ်တွင် ဂျာမန်လူမျိုး ယိုဟန် မာတင် ရှလေယာ တီထွင်ခဲ့သော နိုင်ငံတကာသုံးရန်အတွက် စီမံဖန်တီးထားသည့် ဘာသာစကားတစ်မျိုး,,rec,general,,,,0,False,2026-12-27
+volapuk,volapük,沃拉普克語,,၁၈၇၉-ခုနှစ်တွင် ဂျာမန်လူမျိုး ယိုဟန် မာတင် ရှလေယာ တီထွင်ခဲ့သော နိုင်ငံတကာသုံးရန်အတွက် စီမံဖန်တီးထားသည့် ဘာသာစကားတစ်မျိုး,,rec,general,,,,0,False,2026-12-27
 volar,volar,掌側的,,လက်ဖဝါး သို့မဟုတ် ခြေဖဝါးနှင့် သက်ဆိုင်သော,,rec,general,,,,0,False,2026-12-19
 volary,volary,大鳥籠,,ငှက်လှောင်အိမ်,,rec,general,,,,0,False,2026-12-19
 volatile,volatile,揮發性的,,မတည်မြဲသော,အလွယ်တကူအငွေ့ပျံနိုင်သော;စိတ်ပြောင်းလွယ်သော,rec,general,,,,0,False,2026-12-19
-volatile-oil,volatile oil,,,အငွေ့ပျံလွယ်သောဆီ,,rec,general,phrase,,,0,False,2026-12-27
+volatile-oil,volatile oil,揮發油,,အငွေ့ပျံလွယ်သောဆီ,,rec,general,phrase,,,0,False,2026-12-27
 volatile-organic-compound,volatile organic compound,揮發性有機化合物,,အငွေ့ပျံလွယ်သော ဒြပ်ပေါင်း,,rec,chem,,,,0,False,2026-12-19
 volatility-orn,volatility,波動性,,မတည်ငြိမ်မှု,ပြောင်းလဲလွယ်မှု,rec,general,,,,0,False,2026-12-19
 volatility,volatility (price),波動,,ဈေးအတက်အကျ,,rec,daily,existing,,ဈေး (price) + အတက်အကျ (ups and downs),0,True,2026-12-07
 volatilize,volatilize,揮發,,အငွေ့ပြန်စေသည်,အငွေ့ပျံစေသည်;အငွေ့ပျံသွားစေသည်,rec,general,,,,0,False,2026-12-19
 volcanic,volcanic,火山的,,မီးတောင်နှင့်ဆိုင်သော,မီးတောင်မှထွက်သော,rec,general,,,,0,False,2026-12-19
-volcanic-glass,volcanic glass,,,မီးတောင်မှထွက်သော ချော်ရည်များ အေးသွားပြီး ဖြစ်ပေါ်လာသော သဘာဝကျောက်မျက်ရတနာတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+volcanic-glass,volcanic glass,火山玻璃,,မီးတောင်မှထွက်သော ချော်ရည်များ အေးသွားပြီး ဖြစ်ပေါ်လာသော သဘာဝကျောက်မျက်ရတနာတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
 volcanicity,volcanicity,火山活動,,မီးတောင်ပေါက်ကွဲခြင်း သို့မဟုတ် မီးတောင်နှင့် သက်ဆိုင်သော ဖြစ်စဉ်များ,,rec,general,,,,0,False,2026-12-19
 volcaniclastic,volcaniclastic,火山碎屑的,,အပိုင်းအစများ ပါဝင်သော,,rec,general,,,,0,False,2026-12-19
 volcanism,volcanism,火山作用,,မီးတောင်ပေါက်ကွဲခြင်းဆိုင်ရာဖြစ်စဉ်များ,,rec,general,,,,0,False,2026-12-19
@@ -100223,19 +100223,18 @@ volitional,volitional,意志的,,ကိုယ်ပိုင်ဆုံးဖ�
 volitive,volitive,意志的,,ဆန္ဒအရဖြစ်သော,ဆန္ဒနှင့်ဆိုင်သော,rec,general,,,,0,False,2026-12-19
 volkslied,volkslied,民歌,,အမျိုးသားသီချင်း,,rec,general,,,,0,False,2026-12-19
 volley,volley,截擊,,ဘော်လီဘောလုံးကစားနည်း,ပြိုင်ဘက်ဘက်သို့ ပုတ်ထုတ်ခြင်း;ဘော်လီဘောကစားသည်,rec,general,,,,0,False,2026-12-19
-volley-ball,volley ball,,,လက်ပစ်ဘောလုံးကစားနည်း,,rec,general,phrase,,,0,False,2026-12-27
-volleyball,volleyball,排球,,ဘော်လီဘော,ဘော်လီဘောလုံး,open,daily,borrowing,,,0,False,2026-12-06
+volleyball,volleyball,排球,,ဘော်လီဘော,ဘော်လီဘောလုံး;လက်ပစ်ဘောလုံးကစားနည်း,open,daily,borrowing,,,0,False,2026-12-06
 volos,volos,沃洛斯,,ဂရိနိုင်ငံရှိ မြို့တစ်မြို့,,rec,general,,,,0,False,2026-12-19
 volplane,volplane,滑翔,,အင်ဂျင်မပါဘဲ လေထဲတွင် ဝဲပျံနေသော လေယာဉ်,အင်ဂျင်မပါဘဲ လေထဲတွင် ဝဲပျံသည်,rec,general,,,,0,False,2026-12-19
 volscian,volscian,沃爾西人,,ဗိုလ်ရှန်,ဗိုလ်ရှန်လူမျိုးနှင့်ဆိုင်သော,rec,general,,,,0,False,2026-12-19
-volstead-act,volstead act,,,ဗိုလ်စတက်ဥပဒေ,,rec,general,phrase,,,0,False,2026-12-27
+volstead-act,volstead act,沃爾斯泰德法,,ဗိုလ်စတက်ဥပဒေ,,rec,general,phrase,,,0,False,2026-12-27
 volt,volt,伏特,,ဗို့,,rec,general,,,,0,False,2026-12-19
 volt-ampere,volt-ampere,伏安,,ဗို့အားနှင့် အမ်ပီယာတို့၏ မြှောက်လဒ်,,rec,general,,,,0,False,2026-12-19
 volta,volta,伏打,,ဗို့အား,,rec,general,,,,0,False,2026-12-19
-volta-alessandro,"volta, alessandro",,,အီတလီလူမျိုး ရူပဗေဒပညာရှင်နှင့် ဓာတုဗေဒပညာရှင်ဖြစ်ပြီး လျှပ်စစ်ဓာတ်အားကို တီထွင်ထုတ်လုပ်နိုင်ခဲ့သူဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+volta-alessandro,"volta, alessandro",伏打,,အီတလီလူမျိုး ရူပဗေဒပညာရှင်နှင့် ဓာတုဗေဒပညာရှင်ဖြစ်ပြီး လျှပ်စစ်ဓာတ်အားကို တီထွင်ထုတ်လုပ်နိုင်ခဲ့သူဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
 voltage,voltage,電壓,,ဗို့အား,,rec,general,,,,0,False,2026-12-19
-voltage-clamp,voltage clamp,,,ဗို့အားထိန်းကိရိယာ,,rec,general,phrase,,,0,False,2026-12-27
-voltage-divider,voltage divider,,,ဗို့အားပိုင်းခြားဆားကစ် impedance များ ဆက်တိုက်ဆက်သွယ်ထားသော ဆားကစ်တစ်ခုဖြစ်ပြီး input ဗို့အားကို အချိုးကျသော ဗို့အားငယ်များစွာအဖြစ် ခွဲထုတ်ပေးသည်),,rec,general,phrase,,,0,False,2026-12-27
+voltage-clamp,voltage clamp,電壓箝制,,ဗို့အားထိန်းကိရိယာ,,rec,general,phrase,,,0,False,2026-12-27
+voltage-divider,voltage divider,分壓器,,ဗို့အားပိုင်းခြားဆားကစ် impedance များ ဆက်တိုက်ဆက်သွယ်ထားသော ဆားကစ်တစ်ခုဖြစ်ပြီး input ဗို့အားကို အချိုးကျသော ဗို့အားငယ်များစွာအဖြစ် ခွဲထုတ်ပေးသည်),,rec,general,phrase,,,0,False,2026-12-27
 voltaic,voltaic,伏打的,,လျှပ်စစ်အားဖြစ်ပွားစေသော,,rec,general,,,,0,False,2026-12-19
 voltaire,voltaire,伏爾泰,,ဗော်လ်တဲယား ),,rec,general,,,,0,False,2026-12-19
 volte-face,volte-face,大轉變,,မူလရပ်တည်ချက် ယုံကြည်ချက်နှင့် ဆန့်ကျင်ဘက်သို့ ပြီးပြည့်စုံသောပြောင်းလဲမှု,,rec,general,,,,0,False,2026-12-19
@@ -100245,18 +100244,18 @@ voluble,voluble,健談的,,စကားပြောမြန်သော,စက�
 volubly,volubly,滔滔不絕地,,ကရားရေလွှတ်,အာပေါင်အာရင်း သန်သန်;ဖောင်လောက်အောင်,rec,general,,,,0,False,2026-12-19
 volume,volume,音量；冊,,အတွဲ,အသံပမာဏ;ထုထည်;စာအုပ်အတွဲ,rec,general,,,,0,False,2026-12-19
 volumetric,volumetric,容量的,,ထုထည်ကို တိုင်းတာခြင်း သို့မဟုတ် ထုထည်နှင့် သက်ဆိုင်သော,,rec,general,,,,0,False,2026-12-19
-volumetric-efficiency,volumetric efficiency,,,ထုထည်ဆိုင်ရာ စွမ်းဆောင်ရည်,,rec,general,phrase,,,0,False,2026-12-27
-volumetric-sensor,volumetric sensor,,,ထုထည်အာရုံခံကိရိယာ,,rec,general,phrase,,,0,False,2026-12-27
+volumetric-efficiency,volumetric efficiency,容積效率,,ထုထည်ဆိုင်ရာ စွမ်းဆောင်ရည်,,rec,general,phrase,,,0,False,2026-12-27
+volumetric-sensor,volumetric sensor,體積感測器,,ထုထည်အာရုံခံကိရိယာ,,rec,general,phrase,,,0,False,2026-12-27
 voluminous,voluminous,大量的,,အလွန်များပြားသော,ကြီးမားသော;ထုထည်ကြီးသော,rec,general,,,,0,False,2026-12-19
 voluminousness,voluminousness,大量,,အခွေအလိပ်ဖြစ်နေခြင်း,,rec,general,,,,0,False,2026-12-19
 volumize,volumize,增加豐盈感,,အသံအတိုးအကျယ်ကို ချိန်ညှိခြင်း,,rec,general,,,,0,False,2026-12-19
 voluntarily,voluntarily,自願地,,စေတနာအလျောက်,မိမိအလိုအလျောက်,rec,general,,,,0,False,2026-12-19
 voluntarism,voluntarism,志願主義,,စေတနာ့ဝန်ထမ်းစနစ်,လူမှုရေး,rec,general,,,,0,False,2026-12-19
 voluntary,voluntary,自願的,,စေတနာအလျောက်ဖြစ်,မိမိအလိုအလျောက်ဆန္ဒအလျောက် လုပ်ဆောင်သော;စေတနာ့ဝန်ထမ်းဆိုင်ရာ,rec,general,,,,0,False,2026-12-19
-voluntary-manslaughter,voluntary manslaughter,,,ပြစ်မှုမြောက်သော လူသတ်မှုတစ်ရပ်ဖြစ်သော်လည်း လူသတ်မှုဟု စွဲချက်တင်လောက်အောင် ရည်ရွယ်ချက်မရှိသော လူသတ်မှု,,rec,general,phrase,,,0,False,2026-12-27
+voluntary-manslaughter,voluntary manslaughter,故意殺人,,ပြစ်မှုမြောက်သော လူသတ်မှုတစ်ရပ်ဖြစ်သော်လည်း လူသတ်မှုဟု စွဲချက်တင်လောက်အောင် ရည်ရွယ်ချက်မရှိသော လူသတ်မှု,,rec,general,phrase,,,0,False,2026-12-27
 voluntaryism,voluntaryism,自願主義,,စေတနာ့ဝန်ထမ်းဝါဒ,,rec,general,,,,0,False,2026-12-19
 volunteer,volunteer,志工,,စေတနာ့ဝန်ထမ်း,အပျော်တမ်းတပ်;မိမိအလိုအလျောက် လုပ်အားပေးသူ;စေတနာ့ဝန်ထမ်းအဖြစ်လုပ်ဆောင်သည်;မိမိအလိုအလျောက် ကမ်းလှမ်းသည်,rec,general,,,,0,False,2026-12-19
-volunteer-state,volunteer state,,,စေတနာ့ဝန်ထမ်းပြည်နယ်,,rec,general,phrase,,,0,False,2026-12-27
+volunteer-state,volunteer state,志願者之州,,စေတနာ့ဝန်ထမ်းပြည်နယ်,,rec,general,phrase,,,0,False,2026-12-27
 volunteerism,volunteerism,志工精神,,စေတနာ့ဝန်ထမ်းလုပ်အားပေးခြင်း,,rec,general,,,,0,False,2026-12-19
 voluntourism,voluntourism,志工旅行,,အားလပ်ရက်ခရီးသွားခြင်းနှင့်စေတနာ့ဝန်ထမ်းလုပ်ငန်းကိုပေါင်းစပ်ထားသောခရီးသွားလုပ်ငန်းပုံစံ,,rec,general,,,,0,False,2026-12-19
 voluptuary,voluptuary,縱慾者,,ဇိမ်ယစ်သူ,ကာမဂုဏ်ခံစားလိုသူ;အပျော်အပါးလိုက်စားသူ;ကာမဂုဏ်ခံစားခြင်းနှင့်သက်ဆိုင်သော;အပျော်အပါးလိုက်စားသော,rec,general,,,,0,False,2026-12-19
@@ -100275,14 +100274,14 @@ vomitorium,vomitorium,出入口,,အားကစားကွင်း သို�
 vomitory,vomitory,催吐劑,,ပရိသတ်များ အဆင်ပြေစွာ ဝင်ထွက်သွားလာနိုင်ရန် ပြုလုပ်ထားသော အားကစားကွင်း သို့မဟုတ် ပြဇာတ်ရုံရှိ လမ်းကြောင်းတစ်ခု,,rec,general,,,,0,False,2026-12-19
 vomitous,vomitous,令人作嘔的,,အော့အန်ချင်စိတ်ပေါ်စေသော,အော့အန်လောက်အောင်ရွံရှာဖွယ်ကောင်းသော,rec,general,,,,0,False,2026-12-19
 vomitus,vomitus,嘔吐物,,အန်ဖတ်,,rec,general,,,,0,False,2026-12-19
-von-recklinghausen-s-disease,von recklinghausen's disease,,,ဗွန် ရက်လင်းဟောင်ဆင်ရောဂါ,,rec,general,phrase,,,0,False,2026-12-27
-von-sternberg-josef,"von sternberg, josef",,,ဂျာမန်-အမေရိကန် ရုပ်ရှင် ဒါရိုက်တာ,,rec,general,phrase,,,0,False,2026-12-27
-von-willebrand-s-disease,von willebrand's disease,,,ဗွန်ဝီလီဘရန်းရောဂါ,,rec,general,phrase,,,0,False,2026-12-27
+von-recklinghausen-s-disease,von recklinghausen's disease,雷克林霍森氏病,,ဗွန် ရက်လင်းဟောင်ဆင်ရောဂါ,,rec,general,phrase,,,0,False,2026-12-27
+von-sternberg-josef,"von sternberg, josef",約瑟夫·馮·史登堡,,ဂျာမန်-အမေရိကန် ရုပ်ရှင် ဒါရိုက်တာ,,rec,general,phrase,,,0,False,2026-12-27
+von-willebrand-s-disease,von willebrand's disease,類血友病,,ဗွန်ဝီလီဘရန်းရောဂါ,,rec,general,phrase,,,0,False,2026-12-27
 vongole,vongole,蛤蜊,,ခရုမျိုးစိတ်တစ်မျိုး,,rec,general,,,,0,False,2026-12-19
-vonnegut-kurt,"vonnegut, kurt",,,ဗွန်နဂတ်,ကာ့တ်,rec,general,phrase,,,0,False,2026-12-27
+vonnegut-kurt,"vonnegut, kurt",馮內果,,ဗွန်နဂတ်,ကာ့တ်,rec,general,phrase,,,0,False,2026-12-27
 voodoo,voodoo,巫毒教,,ဗူးဒူး,ဗူးဒူးပြုလုပ်သည်,rec,general,,,,0,False,2026-12-19
-voodoo-doll,voodoo doll,,,ဗူးဒူးအရုပ်,,rec,general,phrase,,,0,False,2026-12-27
-voodoo-economics,voodoo economics,,,အခွန်လျှော့ချခြင်းဖြင့် စီးပွားရေးတိုးတက်မှုကို လှုံ့ဆော်ရန် ကြိုးပမ်းသည့် မူဝါဒများ,,rec,general,phrase,,,0,False,2026-12-27
+voodoo-doll,voodoo doll,巫毒娃娃,,ဗူးဒူးအရုပ်,,rec,general,phrase,,,0,False,2026-12-27
+voodoo-economics,voodoo economics,巫毒經濟學,,အခွန်လျှော့ချခြင်းဖြင့် စီးပွားရေးတိုးတက်မှုကို လှုံ့ဆော်ရန် ကြိုးပမ်းသည့် မူဝါဒများ,,rec,general,phrase,,,0,False,2026-12-27
 voortrekker,voortrekker,開拓者,,ရှေ့ဆောင်လမ်းပြ,,rec,general,,,,0,False,2026-12-19
 vor,vor,前,,ရေဒီယိုအကူအညီပေးရေးစနစ်,,rec,general,,,,0,False,2026-12-19
 voracious,voracious,貪婪的,,အလွန်အမင်း စားလိုသော,လောဘကြီးသော,rec,general,,,,0,False,2026-12-19
@@ -100307,12 +100306,12 @@ voter-awareness,voter awareness,選民意識,,မဲဆန္ဒရှင် အ
 voter-education,voter education,選民教育,,မဲဆန္ဒရှင်ပညာပေးလုပ်ငန်း,မဲဆန္ဒရှင်ပညာပေး,rec,civic,compound,,,0,False,2026-12-06
 voter-information,voter information,選民資訊,,မဲဆန္ဒရှင်များသို့ ရွေးကောက်ပွဲဆိုင်ရာ သတင်းအချက်အလက်ပေးခြင်း,,rec,civic,compound,,,0,False,2026-12-06
 voter-mobilization,voter mobilization,動員投票,,မဲဆန္ဒရှင် မဲပေးအောင် စည်းရုံးခြင်း,,rec,civic,compound,,,0,False,2026-12-06
-voter-suppression,voter suppression,,,မဲဆန္ဒရှင်များ၏ မဲပေးပိုင်ခွင့်ကို တားဆီးပိတ်ပင်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-voting-booth,voting booth,,,မဲရုံ,,rec,general,phrase,,,0,False,2026-12-27
+voter-suppression,voter suppression,壓制投票,,မဲဆန္ဒရှင်များ၏ မဲပေးပိုင်ခွင့်ကို တားဆီးပိတ်ပင်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+voting-booth,voting booth,投票亭,,မဲရုံ,,rec,general,phrase,,,0,False,2026-12-27
 voting-hours,voting hours,投票時間,,မဲပေးချိန်,,rec,civic,compound,,,0,False,2026-12-06
-voting-machine,voting machine,,,မဲပေးစက်,,rec,general,phrase,,,0,False,2026-12-27
+voting-machine,voting machine,投票機,,မဲပေးစက်,,rec,general,phrase,,,0,False,2026-12-27
 votive,votive,還願的,,ဆုတောင်းပြည့်သည့် အထိမ်းအမှတ် ကျေးဇူးတင်သည့် အထိမ်းအမှတ် အဖြစ် ဆက်ကပ်ပူဇော်သော,,rec,general,,,,0,False,2026-12-19
-votive-mass,votive mass,,,ရည်စူးပူဇော်သော ဘာသာရေးပွဲတော်,,rec,general,phrase,,,0,False,2026-12-27
+votive-mass,votive mass,還願彌撒,,ရည်စူးပူဇော်သော ဘာသာရေးပွဲတော်,,rec,general,phrase,,,0,False,2026-12-27
 vouch,vouch,擔保,,ထောက်ခံပြောဆိုသည်,အာမခံသည်,rec,general,,,,0,False,2026-12-19
 voucher,voucher,憑證,,ငွေပေးချေမှု သို့မဟုတ် လျှော့စျေးအတွက် အသုံးပြုနိုင်သော ဘောက်ချာ,,rec,general,,,,0,False,2026-12-19
 voucherize,voucherize,發放憑券,,ဘောင်ချာအဖြစ်ပြောင်းပါ,,rec,general,,,,0,False,2026-12-19
@@ -100320,23 +100319,23 @@ vouchsafe,vouchsafe,賜予,,ကရုဏာသက်သောအားဖြင�
 vouvray,vouvray,武弗雷,,ပြင်သစ်နိုင်ငံ,,rec,general,,,,0,False,2026-12-19
 vow,vow,誓言,,သစ္စာကတိ,သစ္စာဆို,rec,general,,,,0,False,2026-12-19
 vowel,vowel,母音,,သရ,သရသံ,rec,general,,,,0,False,2026-12-19
-vowel-gradation,vowel gradation,,,အသံပြောင်းလဲခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-vowel-harmony,vowel harmony,,,သရသံတူညီမှု,,rec,general,phrase,,,0,False,2026-12-27
-vowel-height,vowel height,,,သရသံ၏ အမြင့်သည် လျှာ၏ အမြင့်ဆုံး အနေအထားနှင့် ခံတွင်းအာခေါင်ကြားရှိ အကွာအဝေးဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
-vowel-point,vowel point,,,အောက်တွင်ဖြစ်စေ ထည့်သွင်းအသုံးပြုသည့် အမှတ်အသား,,rec,general,phrase,,,0,False,2026-12-27
-vowel-shift,vowel shift,,,အသံပြောင်းလဲခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+vowel-gradation,vowel gradation,元音交替,,အသံပြောင်းလဲခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+vowel-harmony,vowel harmony,元音和諧,,သရသံတူညီမှု,,rec,general,phrase,,,0,False,2026-12-27
+vowel-height,vowel height,元音高度,,သရသံ၏ အမြင့်သည် လျှာ၏ အမြင့်ဆုံး အနေအထားနှင့် ခံတွင်းအာခေါင်ကြားရှိ အကွာအဝေးဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+vowel-point,vowel point,元音符號,,အောက်တွင်ဖြစ်စေ ထည့်သွင်းအသုံးပြုသည့် အမှတ်အသား,,rec,general,phrase,,,0,False,2026-12-27
+vowel-shift,vowel shift,元音大轉移,,အသံပြောင်းလဲခြင်း,,rec,general,phrase,,,0,False,2026-12-27
 vowelize,vowelize,加母音符號,,အသံထွက်တွင် သရသံများထည့်သွင်းခြင်း,သရသံအဖြစ် ပြောင်းလဲခြင်း,rec,general,,,,0,False,2026-12-19
 vox,vox,聲音,,အသံ,,rec,general,,,,0,False,2026-12-19
-vox-angelica,vox angelica,,,အသံကောင်းသော အသံ,,rec,general,phrase,,,0,False,2026-12-27
-vox-humana,vox humana,,,လူ့အသံနှင့်တူသော အသံကိုထုတ်ပေးသော အော်ဂန်ပိုက်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-vox-pop,vox pop,,,ပြည်သူလူထု၏အမြင်များ,,rec,general,phrase,,,0,False,2026-12-27
-vox-populi,vox populi,,,အများပြည်သူ၏ဆန္ဒ,လူထုဆန္ဒ,rec,general,phrase,,,0,False,2026-12-27
+vox-angelica,vox angelica,天使音栓,,အသံကောင်းသော အသံ,,rec,general,phrase,,,0,False,2026-12-27
+vox-humana,vox humana,人聲音栓,,လူ့အသံနှင့်တူသော အသံကိုထုတ်ပေးသော အော်ဂန်ပိုက်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+vox-pop,vox pop,街訪,,ပြည်သူလူထု၏အမြင်များ,,rec,general,phrase,,,0,False,2026-12-27
+vox-populi,vox populi,民意,,အများပြည်သူ၏ဆန္ဒ,လူထုဆန္ဒ,rec,general,phrase,,,0,False,2026-12-27
 voxel,voxel,體素,,ပုံရိပ်တစ်ခုတွင် သုံးဖက်မြင်အရာဝတ္ထုကို ကိုယ်စားပြုသည့် အနည်းငယ်မျှသော ကုဗတုံးတစ်ခု,,rec,general,,,,0,False,2026-12-19
 voyage,voyage,航行,,ပင်လယ်ရေကြောင်း ခရီးရှည်,အာကာသ ခရီးရှည်;ခရီးရှည်;ပင်လယ်အာကာသ ခရီး;ခရီးထွက်သည်;ပင်လယ်အာကာသ ခရီးထွက်သည်,rec,general,,,,0,False,2026-12-19
 voyageable,voyageable,可航行的,,ခရီးသွားနိုင်သော,,rec,general,,,,0,False,2026-12-19
 voyager,voyager,航海者,,ခရီးသည်,,rec,general,,,,0,False,2026-12-19
 voyageur,voyageur,航行者,,ကနေဒါနိုင်ငံရှိ သားမွေးကုန်သွယ်မှုတွင် ပါဝင်လုပ်ကိုင်သော ပြင်သစ်-ကနေဒါလူမျိုး,,rec,general,,,,0,False,2026-12-19
-voyageurs-national-park,voyageurs national park,,,ဗွိုင်ယာဂျာ အမျိုးသားဥယျာဉ် သည် အမေရိကန်ပြည်ထောင်စု,,rec,general,phrase,,,0,False,2026-12-27
+voyageurs-national-park,voyageurs national park,航海家國家公園,,ဗွိုင်ယာဂျာ အမျိုးသားဥယျာဉ် သည် အမေရိကန်ပြည်ထောင်စု,,rec,general,phrase,,,0,False,2026-12-27
 voyeur,voyeur,窺淫者,,သူတစ်ပါး၏လိင်ကိစ္စကို တိတ်တခိုး ကြည့်ရှုရာ၌ နှစ်ခြိုက်မွေ့လျော်သူ,,rec,general,,,,0,False,2026-12-19
 voyeurism,voyeurism,窺淫癖,,သူတစ်ပါး၏ လိင်ဆက်ဆံမှုကိစ္စ သို့မဟုတ် အဝတ်ဗလာကျင်းထားသည်ကို ချောင်းမြောင်းကြည့်ရှုခြင်းဖြင့် လိင်စိတ်ဖြေဖျောက်သည့်စိတ်ရောဂါ,,rec,general,,,,0,False,2026-12-19
 voyeuristic,voyeuristic,窺淫的,,သူတစ်ပါး၏ လိင်ဆက်ဆံမှုကိစ္စ သို့မဟုတ် အဝတ်အစားမပါသော ကိုယ်ခန္ဓာကို ချောင်းကြည့်ခြင်းဖြင့် လိင်စိတ်ဖြေဖျောက်သူကဲ့သို့သော,,rec,general,,,,0,False,2026-12-19
@@ -100353,16 +100352,15 @@ vtol,vtol,垂直起降,,ဒေါင်လိုက် ဆင်းသက်န�
 vtr,vtr,錄影機,,ဗွီဒီယို တိပ်ခွေစက်,,rec,general,,,,0,False,2026-12-19
 vuelta,vuelta,環西班牙自行車賽,,စပိန်နိုင်ငံကို ဖြတ်သန်းသော နှစ်ပတ်လည် စက်ဘီးစီးပြိုင်ပွဲ,,rec,general,,,,0,False,2026-12-19
 vug,vug,晶洞,,ကျောက်အတွင်းရှိ အခေါင်းပေါက်ငယ်,,rec,general,,,,0,False,2026-12-19
-vuillard-edouard,"vuillard, édouard",,,ဗျူလာ့ဒ်,အက်ဒ်ဝါ့ဒ်,rec,general,phrase,,,0,False,2026-12-27
+vuillard-edouard,"vuillard, édouard",維亞爾,,ဗျူလာ့ဒ်,အက်ဒ်ဝါ့ဒ်,rec,general,phrase,,,0,False,2026-12-27
 vulcan,vulcan,伏爾坎,,မီးနှင့်သတ္တုလုပ်ငန်းများဆိုင်ရာ ရောမဘုရား,,rec,general,,,,0,False,2026-12-19
 vulcanian,vulcanian,伏爾坎寧式的,,မီးတောင်ပေါက်ကွဲမှု အမျိုးအစား,,rec,general,,,,0,False,2026-12-19
 vulcanite,vulcanite,硬質橡膠,,ဗာလကင်နိုက်,,rec,general,,,,0,False,2026-12-19
-vulcanize,vulcanize,硫化,,ပို၍ခိုင်ခံ့ပျော့ပျောင်းအောင် ကန့်နှင့် ပေါင်းတင်ထား သည်,ရာဘာကို အပူပေး၍ တာရှည်ခံအောင် ပြုလုပ်သည်,rec,general,,,,0,False,2026-12-19
-vulcanized-ised,"vulcanized,-ised",,,မီးအားအသုံးပြု၍ ရာဘာကိုပိုမိုခိုင်ခံ့အောင်ပြုလုပ်သည်,,rec,general,,,,0,False,2026-12-27
+vulcanize,vulcanize,硫化,,ပို၍ခိုင်ခံ့ပျော့ပျောင်းအောင် ကန့်နှင့် ပေါင်းတင်ထား သည်,ရာဘာကို အပူပေး၍ တာရှည်ခံအောင် ပြုလုပ်သည်;မီးအားအသုံးပြု၍ ရာဘာကိုပိုမိုခိုင်ခံ့အောင်ပြုလုပ်သည်,rec,general,,,,0,False,2026-12-19
 vulgar,vulgar,粗俗的,,ယဉ်ကျေးမှုမရှိသော,ရိုင်းစိုင်းသော;အောက်တန်းကျသော,rec,general,,,,0,False,2026-12-19
-vulgar-fraction,vulgar fraction,,,သာမန်ကိန်းဂဏန်း,,rec,general,phrase,,,0,False,2026-12-27
-vulgar-latin,vulgar latin,,,ဂန္ထဝင် လက်တင်ဘာသာစကားနှင့် ကွဲပြားသော,,rec,general,phrase,,,0,False,2026-12-27
-vulgar-tongue,vulgar tongue,,,ညစ်ညမ်းသောစကား,ရိုင်းစိုင်းသောစကား,rec,general,phrase,,,0,False,2026-12-27
+vulgar-fraction,vulgar fraction,普通分數,,သာမန်ကိန်းဂဏန်း,,rec,general,phrase,,,0,False,2026-12-27
+vulgar-latin,vulgar latin,通俗拉丁語,,ဂန္ထဝင် လက်တင်ဘာသာစကားနှင့် ကွဲပြားသော,,rec,general,phrase,,,0,False,2026-12-27
+vulgar-tongue,vulgar tongue,白話,,ညစ်ညမ်းသောစကား,ရိုင်းစိုင်းသောစကား,rec,general,phrase,,,0,False,2026-12-27
 vulgarian,vulgarian,俗人,,ယဉ်ကျေးမှုမရှိသူ,ရိုင်းစိုင်းသူ;အောက်တန်းစားဆန်သူ;ယဉ်ကျေးမှုမရှိသော;ရိုင်းစိုင်းသော;အောက်တန်းစားဆန်သော,rec,general,,,,0,False,2026-12-19
 vulgarism,vulgarism,粗俗語,,ရိုင်းစိုင်းသည့် အပြုအမူ အကျင့်အကြံ,ရိုင်းစိုင်းခြင်း;အမူအရာ အပြောအဆို ရိုင်းစိုင်းခြင်း;ညစ်ညမ်းသော စကားလုံး သို့မဟုတ် အပြုအမူ;ယဉ်ကျေးမှု မရှိသော အသုံးအနှုန်း,rec,general,,,,0,False,2026-12-19
 vulgarity,vulgarity,粗俗,,ညစ်ညမ်းသောစကားများ,ယဉ်ကျေးမှုမဲ့သော အပြုအမူများ,rec,general,,,,0,False,2026-12-19
@@ -100375,9 +100373,9 @@ vulnerable,vulnerable,脆弱的,,ပျော့ကွက်,အားနည်�
 vulnerary,vulnerary,治傷的,,အနာကျက်စေသောဆေးအာနိသင်ရှိသော,အနာကျက်စေသောဆေး,rec,general,,,,0,False,2026-12-19
 vulpine,vulpine,狐狸的,,မြေခွေးနှင့်ဆိုင်သော,မြေခွေးကဲ့သို့သော,rec,general,,,,0,False,2026-12-19
 vulture,vulture,禿鷹,,လင်းတ,,rec,general,,,,0,False,2026-12-19
-vulture-capitalism,vulture capitalism,,,စီးပွားရေးကျဆင်းနေသော ကုမ္ပဏီများ သို့မဟုတ် အိမ်ခြံမြေများကို အမြတ်အစွန်းများများရရှိရန် ရည်ရွယ်ချက်ဖြင့် ရင်းနှီးမြှုပ်နှံခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-vulture-capitalist,vulture capitalist,,,စီးပွားရေးမအောင်မြင်တော့သည့် ကုမ္ပဏီများ၏ပိုင်ဆိုင်မှုများကို အလွန်စျေးသက်သာသော နှုန်းထားဖြင့်ဝယ်ယူပြီး အမြတ်အစွန်းများစွာရရှိအောင် ပြန်လည်ရောင်းချလေ့ရှိသော ရင်းနှီးမြှုပ်နှံသူ,,rec,general,phrase,,,0,False,2026-12-27
-vulture-fund,vulture fund,,,အကြွေးများပြားပြီး မွဲလုနီးပါးဖြစ်နေသော နိုင်ငံများ သို့မဟုတ် ကုမ္ပဏီများ၏ အကြွေးများကို ဈေးပေါပေါဖြင့် ဝယ်ယူကာ တရားစွဲဆိုပြီး အမြတ်အစွန်းများစွာရယူသည့် ရန်ပုံငွေအဖွဲ့အစည်း,,rec,general,phrase,,,0,False,2026-12-27
+vulture-capitalism,vulture capitalism,禿鷹資本主義,,စီးပွားရေးကျဆင်းနေသော ကုမ္ပဏီများ သို့မဟုတ် အိမ်ခြံမြေများကို အမြတ်အစွန်းများများရရှိရန် ရည်ရွယ်ချက်ဖြင့် ရင်းနှီးမြှုပ်နှံခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+vulture-capitalist,vulture capitalist,禿鷹投資人,,စီးပွားရေးမအောင်မြင်တော့သည့် ကုမ္ပဏီများ၏ပိုင်ဆိုင်မှုများကို အလွန်စျေးသက်သာသော နှုန်းထားဖြင့်ဝယ်ယူပြီး အမြတ်အစွန်းများစွာရရှိအောင် ပြန်လည်ရောင်းချလေ့ရှိသော ရင်းနှီးမြှုပ်နှံသူ,,rec,general,phrase,,,0,False,2026-12-27
+vulture-fund,vulture fund,禿鷹基金,,အကြွေးများပြားပြီး မွဲလုနီးပါးဖြစ်နေသော နိုင်ငံများ သို့မဟုတ် ကုမ္ပဏီများ၏ အကြွေးများကို ဈေးပေါပေါဖြင့် ဝယ်ယူကာ တရားစွဲဆိုပြီး အမြတ်အစွန်းများစွာရယူသည့် ရန်ပုံငွေအဖွဲ့အစည်း,,rec,general,phrase,,,0,False,2026-12-27
 vulturine,vulturine,禿鷲的,,လင်းတကဲ့သို့သော,လင်းတနှင့်ဆင်တူသော,rec,general,,,,0,False,2026-12-19
 vulva,vulva,外陰,,မိန်းမအင်္ဂာဇတ်,မအင်္ဂါ,rec,general,,,,0,False,2026-12-19
 vulvitis,vulvitis,外陰炎,,မိန်းမကိုယ်ရောင်ရမ်းခြင်း,,rec,general,,,,0,False,2026-12-19
@@ -100386,26 +100384,26 @@ vuvuzela,vuvuzela,嗚嗚祖拉,,တောင်အာဖရိကတွင် �
 vv,vv,反之亦然,,အဘိဓာန်တွင် တရားဝင်အဓိပ္ပာယ်ဖွင့်ဆိုချက်မရှိပါ,,rec,general,,,,0,False,2026-12-19
 vvip,vvip,超級貴賓,,အလွန်အရေးကြီးသောပုဂ္ဂိုလ်,,rec,general,,,,0,False,2026-12-19
 vyatka,vyatka,維亞特卡,,ဗျတ်ကာ,,rec,general,,,,0,False,2026-12-19
-vanern,vänern,,,ဆွီဒင်နိုင်ငံတွင်တည်ရှိသော အကြီးဆုံး ရေကန်ဖြစ်သည်,,rec,general,,,,0,False,2026-12-27
-vasteras,västerås,,,ဆွီဒင်နိုင်ငံ အလယ်ပိုင်း ဗက်မန်လန်ဒ်စီရင်စုတွင် တည်ရှိသော မြို့တစ်မြို့,,rec,general,,,,0,False,2026-12-27
-vattern,vättern,,,Vättern သည် ဆွီဒင်နိုင်ငံတွင် ဒုတိယအကြီးဆုံး ရေကန်ဖြစ်သည်,,rec,general,,,,0,False,2026-12-27
-verite,vérité,,,အမှန်အတိုင်းရိုက်ကူးထားသော ရုပ်ရှင်,,rec,general,,,,0,False,2026-12-27
-volkerwanderung,völkerwanderung,,,လူမျိုးများရွှေ့ပြောင်းနေထိုင်ခြင်း,,rec,general,,,,0,False,2026-12-27
-volkisch,völkisch,,,လူမျိုးရေးအစွန်းရောက်သော,လူမျိုးရေးဝါဒီဆန်သော,rec,general,,,,0,False,2026-12-27
+vanern,vänern,維納恩湖,,ဆွီဒင်နိုင်ငံတွင်တည်ရှိသော အကြီးဆုံး ရေကန်ဖြစ်သည်,,rec,general,,,,0,False,2026-12-27
+vasteras,västerås,韋斯特羅斯,,ဆွီဒင်နိုင်ငံ အလယ်ပိုင်း ဗက်မန်လန်ဒ်စီရင်စုတွင် တည်ရှိသော မြို့တစ်မြို့,,rec,general,,,,0,False,2026-12-27
+vattern,vättern,韋特恩湖,,Vättern သည် ဆွီဒင်နိုင်ငံတွင် ဒုတိယအကြီးဆုံး ရေကန်ဖြစ်သည်,,rec,general,,,,0,False,2026-12-27
+verite,vérité,真實電影,,အမှန်အတိုင်းရိုက်ကူးထားသော ရုပ်ရှင်,,rec,general,,,,0,False,2026-12-27
+volkerwanderung,völkerwanderung,民族大遷徙,,လူမျိုးများရွှေ့ပြောင်းနေထိုင်ခြင်း,,rec,general,,,,0,False,2026-12-27
+volkisch,völkisch,民族主義的,,လူမျိုးရေးအစွန်းရောက်သော,လူမျိုးရေးဝါဒီဆန်သော,rec,general,,,,0,False,2026-12-27
 w,w,W,,အင်္ဂလိပ်အက္ခရာ၏ ၂၃ လုံးမြောက်အက္ခရာ,၂၃ခုမြောက်အင်္ဂလိပ်အက္ခရာ,rec,general,,,,0,False,2026-12-19
-w-boson,w boson,,,W ဘိုဆွန်,,rec,general,phrase,,,0,False,2026-12-27
-w-e-f,w.e.f.,,,အာဏာသက်ရောက်သည့်နေ့ရက်မှစ၍,,rec,general,,,,0,False,2026-12-27
-w-p,w.p.,,,အလုပ်မလုပ်,,rec,general,,,,0,False,2026-12-27
-w-o,w/o,,,မပါဘဲ,မရှိဘဲ,rec,general,,,,0,False,2026-12-27
+w-boson,w boson,W 玻色子,,W ဘိုဆွန်,,rec,general,phrase,,,0,False,2026-12-27
+w-e-f,w.e.f.,自…起生效,,အာဏာသက်ရောက်သည့်နေ့ရက်မှစ၍,,rec,general,,,,0,False,2026-12-27
+w-p,w.p.,天氣允許時,,အလုပ်မလုပ်,,rec,general,,,,0,False,2026-12-27
+w-o,w/o,沒有,,မပါဘဲ,မရှိဘဲ,rec,general,,,,0,False,2026-12-27
 wa,wa,華盛頓州,,ဝ,ဝလူမျိုး,rec,general,,,,0,False,2026-12-19
 waac,waac,婦女陸軍輔助隊,,အမျိုးသမီးတပ်မတော် အရန်တပ်ဖွဲ့,,rec,general,,,,0,False,2026-12-19
 waadt,waadt,沃州,,ဗော့ခ်ပြည်နယ်,,rec,general,,,,0,False,2026-12-19
 waal,waal,瓦爾河,,ဝါးလ်မြစ်,,rec,general,,,,0,False,2026-12-19
-wabash-river,wabash river,,,ဝါးဘက်ရှ်မြစ်,,rec,general,phrase,,,0,False,2026-12-27
+wabash-river,wabash river,沃巴什河,,ဝါးဘက်ရှ်မြစ်,,rec,general,phrase,,,0,False,2026-12-27
 wabi,wabi,侘,,မပြည့်စုံခြင်း သို့မဟုတ် မမြဲခြင်း၌အလှကို ရှာဖွေတွေ့ရှိခြင်း,,rec,general,,,,0,False,2026-12-19
 wac,wac,女陸軍隊員,,အမျိုးသမီးတပ်မတော်တပ်ဖွဲ့ဝင်,,rec,general,,,,0,False,2026-12-19
 wack,wack,爛的,,ညံ့ဖျင်းသော,အရည်အသွေးမရှိသော;ရိုက်ခြင်း;ခေါက်ခြင်း,rec,general,,,,0,False,2026-12-19
-wack-job,wack job,,,အရူး,စိတ်မမှန်သူ,rec,general,phrase,,,0,False,2026-12-27
+wack-job,wack job,怪人,,အရူး,စိတ်မမှန်သူ,rec,general,phrase,,,0,False,2026-12-27
 wackadoo,wackadoo,怪人,,ထူးဆန်းသော သို့မဟုတ် ရူးသွပ်သောသူ,ထူးဆန်းသော သို့မဟုတ် ရူးသွပ်သော,rec,general,,,,0,False,2026-12-19
 wackadoodle,wackadoodle,瘋狂的,,ထူးဆန်းသော ရူးသွပ်သောသူ,ထူးဆန်းသော ရူးသွပ်သော,rec,general,,,,0,False,2026-12-19
 wacke,wacke,玄武土,,မီးတောင်ကျောက်မှုန်များနှင့် သဲကျောက်အစအနများ ရောနှောပါဝင်သော ကျောက်,,rec,general,,,,0,False,2026-12-19
@@ -100419,46 +100417,46 @@ wadding,wadding,填料,,မကွဲမရှစေရန်ထုပ်ပိ�
 waddle,waddle,搖擺地走,,ဘဲသွားသွားသည်,ယက်ကန်ယက်ကန်လျှောက်သည်;ယင်းသို့လျှောက်ခြင်း;ဘဲသွား;ဘဲ ငှက်ကဲ့သို့ ခါယမ်းခါယမ်း လျှောက်သည်;ခါယမ်းခါယမ်း လျှောက်ခြင်း,rec,general,,,,0,False,2026-12-19
 waddy,waddy,木棒,,သြစတြေးလျ တိုင်းရင်းသားတို့၏ တုတ်ချောင်း,,rec,general,,,,0,False,2026-12-19
 wade,wade,涉水,,ဒူးခေါင်း,ရေထဲတွင်ဆော့ကစားသည်;ရေထဲတွင် ခြေဗလာ ဖိနပ်စီး၍ လျှောက်ခြင်း,rec,general,,,,0,False,2026-12-19
-wade-in,wade in,,,ရေထဲသို့ ခြေချကာ ဖြည်းဖြည်းချင်းလျှောက်သွားခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-wade-intsb-sth,wade intsb/sth,,,တစ်ခုခု,၀င်ရောက်ခြင်း,rec,general,phrase,,,0,False,2026-12-27
-wade-through-sth,wade through sth,,,ခက်ခဲပင်ပန်းစွာ ဖြတ်သန်း,ကျော်လွှားသည်,rec,general,phrase,,,0,False,2026-12-27
-wade-virginia,"wade, virginia",,,အမေရိကန်ပြည်ထောင်စု,ဗာဂျီးနီးယားပြည်နယ်ရှိ လူနေရပ်ကွက်တစ်ခု,rec,general,phrase,,,0,False,2026-12-27
+wade-in,wade in,插手,,ရေထဲသို့ ခြေချကာ ဖြည်းဖြည်းချင်းလျှောက်သွားခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+wade-intsb-sth,wade intsb/sth,猛攻,,တစ်ခုခု,၀င်ရောက်ခြင်း,rec,general,phrase,,,0,False,2026-12-27
+wade-through-sth,wade through sth,費力讀完,,ခက်ခဲပင်ပန်းစွာ ဖြတ်သန်း,ကျော်လွှားသည်,rec,general,phrase,,,0,False,2026-12-27
+wade-virginia,"wade, virginia",維吉尼亞·韋德,,အမေရိကန်ပြည်ထောင်စု,ဗာဂျီးနီးယားပြည်နယ်ရှိ လူနေရပ်ကွက်တစ်ခု,rec,general,phrase,,,0,False,2026-12-27
 wader,wader,涉禽,,ရေစပ်နေခြေတံရှည်ငှက်မျိုး,,rec,general,,,,0,False,2026-12-19
-wadegiles,wade–giles,,,ဝိတ်ဂ်ျ-ဂဵုး,,rec,general,,,,0,False,2026-12-27
+wadegiles,wade–giles,威妥瑪拼音,,ဝိတ်ဂ်ျ-ဂဵုး,,rec,general,,,,0,False,2026-12-27
 wadi,wadi,乾谷,,အရှေ့အလယ်ပိုင်းနှင့်မြောက်အာဖရိကရှိချောင်းခြောက်,သချောင်း;ရေခန်းခြောက်နေသော ချိုင့်မြောင်,rec,general,,,,0,False,2026-12-19
-wading-bird,wading bird,,,ခြေတံရှည်ငှက်,,rec,general,phrase,,,0,False,2026-12-27
-wading-pool,wading pool,,,ရေကစားကန်,,rec,general,phrase,,,0,False,2026-12-27
+wading-bird,wading bird,涉禽,,ခြေတံရှည်ငှက်,,rec,general,phrase,,,0,False,2026-12-27
+wading-pool,wading pool,兒童戲水池,,ရေကစားကန်,,rec,general,phrase,,,0,False,2026-12-27
 waf,waf,空軍婦女隊員,,ဝဘ်အပလီကေးရှင်းများကို တိုက်ခိုက်မှုများမှ ကာကွယ်ရန် အသုံးပြုသော လုံခြုံရေးစနစ်တစ်ခုဖြစ်သည်,,rec,general,,,,0,False,2026-12-19
 wafer,wafer,威化餅,,ရေခဲမုန့်နှင့်စားရသောဝေဖာမုန့်,ဝေဖာဘီစကွတ်;ပါးလွှာချပ်;မုန့်ချပ်ဝိုင်း;ဝေဖာပြား,rec,general,,,,0,False,2026-12-19
-wafer-cone,wafer cone,,,ဝေဖာလုပ်ထားသော ချိုင့်,,rec,general,phrase,,,0,False,2026-12-27
+wafer-cone,wafer cone,威化甜筒,,ဝေဖာလုပ်ထားသော ချိုင့်,,rec,general,phrase,,,0,False,2026-12-27
 wafer-thin,wafer-thin,極薄的,,အလွန်ပါးလွှာသော,မဖြစ်စလောက်သော,rec,general,,,,0,False,2026-12-19
-waffen-ss,waffen ss,,,ဒုတိယကမ္ဘာစစ်အတွင်းက နာဇီဂျာမနီ၏ လက်နက်ကိုင်တပ်ဖွဲ့,,rec,general,phrase,,,0,False,2026-12-27
+waffen-ss,waffen ss,武裝親衛隊,,ဒုတိယကမ္ဘာစစ်အတွင်းက နာဇီဂျာမနီ၏ လက်နက်ကိုင်တပ်ဖွဲ့,,rec,general,phrase,,,0,False,2026-12-27
 waffle,waffle,鬆餅,,ပေါက်ကရ,အရည်မရအဖတ်မရ;တောင်စဉ်ရေမရပြောသည်;ရေးသည်;ဝက်ဖယ်,rec,general,,,,0,False,2026-12-19
-waffle-cone,waffle cone,,,ဝါဖယ်ကွန်း,,rec,general,phrase,,,0,False,2026-12-27
-waffle-iron-2,waffle iron,,,ဝက်ဖယ် ပြားကပ်ကြော်သည့် မီးပူ,,rec,general,phrase,,,0,False,2026-12-27
+waffle-cone,waffle cone,鬆餅甜筒,,ဝါဖယ်ကွန်း,,rec,general,phrase,,,0,False,2026-12-27
+waffle-iron-2,waffle iron,鬆餅機,,ဝက်ဖယ် ပြားကပ်ကြော်သည့် မီးပူ,,rec,general,phrase,,,0,False,2026-12-27
 waffle-iron,waffle-iron,鬆餅機,,ယင်းမုန့်လုပ်သည့်အိုးကင်း,ဝါဖယ်ပြုလုပ်သော မီးပူ,rec,general,,,,0,False,2026-12-19
 waft,waft,飄送,,လေနှင့်ပါလာသည်,လေနှင့်ပါလာသောအနံ့;လေအဝှေ့တွင် မျောပါသွားစေသည်;အငွေ့အသက်ကဲ့သို့ ပျံ့လွင့်စေသည်;လေအဝှေ့ အငွေ့အသက်ကဲ့သို့ ပျံ့လွင့်မှု,rec,general,,,,0,False,2026-12-19
 wag,wag,搖擺,,ကိုယ်အစိတ်အပိုင်းယမ်းသည်,လှုပ်သည်;နှန့်သည်;လူပြောင်;လူနောက်;လူရွှတ်;ဟာသဉာဏ်ရှိသူ;ပြက်လုံးထိုးသူ,rec,general,,,,0,False,2026-12-19
 wage,wage,工資,,လုပ်အားခ,ဆင်နွဲသည်;စတင်လုပ်ဆောင်သည်,rec,general,,,,0,False,2026-12-19
-wage-drift,wage drift,,,လုပ်ခလစာနှုန်းထားများ တရားဝင်သတ်မှတ်ထားသည်ထက် ပိုမိုမြင့်တက်လာခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-wage-freeze,wage freeze,,,လစာတိုးမြှင့်ခြင်းကို ခေတ္တရပ်ဆိုင်းထားခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-wage-gap,wage gap,,,လစာကွာခြားမှု,,rec,general,phrase,,,0,False,2026-12-27
-wage-slave,wage slave,,,လစာကျွန်,,rec,general,phrase,,,0,False,2026-12-27
-wage-theft,wage theft,,,လုပ်အားခ ခိုးယူမှု,လုပ်ခလိမ်လည်မှု,rec,general,phrase,,,0,False,2026-12-27
+wage-drift,wage drift,工資漂移,,လုပ်ခလစာနှုန်းထားများ တရားဝင်သတ်မှတ်ထားသည်ထက် ပိုမိုမြင့်တက်လာခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+wage-freeze,wage freeze,凍薪,,လစာတိုးမြှင့်ခြင်းကို ခေတ္တရပ်ဆိုင်းထားခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+wage-gap,wage gap,薪資差距,,လစာကွာခြားမှု,,rec,general,phrase,,,0,False,2026-12-27
+wage-slave,wage slave,工薪奴隸,,လစာကျွန်,,rec,general,phrase,,,0,False,2026-12-27
+wage-theft,wage theft,剋扣工資,,လုပ်အားခ ခိုးယူမှု,လုပ်ခလိမ်လည်မှု,rec,general,phrase,,,0,False,2026-12-27
 wage-claim,wage-claim,加薪要求,,လုပ်ခတိုးတောင်းခြင်း,လုပ်ခလစာရလိုမှု,rec,general,,,,0,False,2026-12-19
 wage-earner,wage-earner,工薪階層,,လုပ်ခစား,လခစားဝန်ထမ်း,rec,general,,,,0,False,2026-12-19
 wager,wager,賭注,,သေချာလွန်း၍လောင်းရဲသည်,လောင်းလိုက်ချင်သည်;လောင်းသည်;လောင်းကြေးတင်သည်;အလောင်းအစား;အလောင်းအစားလုပ်သည်,rec,general,,,,0,False,2026-12-19
 waggery,waggery,詼諧,,အရွှတ်အနောက်,ဟာသဉာဏ်ပါသော လုပ်ရပ်;ပြက်လုံးထုတ်ခြင်း,rec,general,,,,0,False,2026-12-19
 waggish,waggish,愛說笑的,,ရွှတ်နောက်နောက်,ဟာသဉာဏ်ရှိသော;ပြက်လုံးထိုးတတ်သော,rec,general,,,,0,False,2026-12-19
 waggle,waggle,搖動,,ယမ်းသည်သို့နိမ့်တုံမြင့်တုံလှုပ်သည်,ယိမ်းနွဲ့စွာ လှုပ်သည်;တုန်ခါသည်;ခါသည်;အထက်အောက်;ဘယ်ညာ ရွေ့လျားသည်;ယိမ်းနွဲ့စွာ လှုပ်ခြင်း;တုန်ခါခြင်း;ခါခြင်း;ဘယ်ညာ ရွေ့လျားခြင်း,rec,general,,,,0,False,2026-12-19
-waggle-dance,waggle dance,,,ပျားအုံရှိ အခြားပျားများအား ဝတ်ရည်နှင့် ဝတ်မှုန်များ၏ တည်နေရာကို အသိပေးရန် ပျားများက ကပြသော အက,,rec,general,phrase,,,0,False,2026-12-27
+waggle-dance,waggle dance,搖擺舞,,ပျားအုံရှိ အခြားပျားများအား ဝတ်ရည်နှင့် ဝတ်မှုန်များ၏ တည်နေရာကို အသိပေးရန် ပျားများက ကပြသော အက,,rec,general,phrase,,,0,False,2026-12-27
 waggly,waggly,搖擺的,,တုန်ခါနေသော,,rec,general,,,,0,False,2026-12-19
-wagner-tuba,wagner tuba,,,ဝါဂနာတူဘာ,,rec,general,phrase,,,0,False,2026-12-27
-wagner-honus,"wagner, honus",,,ဟိုးနပ်စ် ဝါ့ဂနာ သည် အမေရိကန် ဘေ့စ်ဘော ကစားသမားတစ်ဦးဖြစ်ပြီး ၂၀ ရာစုအစောပိုင်းကာလများတွင် အထူးကျော်ကြားခဲ့သည်,,rec,general,phrase,,,0,False,2026-12-27
-wagner-richard,"wagner, richard",,,ရစ်ချတ်ဝါ့ဂ်နာ,,rec,general,phrase,,,0,False,2026-12-27
+wagner-tuba,wagner tuba,華格納號,,ဝါဂနာတူဘာ,,rec,general,phrase,,,0,False,2026-12-27
+wagner-honus,"wagner, honus",霍納斯·華格納,,ဟိုးနပ်စ် ဝါ့ဂနာ သည် အမေရိကန် ဘေ့စ်ဘော ကစားသမားတစ်ဦးဖြစ်ပြီး ၂၀ ရာစုအစောပိုင်းကာလများတွင် အထူးကျော်ကြားခဲ့သည်,,rec,general,phrase,,,0,False,2026-12-27
+wagner-richard,"wagner, richard",華格納,,ရစ်ချတ်ဝါ့ဂ်နာ,,rec,general,phrase,,,0,False,2026-12-27
 wagnerian,wagnerian,華格納式的,,ဝါဂနာ၏ဂီတနှင့်ဆိုင်သော,ဝါဂနာ၏ ဂီတအယူအဆကို လိုက်နာသော;ဝါဂနာ၏ဂီတကို နှစ်သက်သူ;ဝါဂနာ၏ ဂီတအယူအဆကို လိုက်နာသူ,rec,general,,,,0,False,2026-12-19
 wagon,wagon,貨車,,ရထားပက်လက်တွဲ,ကုန်တွဲ;တိရစ္ဆာန်ဆွသောလေးဘီးလှည်း;လေးဘီးတပ်ယာဉ်;ဝန်တင်ရထားတွဲ,rec,general,,,,0,False,2026-12-19
-wagon-train,wagon train,,,လှည်းတန်း,,rec,general,phrase,,,0,False,2026-12-27
+wagon-train,wagon train,篷車隊,,လှည်းတန်း,,rec,general,phrase,,,0,False,2026-12-27
 wagon-lit,wagon-lit,臥車,,ရထားအိပ်ခန်းတွဲ,အိပ်စင်ပါရထားတွဲ,rec,general,,,,0,False,2026-12-19
 wagoner,wagoner,馬車夫,,လှည်းသမား,လှည်းမောင်းသူ,rec,general,,,,0,False,2026-12-19
 wagonette,wagonette,輕便馬車,,ခရီးသည်တင် မြင်းလှည်း အမျိုးအစား,,rec,general,,,,0,False,2026-12-19
@@ -100471,52 +100469,51 @@ wahoo,wahoo,刺鮁,,ဝဟူးငါး,ဝိုးဟိုး,rec,general,,
 waif,waif,流浪兒,,ပိန်ပိန်ပါးပါးကလေး,မိဘမဲ့ကလေး;အိုးမဲ့အိမ်မဲ့ကလေး,rec,general,,,,0,False,2026-12-19
 waifish,waifish,瘦弱的,,ပိန်ပိန်ရှည်ရှည်နှင့် အားအင်မရှိသလိုဖြစ်နေသော,,rec,general,,,,0,False,2026-12-19
 waiflike,waiflike,瘦弱的,,ခိုကိုးရာမဲ့,ပါးလှပ်လှပ်;ပိန်ပိန်သေးသေးနွဲ့နွဲ့,rec,general,,,,0,False,2026-12-19
-waifs-and-strays,waifs and strays,,,မိဘမဲ့ကလေးများနှင့် အိုးမဲ့အိမ်မဲ့တိရစ္ဆာန်များ,,rec,general,phrase,,,0,False,2026-12-27
+waifs-and-strays,waifs and strays,流浪兒,,မိဘမဲ့ကလေးများနှင့် အိုးမဲ့အိမ်မဲ့တိရစ္ဆာန်များ,,rec,general,phrase,,,0,False,2026-12-27
 waikato,waikato,懷卡托,,ဝိုင်ကာတို,,rec,general,,,,0,False,2026-12-19
 waikiki,waikiki,威基基,,ဝါးဟီကီ,,rec,general,,,,0,False,2026-12-19
 wail,wail,哀號,,ဆွဲဆွဲငင်ငင်ငိုကြွေးသည်,အီသည်;မြည်တမ်းသည်;အော်မြည်သည်;အဆက်မပြတ်မြည်သည်;အော်ငိုခြင်း;မြည်တမ်းခြင်း;အဆက်မပြတ်မြည်သံ;ကြွေးကြော်မြည်တမ်းသည်;ငိုကြွေးမြည်တမ်းသည်;ကြွေးကြော်သံ;မြည်တမ်းသံ,rec,general,,,,0,False,2026-12-19
 wailful,wailful,哀號的,,ငိုကြွေးမြည်တမ်းသော,ဝမ်းနည်းပက်လက်ဖြစ်သော,rec,general,,,,0,False,2026-12-19
-wailing-wall,wailing wall,,,ဂျေရုဆလင်မြို့ရှိ ရှေးဟောင်းဂျူးဘုရားကျောင်း၏ အနောက်ဘက်နံရံ,,rec,general,phrase,,,0,False,2026-12-27
-waimea-canyon,waimea canyon,,,ပစိဖိတ်သမုဒ္ဒရာကြီး၏ ဂရန်းကန်ညွန် ဟုလည်း လူသိများသည်,,rec,general,phrase,,,0,False,2026-12-27
+wailing-wall,wailing wall,哭牆,,ဂျေရုဆလင်မြို့ရှိ ရှေးဟောင်းဂျူးဘုရားကျောင်း၏ အနောက်ဘက်နံရံ,,rec,general,phrase,,,0,False,2026-12-27
+waimea-canyon,waimea canyon,威美亞峽谷,,ပစိဖိတ်သမုဒ္ဒရာကြီး၏ ဂရန်းကန်ညွန် ဟုလည်း လူသိများသည်,,rec,general,phrase,,,0,False,2026-12-27
 wain,wain,貨車,,ဝိန်း,,rec,general,,,,0,False,2026-12-19
-wain-john,"wain, john",,,ဂျွန်ဝိန်း,,rec,general,phrase,,,0,False,2026-12-27
+wain-john,"wain, john",約翰·韋恩,,ဂျွန်ဝိန်း,,rec,general,phrase,,,0,False,2026-12-27
 wainscot,wainscot,護牆板,,နံရံအောက်ပိုင်းကို ကာရံထားသော သစ်သားပြားများ,,rec,general,,,,0,False,2026-12-19
 wainwright,wainwright,造車匠,,လှည်းဆရာဝန်,လှည်းလုပ်သမား,rec,general,,,,0,False,2026-12-19
-wainwright-jonathan-mayhew,"wainwright, jonathan mayhew",,,ဂျိုနသန် မေဟူး ဝိန်းရိုက်,,rec,general,phrase,,,0,False,2026-12-27
+wainwright-jonathan-mayhew,"wainwright, jonathan mayhew",溫萊特,,ဂျိုနသန် မေဟူး ဝိန်းရိုက်,,rec,general,phrase,,,0,False,2026-12-27
 waipahu,waipahu,懷帕胡,,ဝါအီပါဟု,,rec,general,,,,0,False,2026-12-19
 wais,wais,魏氏成人智力量表,,ကျယ်ပြန့်ဒေသသတင်းအချက်အလက်ဆာဗာများ,,rec,general,,,,0,False,2026-12-19
 waist,waist,腰、腰圍、腰部,,ခါး,,rec,health,existing,,,0,False,2026-12-06
-waist-cloth,waist cloth,,,ခါးဝတ်ပုဆိုး,,rec,general,phrase,,,0,False,2026-12-27
-waist-coat,waist coat,,,အင်္ကျီလက်ပြတ်,,rec,general,phrase,,,0,False,2026-12-27
+waist-cloth,waist cloth,腰布,,ခါးဝတ်ပုဆိုး,,rec,general,phrase,,,0,False,2026-12-27
 waist-deep,waist-deep,齊腰深的,,ခါးအထိ နစ်မြုပ်နေသော,ခါးလောက်နက်သော,rec,general,,,,0,False,2026-12-19
-waist-deep-adj,"waist-deep adj,",,,ခါးလောက်နက်သော,,rec,general,phrase,,,0,False,2026-12-27
+waist-deep-adj,"waist-deep adj,",及腰深的,,ခါးလောက်နက်သော,,rec,general,phrase,,,0,False,2026-12-27
 waist-high,waist-high,齊腰高的,,ခါးလောက်အထိမြင့်သော,,rec,general,,,,0,False,2026-12-19
-waist-high-adj,"waist-high adj,",,,ခါးအထိ မြင့်သော,ခါးလောက်ရှိသော,rec,general,phrase,,,0,False,2026-12-27
+waist-high-adj,"waist-high adj,",齊腰高的,,ခါးအထိ မြင့်သော,ခါးလောက်ရှိသော,rec,general,phrase,,,0,False,2026-12-27
 waistband,waistband,腰帶,,ခါးစည်း,ဘောင်းဘီ;စကတ် စသည်တို့၏ ခါးတွင် တပ်ထားသော အပိုင်း,rec,general,,,,0,False,2026-12-19
-waistcoat,waistcoat,背心,,ကုတ်အောက်ခံလက်ပြတ်ခါးတိုကိုယ်ကျပ်အင်္ကျီ,ရင်စေ့အင်္ကျီ,rec,general,,,,0,False,2026-12-19
+waistcoat,waistcoat,背心,,ကုတ်အောက်ခံလက်ပြတ်ခါးတိုကိုယ်ကျပ်အင်္ကျီ,ရင်စေ့အင်္ကျီ;အင်္ကျီလက်ပြတ်,rec,general,,,,0,False,2026-12-19
 waisted,waisted,收腰的,,ခါးသိမ်ထားသောအဝတ်,ခါးပိုင်းပြုပြင်ထားသော;ခါး…သော;ခါးသေးသွယ်သော;ခါးပါသော,rec,general,,,,0,False,2026-12-19
 waistline,waistline,腰圍,,ခါးတိုင်း,ခါးလယ်ပိုင်း;ခါးနေရာ,rec,general,,,,0,False,2026-12-19
 wait,wait,候、待、等,,စောင့်,စောင့်သည်;စောင့်ဆိုင်းသည်;စောင့်မျှော်သည်;ဆိုင်းသည်;စောင့်ဆိုင်းချိန်;စောင့်ဆိုင်းခြင်း,rec,general,existing,,,0,False,2026-12-06
-wait-a-minute-second,wait a minute/second,,,ခဏလေးစောင့်ပါ,,rec,general,phrase,,,0,False,2026-12-27
-wait-about-around,wait about/around,,,စောင့်ဆိုင်းနေ,တစ်နေရာရာမှာ ခဏတာစောင့်ဆိုင်းနေ,rec,general,phrase,,,0,False,2026-12-27
-wait-and-see,wait and see,,,စောင့်ကြည့်ပါ,,rec,general,phrase,,,0,False,2026-12-27
-wait-at-table-us-wait-on-table-wait-tables,wait at table; (us) wait on table; wait tables,,,စားပွဲထိုးအလုပ်လုပ်သည်,,rec,general,phrase,,,0,False,2026-12-27
-wait-behind,wait behind,,,နောက်တွင်စောင့်ဆိုင်းနေ,,rec,general,phrase,,,0,False,2026-12-27
-wait-for-it,wait for it,,,စောင့်ပါဦး,ခဏလေးစောင့်ပါ,rec,general,phrase,,,0,False,2026-12-27
-wait-in,wait in,,,အိမ်တွင် တစ်နေရာရာတွင် စောင့်ဆိုင်းနေထိုင်သည်,,rec,general,phrase,,,0,False,2026-12-27
-wait-list,wait list,,,စောင့်ဆိုင်းစာရင်း,,rec,general,phrase,,,0,False,2026-12-27
-wait-on-sb,wait on sb,,,တစ်စုံတစ်ဦးကို စောင့်ဆိုင်း,ပြုစုသည်,rec,general,phrase,,,0,False,2026-12-27
-wait-on-sb-hand-and-foot,wait on sb hand and foot,,,တစ်စုံတစ်ယောက်ကို အရာရာ ဂရုစိုက်ပြုစုခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-wait-state,wait state,,,စောင့်ဆိုင်းနေသော အခြေအနေ,,rec,general,phrase,,,0,False,2026-12-27
-wait-up,wait up,,,စောင့်ပါ,,rec,general,phrase,,,0,False,2026-12-27
-wait-up-for-sb,wait up (for sb),,,တစ်စုံတစ်ယောက်ကို စောင့်ဆိုင်းနေခြင်း,သူတို့လာရန်အထိ မအိပ်ဘဲ စောင့်နေခြင်း,rec,general,phrase,,,0,False,2026-12-27
+wait-a-minute-second,wait a minute/second,等一下,,ခဏလေးစောင့်ပါ,,rec,general,phrase,,,0,False,2026-12-27
+wait-about-around,wait about/around,閒等,,စောင့်ဆိုင်းနေ,တစ်နေရာရာမှာ ခဏတာစောင့်ဆိုင်းနေ,rec,general,phrase,,,0,False,2026-12-27
+wait-and-see,wait and see,等著瞧,,စောင့်ကြည့်ပါ,,rec,general,phrase,,,0,False,2026-12-27
+wait-at-table-us-wait-on-table-wait-tables,wait at table; (us) wait on table; wait tables,當服務生,,စားပွဲထိုးအလုပ်လုပ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+wait-behind,wait behind,留下來等,,နောက်တွင်စောင့်ဆိုင်းနေ,,rec,general,phrase,,,0,False,2026-12-27
+wait-for-it,wait for it,等著看,,စောင့်ပါဦး,ခဏလေးစောင့်ပါ,rec,general,phrase,,,0,False,2026-12-27
+wait-in,wait in,在家等,,အိမ်တွင် တစ်နေရာရာတွင် စောင့်ဆိုင်းနေထိုင်သည်,,rec,general,phrase,,,0,False,2026-12-27
+wait-list,wait list,候補名單,,စောင့်ဆိုင်းစာရင်း,,rec,general,phrase,,,0,False,2026-12-27
+wait-on-sb,wait on sb,服侍某人,,တစ်စုံတစ်ဦးကို စောင့်ဆိုင်း,ပြုစုသည်,rec,general,phrase,,,0,False,2026-12-27
+wait-on-sb-hand-and-foot,wait on sb hand and foot,無微不至地伺候,,တစ်စုံတစ်ယောက်ကို အရာရာ ဂရုစိုက်ပြုစုခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+wait-state,wait state,等待狀態,,စောင့်ဆိုင်းနေသော အခြေအနေ,,rec,general,phrase,,,0,False,2026-12-27
+wait-up,wait up,等一下,,စောင့်ပါ,,rec,general,phrase,,,0,False,2026-12-27
+wait-up-for-sb,wait up (for sb),熬夜等某人,,တစ်စုံတစ်ယောက်ကို စောင့်ဆိုင်းနေခြင်း,သူတို့လာရန်အထိ မအိပ်ဘဲ စောင့်နေခြင်း,rec,general,phrase,,,0,False,2026-12-27
 wait-a-bit,wait-a-bit,鉤刺植物,,ခဏလေးစောင့်ပါ,,rec,general,,,,0,False,2026-12-19
-waite-morrison-remick,"waite, morrison remick",,,မော်ရစ်ဆင် ရမ်မစ် ဝိတ်,,rec,general,phrase,,,0,False,2026-12-27
+waite-morrison-remick,"waite, morrison remick",莫里森·韋特,,မော်ရစ်ဆင် ရမ်မစ် ဝိတ်,,rec,general,phrase,,,0,False,2026-12-27
 waiter,waiter,服務生,,စားပွဲထိုး,,rec,general,,,,0,False,2026-12-19
 waiting,waiting,等待,,စောင့်မျှော်သည်,စောင့်မျှော်ခြင်း;စောင့်နေ;စောင့်ဆိုင်းနေခြင်း;စောင့်ဆိုင်းချိန်;စောင့်ဆိုင်းနေသည်;စောင့်နေသည်,rec,general,,,,0,False,2026-12-19
-waiting-game,waiting game,,,စောင့်ဆိုင်းရသော အခြေအနေ,,rec,general,phrase,,,0,False,2026-12-27
-waiting-list-2,waiting list,,,စောင့်ဆိုင်းစာရင်း,,rec,general,phrase,,,0,False,2026-12-27
-waiting-room-2,waiting room,,,ဧည့်ခန်း,စောင့်ဆိုင်းရန်နေရာ,rec,general,phrase,,,0,False,2026-12-27
+waiting-game,waiting game,等待戰術,,စောင့်ဆိုင်းရသော အခြေအနေ,,rec,general,phrase,,,0,False,2026-12-27
+waiting-list-2,waiting list,候補名單,,စောင့်ဆိုင်းစာရင်း,,rec,general,phrase,,,0,False,2026-12-27
+waiting-room-2,waiting room,候診室,,ဧည့်ခန်း,စောင့်ဆိုင်းရန်နေရာ,rec,general,phrase,,,0,False,2026-12-27
 waiting-list,waiting-list,候補名單,,တန်းစီစာရင်း,စောင့်ဆိုင်းစာရင်း,rec,general,,,,0,False,2026-12-19
 waiting-room,waiting-room,候診室,,ဘူတာရုံခရီးသည်နားနေခန်း,ဆရာဝန်နှင့်တွေ့ရန်စောင့်ဆိုင်းခန်း;စောင့်ဆိုင်းခန်း,rec,general,,,,0,False,2026-12-19
 waitperson,waitperson,服務生,,စားပွဲထိုး သို့မဟုတ် စားပွဲထိုးမ,,rec,general,,,,0,False,2026-12-19
@@ -100528,13 +100525,13 @@ waiver,waiver,棄權聲明,,တောင်းဆိုပိုင်ခွင�
 wakame,wakame,裙帶菜,,ဝါကာမီ,,rec,general,,,,0,False,2026-12-19
 wakashan,wakashan,瓦卡什語族,,ဝါကာရှန်,,rec,general,,,,0,False,2026-12-19
 wake,wake,醒來,,အိပ်ရာမှထည်,အိပ်ရာမှနိုးသည်;မျက်စိကျယ်လာစေသည်;နိုးသည်;နိူးသည်;အသုဘအိမ်ညအိပ်စောင့်သောပရိသတ်;နိုးထ;နိုးကြား;အိပ်ရာမှထ;နိုးကြားမှု;သင်္ဘောသွားရာရေကြောင်း;အသုဘ,rec,general,,,,0,False,2026-12-19
-wake-island,wake island,,,ဝိတ်ကျွန်း,,rec,general,phrase,,,0,False,2026-12-27
-wake-sb-up,wake sb up,,,တစ်စုံတစ်ဦးကို အိပ်ရာမှ နှိုးသည်,,rec,general,phrase,,,0,False,2026-12-27
-wake-up-2,wake up,,,အိပ်ရာမှနိုးထ,အသိတရားဝင်လာ,rec,general,phrase,,,0,False,2026-12-27
-wake-up-tsth,wake up tsth,,,အိပ်ရာမှနိုးထသည်,အိပ်ရာမှထသည်;အိပ်ပျော်နေရာမှ နိုးထစေသည်,rec,general,phrase,,,0,False,2026-12-27
+wake-island,wake island,威克島,,ဝိတ်ကျွန်း,,rec,general,phrase,,,0,False,2026-12-27
+wake-sb-up,wake sb up,叫醒某人,,တစ်စုံတစ်ဦးကို အိပ်ရာမှ နှိုးသည်,,rec,general,phrase,,,0,False,2026-12-27
+wake-up-2,wake up,醒來,,အိပ်ရာမှနိုးထ,အသိတရားဝင်လာ,rec,general,phrase,,,0,False,2026-12-27
+wake-up-tsth,wake up tsth,意識到,,အိပ်ရာမှနိုးထသည်,အိပ်ရာမှထသည်;အိပ်ပျော်နေရာမှ နိုးထစေသည်,rec,general,phrase,,,0,False,2026-12-27
 wake-robin,wake-robin,延齡草,,မြောက်အမေရိကတိုက်တွင် ပေါက်ရောက်သော ပန်းတစ်မျိုး,,rec,general,,,,0,False,2026-12-19
 wake-up,wake-up,叫醒,,နိုးထမှု,နိုးထစေသော အရာ;နိုးထစေသော;သတိပေးသော,rec,general,,,,0,False,2026-12-19
-wake-up-call,wake-up call,,,နိုးကြားစေသော အရာ,သတိပေးချက်,rec,general,phrase,,,0,False,2026-12-27
+wake-up-call,wake-up call,叫醒服務,,နိုးကြားစေသော အရာ,သတိပေးချက်,rec,general,phrase,,,0,False,2026-12-27
 wakeboard,wakeboard,滑水板,,ဝိတ်ဘုတ်စီးသည်,,rec,general,,,,0,False,2026-12-19
 wakefield,wakefield,韋克菲爾德,,ဝိတ်ဖီးလ်ဒ်,,rec,general,,,,0,False,2026-12-19
 wakeful,wakeful,清醒的,,အိပ်မရသော,မျက်စိကျယ်သော;အိပ်မပျော်သော;နိုးကြားသော,rec,general,,,,0,False,2026-12-19
@@ -100542,30 +100539,30 @@ wakefully,wakefully,清醒地,,ငုတ်တုတ်မိုးလင်း�
 waken,waken,喚醒,,နိုးသည်,နိှုးသည်;အတိတ်ကိုပြန်ပြောင်းခံစားစေသည်;နိုးထ;နိုးကြားစေ,rec,general,,,,0,False,2026-12-19
 waking,waking,醒著的,,နိုးနေခြင်း,မျက်စိနှစ်လုံးပွင့်နေသောအချိန်;နိုးထခြင်း;အိပ်ရာမှထခြင်း;နိုးနေသော;မအိပ်သော,rec,general,,,,0,False,2026-12-19
 wakizashi,wakizashi,脇差,,ဝါကိဇာရှီဓား,,rec,general,,,,0,False,2026-12-19
-waksman-selman-abraham,"waksman, selman abraham",,,ဝက်စ်မန်း ဆယ်လ်မန် အေဗရာဟမ်,,rec,general,phrase,,,0,False,2026-12-27
-walden-pond,walden pond,,,ဝေါ်လ်ဒင်အိုင်,,rec,general,phrase,,,0,False,2026-12-27
+waksman-selman-abraham,"waksman, selman abraham",瓦克斯曼,,ဝက်စ်မန်း ဆယ်လ်မန် အေဗရာဟမ်,,rec,general,phrase,,,0,False,2026-12-27
+walden-pond,walden pond,瓦爾登湖,,ဝေါ်လ်ဒင်အိုင်,,rec,general,phrase,,,0,False,2026-12-27
 waldenses,waldenses,瓦勒度派,,၁၂ ရာစုတွင် ပြင်သစ်၌ စတင်ပေါ်ပေါက်သော ခရစ်ယာန်ဂိုဏ်းဝင်များ,,rec,general,,,,0,False,2026-12-19
-waldheim-kurt,"waldheim, kurt",,,ဩစတြီးယား သံတမန်,,rec,general,phrase,,,0,False,2026-12-27
+waldheim-kurt,"waldheim, kurt",華德翰,,ဩစတြီးယား သံတမန်,,rec,general,phrase,,,0,False,2026-12-27
 waldo,waldo,遙控機械手,,လူအုပ်ထဲတွင် ဝှက်ထားလေ့ရှိသော အင်္ကျီအနီရောင်နှင့် ဦးထုပ်ကို ဝတ်ဆင်ထားသည့် စိတ်ကူးယဉ်ဇာတ်ကောင်,,rec,general,,,,0,False,2026-12-19
-waldorf-salad,waldorf salad,,,ပန်းသီး,တရုတ်ဆလပ်ရွက်,rec,general,phrase,,,0,False,2026-12-27
+waldorf-salad,waldorf salad,華爾道夫沙拉,,ပန်းသီး,တရုတ်ဆလပ်ရွက်,rec,general,phrase,,,0,False,2026-12-27
 wale,wale,條紋,,အထည် သို့မဟုတ် အရေပြားပေါ်ရှိ အမှတ်အသား,,rec,general,,,,0,False,2026-12-19
 waler,waler,澳洲軍馬,,သင်္ဘောကိုယ်ထည်ကို အားဖြည့်ရန်အတွက် သုံးသော အလျားလိုက်သစ်သားတန်း,,rec,general,,,,0,False,2026-12-19
-wales-prince-of,"wales, prince of",,,ဝေလမင်းသား,,rec,general,phrase,,,0,False,2026-12-27
+wales-prince-of,"wales, prince of",威爾斯親王,,ဝေလမင်းသား,,rec,general,phrase,,,0,False,2026-12-27
 wali,wali,總督,,မွတ်ဆလင်သူတော်စင်,,rec,general,,,,0,False,2026-12-19
 walk,walk,步行、行走、走,,လမ်းလျှောက်,လျှောက်သည်;လျှောက်လှမ်းသည်;လမ်းလျှောက်ထွက်သည်;ခြေကျင်ခရီး;လမ်းလျှောက်ရမည့်အကွာအဝေး;အချိန်တာ;လျှောက်;လမ်းလျှောက်ခြင်း;လမ်း,rec,general,existing,,,0,False,2026-12-06
-walk-away-from-sth,walk away from sth,,,တစ်ခုခုကို စိတ်ပျက်လက်ပျက်နဲ့ စွန့်လွှတ်လိုက်သည်,,rec,general,phrase,,,0,False,2026-12-27
-walk-away-off-with-sth,walk away/ off with sth,,,ခိုးယူသွားသည်,လွယ်လွယ်ကူကူရသွားသည်,rec,general,phrase,,,0,False,2026-12-27
-walk-before-one-can-run,walk before one can run,,,အရင် ခြေလှမ်းမှန်မှ နောက်တော့ အပြေးသန်မှာ,,rec,general,phrase,,,0,False,2026-12-27
-walk-intsth,walk intsth,,,လျှောက်,လမ်းလျှောက်;ခြေလျင်သွား;လမ်းလျှောက်ခြင်း;ခရီးလမ်း;ခွန်အား;စွမ်းအား,rec,general,phrase,,,0,False,2026-12-27
-walk-intsth-sb,walk intsth/sb,,,တိုက်မိသည်,ဝင်တိုက်မိသည်,rec,general,phrase,,,0,False,2026-12-27
-walk-on-air,walk on air,,,အလွန်ပျော်ရွှင်နေသည်,,rec,general,phrase,,,0,False,2026-12-27
-walk-out-2,walk out,,,အလုပ်မှထွက်သည်,ဆန္ဒပြသည့်အနေဖြင့်ထွက်သွားသည်,rec,general,phrase,,,0,False,2026-12-27
-walk-out-of-sth,walk out (of sth),,,အလုပ်မှ ရုတ်တရက်ထွက်သွားသည်,အစည်းအဝေးမှ ရုတ်တရက်ထွက်သွားသည်,rec,general,phrase,,,0,False,2026-12-27
-walk-out-on-sb,walk out on sb,,,တစ်စုံတစ်ယောက်ကို ရုတ်တရက်စွန့်ခွာသွားသည်,,rec,general,phrase,,,0,False,2026-12-27
-walk-over-sb,walk over sb,,,တစ်စုံတစ်ယောက်ကို လေးစားမှုမရှိဘဲ မိမိအလိုကျ ဆက်ဆံသည်,,rec,general,phrase,,,0,False,2026-12-27
-walk-sb-off-their-feet,walk sb off their feet,,,တစ်စုံတစ်ယောက်ကို အလွန်အမင်းပင်ပန်းစေခြင်း မောပန်းစေခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-walk-tall,walk tall,,,မိမိကိုယ်ကိုယုံကြည်မှုအပြည့်ရှိခြင်း,မားမားမတ်မတ်ရပ်တည်ခြင်း,rec,general,phrase,,,0,False,2026-12-27
-walk-the-plank,walk the plank,,,သင်္ဘောပျက်သူ သို့မဟုတ် အပြစ်ပေးခံရသူတစ်ဦးအား သင်္ဘောပေါ်မှ ပျဉ်းခုံတစ်ခုပေါ်တွင် လမ်းလျှောက်စေပြီး ပင်လယ်ထဲသို့ ခုန်ချစေသည့် သမိုင်းဝင် ပြစ်ဒဏ်ပေးသည့်နည်းလမ်း,,rec,general,phrase,,,0,False,2026-12-27
+walk-away-from-sth,walk away from sth,從某事脫身,,တစ်ခုခုကို စိတ်ပျက်လက်ပျက်နဲ့ စွန့်လွှတ်လိုက်သည်,,rec,general,phrase,,,0,False,2026-12-27
+walk-away-off-with-sth,walk away/ off with sth,輕易贏得,,ခိုးယူသွားသည်,လွယ်လွယ်ကူကူရသွားသည်,rec,general,phrase,,,0,False,2026-12-27
+walk-before-one-can-run,walk before one can run,先學走再學跑,,အရင် ခြေလှမ်းမှန်မှ နောက်တော့ အပြေးသန်မှာ,,rec,general,phrase,,,0,False,2026-12-27
+walk-intsth,walk intsth,輕易得到,,လျှောက်,လမ်းလျှောက်;ခြေလျင်သွား;လမ်းလျှောက်ခြင်း;ခရီးလမ်း;ခွန်အား;စွမ်းအား,rec,general,phrase,,,0,False,2026-12-27
+walk-intsth-sb,walk intsth/sb,撞上,,တိုက်မိသည်,ဝင်တိုက်မိသည်,rec,general,phrase,,,0,False,2026-12-27
+walk-on-air,walk on air,飄飄然,,အလွန်ပျော်ရွှင်နေသည်,,rec,general,phrase,,,0,False,2026-12-27
+walk-out-2,walk out,離席,,အလုပ်မှထွက်သည်,ဆန္ဒပြသည့်အနေဖြင့်ထွက်သွားသည်,rec,general,phrase,,,0,False,2026-12-27
+walk-out-of-sth,walk out (of sth),退出,,အလုပ်မှ ရုတ်တရက်ထွက်သွားသည်,အစည်းအဝေးမှ ရုတ်တရက်ထွက်သွားသည်,rec,general,phrase,,,0,False,2026-12-27
+walk-out-on-sb,walk out on sb,拋棄某人,,တစ်စုံတစ်ယောက်ကို ရုတ်တရက်စွန့်ခွာသွားသည်,,rec,general,phrase,,,0,False,2026-12-27
+walk-over-sb,walk over sb,欺負某人,,တစ်စုံတစ်ယောက်ကို လေးစားမှုမရှိဘဲ မိမိအလိုကျ ဆက်ဆံသည်,,rec,general,phrase,,,0,False,2026-12-27
+walk-sb-off-their-feet,walk sb off their feet,讓某人走到累垮,,တစ်စုံတစ်ယောက်ကို အလွန်အမင်းပင်ပန်းစေခြင်း မောပန်းစေခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+walk-tall,walk tall,抬頭挺胸,,မိမိကိုယ်ကိုယုံကြည်မှုအပြည့်ရှိခြင်း,မားမားမတ်မတ်ရပ်တည်ခြင်း,rec,general,phrase,,,0,False,2026-12-27
+walk-the-plank,walk the plank,走跳板,,သင်္ဘောပျက်သူ သို့မဟုတ် အပြစ်ပေးခံရသူတစ်ဦးအား သင်္ဘောပေါ်မှ ပျဉ်းခုံတစ်ခုပေါ်တွင် လမ်းလျှောက်စေပြီး ပင်လယ်ထဲသို့ ခုန်ချစေသည့် သမိုင်းဝင် ပြစ်ဒဏ်ပေးသည့်နည်းလမ်း,,rec,general,phrase,,,0,False,2026-12-27
 walk-in,walk-in,步入式的,,လူတစ်ရပ်ဝင်ဆံ့အောင်ကြီးသောဗီရို,တိုက်ခန်းသီးသန့်ဝင်ပေါက်ရှိသော;အပြင်မှ တိုက်ရိုက်ဝင်ရောက်နိုင်သောနေရာ,rec,general,,,,0,False,2026-12-19
 walk-off,walk-off,再見全壘打,,အနိုင်ရစေသော,,rec,general,,,,0,False,2026-12-19
 walk-on,walk-on,跑龍套的,,ပြဇာတ်တွင်ဖြတ်လျှောက်အခန်း,အရေးမပါသော သို့မဟုတ် ယာယီပါဝင်သော,rec,general,,,,0,False,2026-12-19
@@ -100578,188 +100575,186 @@ walkabout,walkabout,巡視,,မင်း သမ္မတစသည်လူထု
 walkathon,walkathon,健行募款,,လမ်းလျှောက်ပြိုင်ပွဲ,,rec,general,,,,0,False,2026-12-19
 walkaway,walkaway,輕易獲勝,,စင်္ကြ,လူသွားလမ်း,rec,general,,,,0,False,2026-12-19
 walker,walker,步行者,,ကျန်းမာရေးအတွက်သို့အပျင်းပြေလမ်းလျှောက်သူ,လမ်းလျှောက်သူ,rec,general,,,,0,False,2026-12-19
-walker-cup,walker cup,,,အမေရိကန်နှင့်ဗြိတိန်,,rec,general,phrase,,,0,False,2026-12-27
-walker-alice,"walker, alice",,,အမေရိကန် ဝတ္ထုရေးဆရာ,,rec,general,phrase,,,0,False,2026-12-27
-walker-jimmy,"walker, jimmy",,,ဂျင်မီ ဝေါ်လ်ကာ,,rec,general,phrase,,,0,False,2026-12-27
-walker-sarah-breedlove,"walker, sarah breedlove",,,အမေရိကန် စွန့်ဦးတီထွင်လုပ်ငန်းရှင်,,rec,general,phrase,,,0,False,2026-12-27
+walker-cup,walker cup,沃克盃,,အမေရိကန်နှင့်ဗြိတိန်,,rec,general,phrase,,,0,False,2026-12-27
+walker-alice,"walker, alice",愛麗絲·華克,,အမေရိကန် ဝတ္ထုရေးဆရာ,,rec,general,phrase,,,0,False,2026-12-27
+walker-jimmy,"walker, jimmy",吉米·沃克,,ဂျင်မီ ဝေါ်လ်ကာ,,rec,general,phrase,,,0,False,2026-12-27
+walker-sarah-breedlove,"walker, sarah breedlove",沃克夫人,,အမေရိကန် စွန့်ဦးတီထွင်လုပ်ငန်းရှင်,,rec,general,phrase,,,0,False,2026-12-27
 walkie-talkie,walkie-talkie,對講機,,လမ်းလျှောက်စကားပြောစက်,လက်ကိုင်စကားပြောစက်,rec,general,,,,0,False,2026-12-19
 walking,walking,步行,,လမ်းလျှောက်ခြင်း,ဥသက်ရှိ;လျှောက်လှမ်းနေ;လမ်းလျှောက်နေသော;လမ်းလျှောက်ရန်အတွက် သင့်လျော်သော,rec,general,,,,0,False,2026-12-19
-walking-bass,walking bass,,,ဂျပ်ဂီတတွင် အသုံးပြုသော တီးခတ်ဟန်တစ်မျိုးဖြစ်ပြီး ဘေ့စ်ဂစ်တာ သို့မဟုတ် တူဘာကဲ့သို့သော တူရိယာဖြင့် စည်းချက်မှန်မှန် တီးခတ်ခြင်းဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
-walking-fern,walking fern,,,လမ်းလျှောက်ဖန်,,rec,general,phrase,,,0,False,2026-12-27
-walking-frame,walking frame,,,လမ်းလျှောက်ရာတွင် အားပြုနိုင်သော ဘောင်,,rec,general,phrase,,,0,False,2026-12-27
-walking-leaf,walking leaf,,,လမ်းလျှောက်တတ်သောအရွက်,ရွက်တိုက်ကောင်,rec,general,phrase,,,0,False,2026-12-27
-walking-leg,walking leg,,,လမ်းလျှောက်ရာတွင် အသုံးပြုသော ခြေထောက်,,rec,general,phrase,,,0,False,2026-12-27
-walking-papers,walking papers,,,အလုပ်မှ ထုတ်ပယ်ကြောင်း စာရွက်စာတမ်းများ,,rec,general,phrase,,,0,False,2026-12-27
-walking-pneumonia,walking pneumonia,,,ပုံမှန်လှုပ်ရှားသွားလာနိုင်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-walking-shoe,walking shoe,,,လမ်းလျှောက်ရာတွင် သက်သောင့်သက်သာရှိစေရန် ဒီဇိုင်းထုတ်ထားသော ဖိနပ်,,rec,general,phrase,,,0,False,2026-12-27
-walking-stick,walking stick,,,တောင်ဝှေး,,rec,general,phrase,,,0,False,2026-12-27
-walking-tour,walking tour,,,လမ်းလျှောက်လည်ပတ်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-walking-wounded,walking wounded,,,ဒဏ်ရာရသော်လည်း လမ်းလျှောက်နိုင်သူများ,,rec,general,phrase,,,0,False,2026-12-27
-walking-stick-alsstick,walking-stick (alsstick),,,တောင်ဝှေး,,rec,general,phrase,,,0,False,2026-12-27
+walking-bass,walking bass,行走貝斯,,ဂျပ်ဂီတတွင် အသုံးပြုသော တီးခတ်ဟန်တစ်မျိုးဖြစ်ပြီး ဘေ့စ်ဂစ်တာ သို့မဟုတ် တူဘာကဲ့သို့သော တူရိယာဖြင့် စည်းချက်မှန်မှန် တီးခတ်ခြင်းဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+walking-fern,walking fern,鞭葉蕨,,လမ်းလျှောက်ဖန်,,rec,general,phrase,,,0,False,2026-12-27
+walking-frame,walking frame,助行器,,လမ်းလျှောက်ရာတွင် အားပြုနိုင်သော ဘောင်,,rec,general,phrase,,,0,False,2026-12-27
+walking-leaf,walking leaf,葉䗛,,လမ်းလျှောက်တတ်သောအရွက်,ရွက်တိုက်ကောင်,rec,general,phrase,,,0,False,2026-12-27
+walking-leg,walking leg,步足,,လမ်းလျှောက်ရာတွင် အသုံးပြုသော ခြေထောက်,,rec,general,phrase,,,0,False,2026-12-27
+walking-papers,walking papers,解僱通知,,အလုပ်မှ ထုတ်ပယ်ကြောင်း စာရွက်စာတမ်းများ,,rec,general,phrase,,,0,False,2026-12-27
+walking-pneumonia,walking pneumonia,輕度肺炎,,ပုံမှန်လှုပ်ရှားသွားလာနိုင်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+walking-shoe,walking shoe,健走鞋,,လမ်းလျှောက်ရာတွင် သက်သောင့်သက်သာရှိစေရန် ဒီဇိုင်းထုတ်ထားသော ဖိနပ်,,rec,general,phrase,,,0,False,2026-12-27
+walking-stick,walking stick,手杖,,တောင်ဝှေး,,rec,general,phrase,,,0,False,2026-12-27
+walking-tour,walking tour,徒步旅行,,လမ်းလျှောက်လည်ပတ်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+walking-wounded,walking wounded,輕傷者,,ဒဏ်ရာရသော်လည်း လမ်းလျှောက်နိုင်သူများ,,rec,general,phrase,,,0,False,2026-12-27
 walkman,walkman,隨身聽,,နားကြပ်သုံးအိတ်ဆောင်ကက်ဆက်,နားကြပ်ကက်ဆက်,rec,general,,,,0,False,2026-12-19
 walkout,walkout,罷工,,ဆန္ဒပြသည့်အနေဖြင့် အလုပ်မှထွက်ခွာခြင်း,,rec,general,,,,0,False,2026-12-19
 walkover,walkover,輕易獲勝,,ပြိုင်ဘက်မရှိသောကြောင့် အနိုင်ရရှိမှု,,rec,general,,,,0,False,2026-12-19
 walkway,walkway,人行道,,စင်္ကြံ,လူသွားလမ်း,rec,general,,,,0,False,2026-12-19
 wall,wall,牆,,နရံ,တံတိုင်း;တံတိုင်းခတ်သည်;နံရံကာသည်;နံရံ;နံရံကာရံသည်,rec,general,,,,0,False,2026-12-19
-wall-chart,wall chart,,,နံရံကပ်ဇယား,,rec,general,phrase,,,0,False,2026-12-27
-wall-covering,wall covering,,,နံရံကပ်အလှဆင်ပစ္စည်း,,rec,general,phrase,,,0,False,2026-12-27
-wall-cress,wall cress,,,နံရံကပ်ပင်,,rec,general,phrase,,,0,False,2026-12-27
-wall-hanging,wall hanging,,,နံရံကပ်အလှဆင်ပစ္စည်း,,rec,general,phrase,,,0,False,2026-12-27
-wall-knot,wall knot,,,နံရံထုံး,,rec,general,phrase,,,0,False,2026-12-27
-wall-of-honor,wall of honor,,,ဂုဏ်ပြုမှတ်တမ်းများ ကပ်ထားသော နံရံ,,rec,general,phrase,,,0,False,2026-12-27
-wall-of-silence,wall of silence,,,ပတ်ဝန်းကျင်တစ်ခုလုံးမှ တိတ်ဆိတ်ငြိမ်သက်နေခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-wall-painting-2,wall painting,,,နံရံဆေးရေးပန်းချီ,,rec,general,phrase,,,0,False,2026-12-27
-wall-pass,wall pass,,,နံရံကိုဖြတ်သွားနိုင်သောစွမ်းရည်ရှိသူ,,rec,general,phrase,,,0,False,2026-12-27
-wall-plate,wall plate,,,နံရံတွင် တပ်ဆင်ထားသော ပစ္စည်းတစ်ခုအား ချိတ်ဆက်ရန်အသုံးပြုသည့် အပြား,,rec,general,phrase,,,0,False,2026-12-27
-wall-rock,wall rock,,,ကျောက်နံရံ,,rec,general,phrase,,,0,False,2026-12-27
-wall-rocket,wall rocket,,,နံရံကပ် ဒုံးပျံ,,rec,general,phrase,,,0,False,2026-12-27
-wall-rue,wall rue,,,နံရံတစ်ခုခုနဲ့ပတ်သက်သောလမ်းကြောင်း,သီးခြားအဓိပ္ပာယ်ဖွင့်ဆိုချက်မရှိပါ,rec,general,phrase,,,0,False,2026-12-27
-wall-sth-in-off,wall sth in/ off,,,နံရံကာရံခြင်း,နံရံဆောက်၍ပိတ်ခြင်း,rec,general,phrase,,,0,False,2026-12-27
-wall-sth-up,wall sth up,,,နံရံအုတ်တို့ဖြင့် ပိတ်ဆို့ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-wall-street,wall street,,,ဝေါလ်စထရိ,,rec,general,phrase,,,0,False,2026-12-27
-wall-tent,wall tent,,,လေးထောင့်ပုံသဏ္ဌာန်ရှိသော အမိုးနှင့် နံရံများပါသည့် တဲအမျိုးအစား,,rec,general,phrase,,,0,False,2026-12-27
-wall-unit,wall unit,,,နံရံကပ်ပစ္စည်းများထည့်ရန် အံဆွဲများ,စင်များပါသော ပရိဘောဂ,rec,general,phrase,,,0,False,2026-12-27
+wall-chart,wall chart,掛圖,,နံရံကပ်ဇယား,,rec,general,phrase,,,0,False,2026-12-27
+wall-covering,wall covering,壁紙,,နံရံကပ်အလှဆင်ပစ္စည်း,,rec,general,phrase,,,0,False,2026-12-27
+wall-cress,wall cress,南芥,,နံရံကပ်ပင်,,rec,general,phrase,,,0,False,2026-12-27
+wall-hanging,wall hanging,壁掛,,နံရံကပ်အလှဆင်ပစ္စည်း,,rec,general,phrase,,,0,False,2026-12-27
+wall-knot,wall knot,牆結,,နံရံထုံး,,rec,general,phrase,,,0,False,2026-12-27
+wall-of-honor,wall of honor,榮譽牆,,ဂုဏ်ပြုမှတ်တမ်းများ ကပ်ထားသော နံရံ,,rec,general,phrase,,,0,False,2026-12-27
+wall-of-silence,wall of silence,沉默之牆,,ပတ်ဝန်းကျင်တစ်ခုလုံးမှ တိတ်ဆိတ်ငြိမ်သက်နေခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+wall-painting-2,wall painting,壁畫,,နံရံဆေးရေးပန်းချီ,,rec,general,phrase,,,0,False,2026-12-27
+wall-pass,wall pass,撞牆式傳球,,နံရံကိုဖြတ်သွားနိုင်သောစွမ်းရည်ရှိသူ,,rec,general,phrase,,,0,False,2026-12-27
+wall-plate,wall plate,牆板,,နံရံတွင် တပ်ဆင်ထားသော ပစ္စည်းတစ်ခုအား ချိတ်ဆက်ရန်အသုံးပြုသည့် အပြား,,rec,general,phrase,,,0,False,2026-12-27
+wall-rock,wall rock,圍岩,,ကျောက်နံရံ,,rec,general,phrase,,,0,False,2026-12-27
+wall-rocket,wall rocket,二行芥,,နံရံကပ် ဒုံးပျံ,,rec,general,phrase,,,0,False,2026-12-27
+wall-rue,wall rue,牆鐵角蕨,,နံရံတစ်ခုခုနဲ့ပတ်သက်သောလမ်းကြောင်း,သီးခြားအဓိပ္ပာယ်ဖွင့်ဆိုချက်မရှိပါ,rec,general,phrase,,,0,False,2026-12-27
+wall-sth-in-off,wall sth in/ off,用牆圍起,,နံရံကာရံခြင်း,နံရံဆောက်၍ပိတ်ခြင်း,rec,general,phrase,,,0,False,2026-12-27
+wall-sth-up,wall sth up,用牆封起,,နံရံအုတ်တို့ဖြင့် ပိတ်ဆို့ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+wall-street,wall street,華爾街,,ဝေါလ်စထရိ,,rec,general,phrase,,,0,False,2026-12-27
+wall-tent,wall tent,牆式帳篷,,လေးထောင့်ပုံသဏ္ဌာန်ရှိသော အမိုးနှင့် နံရံများပါသည့် တဲအမျိုးအစား,,rec,general,phrase,,,0,False,2026-12-27
+wall-unit,wall unit,壁櫃,,နံရံကပ်ပစ္စည်းများထည့်ရန် အံဆွဲများ,စင်များပါသော ပရိဘောဂ,rec,general,phrase,,,0,False,2026-12-27
 wall-hung,wall-hung,壁掛式的,,နံရံတွင် ချိတ်ဆွဲထားသော,နံရံကပ်,rec,general,,,,0,False,2026-12-19
 wall-mounted,wall-mounted,壁掛的,,နံရံကပ်,နံရံတွင် တပ်ဆင်ထားသော,rec,general,,,,0,False,2026-12-19
 wall-painting,wall-painting,壁畫,,နံရံဆေးရေးပန်းချီ,,rec,general,,,,0,False,2026-12-19
 wall-to-wall,wall-to-wall,鋪滿整個地板的,,ခန်းလုံးပြည့်,၁ အဆက်မပြတ်;တောက်လျှောက်;အချိန်ပြည့်;နံရံမှနံရံထိအပြည့်ခင်းထားသော,rec,general,,,,0,False,2026-12-19
-walla-walla,walla walla,,,ဝါလာဝါလာ,,rec,general,phrase,,,0,False,2026-12-27
-wallabout-bay,wallabout bay,,,နယူးယောက်မြို့,,rec,general,phrase,,,0,False,2026-12-27
+walla-walla,walla walla,沃拉沃拉,,ဝါလာဝါလာ,,rec,general,phrase,,,0,False,2026-12-27
+wallabout-bay,wallabout bay,沃拉布特灣,,နယူးယောက်မြို့,,rec,general,phrase,,,0,False,2026-12-27
 wallaby,wallaby,沙袋鼠,,သားပိုက်ကောင်အငယ်စားမျိုး,ဝါလဘီ;အချို့ယုန်သာသာရှိသည်,rec,general,,,,0,False,2026-12-19
-wallace-s-line,wallace's line,,,ဝေါလေ့စ်မျဉ်း,,rec,general,phrase,,,0,False,2026-12-27
-wallace-alfred-russel,"wallace, alfred russel",,,ဝေါလေ့စ်,အဲလ်ဖရက် ရပ်ဆယ် - ဗြိတိသျှ သဘာဝပညာရှင်;စူးစမ်းရှာဖွေသူ;ဇီဝဗေဒပညာရှင်,rec,general,phrase,,,0,False,2026-12-27
-wallace-edgar,"wallace, edgar",,,အက်ဒ်ဂါ ဝေါလေ့စ်,,rec,general,phrase,,,0,False,2026-12-27
-wallace-george,"wallace, george",,,ဂျော့ ဝေါလေ့စ်,,rec,general,phrase,,,0,False,2026-12-27
-wallace-henry-a,"wallace, henry a.",,,ဟင်နရီ အေ ဝေါလေ့စ်,,rec,general,phrase,,,0,False,2026-12-27
-wallace-mike,"wallace, mike",,,မိုက် ဝေါလေ့စ်,,rec,general,phrase,,,0,False,2026-12-27
-wallace-sir-william,"wallace, sir william",,,ဆာ ဝီလီယံ ဝေါလေ့စ် သည် စကော့တလန်သူရဲကောင်းတစ်ဦးဖြစ်ပြီး ပထမ စကော့တလန်လွတ်လပ်ရေးစစ်ပွဲတွင် ထင်ရှားသော ခေါင်းဆောင်တစ်ဦးဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+wallace-s-line,wallace's line,華萊士線,,ဝေါလေ့စ်မျဉ်း,,rec,general,phrase,,,0,False,2026-12-27
+wallace-alfred-russel,"wallace, alfred russel",華萊士,,ဝေါလေ့စ်,အဲလ်ဖရက် ရပ်ဆယ် - ဗြိတိသျှ သဘာဝပညာရှင်;စူးစမ်းရှာဖွေသူ;ဇီဝဗေဒပညာရှင်,rec,general,phrase,,,0,False,2026-12-27
+wallace-edgar,"wallace, edgar",艾德加·華勒斯,,အက်ဒ်ဂါ ဝေါလေ့စ်,,rec,general,phrase,,,0,False,2026-12-27
+wallace-george,"wallace, george",喬治·華萊士,,ဂျော့ ဝေါလေ့စ်,,rec,general,phrase,,,0,False,2026-12-27
+wallace-henry-a,"wallace, henry a.",亨利·華萊士,,ဟင်နရီ အေ ဝေါလေ့စ်,,rec,general,phrase,,,0,False,2026-12-27
+wallace-mike,"wallace, mike",麥克·華勒斯,,မိုက် ဝေါလေ့စ်,,rec,general,phrase,,,0,False,2026-12-27
+wallace-sir-william,"wallace, sir william",威廉·華萊士,,ဆာ ဝီလီယံ ဝေါလေ့စ် သည် စကော့တလန်သူရဲကောင်းတစ်ဦးဖြစ်ပြီး ပထမ စကော့တလန်လွတ်လပ်ရေးစစ်ပွဲတွင် ထင်ရှားသော ခေါင်းဆောင်တစ်ဦးဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
 wallacean,wallacean,華萊士區的,,ဝေါလေ့စ်ဒေသနှင့်ဆိုင်သော,,rec,general,,,,0,False,2026-12-19
 wallachia,wallachia,瓦拉幾亞,,ဝါလက္ကီးယား,,rec,general,,,,0,False,2026-12-19
 wallachian,wallachian,瓦拉幾亞的,,ဗယ်လာချီယန်လူမျိုး,ဗယ်လာချီယန်ဆိုင်ရာ,rec,general,,,,0,False,2026-12-19
 wallah,wallah,從事某工作的人,,အိန္ဒိယအလုပ်သမား,…ဝါလားသူ,rec,general,,,,0,False,2026-12-19
 wallboard,wallboard,牆板,,နံရံကပ်ပြား,,rec,general,,,,0,False,2026-12-19
 wallcreeper,wallcreeper,紅翅旋壁雀,,နံရံတွင်ကပ်တွယ်သွားလာတတ်သောငှက်တစ်မျိုး,,rec,general,,,,0,False,2026-12-19
-walled-garden,walled garden,,,အခြားအသုံးပြုသူများအား ရရှိနိုင်သည့်အရာကို ထိန်းချုပ်ထားသည့် အွန်လိုင်းဝန်ဆောင်မှုတစ်ခု,,rec,general,phrase,,,0,False,2026-12-27
-wallenberg-raoul,"wallenberg, raoul",,,စီးပွားရေးလုပ်ငန်းရှင်,,rec,general,phrase,,,0,False,2026-12-27
-waller-fats,"waller, fats",,,ဖက်စ် ဝေါ်လာ,,rec,general,phrase,,,0,False,2026-12-27
+walled-garden,walled garden,圍牆花園,,အခြားအသုံးပြုသူများအား ရရှိနိုင်သည့်အရာကို ထိန်းချုပ်ထားသည့် အွန်လိုင်းဝန်ဆောင်မှုတစ်ခု,,rec,general,phrase,,,0,False,2026-12-27
+wallenberg-raoul,"wallenberg, raoul",瓦倫堡,,စီးပွားရေးလုပ်ငန်းရှင်,,rec,general,phrase,,,0,False,2026-12-27
+waller-fats,"waller, fats",法茲·沃勒,,ဖက်စ် ဝေါ်လာ,,rec,general,phrase,,,0,False,2026-12-27
 wallet,wallet,錢包,,ခေါက်ပိုက်ဆံအိတ်,ပိုက်ဆံအိတ်,rec,general,,,,0,False,2026-12-19
 walleye,walleye,鼓眼魚,,အမေရိကန်မြောက်ပိုင်းတွင်အများအပြားတွေ့ရသော မျက်လုံးအရောင်ဖျော့သော ငါးတစ်မျိုး,,rec,general,,,,0,False,2026-12-19
 wallflower,wallflower,壁花,,မွှေးသောလမ္မော်ရောင်,နီညိုရောင်ပန်းပွင့်သည့်ခြံအလှပန်း;ကရန်အတွဲမရှိသဖြင့်လည်းကောင်း,rec,general,,,,0,False,2026-12-19
 walling,walling,牆壁,,နံရံ,နံရံကာခြင်း;တံတိုင်းခတ်ခြင်း;တံတိုင်းခတ်နေ;အကာအဖြစ်အသုံးပြုသောပစ္စည်း;နံရံကာရံခြင်း,rec,general,,,,0,False,2026-12-19
 wallingford,wallingford,沃靈福德,,အင်္ဂလန်နိုင်ငံ,အောက်စဖို့ဒ်ရှိုင်ယာရှိ မြို့တစ်မြို့,rec,general,,,,0,False,2026-12-19
-wallis-and-futuna-islands,wallis and futuna islands,,,ဝါးလစ်နှင့် ဖူကျူနာကျွန်းများ,,rec,general,phrase,,,0,False,2026-12-27
+wallis-and-futuna-islands,wallis and futuna islands,瓦利斯和富圖納群島,,ဝါးလစ်နှင့် ဖူကျူနာကျွန်းများ,,rec,general,phrase,,,0,False,2026-12-27
 walloon,walloon,瓦隆人,,ဝါလွန်လူမျိုး ဘာသာစကား,ဝါလွန်လူမျိုးနှင့်ဆိုင်သော,rec,general,,,,0,False,2026-12-19
 wallop,wallop,猛擊,,ထိုးသည်,ရိုက်သည်;နှက်သည်;ထုသည်;အပြတ်အသတ်နိုင်သည်;အပြတ်တွယ်ထည့်လိုက်သည်;လက်သီးပြင်း;ပြင်းထန်စွာရိုက်သည်;ပြင်းထန်သောရိုက်ချက်,rec,general,,,,0,False,2026-12-19
 walloper,walloper,重擊者,,အဓိပ္ပါယ်မရှိသော သို့မဟုတ် မိုက်မဲသောလူ,,rec,general,,,,0,False,2026-12-19
 walloping,walloping,巨大的,,ရိုက်ခြင်း,နှက်ခြင်း;အပြတ်အသတ်ရှုံးပွဲ;အလွန်ကြီးမားသော;အင်မတန်ကြီးကျယ်သော;ပြင်းပြင်းထန်ထန်ရိုက်ပုတ်ခြင်း;ကြီးမားသောအောင်မြင်မှုရယူခြင်း,rec,general,,,,0,False,2026-12-19
-wallops-island,wallops island,,,အမေရိကန်ပြည်ထောင်စု,,rec,general,phrase,,,0,False,2026-12-27
+wallops-island,wallops island,瓦勒普斯島,,အမေရိကန်ပြည်ထောင်စု,,rec,general,phrase,,,0,False,2026-12-27
 wallow,wallow,打滾,,အိုင်လူးသည်,ရွှံ့လူးသည်;ရေဆော့သည်;တစ်စုံတစ်ခု၌သာယာနေသည်;လူးလှိမ့်ပျော်မြူးခြင်း;ကစားခြင်း;ရွှံ့ဗွက်ထဲတွင် လူးလွန့်ခြင်း;ခံစားခြင်း;နစ်မြုပ်နေခြင်း;လူးလွန့်ခြင်း;ရွှံ့ဗွက်;ပျော်မွေ့ရာ,rec,general,,,,0,False,2026-12-19
-wallowa-mountains,wallowa mountains,,,အမေရိကန်ပြည်ထောင်စု,,rec,general,phrase,,,0,False,2026-12-27
+wallowa-mountains,wallowa mountains,瓦洛厄山脈,,အမေရိကန်ပြည်ထောင်စု,,rec,general,phrase,,,0,False,2026-12-27
 wallpaper,wallpaper,壁紙,,နံရံကပ်ပန်းပြောက်စက္ကူ,ယင်းစက္ကူဖြင့်နံရံကပ်သည်;နံရံကပ်စက္ကူ;နံရံကပ်စက္ကူကပ်သည်,rec,general,,,,0,False,2026-12-19
 wallpepper,wallpepper,苔景天,,နံရံကပ်စက္ကူ,နံရံကပ်စက္ကူကပ်သည်,rec,general,,,,0,False,2026-12-19
-walls-have-ears,walls have ears,,,နံရံမှာ နားရှိတယ်,,rec,general,phrase,,,0,False,2026-12-27
+walls-have-ears,walls have ears,隔牆有耳,,နံရံမှာ နားရှိတယ်,,rec,general,phrase,,,0,False,2026-12-27
 wally,wally,笨蛋,,ငတုံး,လူမိုက်;လူအ,rec,general,,,,0,False,2026-12-19
 wallyball,wallyball,牆壁排球,,နံရံကိုပါ အသုံးပြုခွင့်ရှိသော ဘော်လီဘောကစားနည်းတစ်မျိုး,,rec,general,,,,0,False,2026-12-19
 walnut,walnut,胡桃,,သစ်ကြားသီး,သစ်ကြားပင်;ပရဘောဂလုပ်ရသောသစ်ကြားအသား,rec,general,,,,0,False,2026-12-19
-walnut-creek,walnut creek,,,အမေရိကန်ပြည်ထောင်စု,ကယ်လီဖိုးနီးယားပြည်နယ်ရှိ မြို့တစ်မြို့,rec,general,phrase,,,0,False,2026-12-27
-walpole-horace,"walpole, horace",,,ဟိုရေး ဝါလ်ပို - အင်္ဂလိပ် စာရေးဆရာ,အနုပညာရှင်,rec,general,phrase,,,0,False,2026-12-27
-walpole-sir-hugh,"walpole, sir hugh",,,ဆာဟျူး ဝေါလ်ပို သည် အင်္ဂလိပ်စာရေးဆရာဖြစ်ပြီး ဝတ္ထုများ,,rec,general,phrase,,,0,False,2026-12-27
-walpole-sir-robert,"walpole, sir robert",,,ဆာ ရောဘတ် ဝေါ်လ်ပို သည် ဗြိတိသျှနိုင်ငံရေးသမားနှင့် ဝန်ကြီးချုပ်ဖြစ်ပြီး ဗြိတိန်နိုင်ငံ၏ ပထမဆုံး ဝန်ကြီးချုပ်အဖြစ် မှတ်ယူကြသည်,,rec,general,phrase,,,0,False,2026-12-27
-walpurgis-night,walpurgis night,,,Saint Walpurga ပွဲတော်ည,,rec,general,phrase,,,0,False,2026-12-27
+walnut-creek,walnut creek,核桃溪,,အမေရိကန်ပြည်ထောင်စု,ကယ်လီဖိုးနီးယားပြည်နယ်ရှိ မြို့တစ်မြို့,rec,general,phrase,,,0,False,2026-12-27
+walpole-horace,"walpole, horace",何瑞斯·沃波爾,,ဟိုရေး ဝါလ်ပို - အင်္ဂလိပ် စာရေးဆရာ,အနုပညာရှင်,rec,general,phrase,,,0,False,2026-12-27
+walpole-sir-hugh,"walpole, sir hugh",休·沃波爾,,ဆာဟျူး ဝေါလ်ပို သည် အင်္ဂလိပ်စာရေးဆရာဖြစ်ပြီး ဝတ္ထုများ,,rec,general,phrase,,,0,False,2026-12-27
+walpole-sir-robert,"walpole, sir robert",羅伯特·沃波爾,,ဆာ ရောဘတ် ဝေါ်လ်ပို သည် ဗြိတိသျှနိုင်ငံရေးသမားနှင့် ဝန်ကြီးချုပ်ဖြစ်ပြီး ဗြိတိန်နိုင်ငံ၏ ပထမဆုံး ဝန်ကြီးချုပ်အဖြစ် မှတ်ယူကြသည်,,rec,general,phrase,,,0,False,2026-12-27
+walpurgis-night,walpurgis night,沃普爾吉斯之夜,,Saint Walpurga ပွဲတော်ည,,rec,general,phrase,,,0,False,2026-12-27
 walpurgisnacht,walpurgisnacht,沃爾普吉斯之夜,,ဝါလ်ပါဂစ်ည,,rec,general,,,,0,False,2026-12-19
-walras-law,walras' law,,,ဝါးလ်ရားစ် စီးပွားရေးနိယာမ,,rec,general,phrase,,,0,False,2026-12-27
+walras-law,walras' law,瓦爾拉斯法則,,ဝါးလ်ရားစ် စီးပွားရေးနိယာမ,,rec,general,phrase,,,0,False,2026-12-27
 walrus,walrus,海象,,အာတိတ်ဒေသပင်လယ်နေအစွယ်ရှိသောပင်လယ်ဖျံကြီးမျိုး,,rec,general,,,,0,False,2026-12-19
-walrus-moustache,walrus moustache,,,ဝါးလ်ရပ်စ်မုတ်ဆိတ်,,rec,general,phrase,,,0,False,2026-12-27
-walrus-mustache,walrus mustache,,,ဝါးလ်ရပ်စ်မုတ်ဆိတ်,,rec,general,phrase,,,0,False,2026-12-27
+walrus-mustache,walrus mustache,海象鬍,,ဝါးလ်ရပ်စ်မုတ်ဆိတ်,,rec,general,phrase,,,0,False,2026-12-27
 walsall,walsall,沃爾索爾,,အင်္ဂလန်နိုင်ငံ,,rec,general,,,,0,False,2026-12-19
-walter-mitty,walter mitty,,,အတွေးနယ်ချဲ့လွန်ပြီး စိတ်ကူးယဉ်ကမ္ဘာထဲတွင် အမြဲပျော်မွေ့နေတတ်သူ,,rec,general,phrase,,,0,False,2026-12-27
-walters-barbara,"walters, barbara",,,အမေရိကန် ရုပ်မြင်သံကြား ဂျာနယ်လစ်,စာရေးဆရာနှင့် တင်ဆက်သူတစ်ဦးဖြစ်သည်,rec,general,phrase,,,0,False,2026-12-27
+walter-mitty,walter mitty,白日夢者,,အတွေးနယ်ချဲ့လွန်ပြီး စိတ်ကူးယဉ်ကမ္ဘာထဲတွင် အမြဲပျော်မွေ့နေတတ်သူ,,rec,general,phrase,,,0,False,2026-12-27
+walters-barbara,"walters, barbara",芭芭拉·華特斯,,အမေရိကန် ရုပ်မြင်သံကြား ဂျာနယ်လစ်,စာရေးဆရာနှင့် တင်ဆက်သူတစ်ဦးဖြစ်သည်,rec,general,phrase,,,0,False,2026-12-27
 waltham,waltham,沃爾瑟姆,,ဝေါလ်သမ်,,rec,general,,,,0,False,2026-12-19
-walton-ernest,"walton, ernest",,,ဝေါ်လ်တန်,အားနက်စ်,rec,general,phrase,,,0,False,2026-12-27
-walton-izaak,"walton, izaak",,,အိုက်ဆက် ဝေါ်လ်တန် သည် အင်္ဂလိပ်စာရေးဆရာဖြစ်ပြီး The Compleat Angler ၏စာရေးဆရာအဖြစ်လူသိအများဆုံးဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
-walton-sam,"walton, sam",,,ဆမ် ဝယ်လ်တန်,,rec,general,phrase,,,0,False,2026-12-27
+walton-ernest,"walton, ernest",歐尼斯特·沃爾頓,,ဝေါ်လ်တန်,အားနက်စ်,rec,general,phrase,,,0,False,2026-12-27
+walton-izaak,"walton, izaak",艾薩克·沃爾頓,,အိုက်ဆက် ဝေါ်လ်တန် သည် အင်္ဂလိပ်စာရေးဆရာဖြစ်ပြီး The Compleat Angler ၏စာရေးဆရာအဖြစ်လူသိအများဆုံးဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+walton-sam,"walton, sam",山姆·沃爾頓,,ဆမ် ဝယ်လ်တန်,,rec,general,phrase,,,0,False,2026-12-27
 waltz,waltz,華爾滋,,ငြိမ့်ညောင်းစွာကရသောစုံတွဲအက,ဝေါ့ဇ်အက;ယင်းတီးလုံး;ဝေါ့ဇ်အကကသည်;တစ်ကန့်တွင်ရိုက်ချက်သုံးချက်ပါသည်;ခပ်မြူးမြူးဆောင့်ကြွားကြွား…သည်;ဝေါ့လ်ဇ် အက;သုံးစည်း ဝါးဖြင့် တီးသော တေးဂီတ;ဝေါ့လ်ဇ် အက ကသည်,rec,general,,,,0,False,2026-12-19
-waltz-off-with-sth,waltz off with sth,,,အလွယ်တကူ ရယူသွားသည်,,rec,general,phrase,,,0,False,2026-12-27
+waltz-off-with-sth,waltz off with sth,輕鬆贏走,,အလွယ်တကူ ရယူသွားသည်,,rec,general,phrase,,,0,False,2026-12-27
 waltzer,waltzer,華爾滋舞者,,ပျော်ပွဲစားရုံများတွင် စီးရသော လျှပ်စစ်လှည့်စက်တစ်ခု,,rec,general,,,,0,False,2026-12-19
-walvis-bay,walvis bay,,,ဝေါလ်ဗစ်ပင်လယ်အော်,,rec,general,phrase,,,0,False,2026-12-27
+walvis-bay,walvis bay,鯨灣港,,ဝေါလ်ဗစ်ပင်လယ်အော်,,rec,general,phrase,,,0,False,2026-12-27
 wampanoag,wampanoag,萬帕諾亞格人,,ဝမ်ပနိုအဂ် လူမျိုး,,rec,general,,,,0,False,2026-12-19
 wampum,wampum,貝殼串珠,,ယင်းတို့ကို အလှဆင်ရန်,,rec,general,,,,0,False,2026-12-19
 wan,wan,蒼白的,,လူမမာရုပ်ပေါက်နေသော,လဆုတ်;ကိုယ်စိတ်ညိှုးလျပုံပေါက်သော;ဆောင်းနံနက်၏မှိန်ဖျော့ဖျော့အလင်းရောင်;ကျယ်ပြန့်သောဧရိယာကွန်ယက်,rec,general,,,,0,False,2026-12-19
-wanamaker-john,"wanamaker, john",,,ဂျွန် ဝါနာမေကာ,,rec,general,phrase,,,0,False,2026-12-27
+wanamaker-john,"wanamaker, john",約翰·沃納梅克,,ဂျွန် ဝါနာမေကာ,,rec,general,phrase,,,0,False,2026-12-27
 wananchi,wananchi,人民,,နိုင်ငံသားများ,,rec,general,,,,0,False,2026-12-19
 wand,wand,魔杖,,မျက်လှည့်ဆရာသို့နတ်သမီးကိုင်သောတုတ်တံ,ဆေးကြိမ်လုံး;ကြိမ်စကြာ,rec,general,,,,0,False,2026-12-19
 wander,wander,漫遊,,လှည့်လည်သွားလာသည်,ခြေဦးတည့်ရာသွားသည်;လမ်းလွှဲသွားသည်;ဟိုနားသည်နားလျှောက်သွားခြင်း;ရည်ရွယ်ချက်မရှိ လျှောက်သွား;လှည့်လည်သွားလာသည်;လျှောက်လည်ခြင်း,rec,general,,,,0,False,2026-12-19
 wanderer,wanderer,流浪者,,တစ်နေရာတည်းတွင်အတည်တကျမနေဘဲလှည့်လည်သွားလာနေထိုင်သူ,အကြောင်းမဲ့ လှည့်လည်သွားလာသူ;တည်နေစရာမရှိသူ,rec,general,,,,0,False,2026-12-19
-wandering-albatross,wandering albatross,,,လှည့်လည်ကျက်စားသော အယ်လ်ဘထရော့စ်ငှက်,,rec,general,phrase,,,0,False,2026-12-27
-wandering-jew,wandering jew,,,ဂျူးလူမျိုးများ အမြဲတမ်းနေရာမရှိဘဲ လှည့်လည်နေထိုင်ရသည့် ဒဏ္ဍာရီထဲကလူ,,rec,general,phrase,,,0,False,2026-12-27
+wandering-albatross,wandering albatross,漂泊信天翁,,လှည့်လည်ကျက်စားသော အယ်လ်ဘထရော့စ်ငှက်,,rec,general,phrase,,,0,False,2026-12-27
+wandering-jew,wandering jew,流浪的猶太人,,ဂျူးလူမျိုးများ အမြဲတမ်းနေရာမရှိဘဲ လှည့်လည်နေထိုင်ရသည့် ဒဏ္ဍာရီထဲကလူ,,rec,general,phrase,,,0,False,2026-12-27
 wanderjahr,wanderjahr,遊學年,,အလေ့အကျင့်ရရန် ခရီးထွက်ခြင်း အလုပ်သင်ခရီးထွက်ခြင်း,,rec,general,,,,0,False,2026-12-19
 wanderlust,wanderlust,旅遊癖,,ခရီးမထွက်ရမနေနိုင်သောဆန္ဒ,ခရီးသွားလိုစိတ်ပြင်းပြခြင်း,rec,general,,,,0,False,2026-12-19
 wanderoo,wanderoo,獅尾猴,,အိန္ဒိယတောင်ပိုင်းနှင့် သီရိလင်္ကာတို့တွင် တွေ့ရသော မျောက်တစ်မျိုး,,rec,general,,,,0,False,2026-12-19
 wandervogel,wandervogel,候鳥運動,,ဂျာမနီတွင် ၁၉ရာစုနှောင်းပိုင်း၌ စတင်ပေါ်ပေါက်ခဲ့သော လူငယ်လှုပ်ရှားမှုအဖွဲ့ဝင်တစ်ဦး,,rec,general,,,,0,False,2026-12-19
 wane,wane,衰退,,တဖြည်းဖြည်း သေးငယ် သို့မဟုတ် အားနည်း သို့မဟုတ် အရေးမပါလာ,ဆုတ်ယုတ်ခြင်း;တဖြည်းဖြည်း သေးငယ်;အားနည်း;အရေးမပါလာ;အရေးမပါလာခြင်း,rec,general,,,,0,False,2026-12-19
-wang-an,"wang, an",,,ဝမ်အန်း,,rec,general,phrase,,,0,False,2026-12-27
+wang-an,"wang, an",王安,,ဝမ်အန်း,,rec,general,phrase,,,0,False,2026-12-27
 wangle,wangle,設法得到,,ကလိမ်ကကျစ်လုပ်သည်,လိမ်လည်လှည့်ဖြားသည်;ကလိမ်ကကျစ်လုပ်ခြင်း,rec,general,,,,0,False,2026-12-19
 wank,wank,自慰（粗俗）,,အာသာဖြေသည်,အာသာဖြေခြင်း,rec,general,,,,0,False,2026-12-19
-wankel-engine,wankel engine,,,ဝန်ကဲလ် အင်ဂျင်,,rec,general,phrase,,,0,False,2026-12-27
+wankel-engine,wankel engine,汪克爾引擎,,ဝန်ကဲလ် အင်ဂျင်,,rec,general,phrase,,,0,False,2026-12-27
 wanker,wanker,混蛋（粗俗）,,အသုံးမကျသူ,တုံးအသောသူ,rec,general,,,,0,False,2026-12-19
 wankery,wankery,自命不凡（粗俗）,,အပြုအမူများ,,rec,general,,,,0,False,2026-12-19
 wanky,wanky,做作的（粗俗）,,အရည်အသွေးညံ့သော,တန်ဖိုးမရှိသော,rec,general,,,,0,False,2026-12-19
 wanly,wanly,蒼白地,,ညိှုးလျလျ,ယဲ့ယဲ့;အားနည်းစွာ;မကျန်းမမာဖြစ်ဟန်ဖြင့်,rec,general,,,,0,False,2026-12-19
 wannabe,wannabe,想成為某人的人,,တစ်စုံတစ်ဦး သို့မဟုတ် တစ်စုံတစ်ခုဖြစ်ရန် အလွန်အမင်းဆန္ဒရှိသူ,,rec,general,,,,0,False,2026-12-19
 want,want,想要,,ရချင်သည်,ဆန္ဒရှိသည်;လိုချင်သည်;လိုလားတောင့်တသည်;……..ချင်သည်;လိုအပ်ချက်,rec,general,,,,0,False,2026-12-19
-want-ad,want ad,,,အလုပ်ခေါ်စာ,ကြော်ငြာထည့်သွင်းခြင်း,rec,general,phrase,,,0,False,2026-12-27
-want-list,want list,,,လိုချင်သောပစ္စည်းများစာရင်း,,rec,general,phrase,,,0,False,2026-12-27
+want-ad,want ad,分類廣告,,အလုပ်ခေါ်စာ,ကြော်ငြာထည့်သွင်းခြင်း,rec,general,phrase,,,0,False,2026-12-27
+want-list,want list,需求清單,,လိုချင်သောပစ္စည်းများစာရင်း,,rec,general,phrase,,,0,False,2026-12-27
 wantaway,wantaway,想轉隊的,,မိမိနေရာ အသင်းအဖွဲ့မှ ထွက်ခွာလိုသောဆန္ဒ ပြင်းပြနေသော,,rec,general,,,,0,False,2026-12-19
 wanton,wanton,肆意的,,ရည်ရွယ်ချက်ရှိရှိ ရက်စက်ကြမ်းကြုတ်သော,အကြောင်းမဲ့သက်သက်ဖြစ်သော;ထင်သလိုပြုမူသော;ထင်သလိုပြုမူသူ;ထင်သလိုပြုမူသည်,rec,general,,,,0,False,2026-12-19
 wantonly,wantonly,肆意地,,ရည်ရွယ်ချက်ရှိရှိနဲ့,ရက်ရက်စက်စက်;ပျက်စီးစေလိုသောစိတ်ဖြင့်,rec,general,,,,0,False,2026-12-19
 wap,wap,無線應用協議,,ကြိုးမဲ့ဆက်သွယ်ရေး ပရိုတိုကော ဆိုသည်မှာ မိုဘိုင်းလ်ဖုန်းများ သို့မဟုတ် အခြားကြိုးမဲ့ထုတ်ကုန်များကဲ့သို့ ကြိုးမဲ့ကိရိယာများကို အင်တာနက်အချက်အလက်နှင့် ဝန်ဆောင်မှုများရယူရန် ခွင့်ပြုသည့် နည်းပညာဆိုင်ရာသတ်မှတ်ချက်ဖြစ်သည်,,rec,general,,,,0,False,2026-12-19
 wapentake,wapentake,百戶區,,ရှေး အင်္ဂလန်ပြည်မြောက်ပိုင်း၌ ခရိုင်ငယ်တစ်ခရိုင်,,rec,general,,,,0,False,2026-12-19
 wapiti,wapiti,美洲赤鹿,,အမေရိကန်မြောက်ပိုင်းနှင့် အရှေ့အာရှဒေသများတွင် တွေ့ရသော ကြီးမားသည့်သမင်အမျိုးအစား,,rec,general,,,,0,False,2026-12-19
-wapsipinicon-river,wapsipinicon river,,,အမေရိကန်ပြည်ထောင်စု,အိုင်အိုဝါပြည်နယ်တွင်တည်ရှိသောမြစ်,rec,general,phrase,,,0,False,2026-12-27
+wapsipinicon-river,wapsipinicon river,瓦普西皮尼康河,,အမေရိကန်ပြည်ထောင်စု,အိုင်အိုဝါပြည်နယ်တွင်တည်ရှိသောမြစ်,rec,general,phrase,,,0,False,2026-12-27
 waqf,waqf,瓦合甫,,ဒါနပြုထားသောပစ္စည်း,,rec,general,,,,0,False,2026-12-19
 war,war,戰爭,,စစ်,စစ်ပွဲ;စစ်ဖြစ်ချိန်;တိုက်ဖျက်ချေမှုန်းရေး;စစ်တိုက်သည်,rec,general,existing,,,0,False,2026-12-06
-war-baby,war baby,,,စစ်ပြီးခေတ်ကာလတွင် မွေးဖွားလာသော ကလေးငယ်,,rec,general,phrase,,,0,False,2026-12-27
-war-bride,war bride,,,စစ်ပွဲအတွင်း နိုင်ငံခြားသားစစ်သားများနှင့် လက်ထပ်ခဲ့သော အမျိုးသမီး,,rec,general,phrase,,,0,False,2026-12-27
-war-chest,war chest,,,စစ်အတွက်သီးသန့်စုဆောင်းထားသောငွေကြေး,,rec,general,phrase,,,0,False,2026-12-27
-war-college,war college,,,စစ်ကောလိပ်,,rec,general,phrase,,,0,False,2026-12-27
-war-correspondent,war correspondent,,,စစ်မြေပြင်သတင်းထောက်,,rec,general,phrase,,,0,False,2026-12-27
-war-crime,war crime,,,စစ်ရာဇဝတ်မှု,,rec,general,phrase,,,0,False,2026-12-27
-war-criminal,war criminal,,,စစ်ရာဇဝတ်ကောင်,,rec,general,phrase,,,0,False,2026-12-27
-war-cry,war cry,,,စစ်ကြွေးကြော်သံ,,rec,general,phrase,,,0,False,2026-12-27
-war-dance-2,war dance,,,စစ်ပွဲ အက,,rec,general,phrase,,,0,False,2026-12-27
-war-dialer,war dialer,,,လုံခြုံရေးအားနည်းချက်များကိုရှာဖွေရန်ဖုန်းနံပါတ်များစွာကိုအလိုအလျောက်ခေါ်ဆိုရန်အသုံးပြုသောကွန်ပျူတာပရိုဂရမ်တစ်ခု,,rec,general,phrase,,,0,False,2026-12-27
-war-drum,war drum,,,စစ်ဗုံ,စစ်ပွဲတွင် အသုံးပြုသော ဗုံ,rec,general,phrase,,,0,False,2026-12-27
-war-game,war game,,,စစ်ရေးလေ့ကျင့်ခန်း,,rec,general,phrase,,,0,False,2026-12-27
-war-machine,war machine,,,စစ်ရေးစက်ယန္တရား,စစ်ရေးအင်အားစု,rec,general,phrase,,,0,False,2026-12-27
-war-memorial,war memorial,,,စစ်ပွဲအထိမ်းအမှတ်အဆောက်အအုံ,,rec,general,phrase,,,0,False,2026-12-27
-war-of-1812,war of 1812,,,၁၈၁၂ ခုနှစ် စစ်ပွဲ,,rec,general,phrase,,,0,False,2026-12-27
-war-poet,war poet,,,စစ်ပွဲအကြောင်းရေးသားသော ကဗျာဆရာ,,rec,general,phrase,,,0,False,2026-12-27
-war-room,war room,,,စစ်ဆင်ရေးခန်းမ,,rec,general,phrase,,,0,False,2026-12-27
-war-widow,war widow,,,စစ်ပွဲကြောင့် ခင်ပွန်းသေဆုံးသော မုဆိုးမ,,rec,general,phrase,,,0,False,2026-12-27
-war-widower,war widower,,,စစ်ပွဲကြောင့် မုဆိုးဖိုဖြစ်သူ,,rec,general,phrase,,,0,False,2026-12-27
-war-zone,war zone,,,စစ်မြေပြင်,စစ်ဖြစ်ပွားရာဒေသ,rec,general,phrase,,,0,False,2026-12-27
+war-baby,war baby,戰爭嬰兒,,စစ်ပြီးခေတ်ကာလတွင် မွေးဖွားလာသော ကလေးငယ်,,rec,general,phrase,,,0,False,2026-12-27
+war-bride,war bride,戰爭新娘,,စစ်ပွဲအတွင်း နိုင်ငံခြားသားစစ်သားများနှင့် လက်ထပ်ခဲ့သော အမျိုးသမီး,,rec,general,phrase,,,0,False,2026-12-27
+war-chest,war chest,戰備基金,,စစ်အတွက်သီးသန့်စုဆောင်းထားသောငွေကြေး,,rec,general,phrase,,,0,False,2026-12-27
+war-college,war college,戰爭學院,,စစ်ကောလိပ်,,rec,general,phrase,,,0,False,2026-12-27
+war-correspondent,war correspondent,戰地記者,,စစ်မြေပြင်သတင်းထောက်,,rec,general,phrase,,,0,False,2026-12-27
+war-crime,war crime,戰爭罪,,စစ်ရာဇဝတ်မှု,,rec,general,phrase,,,0,False,2026-12-27
+war-criminal,war criminal,戰犯,,စစ်ရာဇဝတ်ကောင်,,rec,general,phrase,,,0,False,2026-12-27
+war-cry,war cry,戰吼,,စစ်ကြွေးကြော်သံ,,rec,general,phrase,,,0,False,2026-12-27
+war-dance-2,war dance,戰舞,,စစ်ပွဲ အက,,rec,general,phrase,,,0,False,2026-12-27
+war-dialer,war dialer,戰爭撥號器,,လုံခြုံရေးအားနည်းချက်များကိုရှာဖွေရန်ဖုန်းနံပါတ်များစွာကိုအလိုအလျောက်ခေါ်ဆိုရန်အသုံးပြုသောကွန်ပျူတာပရိုဂရမ်တစ်ခု,,rec,general,phrase,,,0,False,2026-12-27
+war-drum,war drum,戰鼓,,စစ်ဗုံ,စစ်ပွဲတွင် အသုံးပြုသော ဗုံ,rec,general,phrase,,,0,False,2026-12-27
+war-game,war game,兵棋推演,,စစ်ရေးလေ့ကျင့်ခန်း,,rec,general,phrase,,,0,False,2026-12-27
+war-machine,war machine,戰爭機器,,စစ်ရေးစက်ယန္တရား,စစ်ရေးအင်အားစု,rec,general,phrase,,,0,False,2026-12-27
+war-memorial,war memorial,戰爭紀念碑,,စစ်ပွဲအထိမ်းအမှတ်အဆောက်အအုံ,,rec,general,phrase,,,0,False,2026-12-27
+war-of-1812,war of 1812,1812 年戰爭,,၁၈၁၂ ခုနှစ် စစ်ပွဲ,,rec,general,phrase,,,0,False,2026-12-27
+war-poet,war poet,戰爭詩人,,စစ်ပွဲအကြောင်းရေးသားသော ကဗျာဆရာ,,rec,general,phrase,,,0,False,2026-12-27
+war-room,war room,作戰室,,စစ်ဆင်ရေးခန်းမ,,rec,general,phrase,,,0,False,2026-12-27
+war-widow,war widow,戰爭寡婦,,စစ်ပွဲကြောင့် ခင်ပွန်းသေဆုံးသော မုဆိုးမ,,rec,general,phrase,,,0,False,2026-12-27
+war-widower,war widower,戰爭鰥夫,,စစ်ပွဲကြောင့် မုဆိုးဖိုဖြစ်သူ,,rec,general,phrase,,,0,False,2026-12-27
+war-zone,war zone,戰區,,စစ်မြေပြင်,စစ်ဖြစ်ပွားရာဒေသ,rec,general,phrase,,,0,False,2026-12-27
 war-dance,war-dance,戰舞,,စစ်ရေးပြပွဲ,စစ်ပွဲအက,rec,general,,,,0,False,2026-12-19
 war-torn,war-torn,飽受戰火的,,စစ်ဒဏ်ခံရသော,စစ်ကြောင့်ပျက်စီးနေသော,rec,general,,,,0,False,2026-12-19
 war-weary,war-weary,厭戰的,,စစ်မက်ကြောင့်ပင်ပန်းနွမ်းနယ်သော,စစ်ဒဏ်ကြောင့် စိတ်ပျက်အားလျော့သော,rec,general,,,,0,False,2026-12-19
 warbird,warbird,老式戰機,,စစ်အသုံးပြုရန်ပြင်ဆင်ထားသော ခေတ်ဟောင်းလေယာဉ်,,rec,general,,,,0,False,2026-12-19
 warble,warble,鳴囀,,အသံမျိုးစုံဖြင့် သီဆိုသည်,အသံမျိုးစုံဖြင့် သီဆိုသံ,rec,general,,,,0,False,2026-12-19
-warble-fly,warble fly,,,နွားနောက်ကျောတွင် အုချသော ယင်ကောင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+warble-fly,warble fly,牛皮蠅,,နွားနောက်ကျောတွင် အုချသော ယင်ကောင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
 warbler,warbler,鶯,,တေးဆိုငှက်,တေးသီငှက်;အဆိုကောင်းသောငှက်ငယ်တစ်မျိုး,rec,general,,,,0,False,2026-12-19
 warblog,warblog,戰爭部落格,,စစ်ပွဲအကြောင်းရေးသားထားသော ဘလော့ဂ်,,rec,general,,,,0,False,2026-12-19
-warburg-otto-heinrich,"warburg, otto heinrich",,,အော့တို ဟိန်းရစ် ဝါဘတ်,,rec,general,phrase,,,0,False,2026-12-27
+warburg-otto-heinrich,"warburg, otto heinrich",瓦爾堡,,အော့တို ဟိန်းရစ် ဝါဘတ်,,rec,general,phrase,,,0,False,2026-12-27
 ward,ward,病房,,လူနာဆောင်,ရပ်ကွက်;စောင့်ရှောက်ခြင်းခံရသူ;အခန်း;ရှောင်ဖယ်;ကာကွယ်,rec,general,,,,0,False,2026-12-19
-ward-heeler,ward heeler,,,ရပ်ကွက်အတွင်း နိုင်ငံရေးအာဏာရအောင် စည်းရုံးလှုံ့ဆော်ပေးသူ,,rec,general,phrase,,,0,False,2026-12-27
-ward-montgomery,"ward, montgomery",,,မွန်ဂိုမာရီဝတ်,,rec,general,phrase,,,0,False,2026-12-27
+ward-heeler,ward heeler,政黨走狗,,ရပ်ကွက်အတွင်း နိုင်ငံရေးအာဏာရအောင် စည်းရုံးလှုံ့ဆော်ပေးသူ,,rec,general,phrase,,,0,False,2026-12-27
+ward-montgomery,"ward, montgomery",蒙哥馬利·沃德,,မွန်ဂိုမာရီဝတ်,,rec,general,phrase,,,0,False,2026-12-27
 warden,warden,看守人,,ကြီးကြပ်ကွပ်ကဲသူ,အဆောင်မှူး;ထောင်ကြပ်;ဝါဒါ;အဆောင်မူး;အကျဉ်းထောင်မှူး,rec,general,,,,0,False,2026-12-19
 warder,warder,獄卒,,ထောင်ကြပ်,အကျဉ်းထောင်မှူး;ထောင်ဝန်ထမ်း,rec,general,,,,0,False,2026-12-19
 wardrobe,wardrobe,衣櫃,,အဝတ်ဗီရိုကြီး,အဝတ်ထားရန်ဗီရို,rec,general,,,,0,False,2026-12-19
-wardrobe-malfunction,wardrobe malfunction,,,အဝတ်အစား ချွတ်ယွင်းမှု,,rec,general,phrase,,,0,False,2026-12-27
-wardrobe-mistress,wardrobe mistress,,,ဇာတ်ရုံ,,rec,general,phrase,,,0,False,2026-12-27
-wardrobe-trunk,wardrobe trunk,,,အဝတ်အစားထည့်ရန် အံဝှက်များပါသော ခရီးဆောင်သေတ္တာ,,rec,general,phrase,,,0,False,2026-12-27
+wardrobe-malfunction,wardrobe malfunction,走光,,အဝတ်အစား ချွတ်ယွင်းမှု,,rec,general,phrase,,,0,False,2026-12-27
+wardrobe-mistress,wardrobe mistress,服裝管理員,,ဇာတ်ရုံ,,rec,general,phrase,,,0,False,2026-12-27
+wardrobe-trunk,wardrobe trunk,衣箱,,အဝတ်အစားထည့်ရန် အံဝှက်များပါသော ခရီးဆောင်သေတ္တာ,,rec,general,phrase,,,0,False,2026-12-27
 wardroom,wardroom,軍官起居艙,,စစ်သင်္ဘောတွင် အရာရှိများရိပ်သာ အဖြစ် သုံးသော အကန့်,,rec,general,,,,0,False,2026-12-19
 ware,ware,器皿,,ကုန်ပစ္စည်း,ပစ္စည်း;ထည်;သတိထားသည်;သိရှိသည်,rec,general,,,,0,False,2026-12-19
 warehouse,warehouse,倉庫,,ကုန်လှောင်ရုံ,ကုန်လှောင်ရုံတွင်သိုလှောင်သည်,rec,general,,,,0,False,2026-12-19
-warehouse-club,warehouse club,,,ဂိုဒေါင်ကလပ်,,rec,general,phrase,,,0,False,2026-12-27
+warehouse-club,warehouse club,倉儲會員店,,ဂိုဒေါင်ကလပ်,,rec,general,phrase,,,0,False,2026-12-27
 warehouseman,warehouseman,倉庫管理員,,ဂိုဒေါင်ဝန်ထမ်း,ဂိုဒေါင်မှူး,rec,general,,,,0,False,2026-12-19
 warez,warez,盜版軟體,,မူပိုင်ခွင့်ရှိသောဆော့ဖ်ဝဲလ်ကို တရားမဝင်ကူးယူဖြန့်ချိခြင်း,,rec,general,,,,0,False,2026-12-19
 warfare,warfare,戰爭,,စစ်ရေး,စစ်ဆင်ရေး;စစ်ပွဲ,rec,general,,,,0,False,2026-12-19
@@ -100767,20 +100762,20 @@ warfarin,warfarin,華法林,,သွေးခဲခြင်းကို ကာ�
 warfighter,warfighter,作戰人員,,စစ်မှုထမ်း,စစ်သည်,rec,general,,,,0,False,2026-12-19
 wargaming,wargaming,兵棋推演,,စစ်ရေးလေ့ကျင့်ခန်း,စစ်တုရင်ကစားနည်း;စစ်ရေးလေ့ကျင့်ခန်းလုပ်ဆောင်ခြင်း,rec,general,,,,0,False,2026-12-19
 warhead,warhead,彈頭,,စစ်လက်နက်ပစ္စည်း၏ ပေါက်ကွဲစေတတ်သော အပိုင်း,,rec,general,,,,0,False,2026-12-19
-warhol-andy,"warhol, andy",,,အမေရိကန် အနုပညာရှင် ဒါရိုက်တာနှင့် ထုတ်လုပ်သူတစ်ဦးဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+warhol-andy,"warhol, andy",安迪·沃荷,,အမေရိကန် အနုပညာရှင် ဒါရိုက်တာနှင့် ထုတ်လုပ်သူတစ်ဦးဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
 warholian,warholian,沃荷式的,,အန်ဒီဝါးဟော ၏အနုပညာနှင့်စတိုင်လ်နှင့်ပတ်သက်သော သို့မဟုတ် ဆင်တူသော,,rec,general,,,,0,False,2026-12-19
 warhorse,warhorse,戰馬,,စစ်မြင်း,နိုင်ငံရေးသမား စသည်;တိုက်ရည်ခိုက်ရည် ဝနေသော စစ်သား;စစ်မှုထမ်းရည်အလွန်ရင့်ကျက်သူ,rec,general,,,,0,False,2026-12-19
 warily,warily,謹慎地,,သတိကြီးစွာ,စိုးရိမ်တကြီး,rec,general,,,,0,False,2026-12-19
-warily-wariness,"warily, wariness",,,သတိကြီးစွာ,စိုးရိမ်တကြီး;သတိကြီးခြင်း;စိုးရိမ်တကြီးဖြစ်ခြင်း,rec,general,phrase,,,0,False,2026-12-27
+warily-wariness,"warily, wariness",謹慎地，謹慎,,သတိကြီးစွာ,စိုးရိမ်တကြီး;သတိကြီးခြင်း;စိုးရိမ်တကြီးဖြစ်ခြင်း,rec,general,phrase,,,0,False,2026-12-27
 wariness,wariness,謹慎,,သတိထားမှု,စိုးရိမ်ကြောင့်ကြမှု;ထိတ်လန့်မှု,rec,general,,,,0,False,2026-12-19
 warka,warka,瓦爾卡,,ဝါကာ,,rec,general,,,,0,False,2026-12-19
 warlike,warlike,好戰的,,စစ်လိုလားသော,စစ်သွေးကြွသော;စစ်ရေးဆန်သော,rec,general,,,,0,False,2026-12-19
 warlock,warlock,男巫,,စုန်းထီး,နတ်ဝိဇ္ဖာဆရာ;မှော်ဆရာ;အထူးသဖြင့် ယောက်ျားမှော်ဆရာ,rec,general,,,,0,False,2026-12-19
 warlord,warlord,軍閥,,စစ်ဘုရင်,,rec,general,,,,0,False,2026-12-19
 warm,warm,暖和、溫暖的,,နွေး,ပူ;နွေးထွေးသော;ခင်မင်ရင်းနီွးသော;လိှုက်လှသော;မီးလှုံသည်;နေပူဆာလုံခြင်း;နွေးသော;ပူနွေးသော;နွေးအောင်လုပ်သည်;နွေးလာသည်;နွေးထွေးမှု;ပိုနွေးသော အရာ;အပူပေးစက်;ပို၍ပူနွေး;အနွေးထွေးဆုံး;အပူနွေးဆုံး,rec,general,existing,,,0,False,2026-12-06
-warm-front,warm front,,,နွေးထွေးသောလေထုသည် အေးသောလေထုနေရာသို့ တဖြည်းဖြည်း ရွေ့လျားနေသော ရာသီဥတုအခြေအနေ,,rec,general,phrase,,,0,False,2026-12-27
-warm-fuzzies,warm fuzzies,,,တစ်စုံတစ်ဦးကို ပျော်ရွှင်စေသော သို့မဟုတ် ကောင်းသောခံစားချက်ကိုပေးသော အရာများ,,rec,general,phrase,,,0,False,2026-12-27
-warm-springs,warm springs,,,ရေပူစမ်း,,rec,general,phrase,,,0,False,2026-12-27
+warm-front,warm front,暖鋒,,နွေးထွေးသောလေထုသည် အေးသောလေထုနေရာသို့ တဖြည်းဖြည်း ရွေ့လျားနေသော ရာသီဥတုအခြေအနေ,,rec,general,phrase,,,0,False,2026-12-27
+warm-fuzzies,warm fuzzies,溫暖感覺,,တစ်စုံတစ်ဦးကို ပျော်ရွှင်စေသော သို့မဟုတ် ကောင်းသောခံစားချက်ကိုပေးသော အရာများ,,rec,general,phrase,,,0,False,2026-12-27
+warm-springs,warm springs,溫泉鎮,,ရေပူစမ်း,,rec,general,phrase,,,0,False,2026-12-27
 warm-blooded,warm-blooded,溫血的,,သွေးနွေး,နွေးထွေးသော သွေးရှိသော,rec,general,,,,0,False,2026-12-19
 warm-down,warm-down,緩和運動,,လေ့ကျင့်ခန်း သို့မဟုတ် ပြိုင်ပွဲအပြီးတွင် ခန္ဓာကိုယ်ကို ဖြည်းညှင်းစွာ အေးမြစေသော လုပ်ဆောင်မှုများ,,rec,general,,,,0,False,2026-12-19
 warm-hearted,warm-hearted,熱心的,,ကြင်နာတတ်သော,စာနာတတ်သော,rec,general,,,,0,False,2026-12-19
@@ -100788,25 +100783,25 @@ warm-up,warm-up,熱身,,နွေးစေရန် နွေးလာစေရ�
 warmblood,warmblood,溫血馬,,နွေးသွေးတိရစ္ဆာန်,,rec,general,,,,0,False,2026-12-19
 warmed-over,warmed-over,重新加熱的,,ဟောင်းနွမ်းပြီး အရသာမရှိတော့သော,အသစ်အဆန်းမရှိတော့သော,rec,general,,,,0,False,2026-12-19
 warmhearted,warmhearted,熱心的,,ကြင်နာတတ်သော,စိတ်သဘောထားကောင်းသော,rec,general,,,,0,False,2026-12-19
-warming-closet,warming closet,,,အဝတ်အစားနွေးအောင်ထားသော အခန်းငယ်,,rec,general,phrase,,,0,False,2026-12-27
-warming-pan,warming pan,,,အပူပေးဒယ်အိုး,,rec,general,phrase,,,0,False,2026-12-27
+warming-closet,warming closet,保溫櫃,,အဝတ်အစားနွေးအောင်ထားသော အခန်းငယ်,,rec,general,phrase,,,0,False,2026-12-27
+warming-pan,warming pan,暖床爐,,အပူပေးဒယ်အိုး,,rec,general,phrase,,,0,False,2026-12-27
 warmist,warmist,暖化論者,,ကမ္ဘာကြီးပူနွေးလာမှုကို သက်ဝင်ယုံကြည်သူ,,rec,general,,,,0,False,2026-12-19
 warmly,warmly,溫暖地,,ရင်းရင်းနှီးနှီး,နွေးထွေးစွာ;ကြိုဆိုသောအားဖြင့်;စိတ်အားထက်သန်စွာ,rec,general,,,,0,False,2026-12-19
 warmonger,warmonger,好戰分子,,စစ်မီးမွှေးသူ,စစ်ဘီလူး;စစ်ပွဲကို အားပေးသူ;စစ်လိုလားသူ,rec,general,,,,0,False,2026-12-19
 warmongering,warmongering,煽動戰爭,,စစ်လှုံ့ဆော်ခြင်း,စစ်ပွဲကိုအားပေးမြှောက်ထသောလုပ်ရပ်;စစ်ပွဲကိုအားပေးမြှောက်ထသော,rec,general,,,,0,False,2026-12-19
 warmth,warmth,溫暖,,နွေးထွေးခြင်း,နွေးထွေးမှု;ကြင်နာမှု;ထက်သန်မှု,rec,general,,,,0,False,2026-12-19
 warn,warn,警告,,သတပေးသည်,သတိပေးသည်,rec,general,,,,0,False,2026-12-19
-warner-brothers,warner brothers,,,အမေရိကန် ရုပ်ရှင်နှင့် ဖျော်ဖြေရေး ကုမ္ပဏီကြီးတစ်ခုဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
-warner-robins,warner robins,,,ဝါနာ ရော်ဘင်,,rec,general,phrase,,,0,False,2026-12-27
-warner-pop,"warner, pop",,,ဝါနာ,ခေတ်ပေါ်ဂီတ,rec,general,phrase,,,0,False,2026-12-27
+warner-brothers,warner brothers,華納兄弟,,အမေရိကန် ရုပ်ရှင်နှင့် ဖျော်ဖြေရေး ကုမ္ပဏီကြီးတစ်ခုဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+warner-robins,warner robins,華納羅賓斯,,ဝါနာ ရော်ဘင်,,rec,general,phrase,,,0,False,2026-12-27
+warner-pop,"warner, pop",波普·華納,,ဝါနာ,ခေတ်ပေါ်ဂီတ,rec,general,phrase,,,0,False,2026-12-27
 warning,warning,警告,,သတပေးချက်,သတပေးခြင်း;သတပေးနေ;သတိပေးချက်;သတိပေးသည်,rec,general,,,,0,False,2026-12-19
-warning-coloration,warning coloration,,,အဆိပ်ရှိကြောင်း သို့မဟုတ် အန္တရာယ်ရှိနိုင်ကြောင်း သတိပေးသည့် အရောင်အသွေး,,rec,general,phrase,,,0,False,2026-12-27
+warning-coloration,warning coloration,警戒色,,အဆိပ်ရှိကြောင်း သို့မဟုတ် အန္တရာယ်ရှိနိုင်ကြောင်း သတိပေးသည့် အရောင်အသွေး,,rec,general,phrase,,,0,False,2026-12-27
 warning-level,warning level,警戒水位,,သတိပေးရေမှတ်,,rec,daily,,,,0,False,2026-12-06
-warning-sign,warning sign,,,အန္တရာယ်သတိပေးဆိုင်းဘုတ်,,rec,general,phrase,,,0,False,2026-12-27
-warning-track,warning track,,,ဘေ့စ်ဘောကွင်းတွင် အကာအရံနောက်ရှိ လူသွားလမ်း,,rec,general,phrase,,,0,False,2026-12-27
+warning-sign,warning sign,警告標誌,,အန္တရာယ်သတိပေးဆိုင်းဘုတ်,,rec,general,phrase,,,0,False,2026-12-27
+warning-track,warning track,警戒區,,ဘေ့စ်ဘောကွင်းတွင် အကာအရံနောက်ရှိ လူသွားလမ်း,,rec,general,phrase,,,0,False,2026-12-27
 warningly,warningly,警告地,,သတိပေးသည့်အနေဖြင့်,သတိပေးသောလေသံဖြင့်,rec,general,,,,0,False,2026-12-19
 warp,warp,扭曲,,ပုံပျက် သို့မဟုတ် ယိုယွင်းစေသည်,အထည်၏ဒေါင်လိုက်ချည်မျှင်များ;ပုံပျက်;ယိုယွင်းစေသည်,rec,general,,,,0,False,2026-12-19
-warp-speed,warp speed,,,အလင်းအလျင်ထက် မြန်သောနှုန်း,,rec,general,phrase,,,0,False,2026-12-27
+warp-speed,warp speed,曲速,,အလင်းအလျင်ထက် မြန်သောနှုန်း,,rec,general,phrase,,,0,False,2026-12-27
 warpage,warpage,翹曲,,ပုံပျက်ခြင်း,ကိုးခြင်း;ကွေ့ခြင်း,rec,general,,,,0,False,2026-12-19
 warpaint,warpaint,戰彩,,စစ်ထွက်တော့မည့်စစ်သည်များ မျက်နှာတွင်ခြယ်သသောဆေး,,rec,general,,,,0,False,2026-12-19
 warpath,warpath,備戰狀態,,စစ်ခင်းရန်ချီတက်ခြင်း,စစ်ရေးပြင်ဆင်ခြင်း,rec,general,,,,0,False,2026-12-19
@@ -100814,35 +100809,35 @@ warped,warped,翹曲的,,ယုံ့ရွဲ့,ပုံပျက်နေသ
 warplane,warplane,戰機,,စစ်သုံးလေယာဉ်,,rec,general,,,,0,False,2026-12-19
 warrant,warrant,搜索票,,အမိန့်အာဏာ ဝရမ်း,အကြောင်းခိုင်လုံစေ;ခိုင်လုံသောအကြောင်းပြချက်;ခွင့်ပြုမိန့်;ဝရမ်း;အာမခံသည်;ခွင့်ပြုသည်;တာဝန်ယူသည်;လိုအပ်သည်;ထိုက်တန်သည်,rec,general,,,,0,False,2026-12-19
 warrant-of-fitness,Warrant of Fitness (WoF),車輛安全檢驗（WoF）,,ကား လုံခြုံမှု စစ်ဆေးချက်,,rec,transport;law,calque,,ကား (car) + လုံခြုံမှု (safety) + စစ်ဆေးချက် (inspection),0,False,2026-12-07
-warrant-officer,warrant officer,,,အာဏာပိုင်အရာရှိ,,rec,general,phrase,,,0,False,2026-12-27
+warrant-officer,warrant officer,准尉,,အာဏာပိုင်အရာရှိ,,rec,general,phrase,,,0,False,2026-12-27
 warrantable,warrantable,可保證的,,အာမခံထိုက်သော,ခိုင်လုံသော အကြောင်းပြချက်ရှိသော,rec,general,,,,0,False,2026-12-19
 warrantee,warrantee,被保證人,,အာမခံပေးထားခြင်းခံရသူ,,rec,general,,,,0,False,2026-12-19
 warrantless,warrantless,無搜索票的,,ဝရမ်းမပါသော,,rec,general,,,,0,False,2026-12-19
 warrantor,warrantor,保證人,,အာမခံသူ,အာမခံပေးသူ,rec,general,,,,0,False,2026-12-19
 warranty,warranty,保固,,ဝယ်ယူသောပစ္စည်းအတွက် ပြင်ဆင်လဲလှယ်နိုင်ခွင့် အာမခံလက်မှတ်,အာမခံချက်;အာမခံ,rec,general,,,,0,False,2026-12-19
-warranty-deed,warranty deed,,,ပိုင်ဆိုင်မှု အာမခံချက်ပါသော စာချုပ်,,rec,general,phrase,,,0,False,2026-12-27
+warranty-deed,warranty deed,擔保契據,,ပိုင်ဆိုင်မှု အာမခံချက်ပါသော စာချုပ်,,rec,general,phrase,,,0,False,2026-12-27
 warren,warren,兔窩,,ယုန်အများအပြားနေထိုင်သောမြေနေရာ,ယုန်အုံ,rec,general,,,,0,False,2026-12-19
-warren-earl,"warren, earl",,,အမေရိကန်ဥပဒေပညာရှင်နှင့် နိုင်ငံရေးသမားဖြစ်ပြီး ကယ်လီဖိုးနီးယားပြည်နယ်၏ ၃၀ ကြိမ်မြောက် အုပ်ချုပ်ရေးမှူးအဖြစ် ၁၉၄၃ ခုနှစ်မှ ၁၉၅၃ ခုနှစ်အထိ တာဝန်ထမ်းဆောင်ခဲ့ကာ အမေရိကန်ပြည်ထောင်စု၏ ၁၄ ယောက်မြောက် တရားသူကြီးချုပ်အဖြစ် ၁၉၅၃ ခုနှစ်မှ ၁၉၆၉ ခုနှစ်အထိ တာဝန်ထမ်းဆောင်ခဲ့သည်,,rec,general,phrase,,,0,False,2026-12-27
-warren-mercy-otis,"warren, mercy otis",,,မာစီအိုတစ် ဝါရင်: အမေရိကန်သမိုင်းဆရာ,ပြဇာတ်ရေးဆရာနှင့် ကဗျာဆရာမတစ်ဦးဖြစ်သည်,rec,general,phrase,,,0,False,2026-12-27
-warren-robert-penn,"warren, robert penn",,,ရောဘတ်ပန်ဝါရင်,,rec,general,phrase,,,0,False,2026-12-27
+warren-earl,"warren, earl",厄爾·華倫,,အမေရိကန်ဥပဒေပညာရှင်နှင့် နိုင်ငံရေးသမားဖြစ်ပြီး ကယ်လီဖိုးနီးယားပြည်နယ်၏ ၃၀ ကြိမ်မြောက် အုပ်ချုပ်ရေးမှူးအဖြစ် ၁၉၄၃ ခုနှစ်မှ ၁၉၅၃ ခုနှစ်အထိ တာဝန်ထမ်းဆောင်ခဲ့ကာ အမေရိကန်ပြည်ထောင်စု၏ ၁၄ ယောက်မြောက် တရားသူကြီးချုပ်အဖြစ် ၁၉၅၃ ခုနှစ်မှ ၁၉၆၉ ခုနှစ်အထိ တာဝန်ထမ်းဆောင်ခဲ့သည်,,rec,general,phrase,,,0,False,2026-12-27
+warren-mercy-otis,"warren, mercy otis",默西·奧蒂斯·沃倫,,မာစီအိုတစ် ဝါရင်: အမေရိကန်သမိုင်းဆရာ,ပြဇာတ်ရေးဆရာနှင့် ကဗျာဆရာမတစ်ဦးဖြစ်သည်,rec,general,phrase,,,0,False,2026-12-27
+warren-robert-penn,"warren, robert penn",羅伯特·潘·華倫,,ရောဘတ်ပန်ဝါရင်,,rec,general,phrase,,,0,False,2026-12-27
 warrener,warrener,養兔場管理員,,ယုန်မွေးမြူရေးခြံစောင့်,,rec,general,,,,0,False,2026-12-19
 warrior,warrior,戰士,,စစ်သူရဲ,ရဲစွမ်းသတ္တိရှိသူ,rec,general,,,,0,False,2026-12-19
-wars-of-the-roses,wars of the roses,,,နှင်းဆီပန်းစစ်ပွဲ မင်းဆက်နှင့် လန်ကက်စတာ မင်းဆက်တို့ အာဏာလုခဲ့ကြသော စစ်ပွဲ),,rec,general,phrase,,,0,False,2026-12-27
+wars-of-the-roses,wars of the roses,玫瑰戰爭,,နှင်းဆီပန်းစစ်ပွဲ မင်းဆက်နှင့် လန်ကက်စတာ မင်းဆက်တို့ အာဏာလုခဲ့ကြသော စစ်ပွဲ),,rec,general,phrase,,,0,False,2026-12-27
 warsaw,warsaw,華沙,,ဝါဆော မြို့,ပိုလန်နိုင်ငံ၏မြို့တော်,rec,general,,,,0,False,2026-12-19
-warsaw-pact,warsaw pact,,,ဝါဆောစာချုပ်,,rec,general,phrase,,,0,False,2026-12-27
+warsaw-pact,warsaw pact,華沙公約,,ဝါဆောစာချုပ်,,rec,general,phrase,,,0,False,2026-12-27
 warship,warship,軍艦,,စစ်သင်္ဘော,,rec,general,,,,0,False,2026-12-19
 wart,wart,疣,,ကြွက်နို့,,rec,general,,,,0,False,2026-12-19
 wartime,wartime,戰時,,စစ်ဖြစ်နေသောအချိန်,စစ်အတွင်းကာလနှင့်ဆိုင်သော,rec,general,,,,0,False,2026-12-19
 warty,warty,多疣的,,ကြွက်နို့ဗရပွနှင့်,,rec,general,,,,0,False,2026-12-19
 warwick,warwick,沃里克,,ဝေါ့ဝစ်,,rec,general,,,,0,False,2026-12-19
-warwick-dionne,"warwick, dionne",,,ဒီယွန် ဝါးရစ်,,rec,general,phrase,,,0,False,2026-12-27
+warwick-dionne,"warwick, dionne",狄昂·華薇克,,ဒီယွန် ဝါးရစ်,,rec,general,phrase,,,0,False,2026-12-27
 wary,wary,謹慎的,,သတိထားသော,သတိရှိသော;စိုးရိမ်သောကများသော,rec,general,,,,0,False,2026-12-19
 was,was,是（過去式）,,ဖြစ်ခဲ့,ဖြစ်ခဲ့သည်,rec,general,,,,0,False,2026-12-19
 wasabi,wasabi,山葵,,ဂျပန်မြင်းမုန်ညင်း,,rec,general,,,,0,False,2026-12-19
-wasatch-range,wasatch range,,,ဝါးဆက် တောင်တန်း,,rec,general,phrase,,,0,False,2026-12-27
+wasatch-range,wasatch range,瓦薩奇山脈,,ဝါးဆက် တောင်တန်း,,rec,general,phrase,,,0,False,2026-12-27
 wash,wash,洗,,ရေချိုးခြင်း,ဆေးသည်;လျှော်သည်;ကိုယ်လက်မျက်နှာသန့်စင်သည်;ဆေးကြောသည်;ရေဆေးခြင်း;အဝတ်လျှော်ခြင်း;ဆေးကြောခြင်း,rec,general,,,,0,False,2026-12-19
-wash-drawing,wash drawing,,,ရေဆေးပန်းချီကား,,rec,general,phrase,,,0,False,2026-12-27
-wash-up-2,wash up,,,ဆေးကြောသန့်စင်သည်,ကမ်းသို့ရောက်သည်,rec,general,phrase,,,0,False,2026-12-27
+wash-drawing,wash drawing,淡彩畫,,ရေဆေးပန်းချီကား,,rec,general,phrase,,,0,False,2026-12-27
+wash-up-2,wash up,洗碗,,ဆေးကြောသန့်စင်သည်,ကမ်းသို့ရောက်သည်,rec,general,phrase,,,0,False,2026-12-27
 wash-and-wear,wash-and-wear,免燙的,,လျှော်ပြီး ဝတ်ရုံရှိသော,,rec,general,,,,0,False,2026-12-19
 wash-basin,wash-basin,洗臉盆,,လက်ဆေး ဇလုံ,,rec,general,,,,0,False,2026-12-19
 wash-up,wash-up,洗碗,,ဆေးကြောသန့်စင်သည်,မအောင်မြင်သော အရာတစ်ခုခု,rec,general,,,,0,False,2026-12-19
@@ -100852,28 +100847,28 @@ washboard,washboard,洗衣板,,အဝတ်ဖွပ်သစ်သားခု�
 washbowl,washbowl,洗臉盆,,လက်ဆေးဇလုံ,,rec,general,,,,0,False,2026-12-19
 washcloth,washcloth,毛巾,,မျက်နှာသုတ်ပုဝါ,,rec,general,,,,0,False,2026-12-19
 washday,washday,洗衣日,,အဝတ်လျှော်သည့်နေ့,,rec,general,,,,0,False,2026-12-19
-washed-out,washed out,,,ပင်ပန်းနွမ်းနယ်နေသော,ဖြူဖျော့နေသော အရောင်မွဲခြောက်နေသော,rec,general,phrase,,,0,False,2026-12-27
-washed-up,washed up,,,ရေစီးထဲမျောပါလာသော,အသုံးမဝင်တော့သော;အောင်မြင်မှုမရှိတော့သော,rec,general,phrase,,,0,False,2026-12-27
+washed-out,washed out,褪色的,,ပင်ပန်းနွမ်းနယ်နေသော,ဖြူဖျော့နေသော အရောင်မွဲခြောက်နေသော,rec,general,phrase,,,0,False,2026-12-27
+washed-up,washed up,完蛋的,,ရေစီးထဲမျောပါလာသော,အသုံးမဝင်တော့သော;အောင်မြင်မှုမရှိတော့သော,rec,general,phrase,,,0,False,2026-12-27
 washer,washer,洗衣機,,လျှော်စက်,စက်ကွင်း,rec,general,,,,0,False,2026-12-19
 washer-dryer,washer-dryer,洗脫烘一體機,,လျှော်စက်နှင့်အခြောက်ခံစက်ပေါင်းစပ်ထားသောစက်,,rec,general,,,,0,False,2026-12-19
 washerwoman,washerwoman,洗衣婦,,အဝတ်လျှော်အမျိုးသမီး,,rec,general,,,,0,False,2026-12-19
 washeteria,washeteria,自助洗衣店,,အဝတ်လျှော်စက်များတပ်ဆင်ထားပြီး အများသုံးအဝတ်လျှော်နိုင်သောနေရာ,,rec,general,,,,0,False,2026-12-19
 washi,washi,和紙,,ဂျပန်စက္ကူ,,rec,general,,,,0,False,2026-12-19
-washi-tape,washi tape,,,ဂျပန်စက္ကူဖြင့်ပြုလုပ်ထားသော အလှဆင်ကော်ပြား,,rec,general,phrase,,,0,False,2026-12-27
+washi-tape,washi tape,紙膠帶,,ဂျပန်စက္ကူဖြင့်ပြုလုပ်ထားသော အလှဆင်ကော်ပြား,,rec,general,phrase,,,0,False,2026-12-27
 washing,washing,洗滌,,လျှော်ရန်,လျှော်စရာ;လျှော်နေ;လျှော်ဖွပ်ခြင်း;အဝတ်လျှော်ခြင်း;လျှော်သည်,rec,general,,,,0,False,2026-12-19
-washing-liquid,washing liquid,,,ပန်းကန်ဆေးရည်,,rec,general,phrase,,,0,False,2026-12-27
-washing-machine,washing machine,,,အဝတ်လျှော်စက်,,rec,general,phrase,,,0,False,2026-12-27
-washing-soda,washing soda,,,အဝတ်လျှော်ရာတွင်သုံးသော ဆိုဒါပြာ,,rec,general,phrase,,,0,False,2026-12-27
+washing-liquid,washing liquid,洗碗精,,ပန်းကန်ဆေးရည်,,rec,general,phrase,,,0,False,2026-12-27
+washing-machine,washing machine,洗衣機,,အဝတ်လျှော်စက်,,rec,general,phrase,,,0,False,2026-12-27
+washing-soda,washing soda,洗滌鹼,,အဝတ်လျှော်ရာတွင်သုံးသော ဆိုဒါပြာ,,rec,general,phrase,,,0,False,2026-12-27
 washington,washington,華盛頓,,ဝါရှင်တန်,ဝါရှင်တန်ပြည်နယ်,rec,general,,,,0,False,2026-12-19
-washington-monument,washington monument,,,ဝါရှင်တန် အထိမ်းအမှတ်ကျောက်တိုင်,,rec,general,phrase,,,0,False,2026-12-27
-washington-square,washington square,,,ဝါရှင်တန်စကွဲ,,rec,general,phrase,,,0,False,2026-12-27
-washington-booker-t,"washington, booker t.",,,ဘွတ်ကာတီ ဝါရှင်တန်,,rec,general,phrase,,,0,False,2026-12-27
-washington-bushrod,"washington, bushrod",,,အမေရိကန် တရားသူကြီးချုပ် တစ်ဦးဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
-washington-denzel,"washington, denzel",,,ဒင်ဇယ် ဝါရှင်တန်,,rec,general,phrase,,,0,False,2026-12-27
-washington-george,"washington, george",,,အမေရိကန်ပြည်ထောင်စု၏ ပထမဆုံးသမ္မတ,,rec,general,phrase,,,0,False,2026-12-27
-washington-mount,"washington, mount",,,အမေရိကန်ပြည်ထောင်စု,,rec,general,phrase,,,0,False,2026-12-27
+washington-monument,washington monument,華盛頓紀念碑,,ဝါရှင်တန် အထိမ်းအမှတ်ကျောက်တိုင်,,rec,general,phrase,,,0,False,2026-12-27
+washington-square,washington square,華盛頓廣場,,ဝါရှင်တန်စကွဲ,,rec,general,phrase,,,0,False,2026-12-27
+washington-booker-t,"washington, booker t.",布克·華盛頓,,ဘွတ်ကာတီ ဝါရှင်တန်,,rec,general,phrase,,,0,False,2026-12-27
+washington-bushrod,"washington, bushrod",布什羅德·華盛頓,,အမေရိကန် တရားသူကြီးချုပ် တစ်ဦးဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+washington-denzel,"washington, denzel",丹佐·華盛頓,,ဒင်ဇယ် ဝါရှင်တန်,,rec,general,phrase,,,0,False,2026-12-27
+washington-george,"washington, george",喬治·華盛頓,,အမေရိကန်ပြည်ထောင်စု၏ ပထမဆုံးသမ္မတ,,rec,general,phrase,,,0,False,2026-12-27
+washington-mount,"washington, mount",華盛頓山,,အမေရိကန်ပြည်ထောင်စု,,rec,general,phrase,,,0,False,2026-12-27
 washingtonian,washingtonian,華盛頓人,,ဝါရှင်တန်မြို့ ဝါရှင်တန်ပြည်နယ်သား,,rec,general,,,,0,False,2026-12-19
-washita-river,washita river,,,ဝါရှီတာမြစ်,,rec,general,phrase,,,0,False,2026-12-27
+washita-river,washita river,沃希托河,,ဝါရှီတာမြစ်,,rec,general,phrase,,,0,False,2026-12-27
 washout,washout,沖毀,,ရေတိုက်စား၍ ပျက်စီးခြင်း,ပျက်ကွက်သူ;အောင်မြင်မှုမရှိသူ;မိုးရွာသွန်းခြင်း,rec,general,,,,0,False,2026-12-19
 washrag,washrag,抹布,,မျက်နှာသုတ်ပဝါ,,rec,general,,,,0,False,2026-12-19
 washroom,washroom,洗手間,,သန့်စင် ခန်း,အိမ်သာ,rec,general,,,,0,False,2026-12-19
@@ -100881,35 +100876,35 @@ washstand,washstand,臉盆架,,အိပ်ခန်းတွင်း လက်
 washtub,washtub,洗衣盆,,အဝတ်လျှော်ကန်,,rec,general,,,,0,False,2026-12-19
 washy,washy,淡的,,ရေများနေသော,အရောင်ဖျော့တော့သော;အားပျော့သော,rec,general,,,,0,False,2026-12-19
 wasp,wasp,黃蜂,,နကျယ်ကောင်,ပုရစ်,rec,pest,,,,0,False,
-wasp-waist,wasp waist,,,ခါးသိမ်သွယ်သွယ်,,rec,general,phrase,,,0,False,2026-12-27
+wasp-waist,wasp waist,蜂腰,,ခါးသိမ်သွယ်သွယ်,,rec,general,phrase,,,0,False,2026-12-27
 waspish,waspish,易怒的,,စိတ်တိုလွယ်သော,အမျက်ထွက်လွယ်သော;ပါးနပ်သော,rec,general,,,,0,False,2026-12-19
 waspy,waspy,白人新教徒的,,လူချမ်းသာပြီး အထက်တန်းကျသော အမေရိကန်လူမျိုးများအကြောင်း,,rec,general,,,,0,False,2026-12-19
 wassail,wassail,祝酒,,သေရည်သောက်ရာတွင် ရှေးအခါက မေတ္တာပို့သည့်စကား,,rec,general,,,,0,False,2026-12-19
-wassail-bowl,wassail bowl,,,ခရစ္စမတ်ပွဲတော်တွင် သောက်သုံးသော အသီးအနှံများ,,rec,general,phrase,,,0,False,2026-12-27
-wassermann-test,wassermann test,,,ဆစ်ဖလစ်ရောဂါ ရှိမရှိ စစ်ဆေးသော သွေးစစ်ဆေးမှုတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-wasserstein-wendy,"wasserstein, wendy",,,ဝမ်ဒီ ဝါဆာစတိန်း,,rec,general,phrase,,,0,False,2026-12-27
+wassail-bowl,wassail bowl,酒碗,,ခရစ္စမတ်ပွဲတော်တွင် သောက်သုံးသော အသီးအနှံများ,,rec,general,phrase,,,0,False,2026-12-27
+wassermann-test,wassermann test,瓦瑟曼試驗,,ဆစ်ဖလစ်ရောဂါ ရှိမရှိ စစ်ဆေးသော သွေးစစ်ဆေးမှုတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+wasserstein-wendy,"wasserstein, wendy",溫蒂·瓦瑟斯坦,,ဝမ်ဒီ ဝါဆာစတိန်း,,rec,general,phrase,,,0,False,2026-12-27
 wassup,wassup,怎麼了,,ဟေ့လူ ဘာတွေဖြစ်နေလဲ,,rec,general,,,,0,False,2026-12-19
 wastage,wastage,浪費,,အလဟသဖြစ်ခြင်း,ဆုံးရှုံးမှု;ပျက်စီးဆုံးရှုံးခြင်း,rec,general,,,,0,False,2026-12-19
 waste,waste,浪費,,ဖြုန်းတီးမှု,စွန့်ပစ်စ္စည်း;ဖြုန်းတီးသည်;အလဟဿဖြစ်စေသည်;အသုံးမလိုတော့သော;အသုံးချ၍မရသော;အမှိုက်;စွန့်ပစ်ပစ္စည်း;ဖြုန်းတီးပစ်သည်;စွန့်ပစ်ထားသော;အသုံးမဝင်သော,rec,general,,,,0,False,2026-12-19
-waste-pipe,waste pipe,,,အညစ်အကြေးစွန့်ပိုက်,,rec,general,phrase,,,0,False,2026-12-27
-waste-to-energy,waste to energy,,,စွန့်ပစ်ပစ္စည်းများမှစွမ်းအင်ထုတ်ယူခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+waste-pipe,waste pipe,排水管,,အညစ်အကြေးစွန့်ပိုက်,,rec,general,phrase,,,0,False,2026-12-27
+waste-to-energy,waste to energy,垃圾發電,,စွန့်ပစ်ပစ္စည်းများမှစွမ်းအင်ထုတ်ယူခြင်း,,rec,general,phrase,,,0,False,2026-12-27
 wastebasket,wastebasket,廢紙簍,,စက္ကူပုံး,,rec,general,,,,0,False,2026-12-19
 wasteful,wasteful,浪費的,,ဖြုန်းတီးသော,အလဟဿဖြစ်သော,rec,general,,,,0,False,2026-12-19
 wastefully,wastefully,浪費地,,ဖိတ်တစ်ဝက်စဉ်တစ်ဝက်,,rec,general,,,,0,False,2026-12-19
 wastegate,wastegate,廢氣門,,လေပိုလျှံပေါက်,,rec,general,,,,0,False,2026-12-19
 wasteland,wasteland,荒地,,စွန့်ပစ်မြေ,လူသူကင်းမဲ့သောမြေ,rec,general,,,,0,False,2026-12-19
-wastepaper-basket,wastepaper basket,,,စက္ကူအမှိုက်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+wastepaper-basket,wastepaper basket,廢紙簍,,စက္ကူအမှိုက်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
 waster,waster,浪費者,,ဖြုန်းတီးသူ,အလဟဿဖြစ်စေသူ;အမှိုက်ပုံ,rec,general,,,,0,False,2026-12-19
 wastewater,wastewater,廢水,,စွန့်ပစ်ရေ,,rec,general,,,,0,False,2026-12-19
 wastrel,wastrel,浪子,,အပျင်းခိုသူ,အလကား ဖြုန်းသူ;လူ့ဂွစာ;အလဟသဖြုန်းတီးသူ;တန်ဖိုးမဲ့သူ,rec,general,,,,0,False,2026-12-19
 wat,wat,佛寺,,ထိုင်း သို့မဟုတ် ကမ္ဘောဒီးယားရှိ ဘုန်းတော်ကြီးကျောင်း သို့မဟုတ် ဘုရားကျောင်း,,rec,general,,,,0,False,2026-12-19
 watch,watch,懷錶、手錶,,နာရီ,လက်ပက်နာရီ;ကြည့်သည်;ကြည့်ရှုသည်;စောင့်ကြည့်သည်;ကြည့်ရှုသည်;စောင့်ရှောက်သည်;လက်ပတ်နာရီ;စောင့်ကြည့်ခြင်း,rec,general,existing,,,0,False,2026-12-06
-watch-cap,watch cap,,,အစွပ်ပါသောဦးထုပ်အမျိုးအစား,,rec,general,phrase,,,0,False,2026-12-27
-watch-chain,watch chain,,,နာရီကြိုး,,rec,general,phrase,,,0,False,2026-12-27
-watch-list,watch list,,,စောင့်ကြည့်ရန် သို့မဟုတ် အာရုံစိုက်ရန်လိုအပ်သူများ သို့မဟုတ် အရာများစာရင်း,,rec,general,phrase,,,0,False,2026-12-27
-watch-night,watch night,,,ဒီဇင်ဘာ ၃၁ ရက် ညဉ့် သန်းခေါင်ယံတွင် ဘုရားရှိခိုးခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-watch-out,watch out,,,သတိထား,ဂရုစိုက်,rec,general,phrase,,,0,False,2026-12-27
-watch-spring,watch spring,,,နာရီစပရင်,,rec,general,phrase,,,0,False,2026-12-27
+watch-cap,watch cap,毛線帽,,အစွပ်ပါသောဦးထုပ်အမျိုးအစား,,rec,general,phrase,,,0,False,2026-12-27
+watch-chain,watch chain,錶鏈,,နာရီကြိုး,,rec,general,phrase,,,0,False,2026-12-27
+watch-list,watch list,觀察名單,,စောင့်ကြည့်ရန် သို့မဟုတ် အာရုံစိုက်ရန်လိုအပ်သူများ သို့မဟုတ် အရာများစာရင်း,,rec,general,phrase,,,0,False,2026-12-27
+watch-night,watch night,除夕守夜禮拜,,ဒီဇင်ဘာ ၃၁ ရက် ညဉ့် သန်းခေါင်ယံတွင် ဘုရားရှိခိုးခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+watch-out,watch out,小心,,သတိထား,ဂရုစိုက်,rec,general,phrase,,,0,False,2026-12-27
+watch-spring,watch spring,錶發條,,နာရီစပရင်,,rec,general,phrase,,,0,False,2026-12-27
 watch-repairer,watch-repairer,修錶匠,,နာရီပြင်ဆရာ,,rec,general,,,,0,False,2026-12-19
 watchable,watchable,值得一看的,,ကြည့်ရှုလို့ကောင်းသော,ကြည့်ရှုနိုင်သော,rec,general,,,,0,False,2026-12-19
 watchband,watchband,錶帶,,လက်ပတ်ကြိုး,,rec,general,,,,0,False,2026-12-19
@@ -100924,98 +100919,98 @@ watchman,watchman,看守人,,ညစောင့်,အစောင့်အရ�
 watchtower,watchtower,瞭望塔,,ကင်းမျှော်စင်,အစောင့်ပြအိုး;စောင့်ကြည့်ရန်အသုံးပြုသော မျှော်စင်,rec,general,,,,0,False,2026-12-19
 watchword,watchword,口號,,ဆောင်ပုဒ်,,rec,general,,,,0,False,2026-12-19
 water,water,水,,ရေ,ရေပြင်;ရေထု;အပင်ရေလောင်း;ရေလောင်းသည်,rec,general,existing,,,0,False,2026-12-06
-water-arum,water arum,,,ရေတွင်ပေါက်သော အာရမ်ပင်,,rec,general,phrase,,,0,False,2026-12-27
-water-bag,water bag,,,ရေထည့်ရန် အသုံးပြုသော အိတ်,,rec,general,phrase,,,0,False,2026-12-27
-water-bath,water bath,,,ရေနွေးအိုး,,rec,general,phrase,,,0,False,2026-12-27
-water-bear,water bear,,,ရေဝက်ဝံ,,rec,general,phrase,,,0,False,2026-12-27
-water-bearer,water bearer,,,ကုံရာသီ,,rec,general,phrase,,,0,False,2026-12-27
-water-beetle,water beetle,,,ရေတွင်နေသော ပိုးတောင်မာတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-water-birth,water birth,,,ရေထဲတွင် ကလေးမွေးခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-water-biscuit,water biscuit,,,ရေဘီစကွတ်,,rec,general,phrase,,,0,False,2026-12-27
-water-bloom,water bloom,,,ရေညှိများ အလွန်အမင်း ပေါက်ဖွားခြင်းကြောင့် ရေမျက်နှာပြင်တွင် အစိမ်းရောင် သို့မဟုတ် အညိုရောင် အလွှာပါးများ ဖုံးလွှမ်းနေသော အခြေအနေ,,rec,general,phrase,,,0,False,2026-12-27
-water-boatman,water boatman,,,ရေဝဲတက်,,rec,general,phrase,,,0,False,2026-12-27
-water-buffalo,water buffalo,,,ကျွဲ,,rec,general,phrase,,,0,False,2026-12-27
-water-cannon,water cannon,,,ရေအားပြင်းပိုက်,,rec,general,phrase,,,0,False,2026-12-27
+water-arum,water arum,水芋,,ရေတွင်ပေါက်သော အာရမ်ပင်,,rec,general,phrase,,,0,False,2026-12-27
+water-bag,water bag,水袋,,ရေထည့်ရန် အသုံးပြုသော အိတ်,,rec,general,phrase,,,0,False,2026-12-27
+water-bath,water bath,水浴,,ရေနွေးအိုး,,rec,general,phrase,,,0,False,2026-12-27
+water-bear,water bear,水熊蟲,,ရေဝက်ဝံ,,rec,general,phrase,,,0,False,2026-12-27
+water-bearer,water bearer,寶瓶座,,ကုံရာသီ,,rec,general,phrase,,,0,False,2026-12-27
+water-beetle,water beetle,水甲蟲,,ရေတွင်နေသော ပိုးတောင်မာတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+water-birth,water birth,水中分娩,,ရေထဲတွင် ကလေးမွေးခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+water-biscuit,water biscuit,蘇打餅,,ရေဘီစကွတ်,,rec,general,phrase,,,0,False,2026-12-27
+water-bloom,water bloom,水華,,ရေညှိများ အလွန်အမင်း ပေါက်ဖွားခြင်းကြောင့် ရေမျက်နှာပြင်တွင် အစိမ်းရောင် သို့မဟုတ် အညိုရောင် အလွှာပါးများ ဖုံးလွှမ်းနေသော အခြေအနေ,,rec,general,phrase,,,0,False,2026-12-27
+water-boatman,water boatman,划蝽,,ရေဝဲတက်,,rec,general,phrase,,,0,False,2026-12-27
+water-buffalo,water buffalo,水牛,,ကျွဲ,,rec,general,phrase,,,0,False,2026-12-27
+water-cannon,water cannon,水砲,,ရေအားပြင်းပိုက်,,rec,general,phrase,,,0,False,2026-12-27
 water-chestnut,water chestnut,荸薺,,ဝက်မျှင်ဥ,ကွမ်းသီး,rec,agri,,Eleocharis dulcis,,0,False,
-water-clock,water clock,,,ရေချိန်နာရီ,,rec,general,phrase,,,0,False,2026-12-27
-water-closet,water closet,,,အိမ်သာ,,rec,general,phrase,,,0,False,2026-12-27
-water-cooler,water cooler,,,ရေအေးစက်,,rec,general,phrase,,,0,False,2026-12-27
+water-clock,water clock,水鐘,,ရေချိန်နာရီ,,rec,general,phrase,,,0,False,2026-12-27
+water-closet,water closet,廁所,,အိမ်သာ,,rec,general,phrase,,,0,False,2026-12-27
+water-cooler,water cooler,飲水機,,ရေအေးစက်,,rec,general,phrase,,,0,False,2026-12-27
 water-cress,"water cress, rabbit green, morning glory",空心菜,,ကန်စွန်းရွက်,,rec,agri,,,,0,False,
-water-cricket,water cricket,,,ရေပိုးကောင်,,rec,general,phrase,,,0,False,2026-12-27
-water-cure,water cure,,,ရေဖြင့် ညှဉ်းပန်းခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-water-cycle,water cycle,,,ရေလည်ပတ်မှုဖြစ်စဉ်,,rec,general,phrase,,,0,False,2026-12-27
-water-drum,water drum,,,ရေစည်ဗုံ,,rec,general,phrase,,,0,False,2026-12-27
+water-cricket,water cricket,水蟋蟀,,ရေပိုးကောင်,,rec,general,phrase,,,0,False,2026-12-27
+water-cure,water cure,水療,,ရေဖြင့် ညှဉ်းပန်းခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+water-cycle,water cycle,水循環,,ရေလည်ပတ်မှုဖြစ်စဉ်,,rec,general,phrase,,,0,False,2026-12-27
+water-drum,water drum,水鼓,,ရေစည်ဗုံ,,rec,general,phrase,,,0,False,2026-12-27
 water-faucet,water faucet,水龍頭,,ဘုံပိုင်,,rec,general,existing,,,0,False,2026-12-06
-water-fern,water fern,,,ရေ၌ ပေါက်သော အပင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-water-flea,water flea,,,ရေသန်း,,rec,general,phrase,,,0,False,2026-12-27
-water-footprint,water footprint,,,ရေသုံးစွဲမှုခြေရာခံ,,rec,general,phrase,,,0,False,2026-12-27
-water-gap,water gap,,,ရေစီးကြောင်းကြောင့် တောင်တန်းများကြားတွင် ဖြစ်ပေါ်နေသော ချိုင့်ဝှမ်း,,rec,general,phrase,,,0,False,2026-12-27
-water-garden,water garden,,,ရေဥယျာဉ်,,rec,general,phrase,,,0,False,2026-12-27
-water-gas,water gas,,,ရေငွေ့ကို အပူပေးထားသော ကိုးလ်နှင့် ဖြတ်သန်းစေခြင်းဖြင့် ထုတ်လုပ်ထားသော ကာဗွန်မိုနောက်ဆိုဒ်နှင့် ဟိုက်ဒရိုဂျင်ဓာတ်ငွေ့,,rec,general,phrase,,,0,False,2026-12-27
-water-glass,water glass,,,ရေထည့်သောက်ရန် ဖန်ခွက်,,rec,general,phrase,,,0,False,2026-12-27
+water-fern,water fern,滿江紅,,ရေ၌ ပေါက်သော အပင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+water-flea,water flea,水蚤,,ရေသန်း,,rec,general,phrase,,,0,False,2026-12-27
+water-footprint,water footprint,水足跡,,ရေသုံးစွဲမှုခြေရာခံ,,rec,general,phrase,,,0,False,2026-12-27
+water-gap,water gap,水口,,ရေစီးကြောင်းကြောင့် တောင်တန်းများကြားတွင် ဖြစ်ပေါ်နေသော ချိုင့်ဝှမ်း,,rec,general,phrase,,,0,False,2026-12-27
+water-garden,water garden,水景花園,,ရေဥယျာဉ်,,rec,general,phrase,,,0,False,2026-12-27
+water-gas,water gas,水煤氣,,ရေငွေ့ကို အပူပေးထားသော ကိုးလ်နှင့် ဖြတ်သန်းစေခြင်းဖြင့် ထုတ်လုပ်ထားသော ကာဗွန်မိုနောက်ဆိုဒ်နှင့် ဟိုက်ဒရိုဂျင်ဓာတ်ငွေ့,,rec,general,phrase,,,0,False,2026-12-27
+water-glass,water glass,水玻璃,,ရေထည့်သောက်ရန် ဖန်ခွက်,,rec,general,phrase,,,0,False,2026-12-27
 water-green,water green,紅梗空心菜,,ကန်စွန်းရိုးနီ,စိမ်းဖန့်ဖန့်အရောင်,rec,agri,,,,0,False,
-water-gun,water gun,,,ရေပက်ကစားသည့်သေနတ်,,rec,general,phrase,,,0,False,2026-12-27
-water-hammer,water hammer,,,ရေအားလျှပ်စစ်ရိုက်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+water-gun,water gun,水槍,,ရေပက်ကစားသည့်သေနတ်,,rec,general,phrase,,,0,False,2026-12-27
+water-hammer,water hammer,水錘,,ရေအားလျှပ်စစ်ရိုက်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
 water-hardness,water hardness,水的硬度,,ရေစေးနှုန်း,,rec,agri,,,,0,False,2026-12-18
-water-hemlock,water hemlock,,,မြောက်အမေရိကရှိ အဆိပ်ပြင်းသော အပင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+water-hemlock,water hemlock,毒芹,,မြောက်အမေရိကရှိ အဆိပ်ပြင်းသော အပင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
 water-hyacinth,water hyacinth,布袋蓮,,ဗေဒါပင်,မြန်မာအခေါ် ကြိမ်ပန်းဖြစ်သည်,rec,agri,,,,0,False,2026-12-19
-water-ice,water ice,,,ရေခဲ,,rec,general,phrase,,,0,False,2026-12-27
-water-jacket,water jacket,,,ရေကာအင်္ကျီ,,rec,general,phrase,,,0,False,2026-12-27
-water-jump,water jump,,,အတားအဆီးတစ်ခုဖြစ်ပြီး မြင်းစီးသူရဲများသည် မြင်းဖြင့်ခုန်ကျော်ရသော ရေကန် သို့မဟုတ် ရေပြင်ပါရှိသည်,,rec,general,phrase,,,0,False,2026-12-27
-water-lettuce,water lettuce,,,ဂေါ်ဖီကဲ့သို့ ရေတွင် ပေါက်သော အပင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-water-level,water level,,,ရေမျက်နှာပြင်အမြင့်,,rec,general,phrase,,,0,False,2026-12-27
-water-lily,water lily,,,ကြာပန်း,,rec,general,phrase,,,0,False,2026-12-27
-water-main,water main,,,ရေသွယ်ပိုက်မကြီး,,rec,general,phrase,,,0,False,2026-12-27
+water-ice,water ice,冰沙,,ရေခဲ,,rec,general,phrase,,,0,False,2026-12-27
+water-jacket,water jacket,水套,,ရေကာအင်္ကျီ,,rec,general,phrase,,,0,False,2026-12-27
+water-jump,water jump,水池障礙,,အတားအဆီးတစ်ခုဖြစ်ပြီး မြင်းစီးသူရဲများသည် မြင်းဖြင့်ခုန်ကျော်ရသော ရေကန် သို့မဟုတ် ရေပြင်ပါရှိသည်,,rec,general,phrase,,,0,False,2026-12-27
+water-lettuce,water lettuce,大萍,,ဂေါ်ဖီကဲ့သို့ ရေတွင် ပေါက်သော အပင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+water-level,water level,水位,,ရေမျက်နှာပြင်အမြင့်,,rec,general,phrase,,,0,False,2026-12-27
+water-lily,water lily,睡蓮,,ကြာပန်း,,rec,general,phrase,,,0,False,2026-12-27
+water-main,water main,自來水幹管,,ရေသွယ်ပိုက်မကြီး,,rec,general,phrase,,,0,False,2026-12-27
 water-management,water management,水資源管理,,ရေစီမံခန့်ခွဲမှု,,rec,agri,,,,0,False,2026-12-06
-water-mass,water mass,,,ရေထု,,rec,general,phrase,,,0,False,2026-12-27
-water-measurer,water measurer,,,ရေတိုင်းကိရိယာ,,rec,general,phrase,,,0,False,2026-12-27
-water-mill,water mill,,,ရေအားဖြင့် လည်သော စက်,,rec,general,phrase,,,0,False,2026-12-27
-water-moccasin,water moccasin,,,မြောက်အမေရိကတိုက် အရှေ့ပိုင်းနှင့် အလယ်ပိုင်းဒေသများတွင် တွေ့ရသော အဆိပ်ရှိသော မြွေပွေးတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-water-mold,water mold,,,ရေမှို,,rec,general,phrase,,,0,False,2026-12-27
-water-nymph,water nymph,,,ရေသူမ,,rec,general,phrase,,,0,False,2026-12-27
-water-of-crystallization,water of crystallization,,,ကြည်လင်သောရေ,,rec,general,phrase,,,0,False,2026-12-27
-water-opossum,water opossum,,,ရေပျံအpossum,,rec,general,phrase,,,0,False,2026-12-27
-water-ouzel,water ouzel,,,စမ်းချောင်းငှက်,,rec,general,phrase,,,0,False,2026-12-27
-water-park,water park,,,ရေကစားကွင်း,,rec,general,phrase,,,0,False,2026-12-27
-water-parsnip,water parsnip,,,ရေကြက်သွန်ဖြူပင်,,rec,general,phrase,,,0,False,2026-12-27
+water-mass,water mass,水團,,ရေထု,,rec,general,phrase,,,0,False,2026-12-27
+water-measurer,water measurer,水黽,,ရေတိုင်းကိရိယာ,,rec,general,phrase,,,0,False,2026-12-27
+water-mill,water mill,水磨,,ရေအားဖြင့် လည်သော စက်,,rec,general,phrase,,,0,False,2026-12-27
+water-moccasin,water moccasin,食魚蝮,,မြောက်အမေရိကတိုက် အရှေ့ပိုင်းနှင့် အလယ်ပိုင်းဒေသများတွင် တွေ့ရသော အဆိပ်ရှိသော မြွေပွေးတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+water-mold,water mold,水黴,,ရေမှို,,rec,general,phrase,,,0,False,2026-12-27
+water-nymph,water nymph,水仙女,,ရေသူမ,,rec,general,phrase,,,0,False,2026-12-27
+water-of-crystallization,water of crystallization,結晶水,,ကြည်လင်သောရေ,,rec,general,phrase,,,0,False,2026-12-27
+water-opossum,water opossum,蹼足負鼠,,ရေပျံအpossum,,rec,general,phrase,,,0,False,2026-12-27
+water-ouzel,water ouzel,河烏,,စမ်းချောင်းငှက်,,rec,general,phrase,,,0,False,2026-12-27
+water-park,water park,水上樂園,,ရေကစားကွင်း,,rec,general,phrase,,,0,False,2026-12-27
+water-parsnip,water parsnip,水防風,,ရေကြက်သွန်ဖြူပင်,,rec,general,phrase,,,0,False,2026-12-27
 water-pepper,water pepper,水蓼,,ဖက်ဖယ်ပင်,ရေငရုတ်,rec,agri,,Persicaria hydropiper,,0,False,2026-12-18
-water-pipe,water pipe,,,ရေပိုက်,,rec,general,phrase,,,0,False,2026-12-27
-water-pistol,water pistol,,,ရေပစ္စတို,,rec,general,phrase,,,0,False,2026-12-27
-water-plantain,water plantain,,,မြက်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-water-polo,water polo,,,ရေကူးကစားနည်းတစ်မျိုးဖြစ်ပြီး ဘောလုံးကို လက်ဖြင့် ကိုင်တွယ်၍ ဂိုးထဲသို့ ထည့်သွင်းရသော အားကစားနည်း,,rec,general,phrase,,,0,False,2026-12-27
-water-poverty,water poverty,,,ရေရှားပါးမှု,,rec,general,phrase,,,0,False,2026-12-27
-water-power,water power,,,ရေအားလျှပ်စစ်,,rec,general,phrase,,,0,False,2026-12-27
+water-pipe,water pipe,水管,,ရေပိုက်,,rec,general,phrase,,,0,False,2026-12-27
+water-pistol,water pistol,水槍,,ရေပစ္စတို,,rec,general,phrase,,,0,False,2026-12-27
+water-plantain,water plantain,澤瀉,,မြက်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+water-polo,water polo,水球,,ရေကူးကစားနည်းတစ်မျိုးဖြစ်ပြီး ဘောလုံးကို လက်ဖြင့် ကိုင်တွယ်၍ ဂိုးထဲသို့ ထည့်သွင်းရသော အားကစားနည်း,,rec,general,phrase,,,0,False,2026-12-27
+water-poverty,water poverty,水貧困,,ရေရှားပါးမှု,,rec,general,phrase,,,0,False,2026-12-27
+water-power,water power,水力,,ရေအားလျှပ်စစ်,,rec,general,phrase,,,0,False,2026-12-27
 water-pump,water pump,水泵,,ရေဖိအားပေးစက်,ရေတင်စက်,rec,agri,,,,0,False,2026-12-06
 water-quality,water quality,水質,,ရေအရည်အသွေး,,rec,agri,,,,0,False,2026-12-06
-water-rat,water rat,,,ပံုသဏ္ဌာန်အားဖြင့် ကြွက်နှင့်ဆင်တူသော ရေနေသတ္တဝါတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-water-right,water right,,,ရေကို အသုံးပြုပိုင်ခွင့်,,rec,general,phrase,,,0,False,2026-12-27
-water-scorpion,water scorpion,,,ရေကင်းမြီးကောက်,,rec,general,phrase,,,0,False,2026-12-27
-water-security,water security,,,ရေလုံခြုံရေး,,rec,general,phrase,,,0,False,2026-12-27
-water-shrew,water shrew,,,ရေပုတ်သင်,,rec,general,phrase,,,0,False,2026-12-27
-water-slide,water slide,,,ရေလျှောကစားသည့် လျှောလမ်း,,rec,general,phrase,,,0,False,2026-12-27
-water-snake,water snake,,,ရေမြွေ,,rec,general,phrase,,,0,False,2026-12-27
-water-softener,water softener,,,ရေပျော့ဆေး,,rec,general,phrase,,,0,False,2026-12-27
-water-soldier,water soldier,,,ရေတွင်ပေါက်သော စစ်သည်ပုံသဏ္ဌာန်အပင်,,rec,general,phrase,,,0,False,2026-12-27
-water-spider,water spider,,,ရေမကူးတတ်သော ပင့်ကူမျိုးစိတ်,,rec,general,phrase,,,0,False,2026-12-27
+water-rat,water rat,水鼠,,ပံုသဏ္ဌာန်အားဖြင့် ကြွက်နှင့်ဆင်တူသော ရေနေသတ္တဝါတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+water-right,water right,水權,,ရေကို အသုံးပြုပိုင်ခွင့်,,rec,general,phrase,,,0,False,2026-12-27
+water-scorpion,water scorpion,紅娘華,,ရေကင်းမြီးကောက်,,rec,general,phrase,,,0,False,2026-12-27
+water-security,water security,水安全,,ရေလုံခြုံရေး,,rec,general,phrase,,,0,False,2026-12-27
+water-shrew,water shrew,水鼩,,ရေပုတ်သင်,,rec,general,phrase,,,0,False,2026-12-27
+water-slide,water slide,滑水道,,ရေလျှောကစားသည့် လျှောလမ်း,,rec,general,phrase,,,0,False,2026-12-27
+water-snake,water snake,水蛇,,ရေမြွေ,,rec,general,phrase,,,0,False,2026-12-27
+water-softener,water softener,軟水器,,ရေပျော့ဆေး,,rec,general,phrase,,,0,False,2026-12-27
+water-soldier,water soldier,水劍葉,,ရေတွင်ပေါက်သော စစ်သည်ပုံသဏ္ဌာန်အပင်,,rec,general,phrase,,,0,False,2026-12-27
+water-spider,water spider,水蜘蛛,,ရေမကူးတတ်သော ပင့်ကူမျိုးစိတ်,,rec,general,phrase,,,0,False,2026-12-27
 water-spinach,water spinach,空心菜,,ကန်စွန်းရွက်,,rec,agri,,Ipomoea aquatica,,0,False,
-water-sports,water sports,,,ရေကစားနည်းများ,,rec,general,phrase,,,0,False,2026-12-27
-water-stone,water stone,,,ရေသွေးကျောက်,,rec,general,phrase,,,0,False,2026-12-27
+water-sports,water sports,水上運動,,ရေကစားနည်းများ,,rec,general,phrase,,,0,False,2026-12-27
+water-stone,water stone,磨刀石,,ရေသွေးကျောက်,,rec,general,phrase,,,0,False,2026-12-27
 water-stress,water stress,水分逆境,,ရေဖိစီးမှုဒဏ်,ရေရှားပါးမှုဒဏ်;ရေရရှိမှုခက်ခဲသော အခြေအနေ,rec,agri,,,,0,False,2026-12-06
-water-strider,water strider,,,ရေ surface တွင် လျင်မြန်စွာ ရွေ့လျားနိုင်သော ပိုးကောင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-water-table,water table,,,မြေအောက်ရေမျက်နှာပြင်,,rec,general,phrase,,,0,False,2026-12-27
-water-taxi,water taxi,,,ရေပြင်တွင် ခရီးသည်ပို့ဆောင်သော တက္ကစီ,,rec,general,phrase,,,0,False,2026-12-27
-water-torture,water torture,,,ရေကို ညှဉ်းပန်းခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-water-tower,water tower,,,ရေလှောင်ထားသော မျှော်စင်,,rec,general,phrase,,,0,False,2026-12-27
+water-strider,water strider,水黽,,ရေ surface တွင် လျင်မြန်စွာ ရွေ့လျားနိုင်သော ပိုးကောင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+water-table,water table,地下水位,,မြေအောက်ရေမျက်နှာပြင်,,rec,general,phrase,,,0,False,2026-12-27
+water-taxi,water taxi,水上計程車,,ရေပြင်တွင် ခရီးသည်ပို့ဆောင်သော တက္ကစီ,,rec,general,phrase,,,0,False,2026-12-27
+water-torture,water torture,水刑,,ရေကို ညှဉ်းပန်းခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+water-tower,water tower,水塔,,ရေလှောင်ထားသော မျှော်စင်,,rec,general,phrase,,,0,False,2026-12-27
 water-use-efficiency,water use efficiency,水分利用效率,,ရေအသုံးချမှုထိရောက်မှု,ရေအသုံးပြုမှုစွမ်းရည်,rec,agri,,,,0,False,2026-12-06
-water-wings,water wings,,,ရေကူးလေ့ကျင့်ရာတွင် အသုံးပြုသည့် လေထိုးလက်မောင်းကွင်း,,rec,general,phrase,,,0,False,2026-12-27
-water-witch,water witch,,,မြေအောက်ရေကို ရှာဖွေသည့်သူ,,rec,general,phrase,,,0,False,2026-12-27
-water-wonderland,water wonderland,,,ရေဥယျာဉ် ရေနှင့်ပတ်သက်သော အပန်းဖြေဥယျာဉ်,,rec,general,phrase,,,0,False,2026-12-27
+water-wings,water wings,臂圈,,ရေကူးလေ့ကျင့်ရာတွင် အသုံးပြုသည့် လေထိုးလက်မောင်းကွင်း,,rec,general,phrase,,,0,False,2026-12-27
+water-witch,water witch,探水者,,မြေအောက်ရေကို ရှာဖွေသည့်သူ,,rec,general,phrase,,,0,False,2026-12-27
+water-wonderland,water wonderland,水上仙境,,ရေဥယျာဉ် ရေနှင့်ပတ်သက်သော အပန်းဖြေဥယျာဉ်,,rec,general,phrase,,,0,False,2026-12-27
 water-based,water-based,水性的,,ရေကို အခြေခံထားသော,,rec,general,,,,0,False,2026-12-19
 water-bomber,water-bomber,灑水滅火機,,မီးငြှိမ်းသတ်ရန် ရေတင်လေယာဉ်,,rec,general,,,,0,False,2026-12-19
 water-repellent,water-repellent,防潑水的,,ရေစိုခံသော,,rec,general,,,,0,False,2026-12-19
 water-resistant,water-resistant,防水的,,ရေစိုခံနိုင်သော,,rec,general,,,,0,False,2026-12-19
 water-soluble,water-soluble,水溶性的,,ရေတွင်ပျော်ဝင်နိုင်သော,,rec,general,,,,0,False,2026-12-19
-water-vascular-system,water-vascular system,,,ရေပြွန်စနစ်,,rec,general,phrase,,,0,False,2026-12-27
+water-vascular-system,water-vascular system,水管系統,,ရေပြွန်စနစ်,,rec,general,phrase,,,0,False,2026-12-27
 waterbed,waterbed,水床,,ရေထည့်ထားသော မွေ့ရာ,,rec,general,,,,0,False,2026-12-19
 waterbird,waterbird,水鳥,,ရေငှက်,,rec,general,,,,0,False,2026-12-19
 waterboard,waterboard,水刑,,ရေနစ်သေစေရန် နှိပ်စက်ညှဉ်းပန်းသည့်ကိရိယာ,,rec,general,,,,0,False,2026-12-19
@@ -101030,33 +101025,33 @@ watercourse,watercourse,水道,,ရေကြောင်း,ရေစီးက�
 watercraft,watercraft,船隻,,ရေယာဉ်,ရေပေါ်သွားလာရေးယာဉ်,rec,general,,,,0,False,2026-12-19
 watercress,watercress,西洋菜,,ရေမုန့်ညှင်း,တောင်ကြာကလေးပင်;ရေကစွတ်,rec,general,,,,0,False,2026-12-19
 waterdog,waterdog,水狗,,မြောက်အမေရိက အရှေ့ပိုင်းရှိ ဆာလာမန်ဒါတစ်မျိုး,,rec,general,,,,0,False,2026-12-19
-watered-silk,watered silk,,,ရေလွှမ်းသော ပိုးထည်,,rec,general,phrase,,,0,False,2026-12-27
+watered-silk,watered silk,波紋綢,,ရေလွှမ်းသော ပိုးထည်,,rec,general,phrase,,,0,False,2026-12-27
 watered-down,watered-down,稀釋的,,ရေရောထားသော,အာနိသင်ပျော့သော;ပြင်းအားလျှော့ထားသော,rec,general,,,,0,False,2026-12-19
 waterfall,waterfall,瀑布,,ရေတံခွန်,,rec,general,,,,0,False,2026-12-19
 waterford,waterford,沃特福德,,အိုင်ယာလန်နိုင်ငံတောင်ပိုင်းရှိ ဆိပ်ကမ်းမြို့တစ်မြို့,,rec,general,,,,0,False,2026-12-19
-waterford-glass,waterford glass,,,အိုင်ယာလန်နိုင်ငံ,,rec,general,phrase,,,0,False,2026-12-27
+waterford-glass,waterford glass,沃特福水晶,,အိုင်ယာလန်နိုင်ငံ,,rec,general,phrase,,,0,False,2026-12-27
 waterfowl,waterfowl,水禽,,ရေကြက်,ရေနေငှက်,rec,general,,,,0,False,2026-12-19
 waterfront,waterfront,濱水區,,ရေပြင်ရှေ့,ဆိပ်ကမ်းရှေ့;ရေပြင်ရှေ့တွင်ရှိသော,rec,general,,,,0,False,2026-12-19
 watergate,watergate,水門案,,ဝါးတားဂိတ်အရှုပ်တော်ပုံ,,rec,general,,,,0,False,2026-12-19
 waterhen,waterhen,黑水雞,,ရေကြက်,,rec,general,,,,0,False,2026-12-19
 waterhole,waterhole,水坑,,ရေအိုင် ရေတွင်း,,rec,general,,,,0,False,2026-12-19
-watering-can,watering can,,,ပန်းပင်ရေလောင်းနိုင်,,rec,general,phrase,,,0,False,2026-12-27
-watering-hole,watering hole,,,တိရစ္ဆာန်များ ရေလာသောက်ရာနေရာ,လူအများ စုဝေးရာနေရာ,rec,general,phrase,,,0,False,2026-12-27
-watering-hole-attack,watering hole attack,,,အသုံးပြုသူအများအပြား ဝင်ရောက်လည်ပတ်လေ့ရှိသော website တစ်ခုကို တိုက်ခိုက်ခြင်းဖြင့် သားကောင်များအား ပစ်မှတ်ထားတိုက်ခိုက်သည့်နည်းလမ်း,,rec,general,phrase,,,0,False,2026-12-27
-watering-place,watering place,,,ရေသောက်ရန်နေရာ,,rec,general,phrase,,,0,False,2026-12-27
+watering-can,watering can,澆水壺,,ပန်းပင်ရေလောင်းနိုင်,,rec,general,phrase,,,0,False,2026-12-27
+watering-hole,watering hole,水坑,,တိရစ္ဆာန်များ ရေလာသောက်ရာနေရာ,လူအများ စုဝေးရာနေရာ,rec,general,phrase,,,0,False,2026-12-27
+watering-hole-attack,watering hole attack,水坑攻擊,,အသုံးပြုသူအများအပြား ဝင်ရောက်လည်ပတ်လေ့ရှိသော website တစ်ခုကို တိုက်ခိုက်ခြင်းဖြင့် သားကောင်များအား ပစ်မှတ်ထားတိုက်ခိုက်သည့်နည်းလမ်း,,rec,general,phrase,,,0,False,2026-12-27
+watering-place,watering place,飲水處,,ရေသောက်ရန်နေရာ,,rec,general,phrase,,,0,False,2026-12-27
 waterleaf,waterleaf,水葉草,,ရေပန်းပင်,,rec,general,,,,0,False,2026-12-19
 waterlily,waterlily,睡蓮,,ကြာ,,rec,general,,,,0,False,2026-12-19
 waterline,waterline,吃水線,,သင်္ဘော-လှေ-သဗ္ဗာန် -စသည့်ဘေးတွင် ရေတက်သည့်နေရာကို ပြသည့် ရေလမ်းကြောင်း,ရေမျက်နှာပြင်မျဉ်း,rec,general,,,,0,False,2026-12-19
 waterlog,waterlog,使浸水,,ရေလွှမ်းမိုးခြင်း,ရေစိမ့်ဝင်ခြင်း,rec,general,,,,0,False,2026-12-19
 waterlogging,waterlogging,積水（浸水）,,ရေဝပ်မှု,ရေဝပ်ခြင်း,rec,agri,,,,0,False,2026-12-06
 waterloo,waterloo,滑鐵盧,,ဝါးတာလူး,,rec,general,,,,0,False,2026-12-19
-waterloo-battle-of,"waterloo, battle of",,,၁၈၁၅ ခုနှစ်တွင် နပိုလီယန်ကို မဟာမိတ်တပ်များက အနိုင်ရခဲ့သော ဘယ်လ်ဂျီယံနိုင်ငံရှိ Waterloo တွင် ဖြစ်ပွားခဲ့သော တိုက်ပွဲ,,rec,general,phrase,,,0,False,2026-12-27
+waterloo-battle-of,"waterloo, battle of",滑鐵盧戰役,,၁၈၁၅ ခုနှစ်တွင် နပိုလီယန်ကို မဟာမိတ်တပ်များက အနိုင်ရခဲ့သော ဘယ်လ်ဂျီယံနိုင်ငံရှိ Waterloo တွင် ဖြစ်ပွားခဲ့သော တိုက်ပွဲ,,rec,general,phrase,,,0,False,2026-12-27
 waterman,waterman,船夫,,ရေလုပ်သား,,rec,general,,,,0,False,2026-12-19
 watermark,watermark,浮水印,,ရေစာရိုက်ထည့်သည်,ရေစွန်းကြောင်းထင်သော ပုံသဏ္ဌာန်ထည့်သည်,rec,general,,,,0,False,2026-12-19
 watermelon,watermelon,西瓜,,ဖရဲသီး,,rec,general,,,,0,False,2026-12-19
 waterproof,waterproof,防水的,,မိုးကာအင်္ကျီ,ရေလုံသော;ရေစိုခံသော;ရေလုံအောင်ပြုလုပ်သည်,rec,general,,,,0,False,2026-12-19
-waters-ethel,"waters, ethel",,,အက်သယ် ဝါးတားစ်,,rec,general,phrase,,,0,False,2026-12-27
-waters-muddy,"waters, muddy",,,အမေရိကန် ဘလူးဂီတသမား ၏အမည်,,rec,general,phrase,,,0,False,2026-12-27
+waters-ethel,"waters, ethel",伊瑟·華特絲,,အက်သယ် ဝါးတားစ်,,rec,general,phrase,,,0,False,2026-12-27
+waters-muddy,"waters, muddy",穆蒂·華特斯,,အမေရိကန် ဘလူးဂီတသမား ၏အမည်,,rec,general,phrase,,,0,False,2026-12-27
 waterscape,waterscape,水景,,ရေပြင်ရှုခင်း,,rec,general,,,,0,False,2026-12-19
 watershed,watershed,分水嶺,,ရေဝေကုန်းတန်း,မြစ်ဝှမ်း,rec,general,,,,0,False,2026-12-19
 waterside,waterside,水邊,,ရေစပ်,မြစ်ကမ်းပါး;ရေစပ်တွင်တည်ရှိသော,rec,general,,,,0,False,2026-12-19
@@ -101064,7 +101059,7 @@ waterski,waterski,滑水,,ရေပြင်ကို ဖြတ်၍ စီး�
 waterspout,waterspout,海龍捲,,ရေဆင်နှာမောင်း,,rec,general,,,,0,False,2026-12-19
 waterthrush,waterthrush,水鶇,,မြောက်အမေရိကတိုက်တွင် တွေ့ရသော သေးငယ်သော ငှက်တစ်မျိုး,,rec,general,,,,0,False,2026-12-19
 watertight,watertight,防水的,,ရေလုံသော ရေမဝင်နိုင်သော,,rec,general,,,,0,False,2026-12-19
-watertight-compartment,watertight compartment,,,ရေလုံအခန်း,သင်္ဘော၏ရေလုံအခန်း,rec,general,phrase,,,0,False,2026-12-27
+watertight-compartment,watertight compartment,水密艙,,ရေလုံအခန်း,သင်္ဘော၏ရေလုံအခန်း,rec,general,phrase,,,0,False,2026-12-27
 watertown,watertown,沃特敦,,အမေရိကန်ပြည်ထောင်စုရှိ မြို့တစ်မြို့,,rec,general,,,,0,False,2026-12-19
 waterville,waterville,沃特維爾,,အမေရိကန်နိုင်ငံရှိ မြို့တစ်မြို့,,rec,general,,,,0,False,2026-12-19
 waterway,waterway,水道,,ရေကြောင်းလမ်း,,rec,general,,,,0,False,2026-12-19
@@ -101072,37 +101067,37 @@ waterweed,waterweed,水草,,မြစ်ကန်အင်းအိုင်မ�
 waterwheel,waterwheel,水車,,ရေအားကို အသုံးပြု၍ စက်များကို လည်စေသောဘီး,,rec,general,,,,0,False,2026-12-19
 waterworks,waterworks,自來水廠,,ရေပေးဝေရေးစနစ်,ရေသွယ်ယူသည့်စနစ်;ရေကာတာစနစ်,rec,general,,,,0,False,2026-12-19
 watery,watery,水汪汪的,,ရေများသော,ရေစိုသော;အရည်ဖတ်များသော,rec,general,,,,0,False,2026-12-19
-watson-james-dewey,"watson, james dewey",,,မျိုးရိုးဗီဇပညာရှင်နှင့် တိရစ္ဆာန်ဗေဒပညာရှင်ဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
-watson-john-broadus,"watson, john broadus",,,ဂျွန် ဘရော့ဒပ်စ် ဝပ်ဆင် သည် အမေရိကန် စိတ်ပညာရှင်တစ်ဦးဖြစ်ပြီး အပြုအမူဆိုင်ရာ စိတ်ပညာရပ်ကို တည်ထောင်ခဲ့သူဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
-watson-watt-sir-robert,"watson-watt, sir robert",,,ဆာ ရောဘတ် ဝပ်ဆင်-ဝပ် - စကော့လူမျိုး ရူပဗေဒပညာရှင်နှင့် အင်ဂျင်နီယာတစ်ဦးဖြစ်ပြီး ရေဒါ၏ဖွံ့ဖြိုးတိုးတက်မှုတွင် ပါဝင်ဆောင်ရွက်ခဲ့သူဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+watson-james-dewey,"watson, james dewey",華生,,မျိုးရိုးဗီဇပညာရှင်နှင့် တိရစ္ဆာန်ဗေဒပညာရှင်ဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+watson-john-broadus,"watson, john broadus",華生,,ဂျွန် ဘရော့ဒပ်စ် ဝပ်ဆင် သည် အမေရိကန် စိတ်ပညာရှင်တစ်ဦးဖြစ်ပြီး အပြုအမူဆိုင်ရာ စိတ်ပညာရပ်ကို တည်ထောင်ခဲ့သူဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+watson-watt-sir-robert,"watson-watt, sir robert",沃森-瓦特,,ဆာ ရောဘတ် ဝပ်ဆင်-ဝပ် - စကော့လူမျိုး ရူပဗေဒပညာရှင်နှင့် အင်ဂျင်နီယာတစ်ဦးဖြစ်ပြီး ရေဒါ၏ဖွံ့ဖြိုးတိုးတက်မှုတွင် ပါဝင်ဆောင်ရွက်ခဲ့သူဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
 watsonville,watsonville,沃森維爾,,ဝပ်ဆင်ဗီးလ်,,rec,general,,,,0,False,2026-12-19
 watsu,watsu,水中指壓,,ရေထဲ၌ပြုလုပ်သော ရှီအတ်ဆုကုထုံး,,rec,general,,,,0,False,2026-12-19
 watt,watt,瓦特,,ဝပ်,,rec,general,,,,0,False,2026-12-19
-watt-james,"watt, james",,,ဂျိမ်းစ်ဝပ်,,rec,general,phrase,,,0,False,2026-12-27
+watt-james,"watt, james",瓦特,,ဂျိမ်းစ်ဝပ်,,rec,general,phrase,,,0,False,2026-12-27
 watt-hour,watt-hour,瓦時,,ဝပ်နာရီ,,rec,general,,,,0,False,2026-12-19
 wattage,wattage,瓦數,,ဝပ်အား,,rec,general,,,,0,False,2026-12-19
-watteau-jean-antoine,"watteau, jean antoine",,,ဝပ်တိုး,,rec,general,phrase,,,0,False,2026-12-27
+watteau-jean-antoine,"watteau, jean antoine",華鐸,,ဝပ်တိုး,,rec,general,phrase,,,0,False,2026-12-27
 wattle,wattle,籬笆條,,ကြက်ဆင်ကဲ့သို့သော ငှက်မျိုး၏လည်ပျဉ်း,နံရံ စသည်;တုတ်ချောင်းများကို သစ်ခက်;ထရံ;ကြက်၏ လည်ပင်းတွင် တွဲလောင်းကျနေသော အသားစ;ထရံကာသည်,rec,general,,,,0,False,2026-12-19
-wattle-and-daub,wattle and daub,,,ဝါး သစ်သားအချောင်းများဖြင့် ယက်ထားသော အကာများနှင့် မြေဖြင့်သုတ်ထားသောအိမ်နံရံ,,rec,general,phrase,,,0,False,2026-12-27
+wattle-and-daub,wattle and daub,籬笆牆,,ဝါး သစ်သားအချောင်းများဖြင့် ယက်ထားသော အကာများနှင့် မြေဖြင့်သုတ်ထားသောအိမ်နံရံ,,rec,general,phrase,,,0,False,2026-12-27
 wattlebird,wattlebird,垂蜜鳥,,သြစတြေးလျတိုက်တွင် တွေ့ရသော အစွယ်ငှက် မျိုးနွယ်ဝင် ငှက်တစ်မျိုး,,rec,general,,,,0,False,2026-12-19
 wattmeter,wattmeter,瓦特計,,ဝပ်မီတာ,,rec,general,,,,0,False,2026-12-19
 watusi,watusi,瓦圖西舞,,ဝါတူးဆီလူမျိုး,,rec,general,,,,0,False,2026-12-19
-waugh-evelyn,"waugh, evelyn",,,အီဗလင် ဝေါ်,,rec,general,phrase,,,0,False,2026-12-27
+waugh-evelyn,"waugh, evelyn",伊夫林·沃,,အီဗလင် ဝေါ်,,rec,general,phrase,,,0,False,2026-12-27
 waukegan,waukegan,沃基根,,အမေရိကန်ပြည်ထောင်စု,အီလီနွိုက်ပြည်နယ်ရှိ မြို့တစ်မြို့,rec,general,,,,0,False,2026-12-19
 waukesha,waukesha,沃基肖,,အမေရိကန်ပြည်ထောင်စု,ဝစ္စကွန်းဆင်းပြည်နယ်ရှိ မြို့တစ်မြို့,rec,general,,,,0,False,2026-12-19
 waul,waul,嚎叫,,မြည်ဟီးသံပြုလုပ်သည်,အော်ဟစ်မြည်တမ်းသည်;အော်ဟစ်မြည်တမ်းသံ,rec,general,,,,0,False,2026-12-19
 wausau,wausau,沃索,,အမေရိကန်ပြည်ထောင်စု,ဝစ္စကွန်းဆင်းပြည်နယ်ရှိ မြို့တစ်မြို့,rec,general,,,,0,False,2026-12-19
 wauwatosa,wauwatosa,沃瓦托薩,,ဝေါဝါတိုဆာမြို့,,rec,general,,,,0,False,2026-12-19
-wav-file,wav file,,,WAV ဖိုင်,,rec,general,phrase,,,0,False,2026-12-27
+wav-file,wav file,WAV 檔,,WAV ဖိုင်,,rec,general,phrase,,,0,False,2026-12-27
 wave,wave,波浪,,လက်ပြခြင်း,လက်ဝှေ့ယမ်းနှုတ်ဆက်ခြင်း;လိှုင်းလုံး;လိှုင်း;ဝှေ့ယမ်းပြသည်;လက်ပြ၍သွားခိုင်းသည်;လှိုင်း;လက်ဝှေ့ယမ်းပြသည်,rec,general,,,,0,False,2026-12-19
-wave-equation,wave equation,,,လှိုင်းညီမျှခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-wave-farm,wave farm,,,လှိုင်းအားလျှပ်စစ်ဓာတ်အားပေးစက်ရုံ,,rec,general,phrase,,,0,False,2026-12-27
-wave-function,wave function,,,လှိုင်းလုပ်ဆောင်ချက်,,rec,general,phrase,,,0,False,2026-12-27
-wave-mechanics,wave mechanics,,,လှိုင်းဆိုင်ရာစက်ပြင်ပညာ,,rec,general,phrase,,,0,False,2026-12-27
-wave-packet,wave packet,,,လှိုင်းအစုအဝေး,,rec,general,phrase,,,0,False,2026-12-27
-wave-power,wave power,,,လှိုင်းအားလျှပ်စစ်,,rec,general,phrase,,,0,False,2026-12-27
-wave-theory,wave theory,,,လှိုင်းသီအိုရီ,,rec,general,phrase,,,0,False,2026-12-27
-wave-train,wave train,,,လှိုင်းအဆက်များ,ရေလှိုင်းအဆက်များ,rec,general,phrase,,,0,False,2026-12-27
+wave-equation,wave equation,波動方程,,လှိုင်းညီမျှခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+wave-farm,wave farm,波浪發電場,,လှိုင်းအားလျှပ်စစ်ဓာတ်အားပေးစက်ရုံ,,rec,general,phrase,,,0,False,2026-12-27
+wave-function,wave function,波函數,,လှိုင်းလုပ်ဆောင်ချက်,,rec,general,phrase,,,0,False,2026-12-27
+wave-mechanics,wave mechanics,波動力學,,လှိုင်းဆိုင်ရာစက်ပြင်ပညာ,,rec,general,phrase,,,0,False,2026-12-27
+wave-packet,wave packet,波包,,လှိုင်းအစုအဝေး,,rec,general,phrase,,,0,False,2026-12-27
+wave-power,wave power,波浪能,,လှိုင်းအားလျှပ်စစ်,,rec,general,phrase,,,0,False,2026-12-27
+wave-theory,wave theory,波動說,,လှိုင်းသီအိုရီ,,rec,general,phrase,,,0,False,2026-12-27
+wave-train,wave train,波列,,လှိုင်းအဆက်များ,ရေလှိုင်းအဆက်များ,rec,general,phrase,,,0,False,2026-12-27
 waveband,waveband,波段,,လှိုင်းအလျားအကွာအဝေးတစ်ခု,,rec,general,,,,0,False,2026-12-19
 waveform,waveform,波形,,လှိုင်းပုံသဏ္ဌာန်,,rec,general,,,,0,False,2026-12-19
 wavefront,wavefront,波前,,လှိုင်းမျက်နှာပြင်,,rec,general,,,,0,False,2026-12-19
@@ -101117,39 +101112,39 @@ wavy,wavy,波浪狀的,,ကောက်လိမ်သော,လှိုင်�
 wax-orn,wax,蠟,,ဖယောင်း,ဖယောင်းသုတ်သည်;ပျားဖယောင်း,rec,general,,,,0,False,2026-12-19
 wax,wax (grow),上升、上漲、升起,,ကြီးထွား,ကြီး,rec,general,existing,,,0,False,2026-12-06
 wax-apple,wax apple,蓮霧,,နှင်းသီး,,rec,agri,,Syzygium samarangense,,0,False,
-wax-bean,wax bean,,,ပဲတောင့်ရှည်အဝါရောင်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-wax-light,wax light,,,ဖယောင်းတိုင်,,rec,general,phrase,,,0,False,2026-12-27
-wax-moth,wax moth,,,ဖယောင်းပိုးဖလံ,,rec,general,phrase,,,0,False,2026-12-27
-wax-museum,wax museum,,,ဖယောင်းပြတိုက်,,rec,general,phrase,,,0,False,2026-12-27
-wax-myrtle,wax myrtle,,,မြောက်အမေရိကတိုက်တွင် အမြဲစိမ်းလန်းသော ချုံနွယ်ပင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-wax-palm,wax palm,,,ဖယောင်းအုန်းပင်,,rec,general,phrase,,,0,False,2026-12-27
-wax-resist,wax resist,,,ဖယောင်းဖြင့် ရေးဆွဲခြင်း သို့မဟုတ် ထုံမွမ်းခြင်းမှတစ်ဆင့် ဆေးမစွန်းထင်အောင် ကာကွယ်သည့်နည်း,,rec,general,phrase,,,0,False,2026-12-27
-wax-tree,wax tree,,,ဖယောင်းထွက်သော အပင်,,rec,general,phrase,,,0,False,2026-12-27
+wax-bean,wax bean,黃莢菜豆,,ပဲတောင့်ရှည်အဝါရောင်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+wax-light,wax light,蠟燭,,ဖယောင်းတိုင်,,rec,general,phrase,,,0,False,2026-12-27
+wax-moth,wax moth,蠟蛾,,ဖယောင်းပိုးဖလံ,,rec,general,phrase,,,0,False,2026-12-27
+wax-museum,wax museum,蠟像館,,ဖယောင်းပြတိုက်,,rec,general,phrase,,,0,False,2026-12-27
+wax-myrtle,wax myrtle,蠟楊梅,,မြောက်အမေရိကတိုက်တွင် အမြဲစိမ်းလန်းသော ချုံနွယ်ပင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+wax-palm,wax palm,蠟棕櫚,,ဖယောင်းအုန်းပင်,,rec,general,phrase,,,0,False,2026-12-27
+wax-resist,wax resist,蠟染,,ဖယောင်းဖြင့် ရေးဆွဲခြင်း သို့မဟုတ် ထုံမွမ်းခြင်းမှတစ်ဆင့် ဆေးမစွန်းထင်အောင် ကာကွယ်သည့်နည်း,,rec,general,phrase,,,0,False,2026-12-27
+wax-tree,wax tree,漆樹,,ဖယောင်းထွက်သော အပင်,,rec,general,phrase,,,0,False,2026-12-27
 waxberry,waxberry,楊梅,,မြန်မာပြည် အထက်ပိုင်းတွင် တွေ့ရသော အနီရောင် အသီးငယ်များသီးသော အပင်တစ်မျိုး,,rec,general,,,,0,False,2026-12-19
 waxbill,waxbill,梅花雀,,အာဖရိကတိုက်တွင် အများဆုံး တွေ့ရသော အလွန်သေးငယ်သော ငှက်တစ်မျိုး,,rec,general,,,,0,False,2026-12-19
-waxed-paper,waxed paper,,,ဖယောင်းသုတ်ထားသော စက္ကူ,,rec,general,phrase,,,0,False,2026-12-27
+waxed-paper,waxed paper,蠟紙,,ဖယောင်းသုတ်ထားသော စက္ကူ,,rec,general,phrase,,,0,False,2026-12-27
 waxen,waxen,蠟製的,,ဖယောင်းနဲ့တူသော,ဖယောင်းဖြင့်ပြုလုပ်ထားသော;ဖြူဖျော့သော,rec,general,,,,0,False,2026-12-19
 waxwing,waxwing,太平鳥,,ဖယောင်းရောင်အမွေးများရှိသော သစ်ပင်နေငှက်တစ်မျိုး,,rec,general,,,,0,False,2026-12-19
 waxwork,waxwork,蠟像,,ဖယောင်းဖြင့်ပုံတူထုထားသော အရုပ်,,rec,general,,,,0,False,2026-12-19
 waxy,waxy,蠟狀的,,ဖယောင်းနှင့်တူသော,ဖယောင်းပါသော;ဖယောင်းကဲ့သို့ ချောမွတ်သော,rec,general,,,,0,False,2026-12-19
 way,way,路、通道,,ကြောင်း,နည်းလမ်း;လမ်းကြောင်း;လမ်း;လုပ်နည်းကိုင်နည်း;ပြုမူပုံ;အကျင့်စရိုက်;သွားရာလမ်း;ဘက်;အပြုအမူ;အခြေအနေ;အများကြီး;အလွန်,rec,general,existing,,,0,False,2026-12-06
-way-station,way station,,,ခရီးလမ်း၌ ခေတ္တနားရန် သို့မဟုတ် စခန်းချရန် နေရာ,,rec,general,phrase,,,0,False,2026-12-27
+way-station,way station,中途站,,ခရီးလမ်း၌ ခေတ္တနားရန် သို့မဟုတ် စခန်းချရန် နေရာ,,rec,general,phrase,,,0,False,2026-12-27
 way-out,way-out,新奇的,,ထူးခြားဆန်းပြားသော,ခေတ်နောက်ကျသော,rec,general,,,,0,False,2026-12-19
 wayang,wayang,哇揚戲,,အရိပ်ကစားခြင်း,,rec,general,,,,0,False,2026-12-19
 waybill,waybill,運貨單,,ကုန်တင်ကုန်ချစာရင်း,,rec,general,,,,0,False,2026-12-19
 waybread,waybread,車前草,,ခရီးသွားများ စားသုံးရန်အတွက် ပြုလုပ်ထားသော မုန့် အစားအစာ,,rec,general,,,,0,False,2026-12-19
 wayfarer,wayfarer,旅人,,ခြေကျင်ခရီးသည်,ခရီးသွားသူ;လမ်းလျှောက်ခရီးသွားသူ,rec,general,,,,0,False,2026-12-19
 wayfaring,wayfaring,旅行的,,ခရီးသွားခြင်းဆိုင်ရာ,ခရီးသွားလာနေသော,rec,general,,,,0,False,2026-12-19
-wayfaring-tree,wayfaring tree,,,လမ်းဘေးတွင် စိုက်လေ့ရှိသော အပင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+wayfaring-tree,wayfaring tree,綿毛莢蒾,,လမ်းဘေးတွင် စိုက်လေ့ရှိသော အပင်တစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
 wayfinder,wayfinder,指路者,,လမ်းညွှန်,ခရီးရှာဖွေသူ;လမ်းပြ,rec,general,,,,0,False,2026-12-19
 wayfinding,wayfinding,尋路,,လမ်းညွှန်မှု,,rec,general,,,,0,False,2026-12-19
 waylay,waylay,攔截,,ကြားဖြတ်တိုက်ခိုက်သည်,လမ်းတွင်စောင့်ဆိုင်းတိုက်ခိုက်သည်;ဟန့်တားသည်,rec,general,,,,0,False,2026-12-19
 waymark,waymark,路標,,လမ်းကြောင်းတစ်ခုကို အမှတ်အသားများဖြင့် ညွှန်ပြသည်,,rec,general,,,,0,False,2026-12-19
 wayne,wayne,韋恩,,ဝိန်း,,rec,general,,,,0,False,2026-12-19
-wayne-county,wayne county,,,ဝိန်းခရိုင်,,rec,general,phrase,,,0,False,2026-12-27
-wayne-anthony,"wayne, anthony",,,ဝိန်း,အန်တိုနီ,rec,general,phrase,,,0,False,2026-12-27
-wayne-james-moore,"wayne, james moore",,,ဝိန်း,ဂျိမ်းစ် မိုး,rec,general,phrase,,,0,False,2026-12-27
-wayne-john,"wayne, john",,,ဝိန်း,ဂျွန်,rec,general,phrase,,,0,False,2026-12-27
+wayne-county,wayne county,韋恩郡,,ဝိန်းခရိုင်,,rec,general,phrase,,,0,False,2026-12-27
+wayne-anthony,"wayne, anthony",安東尼·韋恩,,ဝိန်း,အန်တိုနီ,rec,general,phrase,,,0,False,2026-12-27
+wayne-james-moore,"wayne, james moore",詹姆斯·韋恩,,ဝိန်း,ဂျိမ်းစ် မိုး,rec,general,phrase,,,0,False,2026-12-27
+wayne-john,"wayne, john",約翰·韋恩,,ဝိန်း,ဂျွန်,rec,general,phrase,,,0,False,2026-12-27
 waypoint,waypoint,航點,,ခရီးလမ်းကြောင်းပေါ်ရှိမှတ်တိုင်,လမ်းကြောင်းပြအမှတ်အသား,rec,general,,,,0,False,2026-12-19
 wayside,wayside,路邊,,လမ်းဘေး,လမ်းဘေးတစ်လျှောက်,rec,general,,,,0,False,2026-12-19
 wayward,wayward,任性的,,မိဘစကားနားမထောင်သော,ဆိုးသွမ်းသော;လမ်းလွဲရောက်နေသော,rec,general,,,,0,False,2026-12-19
@@ -101157,18 +101152,18 @@ waywardly,waywardly,任性地,,ရွက်တိရွက်ထိုး,,rec,g
 wayworn,wayworn,旅途勞頓的,,ခရီးဝေးသွားလာခြင်းကြောင့် ပင်ပန်းနွမ်းနယ်သော,,rec,general,,,,0,False,2026-12-19
 wazir,wazir,維齊爾,,၀ဇီရ,,rec,general,,,,0,False,2026-12-19
 wazoo,wazoo,屁股,,တင်ပါး,ဖင်,rec,general,,,,0,False,2026-12-19
-waesa-lech,"wałęsa, lech",,,ပိုလန်နိုင်ငံရေးသမားနှင့် ငြိမ်းချမ်းရေးနိုဘယ်ဆုရှင်,,rec,general,phrase,,,0,False,2026-12-27
+waesa-lech,"wałęsa, lech",華勒沙,,ပိုလန်နိုင်ငံရေးသမားနှင့် ငြိမ်းချမ်းရေးနိုဘယ်ဆုရှင်,,rec,general,phrase,,,0,False,2026-12-27
 wba,wba,世界拳擊協會,,ကမ္ဘာ့လက်ဝှေ့အဖွဲ့ချုပ်,,rec,general,,,,0,False,2026-12-19
 wbc,wbc,白血球,,သွေးဖြူဥ,,rec,general,,,,0,False,2026-12-19
 wc,wc,廁所,,အိမ်သာ,,rec,general,,,,0,False,2026-12-19
 wcc,wcc,世界基督教協進會,,ကမ္ဘာ့ချာ့ခ်ျများကောင်စီ,,rec,general,,,,0,False,2026-12-19
 we,we,我們,,ကျွန်တော်တို့,ငါတို့;ကျွန်ုပ်တို့;တို့,rec,general,,,,0,False,2026-12-19
 weak,weak,虛弱的,,အားနည်းသော,အားအင်ကုန်ခမ်းသော;ချွတ်ယွင်းသော;မကောင်းသော;ပျော့ညံ့သော;မခိုင်ခံ့သော;ဖျော့တော့သော;ပိုမိုအားနည်းသော;အားနည်းသည့်အခြေအနေ;ပို၍ခွန်အားနည်း,rec,general,,,,0,False,2026-12-19
-weak-ending,weak ending,,,အားနည်းသော အဆုံးသတ်,,rec,general,phrase,,,0,False,2026-12-27
-weak-interaction,weak interaction,,,အားပျော့အင်အားသက်ရောက်မှု,,rec,general,phrase,,,0,False,2026-12-27
-weak-sauce,weak sauce,,,ညံ့ဖျင်းသော အရာ,အားနည်းသော အရာ;စိတ်ပျက်စရာကောင်းသော အရာ,rec,general,phrase,,,0,False,2026-12-27
-weak-side,weak side,,,အားနည်းချက်,ချို့ယွင်းချက်,rec,general,phrase,,,0,False,2026-12-27
-weak-sister,weak sister,,,အားနည်းသူ,စွမ်းဆောင်ရည်မရှိသူ,rec,general,phrase,,,0,False,2026-12-27
+weak-ending,weak ending,弱結尾,,အားနည်းသော အဆုံးသတ်,,rec,general,phrase,,,0,False,2026-12-27
+weak-interaction,weak interaction,弱交互作用,,အားပျော့အင်အားသက်ရောက်မှု,,rec,general,phrase,,,0,False,2026-12-27
+weak-sauce,weak sauce,爛透了,,ညံ့ဖျင်းသော အရာ,အားနည်းသော အရာ;စိတ်ပျက်စရာကောင်းသော အရာ,rec,general,phrase,,,0,False,2026-12-27
+weak-side,weak side,弱邊,,အားနည်းချက်,ချို့ယွင်းချက်,rec,general,phrase,,,0,False,2026-12-27
+weak-sister,weak sister,弱者,,အားနည်းသူ,စွမ်းဆောင်ရည်မရှိသူ,rec,general,phrase,,,0,False,2026-12-27
 weak-kneed,weak-kneed,膽小的,,အားနည်းသော,ခိုင်မာမှုမရှိသော;မသန်မာသော;ယိမ်းယိုင်သော,rec,general,,,,0,False,2026-12-19
 weak-minded,weak-minded,意志薄弱的,,စိတ်ဓာတ်ပျော့ညံ့သော,ဆုံးဖြတ်ချက်မခိုင်မာသော,rec,general,,,,0,False,2026-12-19
 weak-willed,weak-willed,意志薄弱的,,စိတ်ဓာတ်ပျော့ညံ့သော,ဆုံးဖြတ်ချက် မခိုင်မာသော,rec,general,,,,0,False,2026-12-19
@@ -101186,13 +101181,13 @@ wealthy,wealthy,富有的,,ချမ်းသာကြွယ်ဝသော,ခ�
 wean,wean,斷奶,,နို့ဖြတ်၍ အစာပြောင်းကျွေးသည်,နို့ဖြတ်သည်;စွဲနေတာကို ဖြတ်သည်,rec,general,,,,0,False,2026-12-19
 weanling,weanling,剛斷奶的幼兒,,နို့ဖြတ်ထားသော တိရစ္ဆာန်ငယ်,,rec,general,,,,0,False,2026-12-19
 weapon,weapon,武器,,လက်နက်,,rec,general,,,,0,False,2026-12-19
-weapon-of-mass-destruction,weapon of mass destruction,,,လူအမြောက်အမြားကို သေစေနိုင်ပြီး,သို့မဟုတ် လူလုပ်အဆောက်အအုံများ;သဘာဝပတ်ဝန်းကျင်,rec,general,phrase,,,0,False,2026-12-27
+weapon-of-mass-destruction,weapon of mass destruction,大規模毀滅性武器,,လူအမြောက်အမြားကို သေစေနိုင်ပြီး,သို့မဟုတ် လူလုပ်အဆောက်အအုံများ;သဘာဝပတ်ဝန်းကျင်,rec,general,phrase,,,0,False,2026-12-27
 weaponize,weaponize,武器化,,လက်နက်အဖြစ် အသုံးချသည်,,rec,general,,,,0,False,2026-12-19
 weaponry,weaponry,武器,,လက်နက်များ,,rec,general,,,,0,False,2026-12-19
 weapons-grade,weapons-grade,武器級的,,လက်နက်အဆင့်ရှိသော,,rec,general,,,,0,False,2026-12-19
 wear,wear,穿,,ဝတ်,စွပ်;အဝတ်အထည်;ဝတ်ဆင်သည်;ဆင်မြန်းသည်;လိမ်းခြယ်သည်;ဆိုးသည်;၀တ်ဆင်သည်;တပ်ဆင်သည်;အဝတ်အစား;ဟောင်းနွမ်းခြင်း,rec,general,existing,,,0,False,2026-12-06
-wear-off,wear off,,,တဖြည်းဖြည်းပျောက်သွားသည်,တဖြည်းဖြည်းသက်သာသွားသည်,rec,general,phrase,,,0,False,2026-12-27
-wear-out,wear out,,,ဟောင်းနွမ်းသွား,အားကုန်;ကုန်ခန်းသွား;စိတ်ပျက်;ညည်းငွေ့သွား,rec,general,phrase,,,0,False,2026-12-27
+wear-off,wear off,逐漸消失,,တဖြည်းဖြည်းပျောက်သွားသည်,တဖြည်းဖြည်းသက်သာသွားသည်,rec,general,phrase,,,0,False,2026-12-27
+wear-out,wear out,穿破,,ဟောင်းနွမ်းသွား,အားကုန်;ကုန်ခန်းသွား;စိတ်ပျက်;ညည်းငွေ့သွား,rec,general,phrase,,,0,False,2026-12-27
 wearable,wearable,可穿戴的,,ဝတ်ဆင်နိုင်သော,တပ်ဆင်အသုံးပြုနိုင်သော;ဝတ်ဆင်နိုင်သောပစ္စည်း,rec,general,,,,0,False,2026-12-19
 wearer,wearer,穿戴者,,ဝတ်ဆင်သူ,၀တ်ဆင်ထားသူ,rec,general,,,,0,False,2026-12-19
 wearily,wearily,疲倦地,,လဲ့လဲ့,ပင်ပန်းနွမ်းနယ်စွာ;အားအင်ကုန်ခမ်းစွာ,rec,general,,,,0,False,2026-12-19
@@ -101200,16 +101195,16 @@ weariness,weariness,疲倦,,ပင်ပန်းနွမ်းနယ်ခြ�
 wearisome,wearisome,令人厭倦的,,ငြီးငွေ့ဖွယ်ကောင်းသော,ပျင်းရိငြီးငွေ့ဖွယ်ဖြစ်သော,rec,general,,,,0,False,2026-12-19
 weary,weary,疲倦的,,ငြီးငွေ့စရာကောင်းသော,စိတ်ကုန်စရာကောင်းသော;ပင်ပန်းနွမ်းနယ်သော;ငြီးငွေ့သော;ပင်ပန်းစေသည်;ငြီးငွေ့စေသည်,rec,general,,,,0,False,2026-12-19
 weasel,weasel,黃鼠狼,,ဝံပုလွေ,တိမ်းရှောင်သော;ရှောင်ဖယ်သော,rec,general,,,,0,False,2026-12-19
-weasel-words,weasel words,,,တိကျမှုမရှိသောစကားလုံးများ,ရှောင်လွှဲသောစကားလုံးများ,rec,general,phrase,,,0,False,2026-12-27
+weasel-words,weasel words,模稜兩可的話,,တိကျမှုမရှိသောစကားလုံးများ,ရှောင်လွှဲသောစကားလုံးများ,rec,general,phrase,,,0,False,2026-12-27
 weasel-faced,weasel-faced,尖嘴猴腮的,,တံစိကလေးနဲ့တူသော မျက်နှာရှိသူ,,rec,general,,,,0,False,2026-12-19
 weather,weather,天氣、天氣條件,,ရာသီဥတု,ဥတု;မိုးဒဏ်လေဒဏ်ကြောင့်လွင့်ပြယ်;ရာသီဥတုဒဏ်ခံနိုင်ရည်ရှိစေရန် ပြုလုပ်သည်,rec,general,existing,,,0,False,2026-12-06
-weather-balloon,weather balloon,,,ရာသီဥတု အချက်အလက်များကို စုဆောင်းရန် လေထုထဲသို့ လွှတ်တင်သော ဘောလုံး,,rec,general,phrase,,,0,False,2026-12-27
-weather-bomb,weather bomb,,,လေထုဖိအားလျင်မြန်စွာကျဆင်းခြင်းကြောင့် ရုတ်တရက်ဖြစ်ပေါ်လာသော ပြင်းထန်သောမုန်တိုင်း,,rec,general,phrase,,,0,False,2026-12-27
-weather-helm,weather helm,,,လေကိုခံ၍ ဦးမလှည့်နိုင်အောင်ဖြစ်နေသော သင်္ဘောဦးပိုင်းအခြေအနေ,,rec,general,phrase,,,0,False,2026-12-27
-weather-map,weather map,,,ရာသီဥတုပြမြေပုံ,,rec,general,phrase,,,0,False,2026-12-27
-weather-spotter,weather spotter,,,ရာသီဥတုအခြေအနေကို စောင့်ကြည့်လေ့လာပြီး သတင်းပို့သူ,,rec,general,phrase,,,0,False,2026-12-27
-weather-station,weather station,,,ရာသီဥတုအခြေအနေကို တိုင်းတာသည့်စက်ကိရိယာများ တပ်ဆင်ထားသောနေရာ,,rec,general,phrase,,,0,False,2026-12-27
-weather-system,weather system,,,ရာသီဥတုစနစ်,,rec,general,phrase,,,0,False,2026-12-27
+weather-balloon,weather balloon,氣象氣球,,ရာသီဥတု အချက်အလက်များကို စုဆောင်းရန် လေထုထဲသို့ လွှတ်တင်သော ဘောလုံး,,rec,general,phrase,,,0,False,2026-12-27
+weather-bomb,weather bomb,氣象炸彈,,လေထုဖိအားလျင်မြန်စွာကျဆင်းခြင်းကြောင့် ရုတ်တရက်ဖြစ်ပေါ်လာသော ပြင်းထန်သောမုန်တိုင်း,,rec,general,phrase,,,0,False,2026-12-27
+weather-helm,weather helm,上風舵,,လေကိုခံ၍ ဦးမလှည့်နိုင်အောင်ဖြစ်နေသော သင်္ဘောဦးပိုင်းအခြေအနေ,,rec,general,phrase,,,0,False,2026-12-27
+weather-map,weather map,天氣圖,,ရာသီဥတုပြမြေပုံ,,rec,general,phrase,,,0,False,2026-12-27
+weather-spotter,weather spotter,天氣觀測員,,ရာသီဥတုအခြေအနေကို စောင့်ကြည့်လေ့လာပြီး သတင်းပို့သူ,,rec,general,phrase,,,0,False,2026-12-27
+weather-station,weather station,氣象站,,ရာသီဥတုအခြေအနေကို တိုင်းတာသည့်စက်ကိရိယာများ တပ်ဆင်ထားသောနေရာ,,rec,general,phrase,,,0,False,2026-12-27
+weather-system,weather system,天氣系統,,ရာသီဥတုစနစ်,,rec,general,phrase,,,0,False,2026-12-27
 weather-beaten,weather-beaten,飽經風霜的,,ရာသီဒဏ်ခံနိုင်သော,ရာသီဒဏ်ကြောင့် ပျက်စီးနေသော,rec,general,,,,0,False,2026-12-19
 weather-bound,weather-bound,因天氣受阻的,,မိုးလေဝသ-ရာသီဥတု ကြောင့် ဖင့်နွဲ့ကြန့်ကြာသော,မိုးလေဝသပြင်းထန်၍ ဆိုင်းငံ့ထားရသော,rec,general,,,,0,False,2026-12-19
 weather-vane,weather-vane,風向標,,လေညွှန်တံ,,rec,general,,,,0,False,2026-12-19
@@ -101225,14 +101220,13 @@ weathervane,weathervane,風向標,,လေတိုက်ရာကိုပြသ
 weatherworn,weatherworn,風化的,,ရာသီဒဏ်ခံထားရသော,ရာသီဒဏ်ကြောင့် ပျက်စီးနေသော,rec,general,,,,0,False,2026-12-19
 weave,weave,編織,,ရက်သည်,ယက်သည်;ဇာထိုးသည်;အထည်အလိပ်;ရက်လုပ်ထားသောပုံစံ;ရက်လုပ်ထားသော;ယက်ထားသော,rec,general,,,,0,False,2026-12-19
 weaver,weaver,織工,,ရက်ကန်းသမား,ရက်ကန်းသည်;အထည်ရက်လုပ်သူ,rec,general,,,,0,False,2026-12-19
-weaver-s-knot,weaver's knot,,,ရှက်ကြိုး,,rec,general,phrase,,,0,False,2026-12-27
+weaver-s-knot,weaver's knot,織工結,,ရှက်ကြိုး,,rec,general,phrase,,,0,False,2026-12-27
 web,web,網,,ပင့်ကူအိမ်,ကွန်ရက်;ပင့်ကူအိမ်;ဝက်ဘ်;ဝက်ဘ်ပေါ်တွင်တင်သည်;ဆက်သွယ်သည်,rec,general,,,,0,False,2026-12-19
-web-2-0,web 2.0,,,ဒုတိယမျိုးဆက် ဝဘ်ဝန်ဆောင်မှုများ,,rec,general,phrase,,,0,False,2026-12-27
-web-chat,web chat,,,အင်တာနက်ပေါ်တွင် စာရေးသားဆက်သွယ်ပြောဆိုခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-web-hosting,web hosting,,,ဝဘ်ဆိုဒ်တစ်ခုကို အင်တာနက်ပေါ်တွင် တင်ထားနိုင်ရန် နေရာပေးခြင်းဝန်ဆောင်မှု,,rec,general,phrase,,,0,False,2026-12-27
-web-offset,web offset,,,စက္ကူလိပ်ကို အသုံးပြု၍ ပုံနှိပ်စက်ဖြင့် ရိုက်နှိပ်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
-web-page,web page,,,ဝက်ဘ်စာမျက်နှာ,,rec,general,phrase,,,0,False,2026-12-27
-web-store,web store,,,အွန်လိုင်းတွင် ကုန်ပစ္စည်းများရောင်းချသော ဝက်ဘ်ဆိုက်,,rec,general,phrase,,,0,False,2026-12-27
+web-2-0,web 2.0,Web 2.0,,ဒုတိယမျိုးဆက် ဝဘ်ဝန်ဆောင်မှုများ,,rec,general,phrase,,,0,False,2026-12-27
+web-chat,web chat,網路聊天,,အင်တာနက်ပေါ်တွင် စာရေးသားဆက်သွယ်ပြောဆိုခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+web-hosting,web hosting,網站代管,,ဝဘ်ဆိုဒ်တစ်ခုကို အင်တာနက်ပေါ်တွင် တင်ထားနိုင်ရန် နေရာပေးခြင်းဝန်ဆောင်မှု,,rec,general,phrase,,,0,False,2026-12-27
+web-offset,web offset,捲筒膠印,,စက္ကူလိပ်ကို အသုံးပြု၍ ပုံနှိပ်စက်ဖြင့် ရိုက်နှိပ်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+web-store,web store,網路商店,,အွန်လိုင်းတွင် ကုန်ပစ္စည်းများရောင်းချသော ဝက်ဘ်ဆိုက်,,rec,general,phrase,,,0,False,2026-12-27
 web-enable,web-enable,網路化,,ဝဘ်ဆိုဒ်မှတဆင့် အသုံးပြုနိုင်အောင် ပြုလုပ်ခြင်း,,rec,general,,,,0,False,2026-12-19
 web-footed,web-footed,蹼足的,,ရေယက်ပါသောခြေထောက်ရှိသော,,rec,general,,,,0,False,2026-12-19
 web-spinner,web-spinner,紡足目昆蟲,,ပိုးမျှင်ကောင်,,rec,general,,,,0,False,2026-12-19
@@ -101242,56 +101236,56 @@ webcam,webcam,網路攝影機,,ကွန်ပျူတာနှင့် တွ
 webcast,webcast,網路直播,,အင်တာနက်မှတစ်ဆင့် တိုက်ရိုက်ထုတ်လွှင့်သည်,,rec,general,,,,0,False,2026-12-19
 webcomic,webcomic,網路漫畫,,ဝဘ်ပေါ်တွင် တင်ဆက်သော ရုပ်ပြောင်ကာတွန်း,,rec,general,,,,0,False,2026-12-19
 weber,weber,韋伯,,ဝေဘာ,,rec,general,,,,0,False,2026-12-19
-weber-carl-maria-von,"weber, carl maria von",,,ကာရယ် မာရီယာ ဖွန် ဝေဘာ,,rec,general,phrase,,,0,False,2026-12-27
-weber-max,"weber, max",,,မက်စ် ဝီဘာ,,rec,general,phrase,,,0,False,2026-12-27
-weber-wilhelm-eduard,"weber, wilhelm eduard",,,ဝေဘာ,ဝီလ်ဟယ်လ်အက်ဒွါ့ဒ်,rec,general,phrase,,,0,False,2026-12-27
-webern-anton-von,"webern, anton von",,,အဩစထြီးယားလူမျိုး တေးရေးဆရာနှင့် ကယ်ပင်သံစုံတီးဝိုင်းတွင် တီးခတ်သူ,,rec,general,phrase,,,0,False,2026-12-27
+weber-carl-maria-von,"weber, carl maria von",韋伯,,ကာရယ် မာရီယာ ဖွန် ဝေဘာ,,rec,general,phrase,,,0,False,2026-12-27
+weber-max,"weber, max",韋伯,,မက်စ် ဝီဘာ,,rec,general,phrase,,,0,False,2026-12-27
+weber-wilhelm-eduard,"weber, wilhelm eduard",威廉·韋伯,,ဝေဘာ,ဝီလ်ဟယ်လ်အက်ဒွါ့ဒ်,rec,general,phrase,,,0,False,2026-12-27
+webern-anton-von,"webern, anton von",魏本,,အဩစထြီးယားလူမျိုး တေးရေးဆရာနှင့် ကယ်ပင်သံစုံတီးဝိုင်းတွင် တီးခတ်သူ,,rec,general,phrase,,,0,False,2026-12-27
 webinar,webinar,網路研討會,,အွန်လိုင်းဆွေးနွေးပွဲ,အွန်လိုင်းသင်တန်း,rec,general,,,,0,False,2026-12-19
 webisode,webisode,網路短劇集,,အင်တာနက်ပေါ်တွင်ထုတ်လွှင့်သော ရုပ်သံအစီအစဉ်တို,,rec,general,,,,0,False,2026-12-19
 weblink,weblink,網頁連結,,ဝဘ်စာမျက်နှာတစ်ခုသို့ ချိတ်ဆက်ထားသော လင့်ခ်,,rec,general,,,,0,False,2026-12-19
 weblog,weblog,部落格,,ဝက်ဘ်မှတ်တမ်း,ဘလော့ဂ်,rec,general,,,,0,False,2026-12-19
 webmail,webmail,網頁郵件,,ဝဘ်မေးလ်,,rec,general,,,,0,False,2026-12-19
 webmaster,webmaster,網站管理員,,ဝက်ဘ်ဆိုဒ်တစ်ခုကို စီမံခန့်ခွဲထိန်းသိမ်းသူ,,rec,general,,,,0,False,2026-12-19
-webpage,webpage,網頁,,ကွန်ရက်စာမျက်နှာ,ဝဘ်ပေ့ချ်,rec,tech,calque,,ကွန်ရက် (network) + စာမျက်နှာ (page),0,True,
+webpage,webpage,網頁,,ကွန်ရက်စာမျက်နှာ,ဝဘ်ပေ့ချ်;ဝက်ဘ်စာမျက်နှာ,rec,tech,calque,,ကွန်ရက် (network) + စာမျက်နှာ (page),0,True,
 website,website,網站,,ကွန်ရက်နေရာ,ဝဘ်ဆိုက်;ဝက်ဘ်ဆိုက်,rec,tech,calque,,ကွန်ရက် (network) + နေရာ (place),0,True,
-webster-groves,webster groves,,,အမေရိကန်နိုင်ငံ,မစ်ဆိုရီပြည်နယ်ရှိ မြို့တစ်မြို့,rec,general,phrase,,,0,False,2026-12-27
-webster-daniel,"webster, daniel",,,ဒယ်နီယယ် ဝက်ဘ်စတာ သည် အမေရိကန်နိုင်ငံရေးသမားဖြစ်ပြီး အထူးချွန်ဆုံး အမေရိကန်စကားပြောသူများနှင့် နိုင်ငံရေးသမားများထဲမှ တစ်ဦးအဖြစ် မှတ်ယူကြသည်,,rec,general,phrase,,,0,False,2026-12-27
-webster-john,"webster, john",,,ဂျွန် ဝက်စတာ,,rec,general,phrase,,,0,False,2026-12-27
-webster-noah,"webster, noah",,,အမေရိကန်အဘိဓာန်ပညာရှင်,စာရေးဆရာ;စာလုံးပေါင်းပြုပြင်သူနှင့်ထုတ်ဝေသူ,rec,general,phrase,,,0,False,2026-12-27
+webster-groves,webster groves,韋伯斯特格羅夫斯,,အမေရိကန်နိုင်ငံ,မစ်ဆိုရီပြည်နယ်ရှိ မြို့တစ်မြို့,rec,general,phrase,,,0,False,2026-12-27
+webster-daniel,"webster, daniel",丹尼爾·韋伯斯特,,ဒယ်နီယယ် ဝက်ဘ်စတာ သည် အမေရိကန်နိုင်ငံရေးသမားဖြစ်ပြီး အထူးချွန်ဆုံး အမေရိကန်စကားပြောသူများနှင့် နိုင်ငံရေးသမားများထဲမှ တစ်ဦးအဖြစ် မှတ်ယူကြသည်,,rec,general,phrase,,,0,False,2026-12-27
+webster-john,"webster, john",約翰·韋伯斯特,,ဂျွန် ဝက်စတာ,,rec,general,phrase,,,0,False,2026-12-27
+webster-noah,"webster, noah",韋伯斯特,,အမေရိကန်အဘိဓာန်ပညာရှင်,စာရေးဆရာ;စာလုံးပေါင်းပြုပြင်သူနှင့်ထုတ်ဝေသူ,rec,general,phrase,,,0,False,2026-12-27
 webtoon,webtoon,條漫,,ဒစ်ဂျစ်တယ် ကာတွန်းစီးရီး အမျိုးအစားဖြစ်ပြီး စမတ်ဖုန်းများတွင် ဖတ်ရှုရန် ရည်ရွယ်၍ ဖန်တီးထားသည်,,rec,general,,,,0,False,2026-12-19
 webwork,webwork,網狀結構,,ရှုပ်ထွေးသော ဆက်နွယ်မှုများ သို့မဟုတ် ပုံစံများ,,rec,general,,,,0,False,2026-12-19
 webworm,webworm,結網毛蟲,,ပိုးမျှင်ကောင်,,rec,general,,,,0,False,2026-12-19
 webzine,webzine,網路雜誌,,အွန်လိုင်းမဂ္ဂဇင်း,,rec,general,,,,0,False,2026-12-19
 wed,wed,結婚,,လက်ထပ်သည်,အိမ်ထောင်ပြုသည်;လက်ထပ်,rec,general,,,,0,False,2026-12-19
-weddell-sea,weddell sea,,,အန္တာတိကတိုက်အနီးရှိ အတ္တလန္တိတ်သမုဒ္ဒရာ၏အစိတ်အပိုင်းတစ်ခုဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
-weddell-seal,weddell seal,,,အန္တာတိကဒေသတွင် တွေ့ရသော ငှက်မွှေးတုံးရေလုံအင်္ကျီကဲ့သို့ အမွှေးထူသည့် အသားစား ရေနေသတ္တဝါတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+weddell-sea,weddell sea,威德爾海,,အန္တာတိကတိုက်အနီးရှိ အတ္တလန္တိတ်သမုဒ္ဒရာ၏အစိတ်အပိုင်းတစ်ခုဖြစ်သည်,,rec,general,phrase,,,0,False,2026-12-27
+weddell-seal,weddell seal,威德爾海豹,,အန္တာတိကဒေသတွင် တွေ့ရသော ငှက်မွှေးတုံးရေလုံအင်္ကျီကဲ့သို့ အမွှေးထူသည့် အသားစား ရေနေသတ္တဝါတစ်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
 wedding,wedding,婚禮、結婚儀式,,မင်္ဂလာဆောင်,ထိမ်းမြားမင်္ဂလာ;အာဝါဟဝိဝါဟ;မင်္ဂလာပွဲ,rec,general,existing,,,0,False,2026-12-06
-wedding-band,wedding band,,,မင်္ဂလာလက်စွပ်,,rec,general,phrase,,,0,False,2026-12-27
-wedding-bells,wedding bells,,,မင်္ဂလာသတင်း,,rec,general,phrase,,,0,False,2026-12-27
-wedding-cake,wedding cake,,,မင်္ဂလာဆောင်ကိတ်မုန့်,,rec,general,phrase,,,0,False,2026-12-27
-wedding-day,wedding day,,,မင်္ဂလာရက်မြတ်,,rec,general,phrase,,,0,False,2026-12-27
-wedding-dress,wedding dress,,,မင်္ဂလာဝတ်စုံ,,rec,general,phrase,,,0,False,2026-12-27
-wedding-list,wedding list,,,မင်္ဂလာပွဲလက်ဆောင်စာရင်း,,rec,general,phrase,,,0,False,2026-12-27
-wedding-march,wedding march,,,မင်္ဂလာအခမ်းအနားတွင် တီးမှုတ်သော ဂီတ,,rec,general,phrase,,,0,False,2026-12-27
-wedding-night,wedding night,,,မင်္ဂလာဦးည,,rec,general,phrase,,,0,False,2026-12-27
-wedding-planner,wedding planner,,,မင်္ဂလာပွဲစီစဉ်သူ,,rec,general,phrase,,,0,False,2026-12-27
-wedding-ring,wedding ring,,,စေ့စပ်လက်စွပ် မင်္ဂလာလက်စွပ်,,rec,general,phrase,,,0,False,2026-12-27
+wedding-band,wedding band,婚戒,,မင်္ဂလာလက်စွပ်,,rec,general,phrase,,,0,False,2026-12-27
+wedding-bells,wedding bells,婚禮鐘聲,,မင်္ဂလာသတင်း,,rec,general,phrase,,,0,False,2026-12-27
+wedding-cake,wedding cake,結婚蛋糕,,မင်္ဂလာဆောင်ကိတ်မုန့်,,rec,general,phrase,,,0,False,2026-12-27
+wedding-day,wedding day,婚禮當天,,မင်္ဂလာရက်မြတ်,,rec,general,phrase,,,0,False,2026-12-27
+wedding-dress,wedding dress,婚紗,,မင်္ဂလာဝတ်စုံ,,rec,general,phrase,,,0,False,2026-12-27
+wedding-list,wedding list,結婚禮物清單,,မင်္ဂလာပွဲလက်ဆောင်စာရင်း,,rec,general,phrase,,,0,False,2026-12-27
+wedding-march,wedding march,婚禮進行曲,,မင်္ဂလာအခမ်းအနားတွင် တီးမှုတ်သော ဂီတ,,rec,general,phrase,,,0,False,2026-12-27
+wedding-night,wedding night,新婚之夜,,မင်္ဂလာဦးည,,rec,general,phrase,,,0,False,2026-12-27
+wedding-planner,wedding planner,婚禮企劃,,မင်္ဂလာပွဲစီစဉ်သူ,,rec,general,phrase,,,0,False,2026-12-27
+wedding-ring,wedding ring,婚戒,,စေ့စပ်လက်စွပ် မင်္ဂလာလက်စွပ်,,rec,general,phrase,,,0,False,2026-12-27
 wedge-and-cleft-grafting,wedge and cleft grafting,劈接,,ကိုင်းခွဲသပ်ထိုးဆက်နည်း,,rec,agri,,,,0,False,2026-12-19
 wedge-grafting,wedge grafting,楔接,,သပ်ထိုးကိုင်းဆက်နည်း,,rec,agri,,,,0,False,2026-12-19
-wedge-issue,wedge issue,,,လူထုအမြင်ကွဲလွဲစေသော အကြောင်းအရာ,,rec,general,phrase,,,0,False,2026-12-27
-wedge-salad,wedge salad,,,ခရမ်းချဉ်သီး,,rec,general,phrase,,,0,False,2026-12-27
+wedge-issue,wedge issue,分化議題,,လူထုအမြင်ကွဲလွဲစေသော အကြောင်းအရာ,,rec,general,phrase,,,0,False,2026-12-27
+wedge-salad,wedge salad,楔形沙拉,,ခရမ်းချဉ်သီး,,rec,general,phrase,,,0,False,2026-12-27
 wedgie,wedgie,拉內褲惡作劇,,အတွင်းခံဘောင်းဘီကို ဆွဲတင်ခြင်းကြောင့် စအိုကြားထဲသို့ ရောက်သွားစေသည့် အခြေအနေ,,rec,general,,,,0,False,2026-12-19
 wedgwood,wedgwood,威基伍德瓷,,ဝက်ဂ်ျဝုဒ်,,rec,general,,,,0,False,2026-12-19
 wedlock,wedlock,婚姻,,ထိမ်းမြားလက်ထပ်ခြင်း,,rec,general,,,,0,False,2026-12-19
 wednesday,Wednesday,週三、星期三、禮拜三,,ဗုဒ္ဓဟူး,ဗုဒ္ဓဟူးနေ့,rec,general,existing,,,0,False,2026-12-06
-weds,weds.,,,Wednesday လျေးစက်စျိုက်ချွေးဂျိုက်ချွေး,,rec,general,,,,0,False,2026-12-27
+weds,weds.,星期三,,Wednesday လျေးစက်စျိုက်ချွေးဂျိုက်ချွေး,,rec,general,,,,0,False,2026-12-27
 wee,wee,小的,,သေးငယ်သော,အနည်းငယ်မျှသောအချိန်;ဆီးသွားသည်,rec,general,,,,0,False,2026-12-19
 wee-wee,wee-wee,尿尿,,ဆီးသွားသည်,,rec,general,,,,0,False,2026-12-19
 weed,weed,雜草,,ပေါင်းပင်,မြက်ပင်;ပေါင်းပင်ရှင်းလင်းသည်;ဆေးခြောက်,rec,agri,,,,0,False,2026-12-06
 weed-control,weed control,雜草防治,,ပေါင်းပင်ထိန်းချုပ်မှု,,rec,agri,,,,0,False,2026-12-06
-weed-killer,weed killer,,,ပေါင်းသတ်ဆေး,,rec,general,phrase,,,0,False,2026-12-27
+weed-killer,weed killer,除草劑,,ပေါင်းသတ်ဆေး,,rec,general,phrase,,,0,False,2026-12-27
 weed-science,weed science,雜草學,,ပေါင်းသိပ္ပံ,,rec,agri,,,,0,False,2026-12-18
-weed-whacker,weed whacker,,,မြက်ရိတ်စက်,,rec,general,phrase,,,0,False,2026-12-27
+weed-whacker,weed whacker,割草機,,မြက်ရိတ်စက်,,rec,general,phrase,,,0,False,2026-12-27
 weeding,weeding,除草,,ပေါင်းနှက်,,rec,agri,,,,0,False,
 weedy,weedy,雜草叢生的,,ပေါင်းပင်များသော,ပေါင်းပင်နှင့်ဖုံးလွှမ်းနေသော;အားနည်းသော;ပိန်လှီသော,rec,general,,,,0,False,2026-12-19
 weejuns,weejuns,便士樂福鞋,,အမေရိကန်အခြေခံအကျဆုံး ချော်စီးဖိနပ်အမှတ်တံဆိပ်တစ်ခုဖြစ်သည်,,rec,general,,,,0,False,2026-12-19
@@ -101299,7 +101293,7 @@ week,week,週,,ရက်သတ္တပတ်,တစ်ပတ်တွင်း�
 week-long,week-long,為期一週的,,တစ်ပတ်ကြာရှည်သော,,rec,general,,,,0,False,2026-12-19
 weekday,weekday,平日,,စနေ,တနင်္ဂနွေအပကြားရက်;ရက်သတ္တပတ်၏ စနေ;တနင်္ဂနွေနေ့များမှအပ ကျန်ရက်များ,rec,general,,,,0,False,2026-12-19
 weekend,weekend,週末,,စနေနေ့နှင့်တနင်္ဂနွေနေ့,စနေ;တနင်္ဂနွေ အားလပ်ရက်,rec,general,,,,0,False,2026-12-19
-weekend-warrior,weekend warrior,,,စနေ,,rec,general,phrase,,,0,False,2026-12-27
+weekend-warrior,weekend warrior,週末戰士,,စနေ,,rec,general,phrase,,,0,False,2026-12-27
 weekender,weekender,週末度假者,,စနေ,တနင်္ဂနွေ အားလပ်ရက် ခရီးထွက်သူ,rec,general,,,,0,False,2026-12-19
 weeklong,weeklong,為期一週的,,တစ်ပတ်ကြာရှည်သော,,rec,general,,,,0,False,2026-12-19
 weekly,weekly,每週的,,တစ်ပတ်တစ်ခါ,အပတ်စဉ်;ရက်သတ္တပတ်တိုင်း;တစ်ပတ်တစ်ကြိမ် ဖြစ်သော;တစ်ပတ်တစ်ကြိမ်;အပတ်စဉ်ထုတ်စာစောင်,rec,general,,,,0,False,2026-12-19
@@ -101309,104 +101303,104 @@ weenie,weenie,熱狗,,ခွေးကင်,,rec,general,,,,0,False,2026-12-19
 weeny,weeny,極小的,,အလွန်သေးငယ်သော,,rec,general,,,,0,False,2026-12-19
 weep,weep,哭泣,,ငိုကြွေးမြည်တမ်း,ငိုယိုခဲ့သည်;ငိုကြွေးခဲ့သည်;ငိုခဲ့သည်,rec,general,,,,0,False,2026-12-19
 weeper,weeper,哭泣者,,ငိုတတ်သောသူ,,rec,general,,,,0,False,2026-12-19
-weeping-widow,weeping widow,,,အောက်သို့ ငိုက်စိုက်ကျနေသော အကိုင်းအခက်များရှိသည့်သစ်ပင်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
-weeping-willow,weeping willow,,,ငိုကြွေးနေသော စမုန်တော,,rec,general,phrase,,,0,False,2026-12-27
+weeping-widow,weeping widow,墨汁鬼傘,,အောက်သို့ ငိုက်စိုက်ကျနေသော အကိုင်းအခက်များရှိသည့်သစ်ပင်မျိုး,,rec,general,phrase,,,0,False,2026-12-27
+weeping-willow,weeping willow,垂柳,,ငိုကြွေးနေသော စမုန်တော,,rec,general,phrase,,,0,False,2026-12-27
 weepy,weepy,愛哭的,,ငိုချင်စိတ်ပေါ်သော,မျက်ရည်လွယ်သော,rec,general,,,,0,False,2026-12-19
 weever,weever,鱸魚,,ပင်လယ်ငါးအသေးစားမျိုး,,rec,general,,,,0,False,2026-12-19
 weevil,weevil,象鼻蟲,,ဆန်ပိုး,ကောက်နှံပိုး;အစေ့အဆံထဲ၌ရှိသော ပိုးတကောင်,rec,general,,,,0,False,2026-12-19
 weft,weft,緯線,,ဖောက်ချည်,အဖောက်;ကန့်လန့်ချည်,rec,general,,,,0,False,2026-12-19
 wehrmacht,wehrmacht,國防軍,,နာဇီဂျာမနီ၏ လက်နက်ကိုင်တပ်ဖွဲ့များ,,rec,general,,,,0,False,2026-12-19
 wei,wei,魏,,ဝေဟ,,rec,general,,,,0,False,2026-12-19
-wei-qi,wei qi,,,ဝေဂိ,,rec,general,phrase,,,0,False,2026-12-27
+wei-qi,wei qi,圍棋,,ဝေဂိ,,rec,general,phrase,,,0,False,2026-12-27
 weichsel,weichsel,維斯瓦河,,ဗိုက်ဆဲလ်မြစ်,,rec,general,,,,0,False,2026-12-19
 weifang,weifang,濰坊,,ဝေဖန်မြို့,,rec,general,,,,0,False,2026-12-19
 weigela,weigela,錦帶花,,ဝီဂျယ်လာ ပန်းပင်,,rec,general,,,,0,False,2026-12-19
 weigh,weigh,秤,,အလေးချိန်ရှိသည်,ချိန်တွယ်သည်;ချိန်သည်;စဉ်းစားသည်,rec,general,,,,0,False,2026-12-19
-weigh-down,weigh down,,,ဖိအားပေးသည်,ဝန်ပိစေသည်;စိတ်ဓာတ်ကျစေသည်,rec,general,phrase,,,0,False,2026-12-27
-weigh-station,weigh station,,,ယာဉ်များ၏အလေးချိန်ကို တိုင်းတာစစ်ဆေးသည့်နေရာ,,rec,general,phrase,,,0,False,2026-12-27
+weigh-down,weigh down,壓垮,,ဖိအားပေးသည်,ဝန်ပိစေသည်;စိတ်ဓာတ်ကျစေသည်,rec,general,phrase,,,0,False,2026-12-27
+weigh-station,weigh station,地磅站,,ယာဉ်များ၏အလေးချိန်ကို တိုင်းတာစစ်ဆေးသည့်နေရာ,,rec,general,phrase,,,0,False,2026-12-27
 weigh-in,weigh-in,過磅,,ကိုယ်အလေးချိန်ချိန်ခြင်း,,rec,general,,,,0,False,2026-12-19
 weighbridge,weighbridge,地磅,,ကုန်တင်ယာဉ်များ၏အလေးချိန်ကို တိုင်းတာသည့် စက်ကိရိယာ,,rec,general,,,,0,False,2026-12-19
 weight,weight,重量,,အလေးချိန်,ဝန်;ဝန်အလေး;စိတ်ပူပန်မှု;အလေးချိန်ရှိသည်;အရေးပါသည်,rec,general,,,,0,False,2026-12-19
-weight-belt,weight belt,,,ရေငုပ်ခြင်းတွင် ကိုယ်အလေးချိန်ထိန်းညှိရန် ဝတ်ဆင်ရသော ခါးပတ်,,rec,general,phrase,,,0,False,2026-12-27
-weight-training,weight training,,,ကြွက်သားများကို သန်မာစေရန်နှင့် ကြီးထွားစေရန်အတွက် အလေးများကို အသုံးပြု၍ လေ့ကျင့်ခန်းလုပ်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
+weight-belt,weight belt,舉重腰帶,,ရေငုပ်ခြင်းတွင် ကိုယ်အလေးချိန်ထိန်းညှိရန် ဝတ်ဆင်ရသော ခါးပတ်,,rec,general,phrase,,,0,False,2026-12-27
+weight-training,weight training,重量訓練,,ကြွက်သားများကို သန်မာစေရန်နှင့် ကြီးထွားစေရန်အတွက် အလေးများကို အသုံးပြု၍ လေ့ကျင့်ခန်းလုပ်ခြင်း,,rec,general,phrase,,,0,False,2026-12-27
 weight-watch,weight-watch,控制體重,,ကိုယ်အလေးချိန်ကို ထိန်းသိမ်းစောင့်ရှောက်သည်,,rec,general,,,,0,False,2026-12-19
 weight-watcher,weight-watcher,節食者,,ကိုယ်အလေးချိန်ကို ထိန်းသိမ်းရန် သို့မဟုတ် လျှော့ချရန် ကြိုးစားသူ,,rec,general,,,,0,False,2026-12-19
 weightage,weightage,權重,,အလေးထားမှု,ဦးစားပေးမှု,rec,general,,,,0,False,2026-12-19
-weighted-average,weighted average,,,အလေးချိန်ပေးထားသော ပျမ်းမျှ,,rec,general,phrase,,,0,False,2026-12-27
+weighted-average,weighted average,加權平均,,အလေးချိန်ပေးထားသော ပျမ်းမျှ,,rec,general,phrase,,,0,False,2026-12-27
 weightless,weightless,無重量的,,အလေးချိန်မဲ့သော,ပေါ့ပါးသော,rec,general,,,,0,False,2026-12-19
 weightlessness,weightlessness,失重,,အလေးချိန်မဲ့ခြင်း,,rec,general,,,,0,False,2026-12-19
 weightlifter,weightlifter,舉重選手,,အလေးမသမား,,rec,general,,,,0,False,2026-12-19
 weightlifting,weightlifting,舉重,,အလေးမ,အလေးမအားကစား,rec,general,,,,0,False,2026-12-19
 weighty,weighty,沉重的,,အလေးချိန်စီးသော,အရေးပါသော;ခိုင်လုံသော,rec,general,,,,0,False,2026-12-19
 weihsien,weihsien,濰縣,,ဝေရှန်,,rec,general,,,,0,False,2026-12-19
-weil-s-disease,weil's disease,,,ဝေးလ်ရောဂါ,,rec,general,phrase,,,0,False,2026-12-27
-weill-kurt,"weill, kurt",,,ကာ့တ် ဗိုင်း,,rec,general,phrase,,,0,False,2026-12-27
+weil-s-disease,weil's disease,韋爾氏病,,ဝေးလ်ရောဂါ,,rec,general,phrase,,,0,False,2026-12-27
+weill-kurt,"weill, kurt",寇特·威爾,,ကာ့တ် ဗိုင်း,,rec,general,phrase,,,0,False,2026-12-27
 weimar,weimar,威瑪,,ဂျာမနီနိုင်ငံ အလယ်ပိုင်းရှိ မြို့တစ်မြို့,,rec,general,,,,0,False,2026-12-19
-weimar-republic,weimar republic,,,ဝိုင်မာသမ္မတနိုင်ငံ,,rec,general,phrase,,,0,False,2026-12-27
+weimar-republic,weimar republic,威瑪共和國,,ဝိုင်မာသမ္မတနိုင်ငံ,,rec,general,phrase,,,0,False,2026-12-27
 weimaraner,weimaraner,威瑪犬,,ဝိုင်မာရာနာခွေး,,rec,general,,,,0,False,2026-12-19
-weinberg-steven,"weinberg, steven",,,စတီဗင် ဝိုင်းဘတ်ဂ်,,rec,general,phrase,,,0,False,2026-12-27
+weinberg-steven,"weinberg, steven",溫伯格,,စတီဗင် ဝိုင်းဘတ်ဂ်,,rec,general,phrase,,,0,False,2026-12-27
 weir,weir,堰,,ငါးဖမ်းရန် ချောင်းကိုဖြတ်ကာ ထားသော ယင်း,ငါးဖမ်းဆည်;ဆည်;တာတမံ;ရေကာတာ;ရေလွှဲ,rec,general,,,,0,False,2026-12-19
 weird,weird,奇怪的,,ဆန်းကြယ်သော,ထူးဆန်းသော;တစ်မူထူးခြားသော,rec,general,,,,0,False,2026-12-19
-weird-sisters,weird sisters,,,မက်ကဘက်သ်ဝတ္ထုပါ ထူးဆန်းသောအစ်မတော်များ စုန်းမများ,,rec,general,phrase,,,0,False,2026-12-27
+weird-sisters,weird sisters,三女巫,,မက်ကဘက်သ်ဝတ္ထုပါ ထူးဆန်းသောအစ်မတော်များ စုန်းမများ,,rec,general,phrase,,,0,False,2026-12-27
 weird-ass,weird-ass,超怪的（粗俗）,,ထူးဆန်းသော,ပုံမှန်မဟုတ်သော,rec,general,,,,0,False,2026-12-19
 weirdness,weirdness,怪異,,ထူးဆန်းသော အခြေအနေ,ပုံမှန်မဟုတ်သော အခြေအနေ;ထူးခြားမှု,rec,general,,,,0,False,2026-12-19
 weirdo,weirdo,怪人,,လူထူး လူဆန်း,လူကြောင်;ထူးဆန်းသောသူ;ပုံမှန်မဟုတ်သောသူ,rec,general,,,,0,False,2026-12-19
 weirton,weirton,韋爾頓,,အမေရိကန်ပြည်ထောင်စု,,rec,general,,,,0,False,2026-12-19
 weismannism,weismannism,魏斯曼學說,,ဝိုက်စမန်းဝါဒ,,rec,general,,,,0,False,2026-12-19
 weismannist,weismannist,魏斯曼派,,ဝိဇ်မန်ဝါဒီ,ဝိဇ်မန်ဝါဒဆိုင်ရာ,rec,general,,,,0,False,2026-12-19
-weissmuller-johnny,"weissmuller, johnny",,,တာဇန်ဇာတ်ကားများတွင် ပါဝင်သရုပ်ဆောင်ခြင်းကြောင့် လူသိများသည်,,rec,general,phrase,,,0,False,2026-12-27
+weissmuller-johnny,"weissmuller, johnny",強尼·韋斯穆勒,,တာဇန်ဇာတ်ကားများတွင် ပါဝင်သရုပ်ဆောင်ခြင်းကြောင့် လူသိများသည်,,rec,general,phrase,,,0,False,2026-12-27
 weisswurst,weisswurst,白香腸,,ဝက်သား,,rec,general,,,,0,False,2026-12-19
 weka,weka,紐西蘭秧雞,,နယူးဇီလန်ကျွန်းတွင်ရှိသော အတောင်မပါသည့်ငှက်တစ်မျိုး,,rec,general,,,,0,False,2026-12-19
-welby-justin,"welby, justin",,,ဂျက်စတင် ဝေလ်ဘီ,,rec,general,phrase,,,0,False,2026-12-27
+welby-justin,"welby, justin",韋爾比,,ဂျက်စတင် ဝေလ်ဘီ,,rec,general,phrase,,,0,False,2026-12-27
 welcome,welcome,歡迎,,ကြိုဆိုခြင်း,ဝမ်းမြောက်ဝမ်းသာလက်ခံသည်;ထောက်ခံသည်;လိှုက်လဲွစွာလက်ခံသော;ကြိုဆိုသော;လိှုက်လဲွပျူငှာစွာကြိုဆိုသည်;ဝမ်းမြောက်ဝမ်းသာကြိုဆိုသည်;ဝမ်းသာစရာဖြစ်သော;ကြိုက်သလို;ရပါတယ်;လိုက်လဲပျူငှာစွာ ကြိုဆိုခဲ့;လိုက်လဲပျူငှာစွာ ကြိုဆိုခဲ့ပြီး;လိုက်လဲပျူငှာစွာ ကြိုဆိုနေ;ကြိုဆိုသည်;၀မ်းမြောက်ဖွယ်ကောင်းသော;ကြိုဆိုထိုက်သော;ကြိုဆိုပါတယ်,rec,general,,,,0,False,2026-12-19
-welcome-wagon,welcome wagon,,,ဧည့်ကြိုအဖွဲ့,,rec,general,phrase,,,0,False,2026-12-27
+welcome-wagon,welcome wagon,迎新車,,ဧည့်ကြိုအဖွဲ့,,rec,general,phrase,,,0,False,2026-12-27
 weld,weld,焊接,,ဂဟေဆက်ထားသည့်နေရာ,ဂဟေဆက်သည်;ဂဟေဆက်ခြင်း,rec,general,,,,0,False,2026-12-19
 welder,welder,焊工,,ဂဟေဆက်သူ,,rec,general,,,,0,False,2026-12-19
 welfare,welfare,福利,,သက်သာချောင်ချရေး,လူမှုဖူလုံရေး;လူမှုဖူလုံရေးငွေကြေးထောက်ပံ့မှု;သာယာဝပြောရေး;လူမှုဝန်ထမ်းရေး,rec,general,,,,0,False,2026-12-19
-welfare-reform,welfare reform,,,လူမှုဖူလုံရေး ပြုပြင်ပြောင်းလဲမှု,,rec,general,phrase,,,0,False,2026-12-27
-welfare-state,welfare state,,,လူမှုဖူလုံရေးနိုင်ငံ,,rec,general,phrase,,,0,False,2026-12-27
-welfare-work,welfare work,,,လူမှုဖူလုံရေးလုပ်ငန်း,,rec,general,phrase,,,0,False,2026-12-27
+welfare-reform,welfare reform,福利改革,,လူမှုဖူလုံရေး ပြုပြင်ပြောင်းလဲမှု,,rec,general,phrase,,,0,False,2026-12-27
+welfare-state,welfare state,福利國家,,လူမှုဖူလုံရေးနိုင်ငံ,,rec,general,phrase,,,0,False,2026-12-27
+welfare-work,welfare work,社福工作,,လူမှုဖူလုံရေးလုပ်ငန်း,,rec,general,phrase,,,0,False,2026-12-27
 welfare-to-work,welfare-to-work,以工代賑,,လူမှုဖူလုံရေးအကူအညီကို အလုပ်အကိုင်ရှာဖွေရေးအစီအစဉ်ဖြင့် ပေါင်းစပ်ထားသော မူဝါဒ သို့မဟုတ် အစီအစဉ်,,rec,general,,,,0,False,2026-12-19
 welfarism,welfarism,福利主義,,လူမှုဖူလုံရေးဝါဒ,,rec,general,,,,0,False,2026-12-19
 welkin,welkin,蒼穹,,ကောင်းကင်,,rec,general,,,,0,False,2026-12-19
 welkom,welkom,韋爾科姆,,ကြိုဆိုပါတယ်,ကြိုဆိုသော,rec,general,,,,0,False,2026-12-19
 well,well,好；井,,ရေတွင်း,ရေနံတွင်း;ကျန်းမာ;နေကောင်း;ကောင်းစွာ;ကျကျနန;ဂရုတစိုက်;ကောင်းကောင်း;အလားအလာကောင်းစွာရှိသည်;…..ကောင်းဖွယ်;သိပ်အရမ်း;တော်တော်;ကဲ;လည်း;လည်းပဲ;အခြေအနေအရသင့်တော်;လျံွထွက်;ကောင်းမွန်စွာ;ကျန်းမာသော;အင်း;ကောင်းပြီ;စိမ့်ထွက်သည်,rec,general,,,,0,False,2026-12-19
-well-adjusted,well adjusted,,,စိတ်ပိုင်းဆိုင်ရာ တည်ငြိမ်အေးချမ်းသော,,rec,general,phrase,,,0,False,2026-12-27
-well-advised,well advised,,,ပညာရှိစွာ အကြံပေးထားသော,ကောင်းစွာ အကြံပေးခြင်းခံရသော,rec,general,phrase,,,0,False,2026-12-27
-well-appointed,well appointed,,,အဆင်ပြေပြေ နေရာချထားသော,,rec,general,phrase,,,0,False,2026-12-27
-well-attended,well attended,,,လူများများတက်ရောက်သော,စည်ကားသော,rec,general,phrase,,,0,False,2026-12-27
-well-aware,well aware,,,သတိထားမိသည်,ကောင်းစွာသိရှိနားလည်သည်,rec,general,phrase,,,0,False,2026-12-27
-well-balanced,well balanced,,,မျှတသော,ဟန်ချက်ညီသော,rec,general,phrase,,,0,False,2026-12-27
-well-behaved,well behaved,,,ယဉ်ကျေးသော,အပြုအမူကောင်းသော,rec,general,phrase,,,0,False,2026-12-27
-well-born-2,well born,,,ဇာတိမြတ်သော,အမျိုးကောင်းသော,rec,general,phrase,,,0,False,2026-12-27
-well-bred,well bred,,,ယဉ်ကျေးသိမ်မွေ့သော,အမူအရာကောင်းသော,rec,general,phrase,,,0,False,2026-12-27
-well-built,well built,,,ခိုင်ခံ့သော,ကြံ့ခိုင်သော;တောင့်တင်းသော,rec,general,phrase,,,0,False,2026-12-27
-well-chosen,well chosen,,,ဂရုတစိုက်ရွေးချယ်ထားသော,ကောင်းစွာရွေးချယ်ထားသော,rec,general,phrase,,,0,False,2026-12-27
-well-conducted,well conducted,,,ကောင်းမွန်စွာစီမံခန့်ခွဲထားသော,စနစ်တကျလုပ်ဆောင်ထားသော,rec,general,phrase,,,0,False,2026-12-27
-well-connected-2,well connected,,,အသိုင်းအဝိုင်းကောင်းသော,,rec,general,phrase,,,0,False,2026-12-27
-well-crafted,well crafted,,,လက်ရာမြောက်သော,ကောင်းမွန်စွာ ဖန်တီးထားသော;ကျွမ်းကျင်စွာ ပြုလုပ်ထားသော,rec,general,phrase,,,0,False,2026-12-27
-well-deck,well deck,,,ရေလုံအခန်းပါသော သင်္ဘော၏ ကုန်းပတ်အောက်ပိုင်း,,rec,general,phrase,,,0,False,2026-12-27
-well-developed,well developed,,,ကောင်းစွာဖွံ့ဖြိုးပြီး,အရည်အသွေးပြည့်မီသော,rec,general,phrase,,,0,False,2026-12-27
-well-disposed,well disposed,,,စိတ်သဘောထားကောင်းသော,ကူညီလိုသောဆန္ဒရှိသော,rec,general,phrase,,,0,False,2026-12-27
-well-done,well done,,,ကောင်းသော,ကျွမ်းကျင်စွာလုပ်ဆောင်ထားသော;ချီးကျူးစကား;လုပ်ရည်ကိုင်ရည်ရှိတာကိုဖော်ပြတဲ့စကား,rec,general,phrase,,,0,False,2026-12-27
-well-dressed,well dressed,,,ဝတ်စားဆင်ယင်မှု ကောင်းမွန်သော,,rec,general,phrase,,,0,False,2026-12-27
-well-earned,well earned,,,ထိုက်ထိုက်တန်တန်ရရှိသော,ကြိုးစားအားထုတ်မှုကြောင့် ရထိုက်သော,rec,general,phrase,,,0,False,2026-12-27
-well-endowed,well endowed,,,ချမ်းသာကြွယ်ဝသော,,rec,general,phrase,,,0,False,2026-12-27
-well-established,well established,,,ကောင်းစွာတည်ထောင်ထားသော,ခိုင်မာစွာအခြေစိုက်ထားသော,rec,general,phrase,,,0,False,2026-12-27
-well-executed,well executed,,,ကောင်းမွန်စွာ အကောင်အထည်ဖော်သော,ကျွမ်းကျင်စွာ လုပ်ဆောင်သော,rec,general,phrase,,,0,False,2026-12-27
-well-favored,well favored,,,ရုပ်ရည်သန့်ပြန့်သော,ချောမောလှပသော,rec,general,phrase,,,0,False,2026-12-27
-well-fed,well fed,,,ဝဝလင်လင်ရှိသော,ပြည့်ပြည့်ဖြိုးဖြိုးရှိသော,rec,general,phrase,,,0,False,2026-12-27
-well-formed,well formed,,,ကောင်းစွာ ပုံစံကျသော,,rec,general,phrase,,,0,False,2026-12-27
-well-found,well found,,,ကောင်းမွန်စွာ တည်ဆောက်ထားသော သို့မဟုတ် ပြင်ဆင်ထားသော,,rec,general,phrase,,,0,False,2026-12-27
-well-founded,well founded,,,ခိုင်လုံသောအကြောင်းပြချက်ရှိသော,ခိုင်လုံသောအခြေခံအကြောင်းခံရှိသော,rec,general,phrase,,,0,False,2026-12-27
-well-groomed,well groomed,,,ကိုယ့်ကိုယ်ကို သပ်သပ်ရပ်ရပ် ဂရုတစိုက် ပြုပြင်ထားသော,,rec,general,phrase,,,0,False,2026-12-27
-well-grounded,well grounded,,,အခြေခိုင်လုံသော,အကြောင်းပြချက်ခိုင်လုံသော;ပညာအခြေခံကောင်းသော,rec,general,phrase,,,0,False,2026-12-27
-well-heeled,well heeled,,,ချမ်းသာကြွယ်ဝသော,,rec,general,phrase,,,0,False,2026-12-27
-well-house,well house,,,ရေတွင်းအိမ်,ရေတွင်းကိုကာကွယ်ရန်ဆောက်ထားသောအိမ်,rec,general,phrase,,,0,False,2026-12-27
-well-hung,well hung,,,လိင်အင်္ဂါအရွယ်အစား ကြီးမားသော,,rec,general,phrase,,,0,False,2026-12-27
-well-informed,well informed,,,ဗဟုသုတ ကြွယ်ဝသော,သတင်းအချက်အလက်များစွာ သိရှိထားသော,rec,general,phrase,,,0,False,2026-12-27
-well-intentioned,well intentioned,,,စေတနာကောင်းရှိသော,ရည်ရွယ်ချက်ကောင်းရှိသော,rec,general,phrase,,,0,False,2026-12-27
-well-kept,well kept,,,ကောင်းမွန်စွာ ထိန်းသိမ်းထားသော,သပ်ရပ်သော;သန့်ရှင်းသပ်ရပ်သော,rec,general,phrase,,,0,False,2026-12-27
+well-adjusted,well adjusted,適應良好的,,စိတ်ပိုင်းဆိုင်ရာ တည်ငြိမ်အေးချမ်းသော,,rec,general,phrase,,,0,False,2026-12-27
+well-advised,well advised,明智的,,ပညာရှိစွာ အကြံပေးထားသော,ကောင်းစွာ အကြံပေးခြင်းခံရသော,rec,general,phrase,,,0,False,2026-12-27
+well-appointed,well appointed,設備完善的,,အဆင်ပြေပြေ နေရာချထားသော,,rec,general,phrase,,,0,False,2026-12-27
+well-attended,well attended,出席踴躍的,,လူများများတက်ရောက်သော,စည်ကားသော,rec,general,phrase,,,0,False,2026-12-27
+well-aware,well aware,清楚知道,,သတိထားမိသည်,ကောင်းစွာသိရှိနားလည်သည်,rec,general,phrase,,,0,False,2026-12-27
+well-balanced,well balanced,均衡的,,မျှတသော,ဟန်ချက်ညီသော,rec,general,phrase,,,0,False,2026-12-27
+well-behaved,well behaved,守規矩的,,ယဉ်ကျေးသော,အပြုအမူကောင်းသော,rec,general,phrase,,,0,False,2026-12-27
+well-born-2,well born,出身名門,,ဇာတိမြတ်သော,အမျိုးကောင်းသော,rec,general,phrase,,,0,False,2026-12-27
+well-bred,well bred,有教養的,,ယဉ်ကျေးသိမ်မွေ့သော,အမူအရာကောင်းသော,rec,general,phrase,,,0,False,2026-12-27
+well-built,well built,體格健壯的,,ခိုင်ခံ့သော,ကြံ့ခိုင်သော;တောင့်တင်းသော,rec,general,phrase,,,0,False,2026-12-27
+well-chosen,well chosen,精挑細選的,,ဂရုတစိုက်ရွေးချယ်ထားသော,ကောင်းစွာရွေးချယ်ထားသော,rec,general,phrase,,,0,False,2026-12-27
+well-conducted,well conducted,管理良好的,,ကောင်းမွန်စွာစီမံခန့်ခွဲထားသော,စနစ်တကျလုပ်ဆောင်ထားသော,rec,general,phrase,,,0,False,2026-12-27
+well-connected-2,well connected,人脈廣的,,အသိုင်းအဝိုင်းကောင်းသော,,rec,general,phrase,,,0,False,2026-12-27
+well-crafted,well crafted,精心製作的,,လက်ရာမြောက်သော,ကောင်းမွန်စွာ ဖန်တီးထားသော;ကျွမ်းကျင်စွာ ပြုလုပ်ထားသော,rec,general,phrase,,,0,False,2026-12-27
+well-deck,well deck,井甲板,,ရေလုံအခန်းပါသော သင်္ဘော၏ ကုန်းပတ်အောက်ပိုင်း,,rec,general,phrase,,,0,False,2026-12-27
+well-developed,well developed,發育良好的,,ကောင်းစွာဖွံ့ဖြိုးပြီး,အရည်အသွေးပြည့်မီသော,rec,general,phrase,,,0,False,2026-12-27
+well-disposed,well disposed,友善的,,စိတ်သဘောထားကောင်းသော,ကူညီလိုသောဆန္ဒရှိသော,rec,general,phrase,,,0,False,2026-12-27
+well-done,well done,做得好,,ကောင်းသော,ကျွမ်းကျင်စွာလုပ်ဆောင်ထားသော;ချီးကျူးစကား;လုပ်ရည်ကိုင်ရည်ရှိတာကိုဖော်ပြတဲ့စကား,rec,general,phrase,,,0,False,2026-12-27
+well-dressed,well dressed,衣著講究的,,ဝတ်စားဆင်ယင်မှု ကောင်းမွန်သော,,rec,general,phrase,,,0,False,2026-12-27
+well-earned,well earned,應得的,,ထိုက်ထိုက်တန်တန်ရရှိသော,ကြိုးစားအားထုတ်မှုကြောင့် ရထိုက်သော,rec,general,phrase,,,0,False,2026-12-27
+well-endowed,well endowed,資金充裕,,ချမ်းသာကြွယ်ဝသော,,rec,general,phrase,,,0,False,2026-12-27
+well-established,well established,根基穩固的,,ကောင်းစွာတည်ထောင်ထားသော,ခိုင်မာစွာအခြေစိုက်ထားသော,rec,general,phrase,,,0,False,2026-12-27
+well-executed,well executed,執行得好的,,ကောင်းမွန်စွာ အကောင်အထည်ဖော်သော,ကျွမ်းကျင်စွာ လုပ်ဆောင်သော,rec,general,phrase,,,0,False,2026-12-27
+well-favored,well favored,漂亮的,,ရုပ်ရည်သန့်ပြန့်သော,ချောမောလှပသော,rec,general,phrase,,,0,False,2026-12-27
+well-fed,well fed,吃得飽的,,ဝဝလင်လင်ရှိသော,ပြည့်ပြည့်ဖြိုးဖြိုးရှိသော,rec,general,phrase,,,0,False,2026-12-27
+well-formed,well formed,形態良好的,,ကောင်းစွာ ပုံစံကျသော,,rec,general,phrase,,,0,False,2026-12-27
+well-found,well found,裝備齊全的,,ကောင်းမွန်စွာ တည်ဆောက်ထားသော သို့မဟုတ် ပြင်ဆင်ထားသော,,rec,general,phrase,,,0,False,2026-12-27
+well-founded,well founded,有根據的,,ခိုင်လုံသောအကြောင်းပြချက်ရှိသော,ခိုင်လုံသောအခြေခံအကြောင်းခံရှိသော,rec,general,phrase,,,0,False,2026-12-27
+well-groomed,well groomed,打扮整潔的,,ကိုယ့်ကိုယ်ကို သပ်သပ်ရပ်ရပ် ဂရုတစိုက် ပြုပြင်ထားသော,,rec,general,phrase,,,0,False,2026-12-27
+well-grounded,well grounded,根據充分的,,အခြေခိုင်လုံသော,အကြောင်းပြချက်ခိုင်လုံသော;ပညာအခြေခံကောင်းသော,rec,general,phrase,,,0,False,2026-12-27
+well-heeled,well heeled,有錢的,,ချမ်းသာကြွယ်ဝသော,,rec,general,phrase,,,0,False,2026-12-27
+well-house,well house,井房,,ရေတွင်းအိမ်,ရေတွင်းကိုကာကွယ်ရန်ဆောက်ထားသောအိမ်,rec,general,phrase,,,0,False,2026-12-27
+well-hung,well hung,本錢大的（粗俗）,,လိင်အင်္ဂါအရွယ်အစား ကြီးမားသော,,rec,general,phrase,,,0,False,2026-12-27
+well-informed,well informed,消息靈通的,,ဗဟုသုတ ကြွယ်ဝသော,သတင်းအချက်အလက်များစွာ သိရှိထားသော,rec,general,phrase,,,0,False,2026-12-27
+well-intentioned,well intentioned,善意的,,စေတနာကောင်းရှိသော,ရည်ရွယ်ချက်ကောင်းရှိသော,rec,general,phrase,,,0,False,2026-12-27
+well-kept,well kept,保養良好的,,ကောင်းမွန်စွာ ထိန်းသိမ်းထားသော,သပ်ရပ်သော;သန့်ရှင်းသပ်ရပ်သော,rec,general,phrase,,,0,False,2026-12-27
 well-knit,well knit,,,ဖွဲ့စည်းပုံကောင်းသော,စည်းလုံးညီညွတ်သော,rec,general,phrase,,,0,False,2026-12-27
 well-known-2,well known,,,လူသိများသော,ကျော်ကြားသော,rec,general,phrase,,,0,False,2026-12-27
 well-liked,well liked,,,လူကြိုက်များသော,လူချစ်လူခင်များသော,rec,general,phrase,,,0,False,2026-12-27
