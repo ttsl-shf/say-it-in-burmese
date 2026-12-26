@@ -48,6 +48,72 @@
 "sense": 0
 },
 {
+"id": "z-boson",
+"en": "z boson",
+"zh": "",
+"zh_cn": "",
+"term": "အားနည်းသော အပြန်အလှန်အကျိုးသက်ရောက်မှုကို သယ်ဆောင်သည့် လျှပ်မဲ့အခြေခံအမှုန်တစ်ခုဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အားနည်းသော အပြန်အလှန်အကျိုးသက်ရောက်မှုကို သယ်ဆောင်သည့် လျှပ်မဲ့အခြေခံအမှုန်တစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=z%20boson"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "z-particle",
+"en": "z particle",
+"zh": "",
+"zh_cn": "",
+"term": "Z ဘိုဆွန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "Z ဘိုဆွန် (အက်တမ်အောက်အမှုန်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=z%20particle"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "z-dna",
 "en": "z-dna",
 "zh": "Z 型 DNA",
@@ -487,6 +553,72 @@
 "sense": 0
 },
 {
+"id": "zagros-mountains",
+"en": "zagros mountains",
+"zh": "",
+"zh_cn": "",
+"term": "ဇာဂရော့စ်တောင်တန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇာဂရော့စ်တောင်တန်း (အီရန်၊ အီရတ်နှင့် တူရကီနိုင်ငံတို့တွင် တည်ရှိသော တောင်တန်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zagros%20mountains"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zaharias-babe",
+"en": "zaharias, babe",
+"zh": "",
+"zh_cn": "",
+"term": "ဘေဘ် ဇာဟာရီးယပ်စ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘေဘ် ဇာဟာရီးယပ်စ် (အမေရိကန်အားကစားသမား)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zaharias%2C%20babe"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zaibatsu",
 "en": "zaibatsu",
 "zh": "財閥",
@@ -547,6 +679,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zaire-river",
+"en": "zaire river",
+"zh": "",
+"zh_cn": "",
+"term": "ကွန်ဂိုမြစ်၏ ယခင်အမည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွန်ဂိုမြစ်၏ ယခင်အမည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zaire%20river"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -642,6 +807,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zama-zama",
+"en": "zama zama",
+"zh": "",
+"zh_cn": "",
+"term": "တောင်အာဖရိကရှိ စွန့်ပစ်ထားသော သတ္တုတွင်းများတွင် တရားမဝင် တူးဖော်နေသော သတ္တုတွင်းလုပ်သား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တောင်အာဖရိကရှိ စွန့်ပစ်ထားသော သတ္တုတွင်းများတွင် တရားမဝင် တူးဖော်နေသော သတ္တုတွင်းလုပ်သား။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zama%20zama"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1125,6 +1323,70 @@
 "sense": 0
 },
 {
+"id": "zanuck-darryl-f",
+"en": "zanuck, darryl f.",
+"zh": "",
+"zh_cn": "",
+"term": "ဒယ်ရယ်လ် အက်ဖ် ဇနပ်ခ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဒယ်ရယ်လ် အက်ဖ် ဇနပ်ခ် (ရုပ်ရှင်ထုတ်လုပ်သူ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zanuck%2C%20darryl%20f."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zanupf",
+"en": "zanu–pf",
+"zh": "",
+"zh_cn": "",
+"term": "ဇင်ဘာဘွေ အာဖရိက အမျိုးသား သမဂ္ဂ – မျိုးချစ်တပ်ဦး ပါတီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဇင်ဘာဘွေ အာဖရိက အမျိုးသား သမဂ္ဂ – မျိုးချစ်တပ်ဦး (Zimbabwe African National Union – Patriotic Front) ပါတီ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zanu%E2%80%93pf"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zany",
 "en": "zany",
 "zh": "滑稽的",
@@ -1295,6 +1557,39 @@
 "sense": 0
 },
 {
+"id": "zapata-emiliano",
+"en": "zapata, emiliano",
+"zh": "",
+"zh_cn": "",
+"term": "အီမီလျာနို ဇာပါတာ သည် မက္ကဆီကန်တော်လှန်ရေးတွင် ပါဝင်ခဲ့သော မက္ကဆီကန် တော်လှန်ရေးသမားနှင့် ခေါင်းဆောင်ဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အီမီလျာနို ဇာပါတာ (၁၈၇၉-၁၉၁၉) သည် မက္ကဆီကန်တော်လှန်ရေးတွင် ပါဝင်ခဲ့သော မက္ကဆီကန် တော်လှန်ရေးသမားနှင့် ခေါင်းဆောင်ဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zapata%2C%20emiliano"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zapateado",
 "en": "zapateado",
 "zh": "踢踏舞",
@@ -1386,6 +1681,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zappa-frank",
+"en": "zappa, frank",
+"zh": "",
+"zh_cn": "",
+"term": "ဖရန့်ခ် ဇပ္ပါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဖရန့်ခ် ဇပ္ပါ (အမေရိကန် ဂီတပညာရှင်၊ တေးရေးဆရာ၊ ဂစ်တာသမား၊ အဆိုတော်၊ ရုပ်ရှင်ဒါရိုက်တာနှင့် ထုတ်လုပ်သူ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zappa%2C%20frank"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -2213,6 +2541,138 @@
 "sense": 0
 },
 {
+"id": "zebra-crossing-2",
+"en": "zebra crossing",
+"zh": "",
+"zh_cn": "",
+"term": "လူသွားမျဉ်းကြား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူသွားမျဉ်းကြား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zebra%20crossing"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zebra-finch",
+"en": "zebra finch",
+"zh": "",
+"zh_cn": "",
+"term": "ဇီဘရာ Finch ငှက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇီဘရာ Finch ငှက် (အလွန်လူကြိုက်များသောအိမ်မွေးငှက်မျိုးစိတ်တစ်ခု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zebra%20finch"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zebra-mussel",
+"en": "zebra mussel",
+"zh": "",
+"zh_cn": "",
+"term": "မြင်းကျားကဲ့သို့ အစင်းကြောင်းပါသော ရေချိုခရုမျိုးစိတ်တစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြင်းကျားကဲ့သို့ အစင်းကြောင်းပါသော ရေချိုခရုမျိုးစိတ်တစ်ခု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zebra%20mussel"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zebra-print",
+"en": "zebra print",
+"zh": "",
+"zh_cn": "",
+"term": "မြင်းကျားအဆင်ပါသော အထည်အလိပ် သို့မဟုတ် ပုံနှိပ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြင်းကျားအဆင်ပါသော အထည်အလိပ် သို့မဟုတ် ပုံနှိပ်ခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zebra%20print"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zebra-crossing",
 "en": "zebra-crossing",
 "zh": "斑馬線",
@@ -2461,6 +2921,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeeman-effect",
+"en": "zeeman effect",
+"zh": "",
+"zh_cn": "",
+"term": "သံလိုက်စက်ကွင်းထဲတွင် ထားရှိသောအခါ အက်တမ်တစ်ခု၏ စွမ်းအင်အဆင့်များ ကွဲထွက်သွားခြင်းကြောင့် ရောင်စဉ်လိုင်းများ ပိုင်းခြားသွားသော ဖြစ်စဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သံလိုက်စက်ကွင်းထဲတွင် ထားရှိသောအခါ အက်တမ်တစ်ခု၏ စွမ်းအင်အဆင့်များ ကွဲထွက်သွားခြင်းကြောင့် ရောင်စဉ်လိုင်းများ ပိုင်းခြားသွားသော ဖြစ်စဉ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeeman%20effect"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeffirelli-franco",
+"en": "zeffirelli, franco",
+"zh": "",
+"zh_cn": "",
+"term": "အီတလီလူမျိုး ရုပ်ရှင်နှင့် ပြဇာတ် ဒါရိုက်တာနှင့် ထုတ်လုပ်သူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အီတလီလူမျိုး ရုပ်ရှင်နှင့် ပြဇာတ် ဒါရိုက်တာနှင့် ထုတ်လုပ်သူ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeffirelli%2C%20franco"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -2812,6 +3338,39 @@
 "sense": 0
 },
 {
+"id": "zener-cards",
+"en": "zener cards",
+"zh": "",
+"zh_cn": "",
+"term": "စိတ်စွမ်းအားစမ်းသပ်ရာတွင် အသုံးပြုသည့် ရုပ်ပုံပါသောကတ်ပြားများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စိတ်စွမ်းအားစမ်းသပ်ရာတွင် အသုံးပြုသည့် ရုပ်ပုံပါသောကတ်ပြားများ (စက်ဝိုင်း၊ လေးထောင့်၊ ကြယ်၊ လှိုင်းတွန့်မျဉ်းနှင့်ပေါင်းသင်္ကေတ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zener%20cards"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zenist",
 "en": "zenist",
 "zh": "禪修者",
@@ -2972,6 +3531,37 @@
 "sense": 0
 },
 {
+"id": "zeph",
+"en": "zeph.",
+"zh": "",
+"zh_cn": "",
+"term": "ညင်းလေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ညင်းလေ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeph."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zephaniah",
 "en": "zephaniah",
 "zh": "西番雅書",
@@ -3067,6 +3657,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeppelin-ferdinand-von",
+"en": "zeppelin, ferdinand von",
+"zh": "",
+"zh_cn": "",
+"term": "Ferdinand Adolf Heinrich August Graf von Zeppelin သည် ဂျာမန်လူမျိုး ဗိုလ်ချုပ်ကြီးတစ်ဦးဖြစ်ပြီး နောက်ပိုင်းတွင် လေသင်္ဘောတည်ဆောက်သူဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "Ferdinand Adolf Heinrich August Graf von Zeppelin (၁၈၃၈-၁၉၁၇) သည် ဂျာမန်လူမျိုး ဗိုလ်ချုပ်ကြီးတစ်ဦးဖြစ်ပြီး နောက်ပိုင်းတွင် လေသင်္ဘောတည်ဆောက်သူဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeppelin%2C%20ferdinand%20von"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3174,6 +3797,171 @@
 "sense": 0
 },
 {
+"id": "zero-g",
+"en": "zero g",
+"zh": "",
+"zh_cn": "",
+"term": "အလေးချိန်မဲ့ခြင်းအခြေအနေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလေးချိန်မဲ့ခြင်းအခြေအနေ (ဥပမာ အာကာသထဲတွင်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero%20g"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-gravity",
+"en": "zero gravity",
+"zh": "",
+"zh_cn": "",
+"term": "ဆွဲငင်အားမရှိခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆွဲငင်အားမရှိခြင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero%20gravity"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-hour",
+"en": "zero hour",
+"zh": "",
+"zh_cn": "",
+"term": "အရေးကြီးသော စစ်ဆင်ရေးတစ်ခု စတင်ရန် သတ်မှတ်ထားသည့်အချိန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရေးကြီးသော စစ်ဆင်ရေးတစ်ခု စတင်ရန် သတ်မှတ်ထားသည့်အချိန်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero%20hour"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-option",
+"en": "zero option",
+"zh": "",
+"zh_cn": "",
+"term": "လက်နက်အားလုံးကို ဖျက်သိမ်းရန် အဆိုပြုချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လက်နက်အားလုံးကို ဖျက်သိမ်းရန် အဆိုပြုချက်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero%20option"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-population-growth",
+"en": "zero population growth",
+"zh": "",
+"zh_cn": "",
+"term": "လူဦးရေ တိုးပွားမှု သုညနှုန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူဦးရေ တိုးပွားမှု သုညနှုန်း (မွေးဖွားနှုန်းနှင့် သေဆုံးနှုန်း ညီမျှသောကြောင့် လူဦးရေ မတိုးပွားခြင်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero%20population%20growth"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zero-tillage",
 "en": "zero tillage",
 "zh": "不整地耕作",
@@ -3203,6 +3991,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-18",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-tolerance",
+"en": "zero tolerance",
+"zh": "",
+"zh_cn": "",
+"term": "မည်သည့်ချိုးဖောက်မှုကိုမျှ လုံးဝခွင့်မလွှတ်သော မူဝါဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မည်သည့်ချိုးဖောက်မှုကိုမျှ လုံးဝခွင့်မလွှတ်သော မူဝါဒ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero%20tolerance"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3298,6 +4119,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zero-coupon-bond",
+"en": "zero-coupon bond",
+"zh": "",
+"zh_cn": "",
+"term": "အတိုးမပါဘဲ သက်တမ်းကုန်ဆုံးချိန်တွင် ငွေရင်းကို တစ်စုတစ်စည်းတည်း ပြန်လည်ပေးဆပ်သော ငွေချေးစာချုပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အတိုးမပါဘဲ သက်တမ်းကုန်ဆုံးချိန်တွင် ငွေရင်းကို တစ်စုတစ်စည်းတည်း ပြန်လည်ပေးဆပ်သော ငွေချေးစာချုပ်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zero-coupon%20bond"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3723,6 +4577,39 @@
 "sense": 0
 },
 {
+"id": "zeta-potential",
+"en": "zeta potential",
+"zh": "",
+"zh_cn": "",
+"term": "မျက်နှာပြင်တစ်ခုနှင့် အရည်တစ်ခုတို့ထိစပ်နေသည့်အခါ ဖြစ်ပေါ်လာသော လျှပ်စစ်ဓာတ်အား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မျက်နှာပြင်တစ်ခုနှင့် အရည်တစ်ခုတို့ထိစပ်နေသည့်အခါ ဖြစ်ပေါ်လာသော လျှပ်စစ်ဓာတ်အား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeta%20potential"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zetetic",
 "en": "zetetic",
 "zh": "探究的",
@@ -3847,6 +4734,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zeya-river",
+"en": "zeya river",
+"zh": "",
+"zh_cn": "",
+"term": "ရုရှားနိုင်ငံ အာမူးမြစ်၏ မြစ်လက်တက်တစ်ခုဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရုရှားနိုင်ငံ အာမူးမြစ်၏ မြစ်လက်တက်တစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zeya%20river"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -4039,6 +4959,72 @@
 "sense": 0
 },
 {
+"id": "zhou-enlai",
+"en": "zhou enlai",
+"zh": "",
+"zh_cn": "",
+"term": "ကျိုးအင်လိုင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကျိုးအင်လိုင်း (တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ၏ ပထမဆုံး ဝန်ကြီးချုပ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zhou%20enlai"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zhukov-georgi",
+"en": "zhukov, georgi",
+"zh": "",
+"zh_cn": "",
+"term": "ဂျော်ဂျီ ဇူးကော့ဗ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဂျော်ဂျီ ဇူးကော့ဗ် (ဆိုဗီယက်ယူနီယံ၏ စစ်သူကြီး)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zhukov%2C%20georgi"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zhuzh",
 "en": "zhuzh",
 "zh": "稍加打扮",
@@ -4138,6 +5124,39 @@
 "sense": 0
 },
 {
+"id": "zia-ul-haq-muhammad",
+"en": "zia ul-haq, muhammad",
+"zh": "",
+"zh_cn": "",
+"term": "ပါကစ္စတန်နိုင်ငံ၏ သမ္မတဟောင်းတစ်ဦးဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပါကစ္စတန်နိုင်ငံ၏ သမ္မတဟောင်းတစ်ဦးဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zia%20ul-haq%2C%20muhammad"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zibeline",
 "en": "zibeline",
 "zh": "紫貂皮",
@@ -4227,6 +5246,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ziegfeld-florenz",
+"en": "ziegfeld, florenz",
+"zh": "",
+"zh_cn": "",
+"term": "ဖလိုရန့်ဇ် ဇီဂ်ဖဲလ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဖလိုရန့်ဇ် ဇီဂ်ဖဲလ်(ဒ်) (အမေရိကန်ဇာတ်ထုတ်လုပ်သူ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ziegfeld%2C%20florenz"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zif-socket",
+"en": "zif socket",
+"zh": "",
+"zh_cn": "",
+"term": "ကွန်ပျူတာ motherboard ပေါ်တွင် CPU များ ကို တပ်ဆင်ရန် သို့မဟုတ် ဖြုတ်ရန် အသုံးပြုသည့် socket အမျိုးအစားတစ်ခုဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွန်ပျူတာ motherboard ပေါ်တွင် CPU များ (ဥပမာ- microprocessors) ကို တပ်ဆင်ရန် သို့မဟုတ် ဖြုတ်ရန် အသုံးပြုသည့် socket အမျိုးအစားတစ်ခုဖြစ်သည်။ ၎င်းသည် CPU ကို ပျက်စီးစေနိုင်သော ဖိအားကို သက်သာစေရန်အတွက် CPU ကို နေရာချထားရန် သို့မဟုတ် ဖယ်ရှားရန် ခွင့်ပြုသည့် lever သို့မဟုတ် actuator ကို အသုံးပြုထားသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zif%20socket"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -4327,6 +5412,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zika-virus",
+"en": "zika virus",
+"zh": "",
+"zh_cn": "",
+"term": "ဇီကာဗိုင်းရပ်စ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇီကာဗိုင်းရပ်စ်။ ၎င်းသည် ခြင်မှတစ်ဆင့် လူသားများသို့ ကူးစက်သော ဗိုင်းရပ်စ်ရောဂါတစ်မျိုးဖြစ်သည်။ ကိုယ်ဝန်ဆောင်များတွင် မွေးရာပါချို့ယွင်းမှုများဖြစ်စေနိုင်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zika%20virus"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -4494,6 +5612,72 @@
 "sense": 0
 },
 {
+"id": "zimbabwe-african-national-union",
+"en": "zimbabwe african national union",
+"zh": "",
+"zh_cn": "",
+"term": "ဇင်ဘာဘွေ အာဖရိက အမျိုးသား သမဂ္ဂ သည် ဇင်ဘာဘွေရှိ နိုင်ငံရေးပါတီတစ်ခုဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇင်ဘာဘွေ အာဖရိက အမျိုးသား သမဂ္ဂ (ZANU) သည် ဇင်ဘာဘွေရှိ နိုင်ငံရေးပါတီတစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zimbabwe%20african%20national%20union"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zimbabwe-african-people-s-union",
+"en": "zimbabwe african people's union",
+"zh": "",
+"zh_cn": "",
+"term": "ဇင်ဘာဘွေ အာဖရိကန် ပြည်သူ့ သမဂ္ဂ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇင်ဘာဘွေ အာဖရိကန် ပြည်သူ့ သမဂ္ဂ (ဇင်ဘာဘွေနိုင်ငံရေးပါတီ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zimbabwe%20african%20people%27s%20union"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zimbabwean",
 "en": "zimbabwean",
 "zh": "辛巴威的",
@@ -4621,6 +5805,171 @@
 "def_my": "အပင်ကြီးထွားဖို့ အနည်းငယ် လိုအပ်တဲ့ သတ္တု ဒြပ်စင်။",
 "def_en": "A metal element plants need in small amounts to grow.",
 "def_zh": "植物生長需要少量的金屬元素（鋅）。",
+"sense": 0
+},
+{
+"id": "zinc-blende",
+"en": "zinc blende",
+"zh": "",
+"zh_cn": "",
+"term": "သွပ်ထိန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သွပ်ထိန် (သတ္တု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinc%20blende"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zinc-finger",
+"en": "zinc finger",
+"zh": "",
+"zh_cn": "",
+"term": "ဇင့်လက်ချောင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇင့်လက်ချောင်း (DNA သို့မဟုတ် RNA ကိုပေါင်းစပ်ရန်အသုံးပြုသော ပရိုတိန်း၏သေးငယ်သော ခေါက်ဆွဲပုံစံ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinc%20finger"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zinc-ointment",
+"en": "zinc ointment",
+"zh": "",
+"zh_cn": "",
+"term": "သွပ်ပါဝင်သောအရေပြားလိမ်းဆေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သွပ်ပါဝင်သောအရေပြားလိမ်းဆေး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinc%20ointment"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zinc-oxide",
+"en": "zinc oxide",
+"zh": "",
+"zh_cn": "",
+"term": "သွပ်အောက်ဆိုဒ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သွပ်အောက်ဆိုဒ် (အဖြူရောင်အမှုန့်ဖြစ်ပြီး ဆေးဝါးနှင့် အလှကုန်ပစ္စည်းများတွင် အသုံးပြုသည်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinc%20oxide"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zinc-white",
+"en": "zinc white",
+"zh": "",
+"zh_cn": "",
+"term": "အဖြူရောင် ဇင့်အောက်ဆိုဒ် ခြယ်ဆေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အဖြူရောင် ဇင့်အောက်ဆိုဒ် ခြယ်ဆေး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinc%20white"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
 "sense": 0
 },
 {
@@ -5045,6 +6394,39 @@
 "sense": 0
 },
 {
+"id": "zinnemann-fred",
+"en": "zinnemann, fred",
+"zh": "",
+"zh_cn": "",
+"term": "ဖရက် ဇင်းနမန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဖရက် ဇင်းနမန် (ဩစတြီးယား-အမေရိကန် ရုပ်ရှင်ဒါရိုက်တာ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zinnemann%2C%20fred"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zinnia",
 "en": "zinnia",
 "zh": "百日草",
@@ -5222,6 +6604,206 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zip-code",
+"en": "zip code",
+"zh": "",
+"zh_cn": "",
+"term": "စာပို့သင်္ကေတ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စာပို့သင်္ကေတ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zip%20code"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zip-drive",
+"en": "zip drive",
+"zh": "",
+"zh_cn": "",
+"term": "ဇစ်ဒရိုက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇစ်ဒရိုက်( floppy disk ထက် data ပိုမိုသိုလှောင်နိုင်သော removable disk drive တစ်ခု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zip%20drive"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zip-file",
+"en": "zip file",
+"zh": "",
+"zh_cn": "",
+"term": "ဇစ်ဖိုင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇစ်ဖိုင်; ဖိုင်များကို တစ်စုတစ်စည်းတည်း သိမ်းဆည်းပြီး ဖိုင်ဆိုဒ်ကို သေးငယ်အောင် ချုံ့ထားသော ဖိုင်အမျိုးအစား။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zip%20file"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zip-gun",
+"en": "zip gun",
+"zh": "",
+"zh_cn": "",
+"term": "စနစ်တကျ ပြုလုပ်ထားခြင်းမရှိသော သေနတ်",
+"others": [
+"တရားမဝင် ပြုလုပ်ထားသော သေနတ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စနစ်တကျ ပြုလုပ်ထားခြင်းမရှိသော သေနတ်; တရားမဝင် ပြုလုပ်ထားသော သေနတ်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zip%20gun"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zip-line",
+"en": "zip line",
+"zh": "",
+"zh_cn": "",
+"term": "သစ်ပင်များ တောင်ကုန်းများအကြား ချိတ်ဆွဲထားသော ကြိုးတစ်ချောင်းပေါ်တွင် လျင်မြန်စွာစီးနိုင်သော စက်ကိရိယာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သစ်ပင်များ (သို့) တောင်ကုန်းများအကြား ချိတ်ဆွဲထားသော ကြိုးတစ်ချောင်းပေါ်တွင် လျင်မြန်စွာစီးနိုင်သော စက်ကိရိယာ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zip%20line"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zip-tie",
+"en": "zip tie",
+"zh": "",
+"zh_cn": "",
+"term": "ပစ္စည်းများကို စည်းနှောင်ရန် အသုံးပြုသည့် ပလတ်စတစ်ကြိုးကွင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပစ္စည်းများကို စည်းနှောင်ရန် အသုံးပြုသည့် ပလတ်စတစ်ကြိုးကွင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zip%20tie"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -6104,6 +7686,39 @@
 "sense": 0
 },
 {
+"id": "zodiacal-light",
+"en": "zodiacal light",
+"zh": "",
+"zh_cn": "",
+"term": "မိုးသောက်မတိုင်မီ သို့မဟုတ် ညနေမိုးချုပ်ပြီးနောက် နေရောင်ခြည်ကြောင့်ဖြစ်သော ရောင်ခြည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မိုးသောက်မတိုင်မီ သို့မဟုတ် ညနေမိုးချုပ်ပြီးနောက် နေရောင်ခြည်ကြောင့်ဖြစ်သော ရောင်ခြည်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zodiacal%20light"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zodo",
 "en": "zodo",
 "zh": "犏牛",
@@ -6202,6 +7817,39 @@
 "sense": 0
 },
 {
+"id": "zog-i",
+"en": "zog i",
+"zh": "",
+"zh_cn": "",
+"term": "ဇော့ဘုရင် သည် အယ်လ်ဘေးနီးယားနိုင်ငံကို ၁၉၂၈ ခုနှစ်မှ ၁၉၃၉ ခုနှစ်အထိ အုပ်ချုပ်ခဲ့သော ဘုရင်ဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇော့ဘုရင်(ပထမ) သည် အယ်လ်ဘေးနီးယားနိုင်ငံကို ၁၉၂၈ ခုနှစ်မှ ၁၉၃၉ ခုနှစ်အထိ အုပ်ချုပ်ခဲ့သော ဘုရင်ဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zog%20i"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zoisite",
 "en": "zoisite",
 "zh": "黝簾石",
@@ -6229,6 +7877,74 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zola-emile",
+"en": "zola, émile",
+"zh": "",
+"zh_cn": "",
+"term": "အီမဲလ် ဇိုလာ - ပြင်သစ်စာရေးဆရာ",
+"others": [
+"ပြင်သစ်ဝတ္ထုရေးဆရာနှင့် ပြဇာတ်ရေးဆရာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အီမဲလ် ဇိုလာ (၁၈၄၀-၁၉၀၂) - ပြင်သစ်စာရေးဆရာ၊ ပြင်သစ်ဝတ္ထုရေးဆရာနှင့် ပြဇာတ်ရေးဆရာ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zola%2C%20%C3%A9mile"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zollingerellison-syndrome",
+"en": "zollinger–ellison syndrome",
+"zh": "",
+"zh_cn": "",
+"term": "ဇိုလင်ဂါ-အယ်လင်ဆင် ရောဂါစု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇိုလင်ဂါ-အယ်လင်ဆင် ရောဂါစု (အစာအိမ်နှင့် အူလမ်းကြောင်းတွင် အက်ဆစ်ဓာတ်များ အလွန်အကျွံထွက်ရှိခြင်းကြောင့် အစာအိမ်အနာများဖြစ်ပေါ်စေသော အခြေအနေ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zollinger%E2%80%93ellison%20syndrome"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -6297,6 +8013,39 @@
 "sense": 0
 },
 {
+"id": "zombie-bank",
+"en": "zombie bank",
+"zh": "",
+"zh_cn": "",
+"term": "ကြွေးမြီမြှုပ်နှံထားလို့လည်ပတ်နိုင်စွမ်းမရှိတော့တဲ့ဘဏ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကြွေးမြီမြှုပ်နှံထားလို့လည်ပတ်နိုင်စွမ်းမရှိတော့တဲ့ဘဏ်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zombie%20bank"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zombify",
 "en": "zombify",
 "zh": "使殭屍化",
@@ -6355,6 +8104,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zona-pellucida",
+"en": "zona pellucida",
+"zh": "",
+"zh_cn": "",
+"term": "ဥဆဲလ်ကိုဝန်းရံထားသော အကာအလွှာပါး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥဆဲလ်ကိုဝန်းရံထားသော အကာအလွှာပါး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zona%20pellucida"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -6463,6 +8245,105 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zone-defense",
+"en": "zone defense",
+"zh": "",
+"zh_cn": "",
+"term": "ဇုန်ခံစစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇုန်ခံစစ်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zone%20defense"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zone-plate",
+"en": "zone plate",
+"zh": "",
+"zh_cn": "",
+"term": "အလင်းရောင် သို့မဟုတ် အခြားစွမ်းအင်များကို အာရုံခံကိရိယာ သို့မဟုတ် မှန်ဘီလူးကဲ့သို့ အာရုံစိုက်ရန် အသုံးပြုသည့် ကိရိယာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလင်းရောင် သို့မဟုတ် အခြားစွမ်းအင်များကို အာရုံခံကိရိယာ သို့မဟုတ် မှန်ဘီလူးကဲ့သို့ အာရုံစိုက်ရန် အသုံးပြုသည့် ကိရိယာ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zone%20plate"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zone-refining",
+"en": "zone refining",
+"zh": "",
+"zh_cn": "",
+"term": "ဇုန်သန့်စင်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇုန်သန့်စင်ခြင်း (အလွန်သန့်စင်သော ပစ္စည်းများထုတ်လုပ်ရန် အသုံးပြုသော နည်းလမ်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zone%20refining"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -6724,6 +8605,39 @@
 "sense": 0
 },
 {
+"id": "zoogeographical-region",
+"en": "zoogeographical region",
+"zh": "",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်များ၏ ပထဝီဝင်ဒေသ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်များ၏ ပထဝီဝင်ဒေသ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoogeographical%20region"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zoogeography",
 "en": "zoogeography",
 "zh": "動物地理學",
@@ -6852,6 +8766,37 @@
 "sense": 0
 },
 {
+"id": "zool",
+"en": "zool.",
+"zh": "",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်ဗေဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်ဗေဒ (zoological)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zool."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zoolatry",
 "en": "zoolatry",
 "zh": "動物崇拜",
@@ -6914,6 +8859,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoological-garden",
+"en": "zoological garden",
+"zh": "",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်ဥယျာဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်ဥယျာဉ်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoological%20garden"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -7031,6 +9009,39 @@
 "sense": 0
 },
 {
+"id": "zoom-lens",
+"en": "zoom lens",
+"zh": "",
+"zh_cn": "",
+"term": "အရာဝတ္ထုကို အနီးအဝေး ချိန်ညှိ ရိုက်ကူးနိုင်သော မှန်ဘီလူး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရာဝတ္ထုကို အနီးအဝေး ချိန်ညှိ ရိုက်ကူးနိုင်သော မှန်ဘီလူး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoom%20lens"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zoomer",
 "en": "zoomer",
 "zh": "Z 世代",
@@ -7091,6 +9102,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zooming-of-aeroplanes",
+"en": "zooming of aeroplanes",
+"zh": "",
+"zh_cn": "",
+"term": "လေယာဉ်များ၏ အရှိန်အဟုန်ဖြင့် တက်ခြင်း သို့မဟုတ် ရွေ့လျားခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လေယာဉ်များ၏ အရှိန်အဟုန်ဖြင့် တက်ခြင်း သို့မဟုတ် ရွေ့လျားခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zooming%20of%20aeroplanes"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -7446,6 +9490,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zoot-suit",
+"en": "zoot suit",
+"zh": "",
+"zh_cn": "",
+"term": "ခါးသိမ်ပြီး ဘောင်းဘီရှည်ဒူးကားကားနှင့် အင်္ကျီရှည်ပွပွပါသော ဝတ်စုံတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ခါးသိမ်ပြီး ဘောင်းဘီရှည်ဒူးကားကားနှင့် အင်္ကျီရှည်ပွပွပါသော ဝတ်စုံတစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zoot%20suit"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -7985,6 +10062,39 @@
 "sense": 0
 },
 {
+"id": "zsigmondy-richard-adolf",
+"en": "zsigmondy, richard adolf",
+"zh": "",
+"zh_cn": "",
+"term": "ရစ်ချတ် အဒေါ့ဖ် ဆစ်ဂမွန်ဒီ - ဩစတြီးယား-ဟန်ဂေရီလူမျိုး ဓာတုဗေဒပညာရှင်ဖြစ်ပြီး ကိုလွိုက်ဆိုင်ရာ ဓာတုဗေဒသုတေသနအတွက် ၁၉၂၅ ခုနှစ်တွင် ဓာတုဗေဒဆိုင်ရာ နိုဘယ်ဆုကို ရရှိခဲ့သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရစ်ချတ် အဒေါ့ဖ် ဆစ်ဂမွန်ဒီ (၁၈၆၅-၁၉၂၉) - ဩစတြီးယား-ဟန်ဂေရီလူမျိုး ဓာတုဗေဒပညာရှင်ဖြစ်ပြီး ကိုလွိုက်ဆိုင်ရာ ဓာတုဗေဒသုတေသနအတွက် ၁၉၂၅ ခုနှစ်တွင် ဓာတုဗေဒဆိုင်ရာ နိုဘယ်ဆုကို ရရှိခဲ့သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zsigmondy%2C%20richard%20adolf"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zucchetto",
 "en": "zucchetto",
 "zh": "小圓帽",
@@ -8074,6 +10184,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zuider-zee",
+"en": "zuider zee",
+"zh": "",
+"zh_cn": "",
+"term": "ဟော်လန်နိုင်ငံရှိ ယခင်ပင်လယ်အော်တစ်ခုဖြစ်ပြီး ယခုအခါတွင် အိုင်ဆယ်လ်အိုင် အဖြစ် ပြောင်းလဲသွားပြီဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဟော်လန်နိုင်ငံရှိ ယခင်ပင်လယ်အော်တစ်ခုဖြစ်ပြီး ယခုအခါတွင် အိုင်ဆယ်လ်အိုင် (IJsselmeer) အဖြစ် ပြောင်းလဲသွားပြီဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zuider%20zee"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zukor-adolph",
+"en": "zukor, adolph",
+"zh": "",
+"zh_cn": "",
+"term": "Adolph Zukor သည် ဟန်ဂေရီ-အမေရိကန် ရုပ်ရှင်ထုတ်လုပ်သူဖြစ်ပြီး Paramount Pictures ၏ တည်ထောင်သူဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "Adolph Zukor (၁၈၇၃-၁၉၇၆) သည် ဟန်ဂေရီ-အမေရိကန် ရုပ်ရှင်ထုတ်လုပ်သူဖြစ်ပြီး Paramount Pictures ၏ တည်ထောင်သူဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zukor%2C%20adolph"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -8169,6 +10345,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zuppa-inglese",
+"en": "zuppa inglese",
+"zh": "",
+"zh_cn": "",
+"term": "ဇွတ်ပါအင်ဂလေဆေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇွတ်ပါအင်ဂလေဆေး (အီတလီနိုင်ငံ၏ အရက်စိမ်ထားသော ကိတ်မုန့်တစ်မျိုး)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zuppa%20inglese"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -8270,6 +10479,39 @@
 "sense": 0
 },
 {
+"id": "zwingli-ulrich",
+"en": "zwingli, ulrich",
+"zh": "",
+"zh_cn": "",
+"term": "ဆွစ်ဇာလန် ပြုပြင်ပြောင်းလဲရေးခေါင်းဆောင်တစ်ဦး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆွစ်ဇာလန် ပြုပြင်ပြောင်းလဲရေးခေါင်းဆောင်တစ်ဦး (၁၄၈၄-၁၅၃၁)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zwingli%2C%20ulrich"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zwitterion",
 "en": "zwitterion",
 "zh": "兩性離子",
@@ -8297,6 +10539,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zworykin-vladimir",
+"en": "zworykin, vladimir",
+"zh": "",
+"zh_cn": "",
+"term": "ဗလာဒီမာ ဇွော်ရီကင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗလာဒီမာ ဇွော်ရီကင် (ရုရှားလူမျိုး အီလက်ထရွန်းနစ် အင်ဂျင်နီယာနှင့် ရုပ်မြင်သံကြား၏ ရှေ့ဆောင်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zworykin%2C%20vladimir"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -8492,6 +10767,105 @@
 "sense": 0
 },
 {
+"id": "zygomatic-arch",
+"en": "zygomatic arch",
+"zh": "",
+"zh_cn": "",
+"term": "ပါးရိုးကုန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပါးရိုးကုန်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zygomatic%20arch"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zygomatic-bone",
+"en": "zygomatic bone",
+"zh": "",
+"zh_cn": "",
+"term": "ပါးရိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပါးရိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zygomatic%20bone"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zygomatic-process",
+"en": "zygomatic process",
+"zh": "",
+"zh_cn": "",
+"term": "ပါးရိုး၏ အစိတ်အပိုင်းတစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပါးရိုး၏ အစိတ်အပိုင်းတစ်ခု",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zygomatic%20process"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "zygomorphic",
 "en": "zygomorphic",
 "zh": "兩側對稱的",
@@ -8614,6 +10988,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zyklon-b",
+"en": "zyklon b",
+"zh": "",
+"zh_cn": "",
+"term": "ဒုတိယကမ္ဘာစစ်အတွင်း နာဇီများက လူသတ်ရန် အသုံးပြုခဲ့သော ဟိုက်ဒရိုဆိုက်ယာနိုက်ကို စုပ်ယူထားသည့် ပိုးသတ်ဆေးဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဒုတိယကမ္ဘာစစ်အတွင်း နာဇီများက လူသတ်ရန် အသုံးပြုခဲ့သော ဟိုက်ဒရိုဆိုက်ယာနိုက်ကို စုပ်ယူထားသည့် ပိုးသတ်ဆေးဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=zyklon%20b"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -8840,6 +11247,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "zollner-illusion",
+"en": "zöllner illusion",
+"zh": "",
+"zh_cn": "",
+"term": "မျဉ်းပြိုင်များအပေါ်ထောင့်ဖြတ်မျဉ်းများထည့်သွင်းခြင်းဖြင့် မျဉ်းပြိုင်များ မညီမညာဖြစ်နေသည်ဟုထင်ရသော အမြင်အာရုံဆိုင်ရာထင်ယောင်ထင်မှားမှုတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မျဉ်းပြိုင်များအပေါ်ထောင့်ဖြတ်မျဉ်းများထည့်သွင်းခြင်းဖြင့် မျဉ်းပြိုင်များ မညီမညာဖြစ်နေသည်ဟုထင်ရသော အမြင်အာရုံဆိုင်ရာထင်ယောင်ထင်မှားမှုတစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=z%C3%B6llner%20illusion"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 }

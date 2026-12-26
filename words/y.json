@@ -41,6 +41,39 @@
 "sense": 0
 },
 {
+"id": "y-chromosome-2",
+"en": "y chromosome",
+"zh": "",
+"zh_cn": "",
+"term": "လိင်ဆုံးဖြတ်ရာတွင်အသုံးပြုသော အမျိုးသားများတွင်ပါရှိသည့် ခရိုမိုဆုမ်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လိင်ဆုံးဖြတ်ရာတွင်အသုံးပြုသော အမျိုးသားများတွင်ပါရှိသည့် ခရိုမိုဆုမ်း (ဝိုင်ခရိုမိုဆုမ်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=y%20chromosome"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "y-all",
 "en": "y'all",
 "zh": "你們",
@@ -132,6 +165,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "y2k",
+"en": "y2k",
+"zh": "",
+"zh_cn": "",
+"term": "၂၀၀၀ ပြည့်နှစ် ပြဿနာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "၂၀၀၀ ပြည့်နှစ် ပြဿနာ (ကွန်ပျူတာဆော့ဖ်ဝဲလ်များတွင် နှစ်ကို ဂဏန်းနှစ်လုံးဖြင့်သာ မှတ်သားခြင်းကြောင့် ၂၀၀၀ ပြည့်နှစ်သို့ ရောက်သောအခါ ကွန်ပျူတာစနစ်များ အလုပ်မလုပ်တော့မည်ကို စိုးရိမ်သော ပြဿနာ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=y2k"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -332,6 +396,72 @@
 "sense": 0
 },
 {
+"id": "yacht-race",
+"en": "yacht race",
+"zh": "",
+"zh_cn": "",
+"term": "ရွက်လှေအပြိုင်အဆိုင်ပွဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရွက်လှေအပြိုင်အဆိုင်ပွဲ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yacht%20race"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yacht-rock",
+"en": "yacht rock",
+"zh": "",
+"zh_cn": "",
+"term": "၁၉၇၀ ပြည့်လွန်နှစ်နှောင်းပိုင်းနှင့် ၁၉၈၀ ပြည့်လွန်နှစ်များအစောပိုင်းကာလများတွင် အမေရိကန်အနောက်ဘက်ကမ်းရိုးတန်း၌ ခေတ်စားခဲ့သော ပေါ့ပါးပြီး တေးသွားကောင်းသည့် တေးဂီတအမျိုးအစား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "၁၉၇၀ ပြည့်လွန်နှစ်နှောင်းပိုင်းနှင့် ၁၉၈၀ ပြည့်လွန်နှစ်များအစောပိုင်းကာလများတွင် အမေရိကန်အနောက်ဘက်ကမ်းရိုးတန်း၌ ခေတ်စားခဲ့သော ပေါ့ပါးပြီး တေးသွားကောင်းသည့် တေးဂီတအမျိုးအစား။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yacht%20rock"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yacht-club",
 "en": "yacht-club",
 "zh": "遊艇俱樂部",
@@ -497,6 +627,72 @@
 "sense": 0
 },
 {
+"id": "yadda-yadda-yadda",
+"en": "yadda yadda yadda",
+"zh": "",
+"zh_cn": "",
+"term": "စကားကိုဆက်မပြောလိုသည့်အခါ အရေးမပါဟုထင်သည့်အရာများအကြောင်းပြောသည့်အခါသုံးသောစကား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စကားကိုဆက်မပြောလိုသည့်အခါ (သို့) အရေးမပါဟုထင်သည့်အရာများအကြောင်းပြောသည့်အခါသုံးသောစကား။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yadda%20yadda%20yadda"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yadkin-river",
+"en": "yadkin river",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၊ မြောက်ကာရိုလိုင်းနားပြည်နယ်တွင်ရှိသော မြစ်တစ်စင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yadkin%20river"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yaffle",
 "en": "yaffle",
 "zh": "綠啄木鳥",
@@ -586,6 +782,70 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yagi-antenna",
+"en": "yagi antenna",
+"zh": "",
+"zh_cn": "",
+"term": "ယာဂီအင်တင်နာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယာဂီအင်တင်နာ (တီဗီ အင်တင်နာ အမျိုးအစား)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yagi%20antenna"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yage",
+"en": "yagé",
+"zh": "",
+"zh_cn": "",
+"term": "အမေဇုန်ဒေသရှိ ayahuasca စပျစ်နွယ်ပင်မှရရှိသော hallucinogenic ဖျော်ရည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အမေဇုန်ဒေသရှိ ayahuasca စပျစ်နွယ်ပင်မှရရှိသော hallucinogenic ဖျော်ရည်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yag%C3%A9"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -775,6 +1035,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yajur-veda",
+"en": "yajur veda",
+"zh": "",
+"zh_cn": "",
+"term": "ယဇုရ်ဝေဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယဇုရ်ဝေဒ - ဟိန္ဒူဘာသာ၏ မန္တန်များ၊ ပူဇော်ထုံးများပါဝင်သော ဝေဒကျမ်းလေးခုထဲမှ တစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yajur%20veda"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1064,6 +1357,109 @@
 "sense": 0
 },
 {
+"id": "yale-university",
+"en": "yale university",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု",
+"others": [
+"ကွန်နက်တီကတ်ပြည်နယ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၊ ကွန်နက်တီကတ်ပြည်နယ်၊ နယူးဟေဗင်မြို့တွင် တည်ရှိသော ပုဂ္ဂလိက သုတေသန တက္ကသိုလ်တစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yale%20university"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yale-elihu",
+"en": "yale, elihu",
+"zh": "",
+"zh_cn": "",
+"term": "ကျွန်ကုန်သွယ်သူ",
+"others": [
+"ပင်လယ်ရပ်ခြားကုန်သည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အီလီဟူး ယေးလ် (၁၆၄၉-၁၇၂၁) သည် ဗြိတိသျှ အမေရိကန် ကိုလိုနီခေတ် ကုန်သည်၊ ကျွန်ကုန်သွယ်သူ၊ ပင်လယ်ရပ်ခြားကုန်သည်၊ ဝေလနယ်သား အုပ်ချုပ်သူတစ်ဦးဖြစ်ပြီး ယေးလ် တက္ကသိုလ်ကို တည်ထောင်ရာတွင် အဓိကပံ့ပိုးသူအဖြစ် လူသိများသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yale%2C%20elihu"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yale-linus",
+"en": "yale, linus",
+"zh": "",
+"zh_cn": "",
+"term": "လိုင်းနပ်စ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စုရှိ နာမည်ကြီးတက္ကသိုလ်တစ်ခု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yale%2C%20linus"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yalie",
 "en": "yalie",
 "zh": "耶魯學生",
@@ -1091,6 +1487,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yalta-conference",
+"en": "yalta conference",
+"zh": "",
+"zh_cn": "",
+"term": "ဒုတိယကမ္ဘာစစ်အပြီး ဥရောပတိုက်၏ နယ်နိမိတ်များ ပြန်လည်သတ်မှတ်ရန်အတွက် ၁၉၄၅ ခုနှစ်တွင် ခေါင်းဆောင်ကြီးများ တွေ့ဆုံဆွေးနွေးပွဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဒုတိယကမ္ဘာစစ်အပြီး ဥရောပတိုက်၏ နယ်နိမိတ်များ ပြန်လည်သတ်မှတ်ရန်အတွက် ၁၉၄၅ ခုနှစ်တွင် ခေါင်းဆောင်ကြီးများ တွေ့ဆုံဆွေးနွေးပွဲ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yalta%20conference"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1189,6 +1618,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yamamoto-isoroku",
+"en": "yamamoto, isoroku",
+"zh": "",
+"zh_cn": "",
+"term": "ယာမာမိုတို အိဆိုရိုကု သည် ဂျပန်ရေတပ်ဗိုလ်ချုပ်ကြီးတစ်ဦးဖြစ်ပြီး ဒုတိယကမ္ဘာစစ်အတွင်း ဂျပန်ရေတပ်၏ ပူးတွဲစစ်ဦးစီးချုပ်အဖြစ် တာဝန်ထမ်းဆောင်ခဲ့သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယာမာမိုတို အိဆိုရိုကု (၁၈၈၄-၁၉၄၃) သည် ဂျပန်ရေတပ်ဗိုလ်ချုပ်ကြီးတစ်ဦးဖြစ်ပြီး ဒုတိယကမ္ဘာစစ်အတွင်း ဂျပန်ရေတပ်၏ ပူးတွဲစစ်ဦးစီးချုပ်အဖြစ် တာဝန်ထမ်းဆောင်ခဲ့သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yamamoto%2C%20isoroku"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yamasaki-minoru",
+"en": "yamasaki, minoru",
+"zh": "",
+"zh_cn": "",
+"term": "ယာမဆာကီ မီနိုရူ သည် အမေရိကန် ဗိသုကာပညာရှင်တစ်ဦးဖြစ်ပြီး ကမ္ဘာ့ကုန်သွယ်ရေးစင်တာ၏ ဗိသုကာပညာရှင်အဖြစ် လူသိအများဆုံးဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယာမဆာကီ မီနိုရူ (၁၉၁၂-၁၉၈၆) သည် အမေရိကန် ဗိသုကာပညာရှင်တစ်ဦးဖြစ်ပြီး ကမ္ဘာ့ကုန်သွယ်ရေးစင်တာ၏ ဗိသုကာပညာရှင်အဖြစ် လူသိအများဆုံးဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yamasaki%2C%20minoru"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1350,6 +1845,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yampa-river",
+"en": "yampa river",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၊ ကော်လိုရာဒိုပြည်နယ်မြောက်ပိုင်းရှိ မြစ်တစ်စင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yampa%20river"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1623,6 +2151,39 @@
 "sense": 0
 },
 {
+"id": "yank-out-a-tooth",
+"en": "yank out a tooth",
+"zh": "",
+"zh_cn": "",
+"term": "သွားကိုဆွဲထုတ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သွားကိုဆွဲထုတ်သည်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yank%20out%20a%20tooth"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yankee",
 "en": "yankee",
 "zh": "美國佬",
@@ -1655,6 +2216,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yankee-doodle",
+"en": "yankee doodle",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်လူမျိုးများအကြောင်း ရေးစပ်ထားသော ရိုးရာသီချင်းတစ်ပုဒ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်လူမျိုးများအကြောင်း ရေးစပ်ထားသော ရိုးရာသီချင်းတစ်ပုဒ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yankee%20doodle"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1909,6 +2503,37 @@
 "sense": 0
 },
 {
+"id": "yaounde-2",
+"en": "yaoundé",
+"zh": "",
+"zh_cn": "",
+"term": "ယာအွန်ဒေမြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ယာအွန်ဒေမြို့ (ကာမရွန်းနိုင်ငံ၏ မြို့တော်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yaound%C3%A9"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yap",
 "en": "yap",
 "zh": "狂吠",
@@ -2107,6 +2732,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yard-of-ale",
+"en": "yard of ale",
+"zh": "",
+"zh_cn": "",
+"term": "အလွန်ရှည်လျားသော ဖန်ခွက်ထဲထည့်ထားသည့် ဘီယာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလွန်ရှည်လျားသော ဖန်ခွက်ထဲထည့်ထားသည့် ဘီယာ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yard%20of%20ale"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yard-sale",
+"en": "yard sale",
+"zh": "",
+"zh_cn": "",
+"term": "အိမ်ရှေ့မြက်ခင်းပြင် သို့မဟုတ် ခြံဝင်းအတွင်း ပစ္စည်းဟောင်းများ ယာယီရောင်းချခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အိမ်ရှေ့မြက်ခင်းပြင် သို့မဟုတ် ခြံဝင်းအတွင်း ပစ္စည်းဟောင်းများ ယာယီရောင်းချခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yard%20sale"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -2504,6 +3195,39 @@
 "sense": 0
 },
 {
+"id": "yarn-bombing",
+"en": "yarn bombing",
+"zh": "",
+"zh_cn": "",
+"term": "အများသူငှာမြင်နိုင်သောနေရာများတွင် ချည်ထည်များဖြင့် အလှဆင်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အများသူငှာမြင်နိုင်သောနေရာများတွင် ချည်ထည်များဖြင့် အလှဆင်ခြင်း (ဥပမာ- သစ်ပင်များ၊ ရုပ်တုများ)။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yarn%20bombing"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yarn-bomb",
 "en": "yarn-bomb",
 "zh": "毛線塗鴉",
@@ -2694,6 +3418,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yastrzemski-carl",
+"en": "yastrzemski, carl",
+"zh": "",
+"zh_cn": "",
+"term": "Carl Yastrzemski သည် အမေရိကန် Major League Baseball ကစားသမားဟောင်းဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "Carl Yastrzemski သည် အမေရိကန် Major League Baseball ကစားသမားဟောင်းဖြစ်သည်။ ဘယ်ရိုက် ဘယ်ပစ်ဖြစ်ပြီး ၁၉၆၁ မှ ၁၉၈၃ ခုနှစ်အထိ Boston Red Sox တွင် ကစားခဲ့သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yastrzemski%2C%20carl"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3168,6 +3925,74 @@
 "sense": 0
 },
 {
+"id": "yazoo-river",
+"en": "yazoo river",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၊ မစ္စစ္စပီပြည်နယ်တွင်တည်ရှိသော မြစ်တစ်စင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yazoo%20river"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ybor-city",
+"en": "ybor city",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု",
+"others": [
+"ဖလော်ရီဒါပြည်နယ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၊ ဖလော်ရီဒါပြည်နယ်၊ တမ်ပါမြို့ရှိ သမိုင်းဝင်ရပ်ကွက်တစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ybor%20city"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yclept",
 "en": "yclept",
 "zh": "名叫",
@@ -3197,6 +4022,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yd",
+"en": "yd.",
+"zh": "",
+"zh_cn": "",
+"term": "အိမ်ဝင်း",
+"others": [
+"ခြံဝင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အိမ်ဝင်း၊ ခြံဝင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yd."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3261,6 +4119,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yeager-chuck",
+"en": "yeager, chuck",
+"zh": "",
+"zh_cn": "",
+"term": "ချပ် ယေဂါး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ချပ်(ခ်) ယေဂါး။ အမေရိကန်လေတပ်မှ ဗိုလ်ချုပ်တစ်ဦးဖြစ်ပြီး အသံထက်မြန်နှုန်းဖြင့် ပျံသန်းသော လေယာဉ်ကို ပထမဆုံးမောင်းနှင်ခဲ့သူဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yeager%2C%20chuck"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3378,6 +4269,76 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "year-end",
+"en": "year end",
+"zh": "",
+"zh_cn": "",
+"term": "နှစ်ကုန်ပိုင်း",
+"others": [
+"နှစ်ချုပ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "နှစ်ကုန်ပိုင်း၊ နှစ်ချုပ်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=year%20end"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "year-in-year-out",
+"en": "year in year out",
+"zh": "",
+"zh_cn": "",
+"term": "နှစ်စဉ်နှစ်တိုင်း",
+"others": [
+"အမြဲတစေ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "နှစ်စဉ်နှစ်တိုင်း၊ အမြဲတစေ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=year%20in%20year%20out"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3859,6 +4820,39 @@
 "sense": 0
 },
 {
+"id": "yeats-william-butler",
+"en": "yeats, william butler",
+"zh": "",
+"zh_cn": "",
+"term": "ဒဗလျူ ဘီ ယိတ်စ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဒဗလျူ ဘီ ယိတ်စ် (ဝီလီယံ ဘတ္တလာ ယိတ်စ်)။ အိုင်းရစ်လူမျိုး ကဗျာဆရာနှင့် ပြဇာတ်ရေးဆရာတစ်ဦးဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yeats%2C%20william%20butler"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yee-haw",
 "en": "yee-haw",
 "zh": "咿哈",
@@ -4149,6 +5143,39 @@
 "sense": 0
 },
 {
+"id": "yell-something-out",
+"en": "yell something (out)",
+"zh": "",
+"zh_cn": "",
+"term": "တစ်စုံတစ်ခုကို အော်ဟစ်ပြောဆိုသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်စုံတစ်ခုကို အော်ဟစ်ပြောဆိုသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yell%20something%20%28out%29"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yellow",
 "en": "yellow",
 "zh": "黃色的",
@@ -4198,6 +5225,72 @@
 "sense": 0
 },
 {
+"id": "yellow-bile",
+"en": "yellow bile",
+"zh": "",
+"zh_cn": "",
+"term": "အသည်းမှထွက်သော အဝါရောင်အရည်သည် သည်းခြေအိတ်ထဲတွင် သိုလှောင်ထားပြီး အစာခြေရန် အူသိမ်ငယ်ထဲသို့ ရောက်သွားသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အသည်းမှထွက်သော အဝါရောင်အရည်သည် သည်းခြေအိတ်ထဲတွင် သိုလှောင်ထားပြီး အစာခြေရန် အူသိမ်ငယ်ထဲသို့ ရောက်သွားသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20bile"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-card",
+"en": "yellow card",
+"zh": "",
+"zh_cn": "",
+"term": "အားကစားနည်းအချို့တွင် ပြစ်ဒဏ်အဖြစ် ဒိုင်လူကြီးမှ ကစားသမားအား ထုတ်ပြသော အဝါရောင်ကတ်ပြား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အားကစားနည်းအချို့တွင် ပြစ်ဒဏ်အဖြစ် ဒိုင်လူကြီးမှ ကစားသမားအား ထုတ်ပြသော အဝါရောင်ကတ်ပြား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20card"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yellow-champaca",
 "en": "yellow champaca",
 "zh": "黃玉蘭",
@@ -4221,6 +5314,371 @@
 "def_my": "အဝါ၊ လိမ္မော်ရောင် အနံ့ အလွန် မွှေးတဲ့ ပန်း ပွင့်တဲ့ သစ်ပင်။",
 "def_en": "A tree with very fragrant yellow-orange flowers.",
 "def_zh": "開香氣濃郁黃橙色花的樹（黃玉蘭）。",
+"sense": 0
+},
+{
+"id": "yellow-dog",
+"en": "yellow dog",
+"zh": "",
+"zh_cn": "",
+"term": "သစ္စာမဲ့သူ",
+"others": [
+"ကျောသားရင်သားမခွဲခြားသူ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သစ္စာမဲ့သူ၊ ကျောသားရင်သားမခွဲခြားသူ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20dog"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-dog-contract",
+"en": "yellow dog contract",
+"zh": "",
+"zh_cn": "",
+"term": "အလုပ်သမား သမဂ္ဂများတွင် ပါဝင်ခြင်းမရှိရန် အလုပ်ရှင်မှ အလုပ်သမားအား ချုပ်ဆိုသည့် စာချုပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလုပ်သမား သမဂ္ဂများတွင် ပါဝင်ခြင်းမရှိရန် အလုပ်ရှင်မှ အလုပ်သမားအား ချုပ်ဆိုသည့် စာချုပ်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20dog%20contract"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-earth",
+"en": "yellow earth",
+"zh": "",
+"zh_cn": "",
+"term": "တရုတ်နိုင်ငံမြောက်ပိုင်းဒေသရှိ လေတိုက်ခတ်၍ စုပုံလာသော မြေဆီလွှာအဝါရောင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "loess; တရုတ်နိုင်ငံမြောက်ပိုင်းဒေသရှိ လေတိုက်ခတ်၍ စုပုံလာသော မြေဆီလွှာအဝါရောင်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20earth"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-fever",
+"en": "yellow fever",
+"zh": "",
+"zh_cn": "",
+"term": "အသားဝါရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အသားဝါရောဂါ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20fever"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-flag",
+"en": "yellow flag",
+"zh": "",
+"zh_cn": "",
+"term": "အဝါရောင်အလံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အဝါရောင်အလံ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20flag"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-jack",
+"en": "yellow jack",
+"zh": "",
+"zh_cn": "",
+"term": "အဝါရောင်အလံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အဝါရောင်အလံ (ကူးစက်ရောဂါသင်္ဘောအလံ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20jack"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-jacket",
+"en": "yellow jacket",
+"zh": "",
+"zh_cn": "",
+"term": "အဝါရောင်အစင်းကြောင်းများပါသော ပျားတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အဝါရောင်အစင်းကြောင်းများပါသော ပျားတစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20jacket"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-jasmine",
+"en": "yellow jasmine",
+"zh": "",
+"zh_cn": "",
+"term": "စံကားဝါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စံကားဝါ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20jasmine"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-jersey",
+"en": "yellow jersey",
+"zh": "",
+"zh_cn": "",
+"term": "Tour de France စက်ဘီးစီးပြိုင်ပွဲတွင် အချိန်အနည်းဆုံး စံချိန်ရရှိထားသော စက်ဘီးစီးအားကစားသမားအား ချီးမြှင့်သော အဝါရောင်ဂျာစီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "Tour de France စက်ဘီးစီးပြိုင်ပွဲတွင် အချိန်အနည်းဆုံး စံချိန်ရရှိထားသော စက်ဘီးစီးအားကစားသမားအား ချီးမြှင့်သော အဝါရောင်ဂျာစီ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20jersey"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-journalism",
+"en": "yellow journalism",
+"zh": "",
+"zh_cn": "",
+"term": "အာရုံဆွဲဆောင်မှုရှိသော ခေါင်းစဉ်များ သို့မဟုတ် သတင်းများဖြင့် စာဖတ်သူများ၏ အာရုံကို ဖမ်းစားသော သတင်းစာပညာရပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အာရုံဆွဲဆောင်မှုရှိသော ခေါင်းစဉ်များ သို့မဟုတ် သတင်းများဖြင့် စာဖတ်သူများ၏ အာရုံကို ဖမ်းစားသော သတင်းစာပညာရပ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20journalism"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-mombin",
+"en": "yellow mombin",
+"zh": "",
+"zh_cn": "",
+"term": "သရက်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သရက်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20mombin"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
 "sense": 0
 },
 {
@@ -4295,6 +5753,270 @@
 "sense": 0
 },
 {
+"id": "yellow-ocher",
+"en": "yellow ocher",
+"zh": "",
+"zh_cn": "",
+"term": "အဝါရောင်ရွှံ့စေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အဝါရောင်ရွှံ့စေး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20ocher"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-pages",
+"en": "yellow pages",
+"zh": "",
+"zh_cn": "",
+"term": "စီးပွားရေးလုပ်ငန်းများနှင့် ၀န်ဆောင်မှုများကို အမျိုးအစားအလိုက် စာရင်းပြုစုထားသော တယ်လီဖုန်းလမ်းညွှန်စာအုပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စီးပွားရေးလုပ်ငန်းများနှင့် ၀န်ဆောင်မှုများကို အမျိုးအစားအလိုက် စာရင်းပြုစုထားသော တယ်လီဖုန်းလမ်းညွှန်စာအုပ်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20pages"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-pine",
+"en": "yellow pine",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကတိုက် အရှေ့တောင်ပိုင်းတွင် အများအပြားတွေ့ရသော ထင်းရှူးပင်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကတိုက် အရှေ့တောင်ပိုင်းတွင် အများအပြားတွေ့ရသော ထင်းရှူးပင်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20pine"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-poplar",
+"en": "yellow poplar",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု အရှေ့ပိုင်းဒေသတွင် ပေါက်ရောက်သော အရွက်အလယ်တွင် ထိပ်ချွန်ပါသည့် ပန်းပွင့်သော သစ်ပင်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု အရှေ့ပိုင်းဒေသတွင် ပေါက်ရောက်သော အရွက်အလယ်တွင် ထိပ်ချွန်ပါသည့် ပန်းပွင့်သော သစ်ပင်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20poplar"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-rain",
+"en": "yellow rain",
+"zh": "",
+"zh_cn": "",
+"term": "ဝါသောမိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဝါသောမိုး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20rain"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-river",
+"en": "yellow river",
+"zh": "",
+"zh_cn": "",
+"term": "တရုတ်နိုင်ငံမြောက်ပိုင်းတွင် တည်ရှိသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြန်မာနိုင်ငံသို့ ဧရာဝတီမြစ်ပြီးလျှင် ဒုတိယအရှည်လျားဆုံးမြစ်ဖြစ်သည်။ တရုတ်နိုင်ငံမြောက်ပိုင်းတွင် တည်ရှိသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20river"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-sea",
+"en": "yellow sea",
+"zh": "",
+"zh_cn": "",
+"term": "ပင်လယ်ဝါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပင်လယ်ဝါ (တရုတ်ပြည်နှင့် ကိုရီးယားကျွန်းဆွယ်ကြားရှိ ပင်လယ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20sea"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellow-spot",
+"en": "yellow spot",
+"zh": "",
+"zh_cn": "",
+"term": "အဝါရောင်အစက်အပြောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အဝါရောင်အစက်အပြောက်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20spot"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yellow-sticky-trap",
 "en": "yellow sticky trap",
 "zh": "黃色黏蟲板",
@@ -4331,6 +6053,39 @@
 "sense": 0
 },
 {
+"id": "yellow-underwing",
+"en": "yellow underwing",
+"zh": "",
+"zh_cn": "",
+"term": "အောက်ခံအဝါရောင်ရှိသော ပိုးဖလံတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အောက်ခံအဝါရောင်ရှိသော ပိုးဖလံတစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow%20underwing"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yellow-zucchini",
 "en": "yellow zucchini",
 "zh": "黃櫛瓜",
@@ -4354,6 +6109,39 @@
 "def_my": "အခွံ အဝါရောင် ဇူကီနီ ဖရုံ။",
 "def_en": "A zucchini with yellow skin.",
 "def_zh": "外皮黃色的櫛瓜（黃櫛瓜）。",
+"sense": 0
+},
+{
+"id": "yellow-bellied-sapsucker",
+"en": "yellow-bellied sapsucker",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်တိုက်တွင် တွေ့ရသော သစ်ပင်များ၏ အခေါက်ကို ဖောက်၍ အစာရှာသော ငှက်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်တိုက်တွင် တွေ့ရသော သစ်ပင်များ၏ အခေါက်ကို ဖောက်၍ အစာရှာသော ငှက်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellow-bellied%20sapsucker"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
 "sense": 0
 },
 {
@@ -4669,6 +6457,39 @@
 "sense": 0
 },
 {
+"id": "yellowhammer-state",
+"en": "yellowhammer state",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု အလာဘားမားပြည်နယ်၏ အခြားအမည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု အလာဘားမားပြည်နယ်၏ အခြားအမည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellowhammer%20state"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yellowish",
 "en": "yellowish",
 "zh": "淡黃色的",
@@ -4762,6 +6583,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yellowstone-national-park",
+"en": "yellowstone national park",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စုတွင် တည်ရှိသော ကမ္ဘာ့ပထမဦးဆုံး အမျိုးသားဥယျာဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စုတွင် တည်ရှိသော ကမ္ဘာ့ပထမဦးဆုံး အမျိုးသားဥယျာဉ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yellowstone%20national%20park"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -4920,6 +6774,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yeltsin-boris",
+"en": "yeltsin, boris",
+"zh": "",
+"zh_cn": "",
+"term": "ရုရှားနိုင်ငံ၏ ပထမဆုံး သမ္မတ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရုရှားနိုင်ငံ၏ ပထမဆုံး သမ္မတ (၁၉၉၁-၁၉၉၉)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yeltsin%2C%20boris"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -5153,6 +7040,72 @@
 "sense": 0
 },
 {
+"id": "yeoman-of-the-guard",
+"en": "yeoman of the guard",
+"zh": "",
+"zh_cn": "",
+"term": "အင်္ဂလန်ဘုရင် သို့မဟုတ် ဘုရင်မကို အမြဲကာကွယ်စောင့်ရှောက်ရသော အိမ်တော်စောင့်တပ်ဖွဲ့ဝင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အင်္ဂလန်ဘုရင် သို့မဟုတ် ဘုရင်မကို အမြဲကာကွယ်စောင့်ရှောက်ရသော အိမ်တော်စောင့်တပ်ဖွဲ့ဝင်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yeoman%20of%20the%20guard"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yeoman-warder",
+"en": "yeoman warder",
+"zh": "",
+"zh_cn": "",
+"term": "လန်ဒန်မျှော်စင်ကို စောင့်ကြပ်သော ဘုရင့်အစောင့်တပ်ဖွဲ့ဝင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လန်ဒန်မျှော်စင်ကို စောင့်ကြပ်သော ဘုရင့်အစောင့်တပ်ဖွဲ့ဝင်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yeoman%20warder"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yeomanry",
 "en": "yeomanry",
 "zh": "自耕農階層",
@@ -5277,6 +7230,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yerba-buena",
+"en": "yerba buena",
+"zh": "",
+"zh_cn": "",
+"term": "မြောက်အမေရိကအနောက်ပိုင်းဒေသတွင် ပေါက်ရောက်သော မွှေးကြိုင်သောအရွက်များရှိသည့် တွားသွားပင်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြောက်အမေရိကအနောက်ပိုင်းဒေသတွင် ပေါက်ရောက်သော မွှေးကြိုင်သောအရွက်များရှိသည့် တွားသွားပင်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yerba%20buena"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yerby-frank",
+"en": "yerby, frank",
+"zh": "",
+"zh_cn": "",
+"term": "ဖရန့်ခ် ယားဘီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဖရန့်ခ် ယားဘီ (အမေရိကန်ဝတ္ထုရေးဆရာ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yerby%2C%20frank"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -5704,6 +7723,44 @@
 "sense": 0
 },
 {
+"id": "yevtushenko-yevgeni",
+"en": "yevtushenko, yevgeni",
+"zh": "",
+"zh_cn": "",
+"term": "ရုရှားကဗျာဆရာ",
+"others": [
+"ဝတ္ထုရေးဆရာ",
+"စာစီစာကုံးရေးသူ",
+"ပြဇာတ်ရေးဆရာ",
+"ဇာတ်ညွှန်းရေးဆရာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရုရှားကဗျာဆရာ၊ ဝတ္ထုရေးဆရာ၊ စာစီစာကုံးရေးသူ၊ ပြဇာတ်ရေးဆရာ၊ ဇာတ်ညွှန်းရေးဆရာ၊ ရုပ်ရှင်ဒါရိုက်တာနှင့် သရုပ်ဆောင်တစ်ဦးဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yevtushenko%2C%20yevgeni"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yew",
 "en": "yew",
 "zh": "紫杉",
@@ -6000,6 +8057,108 @@
 "sense": 0
 },
 {
+"id": "yield-to-somebody-something",
+"en": "yield (to somebody/something)",
+"zh": "",
+"zh_cn": "",
+"term": "တစ်စုံတစ်ဦး",
+"others": [
+"တစ်စုံတစ်ခုကို လိုက်လျောခြင်း",
+"လက်လျှော့အရှုံးပေးခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်စုံတစ်ဦး/တစ်စုံတစ်ခုကို လိုက်လျောခြင်း၊ လက်လျှော့အရှုံးပေးခြင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yield%20%28to%20somebody/something%29"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yield-up-sth-to-sb",
+"en": "yield (up) sth (to sb)",
+"zh": "",
+"zh_cn": "",
+"term": "စွန့်လွှတ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်စုံတစ်ဦးအား တစ်စုံတစ်ခုကို အတင်းအကျပ်ပေးအပ်/စွန့်လွှတ်ခြင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yield%20%28up%29%20sth%20%28to%20sb%29"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yield-curve",
+"en": "yield curve",
+"zh": "",
+"zh_cn": "",
+"term": "အကျိုးနှုန်းမျဉ်းကွေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အကျိုးနှုန်းမျဉ်းကွေး (သက်တမ်းအလိုက် အတိုးနှုန်းကိုပြသော ဂရပ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yield%20curve"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yield-gap",
 "en": "yield gap",
 "zh": "產量差距",
@@ -6070,6 +8229,204 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yield-management",
+"en": "yield management",
+"zh": "",
+"zh_cn": "",
+"term": "ရရှိနိုင်သော အကျိုးအမြတ်ကို အမြင့်ဆုံးရရှိအောင် စီမံခန့်ခွဲခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရရှိနိုင်သော အကျိုးအမြတ်ကို အမြင့်ဆုံးရရှိအောင် စီမံခန့်ခွဲခြင်း (ဥပမာ - ဟိုတယ်ခန်းများ၊ လေယာဉ်လက်မှတ်များ စသည်တို့၏ ဈေးနှုန်းကို လိုအပ်ချက်အပေါ်မူတည်၍ ပြောင်းလဲသတ်မှတ်ခြင်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yield%20management"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yield-point",
+"en": "yield point",
+"zh": "",
+"zh_cn": "",
+"term": "ပျော့ပြောင်းမှတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပျော့ပြောင်းမှတ်၊ အရာဝတ္ထုတစ်ခုသည် ပုံပျက်သွားသောအခါတွင် ခံနိုင်ရည်အားနည်းသွားပြီး ပုံသဏ္ဍာန်အမြဲတမ်းပြောင်းလဲသွားသည့် ဖိအားအမှတ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yield%20point"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yield-sign",
+"en": "yield sign",
+"zh": "",
+"zh_cn": "",
+"term": "ကားလမ်းဆုံတစ်နေရာတွင် ယာဉ်များကို ဦးစားပေးရမည့်အချက်ပြသင်္ကေတ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကားလမ်းဆုံတစ်နေရာတွင် ယာဉ်များကို ဦးစားပေးရမည့်အချက်ပြသင်္ကေတ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yield%20sign"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yield-strength",
+"en": "yield strength",
+"zh": "",
+"zh_cn": "",
+"term": "ပျော့ပြောင်းနိုင်အား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပျော့ပြောင်းနိုင်အား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yield%20strength"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yield-stress",
+"en": "yield stress",
+"zh": "",
+"zh_cn": "",
+"term": "ပျော့ပြောင်းသော ပစ္စည်းတစ်ခုသည် ပုံပျက်သွားခြင်းမရှိဘဲ ခံနိုင်ရည်ရှိသော ဖိအားပမာဏ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပျော့ပြောင်းသော ပစ္စည်းတစ်ခုသည် ပုံပျက်သွားခြင်းမရှိဘဲ ခံနိုင်ရည်ရှိသော ဖိအားပမာဏ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yield%20stress"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yield-up-the-ghost",
+"en": "yield up the ghost",
+"zh": "",
+"zh_cn": "",
+"term": "သေဆုံးသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သေဆုံးသည်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yield%20up%20the%20ghost"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -7039,6 +9396,105 @@
 "sense": 0
 },
 {
+"id": "yoeman-of-signals",
+"en": "yoeman of signals",
+"zh": "",
+"zh_cn": "",
+"term": "ဆက်သွယ်ရေးအရာရှိ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆက်သွယ်ရေးအရာရှိ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yoeman%20of%20signals"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yoeman-of-the-guard",
+"en": "yoeman of the guard",
+"zh": "",
+"zh_cn": "",
+"term": "ဗြိတိသျှဘုရင် သို့မဟုတ် ဘုရင်မ၏ ကိုယ်ရံတော်တပ်ဖွဲ့ဝင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗြိတိသျှဘုရင် သို့မဟုတ် ဘုရင်မ၏ ကိုယ်ရံတော်တပ်ဖွဲ့ဝင်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yoeman%20of%20the%20guard"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yoeman-service",
+"en": "yoeman service",
+"zh": "",
+"zh_cn": "",
+"term": "အလွန်ကောင်းမွန်သော သို့မဟုတ် အထူးကောင်းမွန်သော ၀န်ဆောင်မှု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလွန်ကောင်းမွန်သော သို့မဟုတ် အထူးကောင်းမွန်သော ၀န်ဆောင်မှု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yoeman%20service"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yoga",
 "en": "yoga",
 "zh": "瑜伽",
@@ -7070,6 +9526,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yoga-pants",
+"en": "yoga pants",
+"zh": "",
+"zh_cn": "",
+"term": "ယောဂကစားရာတွင် ဝတ်ဆင်လေ့ရှိသော အလွယ်တကူဆွဲဆန့်နိုင်သည့် ဘောင်းဘီရှည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယောဂကစားရာတွင် ဝတ်ဆင်လေ့ရှိသော အလွယ်တကူဆွဲဆန့်နိုင်သည့် ဘောင်းဘီရှည်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yoga%20pants"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -7167,6 +9656,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yogic-flying",
+"en": "yogic flying",
+"zh": "",
+"zh_cn": "",
+"term": "ယောဂပျံသန်းခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယောဂပျံသန်းခြင်း (အဆင့်မြင့် တရားထိုင်နည်းစနစ်တစ်ရပ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yogic%20flying"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -7400,6 +9922,39 @@
 "sense": 0
 },
 {
+"id": "yoknapatawpha-county",
+"en": "yoknapatawpha county",
+"zh": "",
+"zh_cn": "",
+"term": "ဝီလျံဖော့ကနာ၏ဝတ္ထုများတွင်ပါရှိသော စိတ်ကူးယဉ်နယ်မြေတစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဝီလျံဖော့ကနာ၏ဝတ္ထုများတွင်ပါရှိသော စိတ်ကူးယဉ်နယ်မြေတစ်ခု",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yoknapatawpha%20county"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yokohama",
 "en": "yokohama",
 "zh": "橫濱",
@@ -7532,6 +10087,72 @@
 "sense": 0
 },
 {
+"id": "yolk-stalk",
+"en": "yolk stalk",
+"zh": "",
+"zh_cn": "",
+"term": "အနှစ်ရည်ကြည်အိတ်မှ အနှစ်နှင့်ဆက်ထားသော ပင်နံရံအတွင်းရှိ အူကြောင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အနှစ်ရည်ကြည်အိတ်မှ အနှစ်နှင့်ဆက်ထားသော ပင်နံရံအတွင်းရှိ အူကြောင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yolk%20stalk"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yolla-bolly-mountains",
+"en": "yolla bolly mountains",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၊ ကယ်လီဖိုးနီးယားပြည်နယ်မြောက်ပိုင်းရှိ တောင်တန်းများ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yolla%20bolly%20mountains"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yolo",
 "en": "yolo",
 "zh": "人生只有一次",
@@ -7559,6 +10180,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yom-kippur",
+"en": "yom kippur",
+"zh": "",
+"zh_cn": "",
+"term": "ယုံကစ်ပူးနေ့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယုံကစ်ပူးနေ့ (ဂျူးလူမျိုးတို့၏ အပြစ်ဖြေရာနေ့)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yom%20kippur"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yom-kippur-war",
+"en": "yom kippur war",
+"zh": "",
+"zh_cn": "",
+"term": "၁၉၇၃ ခုနှစ် အောက်တိုဘာလတွင် အီဂျစ်နှင့် ဆီးရီးယားတို့က အစ္စရေးကို တိုက်ခိုက်သော စစ်ပွဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "၁၉၇၃ ခုနှစ် အောက်တိုဘာလတွင် အီဂျစ်နှင့် ဆီးရီးယားတို့က အစ္စရေးကို တိုက်ခိုက်သော စစ်ပွဲ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yom%20kippur%20war"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -7894,6 +10581,72 @@
 "sense": 0
 },
 {
+"id": "york-cape",
+"en": "york, cape",
+"zh": "",
+"zh_cn": "",
+"term": "ကိပ်ယောက်ခ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိပ်ယောက်ခ် (ဩစတြေးလျနိုင်ငံ၊ ကွင်းစလန်ပြည်နယ်ရှိ ကျွန်းဆွယ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=york%2C%20cape"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "york-house-of",
+"en": "york, house of",
+"zh": "",
+"zh_cn": "",
+"term": "အင်္ဂလန်ပြည်ထောင်၏ ၁၅ ရာစုနှောင်းပိုင်း၌ ထင်ရှားခဲ့သော မင်းဆက်တစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အင်္ဂလန်ပြည်ထောင်၏ ၁၅ ရာစုနှောင်းပိုင်း၌ ထင်ရှားခဲ့သော မင်းဆက်တစ်ခု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=york%2C%20house%20of"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yorkie",
 "en": "yorkie",
 "zh": "約克夏㹴",
@@ -7956,6 +10709,37 @@
 "sense": 0
 },
 {
+"id": "yorks",
+"en": "yorks.",
+"zh": "",
+"zh_cn": "",
+"term": "Yorkshire ၏ အတိုကောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "Yorkshire ၏ အတိုကောက်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yorks."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yorkshire",
 "en": "yorkshire",
 "zh": "約克郡",
@@ -7983,6 +10767,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yorkshire-pudding",
+"en": "yorkshire pudding",
+"zh": "",
+"zh_cn": "",
+"term": "ယော့ခ်ရှီးယားပူတင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယော့ခ်ရှီးယားပူတင်း (ဥ၊ နို့၊ ဂျုံမှုန့်တို့ဖြင့်ဖုတ်ထားသော အင်္ဂလန်အစားအစာ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yorkshire%20pudding"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yorkshire-terrier",
+"en": "yorkshire terrier",
+"zh": "",
+"zh_cn": "",
+"term": "ယော့ခ်ရှီးယား တယ်ရီယာ ခွေးမျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယော့ခ်ရှီးယား တယ်ရီယာ ခွေးမျိုး (အင်္ကျီကဲ့သို့ အမွှေးရှည်များရှိပြီး အရောင်မှာ အပြာရောင်နှင့် ရွှေအိုရောင်ရှိသော ခွေးအမျိုးအစားငယ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yorkshire%20terrier"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -8175,6 +11025,39 @@
 "sense": 0
 },
 {
+"id": "yosemite-national-park",
+"en": "yosemite national park",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၊ ကယ်လီဖိုးနီးယားပြည်နယ်တွင် တည်ရှိသော အမျိုးသားဥယျာဉ်တစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yosemite%20national%20park"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yoshkar-ola",
 "en": "yoshkar-ola",
 "zh": "約什卡爾奧拉",
@@ -8303,6 +11186,39 @@
 "sense": 0
 },
 {
+"id": "you-should-be-slucky",
+"en": "you should be slucky",
+"zh": "",
+"zh_cn": "",
+"term": "ကံကောင်းသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကံကောင်းသော",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=you%20should%20be%20slucky"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "you-all",
 "en": "you-all",
 "zh": "你們",
@@ -8396,6 +11312,39 @@
 "sense": 0
 },
 {
+"id": "youghiogheny-river",
+"en": "youghiogheny river",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စုရှိ မြစ်တစ်စင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စုရှိ မြစ်တစ်စင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=youghiogheny%20river"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "young",
 "en": "young",
 "zh": "年輕的",
@@ -8438,6 +11387,544 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-adult",
+"en": "young adult",
+"zh": "",
+"zh_cn": "",
+"term": "လူငယ်ပိုင်းအရွယ်ရောက်သူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူငယ်ပိုင်းအရွယ်ရောက်သူ (၁၈ နှစ်မှ ၂၅ နှစ်အတွင်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%20adult"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-animal",
+"en": "young animal",
+"zh": "",
+"zh_cn": "",
+"term": "တိရစ္ဆာန်ငယ်",
+"others": [
+"တိရစ္ဆာန်ပေါက်စ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တိရစ္ဆာန်ငယ်၊ တိရစ္ဆာန်ပေါက်စ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%20animal"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-fustic",
+"en": "young fustic",
+"zh": "",
+"zh_cn": "",
+"term": "အဝါရောင်ဆိုးဆေးအဖြစ်သုံးသော အပင်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အဝါရောင်ဆိုးဆေးအဖြစ်သုံးသော အပင်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%20fustic"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-gun",
+"en": "young gun",
+"zh": "",
+"zh_cn": "",
+"term": "လူငယ်နှင့် အလားအလာကောင်းသူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူငယ်နှင့် အလားအလာကောင်းသူ၊ အထူးသဖြင့် လုပ်ငန်း သို့မဟုတ် အားကစားနယ်ပယ်တွင်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%20gun"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-lady",
+"en": "young lady",
+"zh": "",
+"zh_cn": "",
+"term": "အမျိုးသမီးငယ်",
+"others": [
+"မိန်းကလေးငယ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမျိုးသမီးငယ်၊ မိန်းကလေးငယ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%20lady"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-man",
+"en": "young man",
+"zh": "",
+"zh_cn": "",
+"term": "လူငယ်",
+"others": [
+"လူပျို"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူငယ်၊ လူပျို။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%20man"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-turk",
+"en": "young turk",
+"zh": "",
+"zh_cn": "",
+"term": "ခေတ်သစ် အတွေးအခေါ်ရှိသူ",
+"others": [
+"လူငယ် တက်ကြွလှုပ်ရှားသူ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အပြောင်းအလဲကို လိုလားသော တူရကီလူငယ်များအဖွဲ့၊ ခေတ်သစ် အတွေးအခေါ်ရှိသူ၊ လူငယ် တက်ကြွလှုပ်ရှားသူ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%20turk"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-un",
+"en": "young ’un",
+"zh": "",
+"zh_cn": "",
+"term": "လူငယ်လေး",
+"others": [
+"လူငယ်တစ်ဦး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူငယ်လေး၊ လူငယ်တစ်ဦး (မရင်းနှီးသော သို့မဟုတ် ချစ်ခင်သော သဘောဖြင့် သုံးနှုန်းသည်။)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%20%E2%80%99un"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-s-modulus",
+"en": "young's modulus",
+"zh": "",
+"zh_cn": "",
+"term": "ပျို င်း မော်ဒျူလပ်စ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပျို င်း မော်ဒျူလပ်စ် (ခန္ဓာကိုယ်တစ်ခု၏ တောင့်တင်းမှု သို့မဟုတ် ခိုင်မာမှုကို တိုင်းတာသည့် အတိုင်းအတာ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%27s%20modulus"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-andrew",
+"en": "young, andrew",
+"zh": "",
+"zh_cn": "",
+"term": "အင်ဒရူးယန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အင်ဒရူးယန်း (အမေရိကန် လူ့အခွင့်အရေးလှုပ်ရှားသူ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%2C%20andrew"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-brigham",
+"en": "young, brigham",
+"zh": "",
+"zh_cn": "",
+"term": "ဗြိဂမ် ယန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗြိဂမ် ယန်း (မော်မန် သူတော်စင်များ၏ ခေါင်းဆောင်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%2C%20brigham"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-cy",
+"en": "young, cy",
+"zh": "",
+"zh_cn": "",
+"term": "ဆိုင်းယန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆိုင်းယန်း (အမေရိကန် ဘေ့စ်ဘော ကစားသမားဟောင်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%2C%20cy"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-steve",
+"en": "young, steve",
+"zh": "",
+"zh_cn": "",
+"term": "လူမည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူမည်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%2C%20steve"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-thomas",
+"en": "young, thomas",
+"zh": "",
+"zh_cn": "",
+"term": "သောမတ်စ် ယန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သောမတ်စ် ယန်း (အင်္ဂလိပ်လူမျိုး ရူပဗေဒပညာရှင်၊ ဆေးပညာရှင်နှင့် အီဂျစ်ပညာရှင်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young%2C%20thomas"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-earth-creationism",
+"en": "young-earth creationism",
+"zh": "",
+"zh_cn": "",
+"term": "ကမ္ဘာမြေသည် လွန်ခဲ့သောနှစ်ပေါင်း ၆၀၀၀ နှင့် ၁၀၀၀၀ ကြားတွင် ဖန်ဆင်းခံရသည်ဟု ယုံကြည်သော သမ္မာကျမ်းစာပါ ဖန်ဆင်းခြင်းဆိုင်ရာ အယူအဆ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကမ္ဘာမြေသည် လွန်ခဲ့သောနှစ်ပေါင်း ၆၀၀၀ နှင့် ၁၀၀၀၀ ကြားတွင် ဖန်ဆင်းခံရသည်ဟု ယုံကြည်သော သမ္မာကျမ်းစာပါ ဖန်ဆင်းခြင်းဆိုင်ရာ အယူအဆ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young-earth%20creationism"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "young-earth-creationist",
+"en": "young-earth creationist",
+"zh": "",
+"zh_cn": "",
+"term": "ကမ္ဘာမြေသည် လွန်ခဲ့သော နှစ်ပေါင်း ၆၀၀၀ မှ ၁၀၀၀၀ အတွင်းက တည်ရှိခဲ့သည်ဟု ယုံကြည်သူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကမ္ဘာမြေသည် လွန်ခဲ့သော နှစ်ပေါင်း ၆၀၀၀ မှ ၁၀၀၀၀ အတွင်းက တည်ရှိခဲ့သည်ဟု ယုံကြည်သူ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=young-earth%20creationist"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -8531,6 +12018,105 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "younger-brother",
+"en": "younger brother",
+"zh": "",
+"zh_cn": "",
+"term": "ညီ မောင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ညီ (သို့) မောင်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=younger%20brother"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "younger-sister",
+"en": "younger sister",
+"zh": "",
+"zh_cn": "",
+"term": "ညီမ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ညီမ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=younger%20sister"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "youngest-son",
+"en": "youngest son",
+"zh": "",
+"zh_cn": "",
+"term": "အငယ်ဆုံးသား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အငယ်ဆုံးသား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=youngest%20son"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -8736,6 +12322,41 @@
 "sense": 0
 },
 {
+"id": "your-actual",
+"en": "your actual",
+"zh": "",
+"zh_cn": "",
+"term": "သင်၏အမှန်တကယ်",
+"others": [
+"မင်းရဲ့အစစ်အမှန်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သင်၏အမှန်တကယ်၊ မင်းရဲ့အစစ်အမှန်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=your%20actual"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yourn",
 "en": "yourn",
 "zh": "你的",
@@ -8865,6 +12486,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "youth-center",
+"en": "youth center",
+"zh": "",
+"zh_cn": "",
+"term": "လူငယ်စင်တာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူငယ်များအတွက် လှုပ်ရှားမှုအမျိုးမျိုးကို စီစဉ်ပေးသောနေရာ၊ လူငယ်စင်တာ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=youth%20center"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "youth-hostel",
+"en": "youth hostel",
+"zh": "",
+"zh_cn": "",
+"term": "လူငယ်တည်းခိုခန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူငယ်တည်းခိုခန်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=youth%20hostel"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -9192,6 +12879,39 @@
 "sense": 0
 },
 {
+"id": "ypres-battle-of",
+"en": "ypres, battle of",
+"zh": "",
+"zh_cn": "",
+"term": "အီပရက်စ်တိုက်ပွဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အီပရက်စ်တိုက်ပွဲ (ပထမကမ္ဘာစစ်အတွင်း ဘယ်လ်ဂျီယံနိုင်ငံ အီပရက်စ်မြို့အနီးတွင် ဖြစ်ပွားခဲ့သော တိုက်ပွဲများ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ypres%2C%20battle%20of"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ypsilanti",
 "en": "ypsilanti",
 "zh": "伊普西蘭蒂",
@@ -9478,6 +13198,39 @@
 "sense": 0
 },
 {
+"id": "yuba-city",
+"en": "yuba city",
+"zh": "",
+"zh_cn": "",
+"term": "ယူဘာမြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူဘာမြို့ (အမေရိကန်ပြည်ထောင်စု၊ ကယ်လီဖိုးနီယားပြည်နယ်ရှိ မြို့)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yuba%20city"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yuca",
 "en": "yuca",
 "zh": "樹薯",
@@ -9571,6 +13324,70 @@
 "sense": 0
 },
 {
+"id": "yucatan",
+"en": "yucatán",
+"zh": "",
+"zh_cn": "",
+"term": "ယူကာတန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ယူကာတန် (မက္ကဆီကိုနိုင်ငံရှိ ကျွန်းဆွယ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yucat%C3%A1n"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yucatan-peninsula",
+"en": "yucatán peninsula",
+"zh": "",
+"zh_cn": "",
+"term": "ယူကာတန်ကျွန်းဆွယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူကာတန်ကျွန်းဆွယ်။ မက္ကဆီကိုနိုင်ငံ၏ အရှေ့တောင်ဘက်ပိုင်းတွင်တည်ရှိသော ကျွန်းဆွယ်တစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yucat%C3%A1n%20peninsula"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yucca",
 "en": "yucca",
 "zh": "絲蘭",
@@ -9598,6 +13415,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yucca-moth",
+"en": "yucca moth",
+"zh": "",
+"zh_cn": "",
+"term": "မြောက်အမေရိကတိုက်ဇာတိဖြစ်သော ပိုးဖလံတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြောက်အမေရိကတိုက်ဇာတိဖြစ်သော ပိုးဖလံတစ်မျိုး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yucca%20moth"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -9666,6 +13516,39 @@
 "sense": 0
 },
 {
+"id": "yuck-factor",
+"en": "yuck factor",
+"zh": "",
+"zh_cn": "",
+"term": "မနှစ်မြို့ဖွယ်ဖြစ်စေသော အရာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မနှစ်မြို့ဖွယ်ဖြစ်စေသော အရာ။ (အထူးသဖြင့် အစားအစာ သို့မဟုတ် အခြားအရာတစ်ခုခုကို စိတ်ပျက်ဖွယ်ဖြစ်စေသည့်အရာ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yuck%20factor"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yucky",
 "en": "yucky",
 "zh": "噁心的",
@@ -9695,6 +13578,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yudhoyono-susilo-bambang",
+"en": "yudhoyono, susilo bambang",
+"zh": "",
+"zh_cn": "",
+"term": "ဆူဆီလို ဘမ်ဘန် ယူဓိုယိုနို",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆူဆီလို ဘမ်ဘန် ယူဓိုယိုနို (အင်ဒိုနီးရှားနိုင်ငံ၏ သမ္မတဟောင်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yudhoyono%2C%20susilo%20bambang"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -10042,6 +13958,72 @@
 "sense": 0
 },
 {
+"id": "yukon-stove",
+"en": "yukon stove",
+"zh": "",
+"zh_cn": "",
+"term": "ယူကွန်မီးဖို",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူကွန်မီးဖို (အထူးသဖြင့် သစ်သားဖြင့်လောင်စာအသုံးပြုသော အပြင်ဘက်တွင်အသုံးပြုသည့် မီးဖိုတစ်မျိုး)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yukon%20stove"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yukon-territory",
+"en": "yukon territory",
+"zh": "",
+"zh_cn": "",
+"term": "ယူကွန်နယ်မြေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူကွန်နယ်မြေ (ကနေဒါနိုင်ငံ၏ အနောက်မြောက်ဘက်တွင် တည်ရှိသော နယ်မြေတစ်ခု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yukon%20territory"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yulan",
 "en": "yulan",
 "zh": "玉蘭",
@@ -10107,6 +14089,39 @@
 "sense": 0
 },
 {
+"id": "yule-log",
+"en": "yule log",
+"zh": "",
+"zh_cn": "",
+"term": "ခရစ္စမတ်ကာလတွင် မီးဖို၌ ထည့်မီးရှို့ရန် အသုံးပြုသော အခေါက်မပါသော သစ်တုံးကြီး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ခရစ္စမတ်ကာလတွင် မီးဖို၌ ထည့်မီးရှို့ရန် အသုံးပြုသော အခေါက်မပါသော သစ်တုံးကြီး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yule%20log"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "yuletide",
 "en": "yuletide",
 "zh": "耶誕節期",
@@ -10165,6 +14180,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yum-cha",
+"en": "yum cha",
+"zh": "",
+"zh_cn": "",
+"term": "လက်ဖက်ရည်ဆိုင်ထိုင်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လက်ဖက်ရည်ဆိုင်ထိုင်ခြင်း၊ တရုတ်စားသောက်ဆိုင်တွင် လက်ဖက်ရည်သောက်ရင်း တရုတ်အစားအစာများ မှာယူစားသောက်ခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yum%20cha"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -10417,6 +14465,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "yuppie-flu",
+"en": "yuppie flu",
+"zh": "",
+"zh_cn": "",
+"term": "နာတာရှည်ပင်ပန်းနွမ်းနယ်ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "နာတာရှည်ပင်ပန်းနွမ်းနယ်ရောဂါ (အထူးသဖြင့် အလုပ်အလွန်အကျွံလုပ်ကိုင်သော လူငယ်များတွင် ဖြစ်ပွားတတ်သော ရောဂါ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=yuppie%20flu"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },

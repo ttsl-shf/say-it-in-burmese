@@ -35,6 +35,41 @@
 "sense": 0
 },
 {
+"id": "u-turn-2",
+"en": "u - turn",
+"zh": "",
+"zh_cn": "",
+"term": "ယာဉ်ကို လမ်းကြောင်းပြောင်းပြန်လှည့်ခြင်း",
+"others": [
+"လမ်းကြောင်းပြောင်းပြန်လှည့်သည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယာဉ်ကို လမ်းကြောင်းပြောင်းပြန်လှည့်ခြင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=u%20-%20turn"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "u-boat",
 "en": "u-boat",
 "zh": "德國潛艇",
@@ -161,6 +196,37 @@
 "sense": 0
 },
 {
+"id": "u-c",
+"en": "u.c.",
+"zh": "",
+"zh_cn": "",
+"term": "အထက်ပါအတိုင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အထက်ပါအတိုင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=u.c."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "uae",
 "en": "uae",
 "zh": "阿聯",
@@ -219,6 +285,74 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ubanghi-shari",
+"en": "ubanghi shari",
+"zh": "",
+"zh_cn": "",
+"term": "အာဖရိကအလယ်ပိုင်းရှိ မြစ်တစ်စင်းဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အာဖရိကအလယ်ပိုင်းရှိ မြစ်တစ်စင်းဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ubanghi%20shari"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ubangi-river",
+"en": "ubangi river",
+"zh": "",
+"zh_cn": "",
+"term": "အာဖရိကအလယ်ပိုင်းရှိ မြစ်တစ်စင်း",
+"others": [
+"ကွန်ဂိုမြစ်၏ အကြီးဆုံး မြစ်လက်တက်ဖြစ်သည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အာဖရိကအလယ်ပိုင်းရှိ မြစ်တစ်စင်း။ ကွန်ဂိုမြစ်၏ အကြီးဆုံး မြစ်လက်တက်ဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ubangi%20river"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -476,6 +610,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ucayali-river",
+"en": "ucayali river",
+"zh": "",
+"zh_cn": "",
+"term": "အမေဇုန်မြစ်၏ အဓိက မြစ်လက်တက်တစ်ခုဖြစ်ပြီး ပီရူးနိုင်ငံတွင် တည်ရှိသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေဇုန်မြစ်၏ အဓိက မြစ်လက်တက်တစ်ခုဖြစ်ပြီး ပီရူးနိုင်ငံတွင် တည်ရှိသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ucayali%20river"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -891,6 +1058,39 @@
 "sense": 0
 },
 {
+"id": "ugg-boot",
+"en": "ugg boot",
+"zh": "",
+"zh_cn": "",
+"term": "သြစတြေးလျမှ သိုးရေဖြင့်ပြုလုပ်ထားသော ခြေကျင်းဝတ်အထိဖုံးသော ဘွတ်ဖိနပ်အမျိုးအစား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သြစတြေးလျမှ သိုးရေဖြင့်ပြုလုပ်ထားသော ခြေကျင်းဝတ်အထိဖုံးသော ဘွတ်ဖိနပ်အမျိုးအစား။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ugg%20boot"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ugh",
 "en": "ugh",
 "zh": "唉",
@@ -922,6 +1122,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ugli-fruit",
+"en": "ugli fruit",
+"zh": "",
+"zh_cn": "",
+"term": "ရှောက်မျိုးနွယ်ဝင် အသီးတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရှောက်မျိုးနွယ်ဝင် အသီးတစ်မျိုး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ugli%20fruit"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1030,6 +1263,107 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ugly-american",
+"en": "ugly american",
+"zh": "",
+"zh_cn": "",
+"term": "မိမိနိုင်ငံ၏ ယဉ်ကျေးမှုထက် အခြားယဉ်ကျေးမှုများက နိမ့်ကျသည်ဟု ယူဆကာ ရိုင်းပျစွာ ဆက်ဆံတတ်သော အမေရိကန်လူမျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မိမိနိုင်ငံ၏ ယဉ်ကျေးမှုထက် အခြားယဉ်ကျေးမှုများက နိမ့်ကျသည်ဟု ယူဆကာ ရိုင်းပျစွာ ဆက်ဆံတတ်သော အမေရိကန်လူမျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ugly%20american"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ugly-customer",
+"en": "ugly customer",
+"zh": "",
+"zh_cn": "",
+"term": "ရုပ်ဆိုးသော ဖောက်သည်",
+"others": [
+"ဆက်ဆံရေးခက်ခဲသော ဖောက်သည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရုပ်ဆိုးသော ဖောက်သည်၊ ဆက်ဆံရေးခက်ခဲသော ဖောက်သည်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ugly%20customer"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ugly-duckling",
+"en": "ugly duckling",
+"zh": "",
+"zh_cn": "",
+"term": "အရုပ်ဆိုးအကျည်းတန်သော ငှက်ငယ်ဘဝမှ လှပသောငန်းအဖြစ်သို့ ပြောင်းလဲသွားသောသူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရုပ်ဆိုးအကျည်းတန်သော ငှက်ငယ်ဘဝမှ လှပသောငန်းအဖြစ်သို့ ပြောင်းလဲသွားသောသူ၊ အစပိုင်းတွင် ဆိုးဝါးနှိမ့်ချခံရသော်လည်း နောက်ပိုင်းတွင် အောင်မြင်ကျော်ကြားလာသူ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ugly%20duckling"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1445,6 +1779,72 @@
 "sense": 0
 },
 {
+"id": "uillean-pipes",
+"en": "uillean pipes",
+"zh": "",
+"zh_cn": "",
+"term": "အိုင်ယာလန်နိုင်ငံ၏ တူရိယာတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အိုင်ယာလန်နိုင်ငံ၏ တူရိယာတစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uillean%20pipes"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uinta-mountains",
+"en": "uinta mountains",
+"zh": "",
+"zh_cn": "",
+"term": "ယူအင်တာတောင်တန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူအင်တာတောင်တန်း (အမေရိကန်ပြည်ထောင်စု၊ ယူတားပြည်နယ်နှင့် ဝိုင်အိုမင်းပြည်နယ်တို့တွင် တည်ရှိသော တောင်တန်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uinta%20mountains"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "uintaite",
 "en": "uintaite",
 "zh": "硬瀝青",
@@ -1596,6 +1996,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ujung-pandang",
+"en": "ujung pandang",
+"zh": "",
+"zh_cn": "",
+"term": "အင်ဒိုနီးရှားနိုင်ငံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အင်ဒိုနီးရှားနိုင်ငံ၊ ဆူလာဝေစီကျွန်း၏ အနောက်တောင်ဘက်ကမ်းရိုးတန်းရှိ မကာဆာမြို့၏ ယခင်အမည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ujung%20pandang"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -2186,6 +2619,39 @@
 "sense": 0
 },
 {
+"id": "ullage-rocket",
+"en": "ullage rocket",
+"zh": "",
+"zh_cn": "",
+"term": "အာကာသယာဉ်အတွင်းရှိ လောင်စာများကို တွန်းပို့ပေးသော ဒုံးပျံငယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အာကာသယာဉ်အတွင်းရှိ လောင်စာများကို တွန်းပို့ပေးသော ဒုံးပျံငယ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ullage%20rocket"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ulm",
 "en": "ulm",
 "zh": "烏爾姆",
@@ -2312,6 +2778,41 @@
 "sense": 0
 },
 {
+"id": "ulster-county",
+"en": "ulster county",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု",
+"others": [
+"နယူးယောက်ပြည်နယ်ရှိ ကောင်တီတစ်ခု"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၊ နယူးယောက်ပြည်နယ်ရှိ ကောင်တီတစ်ခု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ulster%20county"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ulsterman",
 "en": "ulsterman",
 "zh": "阿爾斯特男人",
@@ -2374,6 +2875,37 @@
 "sense": 0
 },
 {
+"id": "ult",
+"en": "ult.",
+"zh": "",
+"zh_cn": "",
+"term": "အများအားဖြင့် ရလဒ် သို့မဟုတ် လုပ်ဆောင်မှုတစ်ခုကို ညွှန်ပြသော ဝေါဟာရ၏အဆုံး၌ ပါသော စာလုံးများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အများအားဖြင့် ရလဒ် သို့မဟုတ် လုပ်ဆောင်မှုတစ်ခုကို ညွှန်ပြသော ဝေါဟာရ၏အဆုံး၌ ပါသော စာလုံးများ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ult."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ulterior",
 "en": "ulterior",
 "zh": "隱藏的",
@@ -2405,6 +2937,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ultima-thule",
+"en": "ultima thule",
+"zh": "",
+"zh_cn": "",
+"term": "ကမ္ဘာမြေမှ အလွန်ဝေးကွာသော အရပ်ဒေသ",
+"others": [
+"သိရှိပြီးကမ္ဘာ၏ အပြင်ဘက်အကျဆုံးဒေသ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကမ္ဘာမြေမှ အလွန်ဝေးကွာသော အရပ်ဒေသ; သိရှိပြီးကမ္ဘာ၏ အပြင်ဘက်အကျဆုံးဒေသ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ultima%20thule"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -2444,6 +3011,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ultimate-frisbee",
+"en": "ultimate frisbee",
+"zh": "",
+"zh_cn": "",
+"term": "အူလ်တီမိတ် ဖရစ်စဘီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အူလ်တီမိတ် ဖရစ်စဘီ (အဖွဲ့လိုက် ကစားရသော ဖရစ်စဘီပြား လက်ဆင့်ကမ်း ပစ်ကစားနည်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ultimate%20frisbee"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -2672,6 +3272,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ultra-vires",
+"en": "ultra vires",
+"zh": "",
+"zh_cn": "",
+"term": "လုပ်ပိုင်ခွင့်အာဏာထက်ကျော်လွန်သော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လုပ်ပိုင်ခွင့်အာဏာထက်ကျော်လွန်သော",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ultra%20vires"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3090,6 +3723,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ultrahigh-frequency",
+"en": "ultrahigh frequency",
+"zh": "",
+"zh_cn": "",
+"term": "အလွန်မြင့်မားသောကြိမ်နှုန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလွန်မြင့်မားသောကြိမ်နှုန်း (UHF)။ ရေဒီယိုလှိုင်းများအတွက် 300 MHz နှင့် 3 GHz ကြားရှိ ကြိမ်နှုန်းများဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ultrahigh%20frequency"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3788,6 +4454,39 @@
 "sense": 0
 },
 {
+"id": "ultraviolet-lamp",
+"en": "ultraviolet lamp",
+"zh": "",
+"zh_cn": "",
+"term": "ခရမ်းလွန်ရောင်ခြည်ထုတ်ပေးသော မီးအိမ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ခရမ်းလွန်ရောင်ခြည်ထုတ်ပေးသော မီးအိမ်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ultraviolet%20lamp"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ulu",
 "en": "ulu",
 "zh": "愛斯基摩刀",
@@ -3915,6 +4614,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ulyanov-vladimir-ilich",
+"en": "ulyanov, vladimir ilich",
+"zh": "",
+"zh_cn": "",
+"term": "ဗလာဒီမာ အီလီယာ့ခ်ျ အူလျာနော့ဗ် ၏ အမည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗလာဒီမာ အီလီယာ့ခ်ျ အူလျာနော့ဗ် (လီနင်) ၏ အမည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ulyanov%2C%20vladimir%20ilich"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -4174,6 +4906,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "umbilical-cord",
+"en": "umbilical cord",
+"zh": "",
+"zh_cn": "",
+"term": "ချက်ကြိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ချက်ကြိုး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=umbilical%20cord"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -4503,6 +5268,171 @@
 "sense": 0
 },
 {
+"id": "umbrella-bird",
+"en": "umbrella bird",
+"zh": "",
+"zh_cn": "",
+"term": "ထီးငှက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ထီးငှက် (တောင်အမေရိကတိုက် အပူပိုင်းဒေသတွင် တွေ့ရသော အမောက်ထောင်ထောင်နှင့် လည်ပင်းတွင် အမွေးများတွဲလွဲကျနေသော ငှက်ကြီးမျိုး)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=umbrella%20bird"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "umbrella-pine",
+"en": "umbrella pine",
+"zh": "",
+"zh_cn": "",
+"term": "ထီးပုံသဏ္ဌာန်ရှိသော အခက်အလက်များရှိသည့် ထင်းရှူးပင်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ထီးပုံသဏ္ဌာန်ရှိသော အခက်အလက်များရှိသည့် ထင်းရှူးပင်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=umbrella%20pine"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "umbrella-plant",
+"en": "umbrella plant",
+"zh": "",
+"zh_cn": "",
+"term": "ထီးရွက်ပင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ထီးရွက်ပင်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=umbrella%20plant"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "umbrella-stand",
+"en": "umbrella stand",
+"zh": "",
+"zh_cn": "",
+"term": "ထီးထောင်ခုံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ထီးထောင်ခုံ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=umbrella%20stand"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "umbrella-tree",
+"en": "umbrella tree",
+"zh": "",
+"zh_cn": "",
+"term": "ထီးပင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ထီးပင်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=umbrella%20tree"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "umbria",
 "en": "umbria",
 "zh": "翁布里亞",
@@ -4689,6 +5619,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "umm-al-qaiwain",
+"en": "umm al-qaiwain",
+"zh": "",
+"zh_cn": "",
+"term": "အုမ္မ်အယ်လ်ကူဝိန်းမြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အုမ္မ်အယ်လ်ကူဝိန်းမြို့ (အာရပ်စော်ဘွားများပြည်ထောင်စုရှိ အီမရိတ်ခုနစ်ခုထဲမှ တစ်ခု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=umm%20al-qaiwain"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -5058,6 +6021,41 @@
 "sense": 0
 },
 {
+"id": "un-american-2",
+"en": "un- american",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ဆန်သော သဘောမပါသော",
+"others": [
+"အမေရိကန်နှင့် ဆန့်ကျင်ဘက်ဖြစ်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ဆန်သော သဘောမပါသော; အမေရိကန်နှင့် ဆန့်ကျင်ဘက်ဖြစ်သော",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=un-%20american"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "un-american",
 "en": "un-american",
 "zh": "非美國的",
@@ -5182,6 +6180,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "una-corda",
+"en": "una corda",
+"zh": "",
+"zh_cn": "",
+"term": "ပီယာနိုတွင် အသံကိုလျော့စေသောဘယ်ဘက်နင်းခုံကိုသုံး၍တီးခတ်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "(ဂီတ) ပီယာနိုတွင် အသံကိုလျော့စေသောဘယ်ဘက်နင်းခုံကိုသုံး၍တီးခတ်ခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=una%20corda"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -7776,6 +8807,41 @@
 "sense": 0
 },
 {
+"id": "unappetizing-ising",
+"en": "unappetizing, -ising",
+"zh": "",
+"zh_cn": "",
+"term": "စားချင်စိတ်မရှိအောင်ဖြစ်စေသော",
+"others": [
+"-အဖြစ်ပြောင်းလဲခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စားချင်စိတ်မရှိအောင်ဖြစ်စေသော",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unappetizing%2C%20-ising"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "unappreciated",
 "en": "unappreciated",
 "zh": "未被賞識的",
@@ -8865,6 +9931,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unauthorized-ised",
+"en": "unauthorized, -ised",
+"zh": "",
+"zh_cn": "",
+"term": "ခွင့်ပြုချက်မရှိသော",
+"others": [
+"တရားဝင်ခွင့်ပြုချက်မရရှိထားသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ခွင့်ပြုချက်မရှိသော၊ တရားဝင်ခွင့်ပြုချက်မရရှိထားသော။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unauthorized%2C%20-ised"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -11350,6 +12451,39 @@
 "sense": 0
 },
 {
+"id": "uncanny-valley",
+"en": "uncanny valley",
+"zh": "",
+"zh_cn": "",
+"term": "လူသားနဲ့ အရမ်းတူတဲ့ အရာဝတ္ထု တွေကို လူတွေက မနှစ်မြို့ဖွယ် ထိတ်လန့်စရာလို့ ခံစားရတဲ့အခါ ဖြစ်ပေါ်လာတဲ့ စိတ်ခံစားမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူသားနဲ့ အရမ်းတူတဲ့ အရာဝတ္ထု (ဥပမာ-ရုပ်ရှင်ထဲက ကွန်ပျူတာနဲ့ဖန်တီးထားတဲ့ ဇာတ်ကောင်) တွေကို လူတွေက မနှစ်မြို့ဖွယ် (သို့) ထိတ်လန့်စရာလို့ ခံစားရတဲ့အခါ ဖြစ်ပေါ်လာတဲ့ စိတ်ခံစားမှု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uncanny%20valley"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "uncap",
 "en": "uncap",
 "zh": "打開蓋子",
@@ -11935,6 +13069,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uncertainty-principle",
+"en": "uncertainty principle",
+"zh": "",
+"zh_cn": "",
+"term": "Uncertainty principle သည် quantum mechanics တွင် တိုင်းတာ၍မရနိုင်သော အရာများ ကို တိကျစွာ တိုင်းတာရန် မဖြစ်နိုင်ကြောင်း ဖော်ပြသည့် သဘောတရားဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "Uncertainty principle သည် quantum mechanics တွင် တိုင်းတာ၍မရနိုင်သော အရာများ (ဥပမာ တည်နေရာနှင့် အဟုန်) ကို တိကျစွာ တိုင်းတာရန် မဖြစ်နိုင်ကြောင်း ဖော်ပြသည့် သဘောတရားဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uncertainty%20principle"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -12930,6 +14097,41 @@
 "sense": 0
 },
 {
+"id": "uncivilized-ised",
+"en": "uncivilized, -ised",
+"zh": "",
+"zh_cn": "",
+"term": "ယဉ်ကျေးမှုမရှိသော",
+"others": [
+"ခေတ်မမီသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယဉ်ကျေးမှုမရှိသော၊ ခေတ်မမီသော",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uncivilized%2C%20-ised"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "unclad",
 "en": "unclad",
 "zh": "裸體的",
@@ -13158,6 +14360,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uncle-sam",
+"en": "uncle sam",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု၏ ပုံဆောင်သင်္ကေတ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၏ ပုံဆောင်သင်္ကေတ (ဦးလေးဆမ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uncle%20sam"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uncle-tom",
+"en": "uncle tom",
+"zh": "",
+"zh_cn": "",
+"term": "မိမိလူမျိုးအပေါ် သစ္စာမရှိသူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မိမိလူမျိုးအပေါ် သစ္စာမရှိသူ၊ လူဖြူကြိုက်ဖြစ်အောင် ပုံစံပြောင်းနေထိုင်သူ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uncle%20tom"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -15328,6 +16596,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unconscious-bias",
+"en": "unconscious bias",
+"zh": "",
+"zh_cn": "",
+"term": "မိမိကိုယ်ကို သတိမထားမိဘဲ စွဲလမ်းသော အတွေးအခေါ် သို့မဟုတ် ခံယူချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မိမိကိုယ်ကို သတိမထားမိဘဲ စွဲလမ်းသော အတွေးအခေါ် သို့မဟုတ် ခံယူချက်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unconscious%20bias"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -18229,6 +19530,215 @@
 "sense": 0
 },
 {
+"id": "under-age",
+"en": "under age",
+"zh": "",
+"zh_cn": "",
+"term": "အရွယ်မရောက်သေးသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရွယ်မရောက်သေးသော",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=under%20age"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "under-lock-and-key",
+"en": "under lock and key",
+"zh": "",
+"zh_cn": "",
+"term": "လုံခြုံစွာ သိမ်းဆည်းထားခြင်း",
+"others": [
+"သော့ခတ်ပြီး လုံခြုံအောင် ထားခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လုံခြုံစွာ သိမ်းဆည်းထားခြင်း၊ သော့ခတ်ပြီး လုံခြုံအောင် ထားခြင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=under%20lock%20and%20key"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "under-the-aegis-of",
+"en": "under the aegis of",
+"zh": "",
+"zh_cn": "",
+"term": "၏အကာအကွယ်အောက်တွင်",
+"others": [
+"၏ကြီးကြပ်မှုအောက်တွင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "၏အကာအကွယ်အောက်တွင်၊ ၏ကြီးကြပ်မှုအောက်တွင်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=under%20the%20aegis%20of"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "under-the-banner",
+"en": "under the banner",
+"zh": "",
+"zh_cn": "",
+"term": "အလံအောက်တွင်",
+"others": [
+"ခေါင်းစဉ်အောက်တွင်",
+"ဦးဆောင်မှုအောက်တွင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလံအောက်တွင်၊ ခေါင်းစဉ်အောက်တွင်၊ ဦးဆောင်မှုအောက်တွင်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=under%20the%20banner"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "under-the-counter",
+"en": "under the counter",
+"zh": "",
+"zh_cn": "",
+"term": "ခိုးကြောင်ခိုးဝှက်",
+"others": [
+"တရားမဝင်သောနည်းဖြင့်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ခိုးကြောင်ခိုးဝှက်၊ တရားမဝင်သောနည်းဖြင့်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=under%20the%20counter"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "under-the-name-of-sth",
+"en": "under the name( of )sth",
+"zh": "",
+"zh_cn": "",
+"term": "အမည်ခံ၍",
+"others": [
+"အမည်အားဖြင့်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမည်ခံ၍၊ အမည်အားဖြင့်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=under%20the%20name%28%20of%20%29sth"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "under-orn",
 "en": "under-",
 "zh": "（字首）下",
@@ -20319,6 +21829,42 @@
 "sense": 0
 },
 {
+"id": "underfoot-2",
+"en": "underfoot -",
+"zh": "",
+"zh_cn": "",
+"term": "ခြေထောက်အောက်၌",
+"others": [
+"ခြေအောက်၌",
+"ခြေထောက်အောက်ရောက်နေသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ခြေထောက်အောက်၌; ခြေအောက်၌",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=underfoot%20-"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "underfund",
 "en": "underfund",
 "zh": "資金不足",
@@ -20638,6 +22184,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "underground-economy",
+"en": "underground economy",
+"zh": "",
+"zh_cn": "",
+"term": "တရားမဝင် စီးပွားရေးလုပ်ငန်းများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တရားမဝင် စီးပွားရေးလုပ်ငန်းများ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=underground%20economy"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "underground-railroad",
+"en": "underground railroad",
+"zh": "",
+"zh_cn": "",
+"term": "မြေအောက်ရထားလမ်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြေအောက်ရထားလမ်း (အမေရိကန်ပြည်တွင်းစစ်မဖြစ်မီ ကျွန်စနစ်မှ လွတ်မြောက်ရန် အာဖရိကန်အမေရိကန်များကို ကူညီသည့် လျှို့ဝှက်ကွန်ရက်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=underground%20railroad"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -26129,6 +27741,39 @@
 "sense": 0
 },
 {
+"id": "undistributed-middle",
+"en": "undistributed middle",
+"zh": "",
+"zh_cn": "",
+"term": "ပျံ့နှံ့မှုမရှိသော အလယ်အလတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပျံ့နှံ့မှုမရှိသော အလယ်အလတ် (အကြောင်းပြချက်တစ်ခုတွင် နှစ်ကြိမ်ပေါ်လာသော်လည်း အနည်းဆုံးတစ်ကြိမ်မျှ ၎င်း၏တစ်ခုလုံးအတိုင်းအတာအထိ မရည်ညွှန်းသော အလယ်အလတ်အသုံးအနှုန်းသည် အကျိုးသင့်အကြောင်းသင့်မဖြစ်သည့် အမှားတစ်ခုဖြစ်သည်။)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=undistributed%20middle"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "undisturbed",
 "en": "undisturbed",
 "zh": "未受干擾的",
@@ -26959,6 +28604,39 @@
 "sense": 0
 },
 {
+"id": "undue-influence",
+"en": "undue influence",
+"zh": "",
+"zh_cn": "",
+"term": "မတရားသောသြဇာလွှမ်းမိုးမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မတရားသောသြဇာလွှမ်းမိုးမှု",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=undue%20influence"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "undulant",
 "en": "undulant",
 "zh": "波動的",
@@ -26988,6 +28666,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "undulant-fever",
+"en": "undulant fever",
+"zh": "",
+"zh_cn": "",
+"term": "ဘရူဆဲလားရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘရူဆဲလားရောဂါ (တိရစ္ဆာန်များမှ လူသို့ကူးစက်သော ကူးစက်ရောဂါတစ်မျိုး)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=undulant%20fever"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -27232,6 +28943,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unearned-income",
+"en": "unearned income",
+"zh": "",
+"zh_cn": "",
+"term": "လုပ်အားဖြင့် မရရှိသော ၀င်ငွေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လုပ်အားဖြင့် မရရှိသော ၀င်ငွေ (ဥပမာ- အိမ်ငှားခ၊ အတိုး စသည့်ဖြင့်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unearned%20income"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unearned-increment",
+"en": "unearned increment",
+"zh": "",
+"zh_cn": "",
+"term": "လုပ်အားမပါဘဲ တိုးပွားလာသော မြေယာတန်ဖိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လုပ်အားမပါဘဲ တိုးပွားလာသော မြေယာတန်ဖိုး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unearned%20increment"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -28048,6 +29825,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unemployment-benefit",
+"en": "unemployment benefit",
+"zh": "",
+"zh_cn": "",
+"term": "အလုပ်လက်မဲ့ကာလအတွင်း အစိုးရမှ ထောက်ပံ့ပေးသော ငွေကြေးအကူအညီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလုပ်လက်မဲ့ကာလအတွင်း အစိုးရမှ ထောက်ပံ့ပေးသော ငွေကြေးအကူအညီ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unemployment%20benefit"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unemployment-insurance",
+"en": "unemployment insurance",
+"zh": "",
+"zh_cn": "",
+"term": "အလုပ်လက်မဲ့အာမခံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလုပ်လက်မဲ့အာမခံ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unemployment%20insurance"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -29154,6 +30997,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uneven-bars",
+"en": "uneven bars",
+"zh": "",
+"zh_cn": "",
+"term": "မညီညာသောဘားများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မညီညာသောဘားများ (အားကစား)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uneven%20bars"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -31803,6 +33679,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unforced-error",
+"en": "unforced error",
+"zh": "",
+"zh_cn": "",
+"term": "အားပြိုင်သူ၏ ဖိအားကြောင့်မဟုတ်ဘဲ မိမိအမှားကြောင့်ရမှတ်ဆုံးရှုံးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အားပြိုင်သူ၏ ဖိအားကြောင့်မဟုတ်ဘဲ မိမိအမှားကြောင့်ရမှတ်ဆုံးရှုံးခြင်း (ဥပမာ။ တင်းနစ်၊ ဘတ်စကတ်ဘော)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unforced%20error"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -36250,6 +38159,39 @@
 "sense": 0
 },
 {
+"id": "unicorn-root",
+"en": "unicorn root",
+"zh": "",
+"zh_cn": "",
+"term": "မြောက်အမေရိကတိုက်တွင်ပေါက်သော အပင်တစ်မျိုးဖြစ်ပြီး ဆေးဖက်ဝင်အသုံးပြုသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြောက်အမေရိကတိုက်တွင်ပေါက်သော အပင်တစ်မျိုးဖြစ်ပြီး ဆေးဖက်ဝင်အသုံးပြုသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unicorn%20root"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "unicum",
 "en": "unicum",
 "zh": "孤品",
@@ -36444,6 +38386,39 @@
 "sense": 0
 },
 {
+"id": "unidentified-flying-object",
+"en": "unidentified flying object",
+"zh": "",
+"zh_cn": "",
+"term": "ခွဲခြားသတ်မှတ်၍မရသော ပျံသန်းနေသည့်အရာဝတ္ထု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ခွဲခြားသတ်မှတ်၍မရသော ပျံသန်းနေသည့်အရာဝတ္ထု (UFO)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unidentified%20flying%20object"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "unidimensional",
 "en": "unidimensional",
 "zh": "一維的",
@@ -36572,6 +38547,72 @@
 "sense": 0
 },
 {
+"id": "unification-church",
+"en": "unification church",
+"zh": "",
+"zh_cn": "",
+"term": "ကမ္ဘာလုံးဆိုင်ရာ ခရစ်ယာန် အသင်းတော်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကမ္ဘာလုံးဆိုင်ရာ ခရစ်ယာန် အသင်းတော် (Sun Myung Moon တည်ထောင်သည်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unification%20church"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unified-field-theory",
+"en": "unified field theory",
+"zh": "",
+"zh_cn": "",
+"term": "စုစည်းစက်ကွင်းသီအိုရီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စုစည်းစက်ကွင်းသီအိုရီ (စကြဝဠာရှိ အခြေခံအင်အားအားလုံးကို ရှင်းပြရန် ရည်ရွယ်သည့် ရူပဗေဒဆိုင်ရာ စိတကူး သီအိုရီ တစ်ခု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unified%20field%20theory"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "uniform",
 "en": "uniform",
 "zh": "制服",
@@ -36616,6 +38657,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uniform-commercial-code",
+"en": "uniform commercial code",
+"zh": "",
+"zh_cn": "",
+"term": "တစ်ပြေးညီ ကုန်သွယ်မှု ဥပဒေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်ပြေးညီ ကုန်သွယ်မှု ဥပဒေ (အမေရိကန်ပြည်ထောင်စုတွင် ကုန်သွယ်မှုဆိုင်ရာ ဥပဒေများကို စံသတ်မှတ်ရန် ရေးဆွဲထားသော ဥပဒေ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uniform%20commercial%20code"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uniform-resource-locator",
+"en": "uniform resource locator",
+"zh": "",
+"zh_cn": "",
+"term": "ကွန်ပျူတာကွန်ရက်တစ်ခုပေါ်ရှိ အရင်းအမြစ်တစ်ခု၏ လိပ်စာကို သတ်မှတ်ပေးသော ဝဘ်ကိုးကားချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွန်ပျူတာကွန်ရက်တစ်ခုပေါ်ရှိ အရင်းအမြစ်တစ်ခု၏ လိပ်စာကို သတ်မှတ်ပေးသော ဝဘ်ကိုးကားချက်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uniform%20resource%20locator"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -38826,6 +40933,303 @@
 "sense": 7
 },
 {
+"id": "union-catalog",
+"en": "union catalog",
+"zh": "",
+"zh_cn": "",
+"term": "စာကြည့်တိုက်များစွာတွင် ရှိသော စာအုပ်များစာရင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စာကြည့်တိုက်များစွာတွင် ရှိသော စာအုပ်များစာရင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=union%20catalog"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "union-city",
+"en": "union city",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စုရှိ မြို့တစ်မြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စုရှိ မြို့တစ်မြို့။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=union%20city"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "union-jack",
+"en": "union jack",
+"zh": "",
+"zh_cn": "",
+"term": "ဗြိတိသျှအလံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗြိတိသျှအလံ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=union%20jack"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "union-of-myanmar",
+"en": "union of myanmar",
+"zh": "",
+"zh_cn": "",
+"term": "မြန်မာနိုင်ငံတော်အစိုးရ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြန်မာနိုင်ငံတော်အစိုးရ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=union%20of%20myanmar"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "union-of-soviet-socialist-republics",
+"en": "union of soviet socialist republics",
+"zh": "",
+"zh_cn": "",
+"term": "ဆိုဗီယက် ဆိုရှယ်လစ် ပြည်ထောင်စု သမ္မတနိုင်ငံများ ဟုလည်းသိကြသော ၁၉၂၂ ခုနှစ်မှ ၁၉၉၁ ခုနှစ်အထိ ဥရောပနှင့် အာရှမြောက်ပိုင်းတွင် တည်ရှိခဲ့သော ဖက်ဒရယ် ဆိုရှယ်လစ်နိုင်ငံဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆိုဗီယက် ဆိုရှယ်လစ် ပြည်ထောင်စု သမ္မတနိုင်ငံများ (USSR) ဟုလည်းသိကြသော ၁၉၂၂ ခုနှစ်မှ ၁၉၉၁ ခုနှစ်အထိ ဥရောပနှင့် အာရှမြောက်ပိုင်းတွင် တည်ရှိခဲ့သော ဖက်ဒရယ် ဆိုရှယ်လစ်နိုင်ငံဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=union%20of%20soviet%20socialist%20republics"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "union-shop",
+"en": "union shop",
+"zh": "",
+"zh_cn": "",
+"term": "အလုပ်သမား သမဂ္ဂအဖွဲ့ဝင်ဖြစ်မှ အလုပ်ခန့်ထားသောဆိုင် စက်ရုံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလုပ်သမား သမဂ္ဂအဖွဲ့ဝင်ဖြစ်မှ အလုပ်ခန့်ထားသောဆိုင် (သို့) စက်ရုံ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=union%20shop"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "union-square",
+"en": "union square",
+"zh": "",
+"zh_cn": "",
+"term": "ယူနီယံ ရင်ပြင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူနီယံ ရင်ပြင် (အမေရိကန်ပြည်ထောင်စုရှိ နာမည်ကြီး ရင်ပြင်တစ်ခု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=union%20square"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "union-suit",
+"en": "union suit",
+"zh": "",
+"zh_cn": "",
+"term": "တစ်ဆက်တည်းကိုယ်ကျပ်အတွင်းခံဝတ်စုံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်ဆက်တည်းကိုယ်ကျပ်အတွင်းခံဝတ်စုံ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=union%20suit"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "union-territory",
+"en": "union territory",
+"zh": "",
+"zh_cn": "",
+"term": "ပြည်ထောင်စုနယ်မြေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပြည်ထောင်စုနယ်မြေ (ဗဟိုအစိုးရမှ တိုက်ရိုက်အုပ်ချုပ်သော နယ်မြေ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=union%20territory"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "union-bashing",
 "en": "union-bashing",
 "zh": "打壓工會",
@@ -39395,6 +41799,237 @@
 "sense": 0
 },
 {
+"id": "unit-cell",
+"en": "unit cell",
+"zh": "",
+"zh_cn": "",
+"term": "ယူနစ်ဆဲလ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူနစ်ဆဲလ် (ပုံဆောင်ခဲများ၏ အခြေခံအကျဆုံး ထပ်တလဲလဲပါဝင်သော တည်ဆောက်ပုံ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unit%20cell"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unit-load",
+"en": "unit load",
+"zh": "",
+"zh_cn": "",
+"term": "ယူနစ်တစ်ခုအဖြစ် သတ်မှတ်ထားသော ပစ္စည်းများ၏ စုစုပေါင်းဝန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူနစ်တစ်ခုအဖြစ် သတ်မှတ်ထားသော ပစ္စည်းများ၏ စုစုပေါင်းဝန် (ဥပမာ- ကုန်ပစ္စည်းများတင်ထားသော pallet တစ်ခု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unit%20load"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unit-membrane",
+"en": "unit membrane",
+"zh": "",
+"zh_cn": "",
+"term": "ဆဲလ်တစ်ခု၏ ပင်မအလွှာပါး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆဲလ်တစ်ခု၏ ပင်မအလွှာပါး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unit%20membrane"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unit-pricing",
+"en": "unit pricing",
+"zh": "",
+"zh_cn": "",
+"term": "ပစ္စည်းတစ်ခုချင်း၏ နှုန်းထားဖြင့် တွက်ချက်သောစျေးနှုန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပစ္စည်းတစ်ခုချင်း၏ နှုန်းထားဖြင့် တွက်ချက်သောစျေးနှုန်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unit%20pricing"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unit-train",
+"en": "unit train",
+"zh": "",
+"zh_cn": "",
+"term": "ကုန်ပစ္စည်းတစ်ခုတည်းကို သယ်ယူပို့ဆောင်ရန်အတွက် သီးသန့်ဖွဲ့စည်းထားသော ရထား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကုန်ပစ္စည်းတစ်ခုတည်းကို သယ်ယူပို့ဆောင်ရန်အတွက် သီးသန့်ဖွဲ့စည်းထားသော ရထား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unit%20train"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unit-trust",
+"en": "unit trust",
+"zh": "",
+"zh_cn": "",
+"term": "ယူနစ်ထရက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူနစ်ထရက် (ရင်းနှီးမြှုပ်နှံသူများထံမှ ငွေကြေးများကို စုစည်းပြီး စတော့ရှယ်ယာများ၊ ငွေချေးစာချုပ်များတွင် ရင်းနှီးမြှုပ်နှံသည့် ရင်းနှီးမြှုပ်နှံမှု ရန်ပုံငွေတစ်မျိုး)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unit%20trust"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unit-vector",
+"en": "unit vector",
+"zh": "",
+"zh_cn": "",
+"term": "ယူနစ်ဗက်တာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူနစ်ဗက်တာ (အတိုင်းအတာ ၁ ရှိသော vector တစ်ခု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unit%20vector"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "unita",
 "en": "unita",
 "zh": "安盟",
@@ -39486,6 +42121,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unitarian-universalism",
+"en": "unitarian universalism",
+"zh": "",
+"zh_cn": "",
+"term": "ယူနီတာရီယန် ယူနီဗာဆယ်လစ်ဇင်ဝါဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူနီတာရီယန် ယူနီဗာဆယ်လစ်ဇင်ဝါဒ (လစ်ဘရယ်ဘာသာရေးဂိုဏ်းဂဏ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unitarian%20universalism"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -39588,6 +42256,39 @@
 "sense": 0
 },
 {
+"id": "unitas-johnny",
+"en": "unitas, johnny",
+"zh": "",
+"zh_cn": "",
+"term": "ဂျော်နီ ယူနီတက်စ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဂျော်နီ ယူနီတက်စ် (အမေရိကန်ဘောလုံးကစားသမား)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unitas%2C%20johnny"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "unite",
 "en": "unite",
 "zh": "團結",
@@ -39653,6 +42354,237 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "united-arab-emirates",
+"en": "united arab emirates",
+"zh": "",
+"zh_cn": "",
+"term": "အာရပ်စော်ဘွားများပြည်ထောင်စု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အာရပ်စော်ဘွားများပြည်ထောင်စု",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=united%20arab%20emirates"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "united-arab-republic",
+"en": "united arab republic",
+"zh": "",
+"zh_cn": "",
+"term": "အာရပ်ပြည်ထောင်စုသမ္မတနိုင်ငံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အာရပ်ပြည်ထောင်စုသမ္မတနိုင်ငံ (၁၉၅၈-၁၉၆၁ အထိ ဆီးရီးယားနှင့် အီဂျစ်တို့ ပူးပေါင်းဖွဲ့စည်းခဲ့သော နိုင်ငံ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=united%20arab%20republic"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "united-artists",
+"en": "united artists",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန် ရုပ်ရှင် နှင့် ရုပ်မြင်သံကြား ဖျော်ဖြေရေး ကုမ္ပဏီတစ်ခုဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန် ရုပ်ရှင် နှင့် ရုပ်မြင်သံကြား ဖျော်ဖြေရေး ကုမ္ပဏီတစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=united%20artists"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "united-brethren",
+"en": "united brethren",
+"zh": "",
+"zh_cn": "",
+"term": "ညီညွတ်သော ညီအစ်ကိုများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ညီညွတ်သော ညီအစ်ကိုများ (၁၈၀၀ ခုနှစ်တွင် အမေရိကန်ပြည်ထောင်စု၌ စတင်တည်ထောင်ခဲ့သော ပရိုတက်စတင့် ခရစ်ယာန်ဂိုဏ်းဂဏတစ်ခု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=united%20brethren"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "united-kingdom",
+"en": "united kingdom",
+"zh": "",
+"zh_cn": "",
+"term": "ဂရိတ်ဗြိတိန်နှင့် မြောက်အိုင်ယာလန် ပေါင်းစည်းထားသော နိုင်ငံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဂရိတ်ဗြိတိန်နှင့် မြောက်အိုင်ယာလန် ပေါင်းစည်းထားသော နိုင်ငံ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=united%20kingdom"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "united-nations",
+"en": "united nations",
+"zh": "",
+"zh_cn": "",
+"term": "ကုလသမဂ္ဂ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကုလသမဂ္ဂ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=united%20nations"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "united-provinces",
+"en": "united provinces",
+"zh": "",
+"zh_cn": "",
+"term": "ယခင် အိန္ဒိယနိုင်ငံ၏ ပြည်နယ်တစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယခင် အိန္ဒိယနိုင်ငံ၏ ပြည်နယ်တစ်ခု (ယခု အူတာပရာဒေ့ရှ်ပြည်နယ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=united%20provinces"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -39962,6 +42894,74 @@
 "sense": 0
 },
 {
+"id": "universal-basic-income",
+"en": "universal basic income",
+"zh": "",
+"zh_cn": "",
+"term": "လူတိုင်းအတွက် အခြေခံလစာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူတိုင်းကို အခြေခံလစာအဖြစ် ပုံမှန်ပေးအပ်သော ဝင်ငွေ; လူတိုင်းအတွက် အခြေခံလစာ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=universal%20basic%20income"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "universal-city",
+"en": "universal city",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု",
+"others": [
+"ကယ်လီဖိုးနီးယားပြည်နယ်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၊ ကယ်လီဖိုးနီးယားပြည်နယ်၊ လော့စ်အိန်ဂျလိစ်ကောင်တီတွင်တည်ရှိသော စီအိုင်အေမှစီမံခန့်ခွဲသော မြို့။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=universal%20city"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "udhr",
 "en": "Universal Declaration of Human Rights",
 "zh": "世界人權宣言",
@@ -39994,6 +42994,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "universal-donor",
+"en": "universal donor",
+"zh": "",
+"zh_cn": "",
+"term": "သွေးအုပ်စု O ရှိသူဖြစ်ပြီး မည်သူ့ကိုမဆို သွေးလှူဒါန်းနိုင်သူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သွေးအုပ်စု O ရှိသူဖြစ်ပြီး မည်သူ့ကိုမဆို သွေးလှူဒါန်းနိုင်သူ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=universal%20donor"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -40031,6 +43064,39 @@
 "sense": 0
 },
 {
+"id": "universal-joint",
+"en": "universal joint",
+"zh": "",
+"zh_cn": "",
+"term": "ဘက်ပေါင်းစုံသို့ လှည့်နိုင်သော ဆက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘက်ပေါင်းစုံသို့ လှည့်နိုင်သော ဆက်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=universal%20joint"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "universal-jurisdiction",
 "en": "universal jurisdiction",
 "zh": "普遍管轄權",
@@ -40058,6 +43124,138 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "universal-product-code",
+"en": "universal product code",
+"zh": "",
+"zh_cn": "",
+"term": "ကုန်ပစ္စည်းအမှတ်အသားကုဒ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကုန်ပစ္စည်းအမှတ်အသားကုဒ် (UPC) (စတုဂံပုံသဏ္ဌာန်ဘားကုဒ်တစ်ခုဖြစ်ပြီး ကုန်ပစ္စည်းအများစုတွင် တွေ့ရလေ့ရှိသည်။)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=universal%20product%20code"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "universal-quantifier",
+"en": "universal quantifier",
+"zh": "",
+"zh_cn": "",
+"term": "လုံးရာသက်သေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လုံးရာသက်သေ။ စကားရပ်တစ်ခုတွင် ပါဝင်သော အရာအားလုံးနှင့် သက်ဆိုင်ကြောင်း ဖော်ပြသော သင်္ကေတ (∀)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=universal%20quantifier"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "universal-recipient",
+"en": "universal recipient",
+"zh": "",
+"zh_cn": "",
+"term": "မည်သူ့ထံမှမဆို သွေးသွင်းနိုင်သူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မည်သူ့ထံမှမဆို သွေးသွင်းနိုင်သူ (သွေးအမျိုးအစား O အုပ်စု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=universal%20recipient"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "universal-set",
+"en": "universal set",
+"zh": "",
+"zh_cn": "",
+"term": "ကိန်းရှင်စုံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိန်းရှင်စုံ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=universal%20set"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -40091,6 +43289,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "universal-time",
+"en": "universal time",
+"zh": "",
+"zh_cn": "",
+"term": "ကမ္ဘာသုံးစံတော်ချိန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကမ္ဘာသုံးစံတော်ချိန်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=universal%20time"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -40335,6 +43566,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "university-city",
+"en": "university city",
+"zh": "",
+"zh_cn": "",
+"term": "တက္ကသိုလ်များ တည်ရှိရာမြို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တက္ကသိုလ်များ တည်ရှိရာမြို့။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=university%20city"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "university-park",
+"en": "university park",
+"zh": "",
+"zh_cn": "",
+"term": "တက္ကသိုလ်ဥယျာဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တက္ကသိုလ်ဥယျာဉ် (အမေရိကန်ပြည်ထောင်စု ပင်ဆယ်ဗေးနီးယားပြည်နယ်ရှိ မြို့တစ်မြို့)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=university%20park"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -41031,6 +44328,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unknown-quantity",
+"en": "unknown quantity",
+"zh": "",
+"zh_cn": "",
+"term": "မသိရသေးသော အရေအတွက် သို့မဟုတ် ပမာဏ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မသိရသေးသော အရေအတွက် သို့မဟုတ် ပမာဏ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unknown%20quantity"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unknown-soldier",
+"en": "unknown soldier",
+"zh": "",
+"zh_cn": "",
+"term": "အမည်မသိ စစ်သည်တော်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမည်မသိ စစ်သည်တော် (စစ်ပွဲများတွင် ကျဆုံးခဲ့သော်လည်း မည်သူမည်ဝါဖြစ်ကြောင်း အတည်မပြုနိုင်သော စစ်သည်တော်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unknown%20soldier"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -43846,6 +47209,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "unmixed-blessing",
+"en": "unmixed blessing",
+"zh": "",
+"zh_cn": "",
+"term": "ကောင်းကျိုးချည်းသက်သက်မပါသော ကောင်းခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကောင်းကျိုးချည်းသက်သက်မပါသော ကောင်းခြင်း။ အပြစ်အနာအဆာကင်းမဲ့သော ကောင်းကျိုးမဟုတ်ခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unmixed%20blessing"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -53678,6 +57074,39 @@
 "sense": 0
 },
 {
+"id": "unsafe-sex",
+"en": "unsafe sex",
+"zh": "",
+"zh_cn": "",
+"term": "ကာကွယ်မှုမဲ့ လိင်ဆက်ဆံမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကာကွယ်မှုမဲ့ လိင်ဆက်ဆံမှု",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=unsafe%20sex"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "unsaid",
 "en": "unsaid",
 "zh": "未說出的",
@@ -61835,6 +65264,39 @@
 "sense": 0
 },
 {
+"id": "untermeyer-louis",
+"en": "untermeyer, louis",
+"zh": "",
+"zh_cn": "",
+"term": "လူဝီ အန်တာမေယာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူဝီ အန်တာမေယာ (အမေရိကန် ကဗျာဆရာ၊ ဝေဖန်ရေးဆရာ၊ အယ်ဒီတာနှင့် အန်တိုလိုဂျစ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=untermeyer%2C%20louis"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "untested",
 "en": "untested",
 "zh": "未經考驗的",
@@ -66863,6 +70325,176 @@
 "sense": 0
 },
 {
+"id": "up-card",
+"en": "up card",
+"zh": "",
+"zh_cn": "",
+"term": "အပေါ်ဘက်သို့ လှန်ထားသောကတ်ပြား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အပေါ်ဘက်သို့ လှန်ထားသောကတ်ပြား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=up%20card"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "up-north",
+"en": "up north",
+"zh": "",
+"zh_cn": "",
+"term": "မြောက်ဘက်သို့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြောက်ဘက်သို့",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=up%20north"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "up-the-duff",
+"en": "up the duff",
+"zh": "",
+"zh_cn": "",
+"term": "ဗန်းစကားအနေဖြင့် ကိုယ်ဝန်ရှိသည်ဟု ဆိုလိုသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗန်းစကားအနေဖြင့် ကိုယ်ဝန်ရှိသည်ဟု ဆိုလိုသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=up%20the%20duff"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "up-the-wall",
+"en": "up the wall",
+"zh": "",
+"zh_cn": "",
+"term": "စိတ်တိုခြင်း",
+"others": [
+"ဒေါသထွက်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စိတ်တိုခြင်း၊ ဒေါသထွက်ခြင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=up%20the%20wall"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "up-to-date-2",
+"en": "up to date",
+"zh": "",
+"zh_cn": "",
+"term": "ခေတ်မီသော",
+"others": [
+"နောက်ဆုံးပေါ်",
+"လက်ရှိအခြေအနေနှင့် ကိုက်ညီသော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ခေတ်မီသော၊ နောက်ဆုံးပေါ်၊ လက်ရှိအခြေအနေနှင့် ကိုက်ညီသော",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=up%20to%20date"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "up-orn",
 "en": "up-",
 "zh": "（字首）向上",
@@ -67745,6 +71377,39 @@
 "sense": 0
 },
 {
+"id": "updike-john",
+"en": "updike, john",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန် စာရေးဆရာနှင့် ဝေဖန်ရေးဆရာ ဂျွန် အပ်ဒိုက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန် စာရေးဆရာနှင့် ဝေဖန်ရေးဆရာ ဂျွန် အပ်ဒိုက်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=updike%2C%20john"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "updo",
 "en": "updo",
 "zh": "盤髮",
@@ -68342,6 +72007,39 @@
 "sense": 0
 },
 {
+"id": "upjohn-richard",
+"en": "upjohn, richard",
+"zh": "",
+"zh_cn": "",
+"term": "ရစ်ချတ် အပ်ဂျွန် သည် အမေရိကန် ဗိသုကာပညာရှင်တစ်ဦးဖြစ်ပြီး ဂေါ့သစ်ဗိသုကာကို အထူးပြုလုပ်ခဲ့သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရစ်ချတ် အပ်ဂျွန် (၁၈၀၂-၁၈၇၈) သည် အမေရိကန် ဗိသုကာပညာရှင်တစ်ဦးဖြစ်ပြီး ဂေါ့သစ်ဗိသုကာကို အထူးပြုလုပ်ခဲ့သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upjohn%2C%20richard"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "upkeep",
 "en": "upkeep",
 "zh": "維護",
@@ -68408,6 +72106,39 @@
 "sense": 0
 },
 {
+"id": "upland-cotton",
+"en": "upland cotton",
+"zh": "",
+"zh_cn": "",
+"term": "၎င်းကို အမေရိကန်ပြည်ထောင်စုအရှေ့တောင်ပိုင်းတွင် မူလအစပြုခဲ့သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြေပြန့်ဝါဂွမ်း (Gossypium hirsutum) သည် ကမ္ဘာပေါ်တွင် အဓိက စိုက်ပျိုးသော ဝါဂွမ်းမျိုးစိတ်ဖြစ်ပြီး ထုတ်လုပ်မှုအားလုံး၏ ၉၀% ကျော်ကို ပိုင်ဆိုင်သည်။ ၎င်းကို အမေရိကန်ပြည်ထောင်စုအရှေ့တောင်ပိုင်းတွင် မူလအစပြုခဲ့သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upland%20cotton"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "upland-rice",
 "en": "upland rice",
 "zh": "陸稻（旱稻）",
@@ -68443,6 +72174,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upland-sandpiper",
+"en": "upland sandpiper",
+"zh": "",
+"zh_cn": "",
+"term": "မြက်တောလွှား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြက်တောလွှား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upland%20sandpiper"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -68752,6 +72516,206 @@
 "sense": 0
 },
 {
+"id": "upper-canada",
+"en": "upper canada",
+"zh": "",
+"zh_cn": "",
+"term": "ယခင်က ကနေဒါနိုင်ငံ၏ အစိတ်အပိုင်းတစ်ခုဖြစ်ခဲ့သော နယ်မြေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယခင်က ကနေဒါနိုင်ငံ၏ အစိတ်အပိုင်းတစ်ခုဖြစ်ခဲ့သော နယ်မြေ (ယခု အွန်တေရီယိုပြည်နယ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upper%20canada"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upper-chamber",
+"en": "upper chamber",
+"zh": "",
+"zh_cn": "",
+"term": "အထက်လွှတ်တော်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အထက်လွှတ်တော်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upper%20chamber"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upper-class",
+"en": "upper class",
+"zh": "",
+"zh_cn": "",
+"term": "အထက်တန်းစားလူတန်းစား",
+"others": [
+"အထက်တန်းစားဆန်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အထက်တန်းစားလူတန်းစား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upper%20class"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upper-crust",
+"en": "upper crust",
+"zh": "",
+"zh_cn": "",
+"term": "လူ့အဖွဲ့အစည်းတွင် အမြင့်ဆုံးနှင့် အချမ်းသာဆုံး လူတန်းစား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူ့အဖွဲ့အစည်းတွင် အမြင့်ဆုံးနှင့် အချမ်းသာဆုံး လူတန်းစား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upper%20crust"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upper-darby",
+"en": "upper darby",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စု၊ ပင်ဆယ်ဗေးနီးယားပြည်နယ်ရှိ မြို့နယ်တစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upper%20darby"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upper-division-clerk",
+"en": "upper division clerk",
+"zh": "",
+"zh_cn": "",
+"term": "အထက်တန်းစာရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အထက်တန်းစာရေး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upper%20division%20clerk"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "upper-house",
 "en": "upper house",
 "zh": "上議院",
@@ -68797,6 +72761,171 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upper-middle-class",
+"en": "upper middle class",
+"zh": "",
+"zh_cn": "",
+"term": "အလယ်အလတ်တန်းစားထက် မြင့်သော လူတန်းစား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလယ်အလတ်တန်းစားထက် မြင့်သော လူတန်းစား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upper%20middle%20class"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upper-peninsula",
+"en": "upper peninsula",
+"zh": "",
+"zh_cn": "",
+"term": "အထက်ကျွန်းဆွယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အထက်ကျွန်းဆွယ် (အမေရိကန်ပြည်ထောင်စု၊ မီချီဂန်ပြည်နယ်ရှိ ကျွန်းဆွယ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upper%20peninsula"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upper-regions",
+"en": "upper regions",
+"zh": "",
+"zh_cn": "",
+"term": "အထက်ပိုင်းဒေသများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အထက်ပိုင်းဒေသများ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upper%20regions"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upper-school",
+"en": "upper school",
+"zh": "",
+"zh_cn": "",
+"term": "အထက်တန်းကျောင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အထက်တန်းကျောင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upper%20school"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upper-volta",
+"en": "upper volta",
+"zh": "",
+"zh_cn": "",
+"term": "အထက်ဗော်လတာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အထက်ဗော်လတာ (ယခု ဘာကီနာဖာဆိုနိုင်ငံ၏ ယခင်အမည်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upper%20volta"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -69475,6 +73604,41 @@
 "sense": 0
 },
 {
+"id": "ups-and-downs",
+"en": "ups and downs",
+"zh": "",
+"zh_cn": "",
+"term": "အဆိုးအကောင်း",
+"others": [
+"အတက်အကျများ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အဆိုးအကောင်း၊ အတက်အကျများ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ups%20and%20downs"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "upscale",
 "en": "upscale",
 "zh": "高檔的",
@@ -69576,6 +73740,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upset-price",
+"en": "upset price",
+"zh": "",
+"zh_cn": "",
+"term": "လေလံပစ်ရာတွင် အနိမ့်ဆုံးသတ်မှတ်ထားသောဈေးနှုန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လေလံပစ်ရာတွင် အနိမ့်ဆုံးသတ်မှတ်ထားသောဈေးနှုန်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upset%20price"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -69716,6 +73913,41 @@
 "sense": 0
 },
 {
+"id": "upside-down-2",
+"en": "upside down",
+"zh": "",
+"zh_cn": "",
+"term": "ဇောက်ထိုး",
+"others": [
+"ပြောင်းပြန်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇောက်ထိုး၊ ပြောင်းပြန်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upside%20down"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "upside-down",
 "en": "upside-down",
 "zh": "顛倒的",
@@ -69748,6 +73980,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "upside-down-cake",
+"en": "upside-down cake",
+"zh": "",
+"zh_cn": "",
+"term": "အောက်ခံတွင် သစ်သီးများထည့်၍ဖုတ်ထားသောကိတ်မုန့်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အောက်ခံတွင် သစ်သီးများထည့်၍ဖုတ်ထားသောကိတ်မုန့်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upside-down%20cake"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -70881,6 +75146,39 @@
 "sense": 0
 },
 {
+"id": "upwardly-mobile",
+"en": "upwardly mobile",
+"zh": "",
+"zh_cn": "",
+"term": "လူမှုစီးပွားအဆင့်အတန်း မြင့်တက်လာသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူမှုစီးပွားအဆင့်အတန်း မြင့်တက်လာသော",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=upwardly%20mobile"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "upweight",
 "en": "upweight",
 "zh": "加權",
@@ -71098,6 +75396,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ural-mountains",
+"en": "ural mountains",
+"zh": "",
+"zh_cn": "",
+"term": "ဥရောပတိုက်နှင့် အာရှတိုက်ကို ပိုင်းခြားထားသော ရုရှားနိုင်ငံရှိ တောင်တန်းများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥရောပတိုက်နှင့် အာရှတိုက်ကို ပိုင်းခြားထားသော ရုရှားနိုင်ငံရှိ တောင်တန်းများ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ural%20mountains"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ural-river",
+"en": "ural river",
+"zh": "",
+"zh_cn": "",
+"term": "ဥရောပတိုက် အရှေ့ပိုင်းနှင့် အာရှတိုက် အနောက်ပိုင်းကို ဖြတ်သန်းစီးဆင်းသော မြစ်တစ်စင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥရောပတိုက် အရှေ့ပိုင်းနှင့် အာရှတိုက် အနောက်ပိုင်းကို ဖြတ်သန်းစီးဆင်းသော မြစ်တစ်စင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ural%20river"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -71493,6 +75857,138 @@
 "sense": 0
 },
 {
+"id": "urban-agriculture",
+"en": "urban agriculture",
+"zh": "",
+"zh_cn": "",
+"term": "မြို့ပြစိုက်ပျိုးရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြို့ပြစိုက်ပျိုးရေး (မြို့ပြဧရိယာများအတွင်း သို့မဟုတ် အနီးတစ်ဝိုက်တွင် အစားအစာနှင့် အခြားသော ထုတ်ကုန်များ စိုက်ပျိုးခြင်း သို့မဟုတ် မွေးမြူခြင်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=urban%20agriculture"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "urban-exploration",
+"en": "urban exploration",
+"zh": "",
+"zh_cn": "",
+"term": "မြို့ပြစူးစမ်းရှာဖွေခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြို့ပြစူးစမ်းရှာဖွေခြင်း (လူသူကင်းမဲ့သော သို့မဟုတ် အများပြည်သူနှင့်မသက်ဆိုင်သော မြို့ပြဒေသများကို စူးစမ်းလေ့လာခြင်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=urban%20exploration"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "urban-explorer",
+"en": "urban explorer",
+"zh": "",
+"zh_cn": "",
+"term": "မြို့ပြစူးစမ်းရှာဖွေသူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြို့ပြစူးစမ်းရှာဖွေသူ (လူသူကင်းရှင်းသော သို့မဟုတ် လူသိနည်းသော မြို့ပြဒေသများကို စူးစမ်းလေ့လာသူ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=urban%20explorer"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "urban-fantasy",
+"en": "urban fantasy",
+"zh": "",
+"zh_cn": "",
+"term": "မြို့ပြနောက်ခံတွင် ဇာတ်အိမ်တည်ထားသော စိတ်ကူးယဉ်ဝတ္ထုအမျိုးအစား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြို့ပြနောက်ခံတွင် ဇာတ်အိမ်တည်ထားသော စိတ်ကူးယဉ်ဝတ္ထုအမျိုးအစား။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=urban%20fantasy"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "urban-farming",
 "en": "urban farming",
 "zh": "都市農業",
@@ -71522,6 +76018,138 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "urban-forest",
+"en": "urban forest",
+"zh": "",
+"zh_cn": "",
+"term": "မြို့ပြသစ်တော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြို့ပြသစ်တော (မြို့ပြဧရိယာအတွင်းရှိ သစ်ပင်များ၊ ချုံနွယ်များနှင့် အခြားအပင်များ စုစည်းထားသောနေရာ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=urban%20forest"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "urban-legend",
+"en": "urban legend",
+"zh": "",
+"zh_cn": "",
+"term": "မြို့ပြဒဏ္ဍာရီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြို့ပြဒဏ္ဍာရီ (ခေတ်ပေါ်ဖြစ်ရပ်များအပေါ် အခြေခံသည့် ကြောက်မက်ဖွယ်ရာ သို့မဟုတ် ထူးဆန်းသော ဇာတ်လမ်းများ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=urban%20legend"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "urban-renewal",
+"en": "urban renewal",
+"zh": "",
+"zh_cn": "",
+"term": "မြို့ပြပြန်လည်တည်ဆောက်ရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြို့ပြပြန်လည်တည်ဆောက်ရေး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=urban%20renewal"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "urban-sprawl",
+"en": "urban sprawl",
+"zh": "",
+"zh_cn": "",
+"term": "မြို့ပြများ ပုံစံမမှန်ဘဲ ကျယ်ပြန့်လာခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြို့ပြများ ပုံစံမမှန်ဘဲ ကျယ်ပြန့်လာခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=urban%20sprawl"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -72343,6 +76971,39 @@
 "sense": 0
 },
 {
+"id": "urey-harold",
+"en": "urey, harold",
+"zh": "",
+"zh_cn": "",
+"term": "ဟာရိုး ယူရေး - အမေရိကန်ရူပဗေဒနှင့် ဓာတုဗေဒပညာရှင်ဖြစ်ပြီး ၁၉၃၄ ခုနှစ်တွင် ဟိုက်ဒရိုဂျင်၏အိုင်ဆိုတုပ်တစ်မျိုးဖြစ်သော ဒျူတီရီယမ်ကို ရှာဖွေတွေ့ရှိမှုကြောင့် ဓာတုဗေဒဆိုင်ရာ နိုဘယ်ဆုကို ရရှိခဲ့သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဟာရိုး ယူရေး - အမေရိကန်ရူပဗေဒနှင့် ဓာတုဗေဒပညာရှင်ဖြစ်ပြီး ၁၉၃၄ ခုနှစ်တွင် ဟိုက်ဒရိုဂျင်၏အိုင်ဆိုတုပ်တစ်မျိုးဖြစ်သော ဒျူတီရီယမ်ကို ရှာဖွေတွေ့ရှိမှုကြောင့် ဓာတုဗေဒဆိုင်ရာ နိုဘယ်ဆုကို ရရှိခဲ့သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=urey%2C%20harold"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "urga",
 "en": "urga",
 "zh": "庫倫",
@@ -72714,6 +77375,39 @@
 "sense": 0
 },
 {
+"id": "urim-and-thummim",
+"en": "urim and thummim",
+"zh": "",
+"zh_cn": "",
+"term": "ပရောဖက်ပြုရန်အတွက် ဣသရေလလူမျိုးများ အသုံးပြုခဲ့သည်ဟု ယူဆရသော ရှေးခေတ်ပစ္စည်းများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပရောဖက်ပြုရန်အတွက် ဣသရေလလူမျိုးများ အသုံးပြုခဲ့သည်ဟု ယူဆရသော ရှေးခေတ်ပစ္စည်းများ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=urim%20and%20thummim"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "urinal",
 "en": "urinal",
 "zh": "小便斗",
@@ -72985,6 +77679,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uriniferous-tubule",
+"en": "uriniferous tubule",
+"zh": "",
+"zh_cn": "",
+"term": "ကျောက်ကပ်အတွင်းရှိ ဆီးထုတ်လုပ်သည့်ပြွန်ငယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကျောက်ကပ်အတွင်းရှိ ဆီးထုတ်လုပ်သည့်ပြွန်ငယ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uriniferous%20tubule"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uris-leon",
+"en": "uris, leon",
+"zh": "",
+"zh_cn": "",
+"term": "လီယွန်ယူရစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လီယွန်ယူရစ် (အမေရိကန်ဝတ္ထုရေးဆရာ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uris%2C%20leon"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -73454,6 +78214,39 @@
 "sense": 0
 },
 {
+"id": "uronic-acid",
+"en": "uronic acid",
+"zh": "",
+"zh_cn": "",
+"term": "ယူရွန်နစ်အက်ဆစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ယူရွန်နစ်အက်ဆစ် (သကြားအက်ဆစ်တစ်မျိုး)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uronic%20acid"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "urophilia",
 "en": "urophilia",
 "zh": "戀尿癖",
@@ -73481,6 +78274,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uropygial-gland",
+"en": "uropygial gland",
+"zh": "",
+"zh_cn": "",
+"term": "အမြီးပိုင်းရှိ အဆီဂလင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမြီးပိုင်းရှိ အဆီဂလင်း (ငှက်များတွင် တွေ့ရသော အမွှေးအမျှင်များကို ရေစိုခံစေရန် အဆီထုတ်ပေးသော ဂလင်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uropygial%20gland"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -73578,6 +78404,72 @@
 "sense": 0
 },
 {
+"id": "ursa-major",
+"en": "ursa major",
+"zh": "",
+"zh_cn": "",
+"term": "ကြယ်စုကြီး Great Bear ၏အမည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကြယ်စုကြီး Great Bear ၏အမည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ursa%20major"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ursa-minor",
+"en": "ursa minor",
+"zh": "",
+"zh_cn": "",
+"term": "ကြယ်စုငယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကြယ်စုငယ် (မြောက်ဘက်ကောင်းကင်ရှိ ကြယ်စုတစ်ခု)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ursa%20minor"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "ursine",
 "en": "ursine",
 "zh": "熊的",
@@ -73607,6 +78499,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ursula-st",
+"en": "ursula, st.",
+"zh": "",
+"zh_cn": "",
+"term": "စိန့်ဥာရ်စလာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စိန့်ဥာရ်စလာ။ (အပျိုစင်များ၏နာယကသူတော်စင်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ursula%2C%20st."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -74189,6 +79114,39 @@
 "sense": 0
 },
 {
+"id": "usb-flash-drive",
+"en": "usb flash drive",
+"zh": "",
+"zh_cn": "",
+"term": "USB ချိတ်ဆက်အသုံးပြုရသော သယ်ဆောင်ရလွယ်ကူသည့် မှတ်ဉာဏ်ချောင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "USB ချိတ်ဆက်အသုံးပြုရသော သယ်ဆောင်ရလွယ်ကူသည့် မှတ်ဉာဏ်ချောင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=usb%20flash%20drive"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "usc",
 "en": "usc",
 "zh": "南加州大學",
@@ -74320,6 +79278,39 @@
 "sense": 0
 },
 {
+"id": "use-case",
+"en": "use case",
+"zh": "",
+"zh_cn": "",
+"term": "အသုံးပြုမှု ဖြစ်ရပ်မှန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အသုံးပြုမှု ဖြစ်ရပ်မှန် (ဆော့ဖ်ဝဲ သို့မဟုတ် စနစ်တစ်ခုကို အသုံးပြုသူများ မည်သို့အသုံးပြုနိုင်ကြောင်း ဖော်ပြသော အသေးစိတ်အချက်အလက်များ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=use%20case"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "used",
 "en": "used",
 "zh": "用過的",
@@ -74395,6 +79386,39 @@
 "def_zh": "有過一位以上前車主的車。"
 },
 {
+"id": "used-to",
+"en": "used to",
+"zh": "",
+"zh_cn": "",
+"term": "အလေ့အကျင့်ရှိခဲ့သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလေ့အကျင့်ရှိခဲ့သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=used%20to"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "used-to-be",
 "en": "used-to-be",
 "zh": "過氣的人",
@@ -74456,6 +79480,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "useful-load",
+"en": "useful load",
+"zh": "",
+"zh_cn": "",
+"term": "အသုံးဝင်သောဝန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အသုံးဝင်သောဝန်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=useful%20load"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -74689,6 +79746,138 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "user-cost",
+"en": "user cost",
+"zh": "",
+"zh_cn": "",
+"term": "အသုံးပြုသူကုန်ကျစရိတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အသုံးပြုသူကုန်ကျစရိတ် (ပစ္စည်းတစ်ခုကို အသုံးပြုခြင်းကြောင့်ဖြစ်ပေါ်လာသော ကုန်ကျစရိတ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=user%20cost"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "user-experience",
+"en": "user experience",
+"zh": "",
+"zh_cn": "",
+"term": "သုံးစွဲသူအတွေ့အကြုံ ဝန်ဆောင်မှုတစ်ခုကိုအသုံးပြုရာတွင် သုံးစွဲသူတစ်ဦးရရှိသော အတွေ့အကြုံများ)",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သုံးစွဲသူအတွေ့အကြုံ (ထုတ်ကုန်တစ်ခု (သို့) ဝန်ဆောင်မှုတစ်ခုကိုအသုံးပြုရာတွင် သုံးစွဲသူတစ်ဦးရရှိသော အတွေ့အကြုံများ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=user%20experience"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "user-interface",
+"en": "user interface",
+"zh": "",
+"zh_cn": "",
+"term": "သုံးစွဲသူမျက်နှာပြင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သုံးစွဲသူမျက်နှာပြင် (ကွန်ပျူတာ သို့မဟုတ် အခြားစက်ပစ္စည်းတစ်ခုကို အသုံးပြုသူက ထိန်းချုပ်ပြီး အပြန်အလှန် တုံ့ပြန်နိုင်စေသည့် နည်းလမ်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=user%20interface"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "user-journey",
+"en": "user journey",
+"zh": "",
+"zh_cn": "",
+"term": "အတွေ့အကြုံများနှင့် ထိတွေ့ဆက်ဆံမှုများအားလုံးကို ပုံဖော်ထားခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အသုံးပြုသူတစ်ဦးသည် ထုတ်ကုန်တစ်ခု (သို့) ဝန်ဆောင်မှုကို အသုံးပြုစဉ် ဖြတ်သန်းသွားသည့် အဆင့်များ၊ အတွေ့အကြုံများနှင့် ထိတွေ့ဆက်ဆံမှုများအားလုံးကို ပုံဖော်ထားခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=user%20journey"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -74954,6 +80143,72 @@
 "sense": 0
 },
 {
+"id": "usher-board",
+"en": "usher board",
+"zh": "",
+"zh_cn": "",
+"term": "ဘုရားကျောင်းများတွင် အလှူငွေကောက်ခံခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘုရားကျောင်းများတွင် အလှူငွေကောက်ခံခြင်း၊ လမ်းညွှန်ခြင်းစသည့် ဝတ်ပြုရေးဆိုင်ရာကိစ္စရပ်များတွင် ကူညီဆောင်ရွက်ပေးသော ဘုတ်အဖွဲ့။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=usher%20board"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "usher-syndrome",
+"en": "usher syndrome",
+"zh": "",
+"zh_cn": "",
+"term": "အပ်ရှာ ရောဂါစု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဦးရှာ (မွေးရာပါ နားမကြားခြင်းနှင့် မျက်စိမှုန်ခြင်းကို ဖြစ်စေသော မျိုးရိုးဗီဇဆိုင်ရာ ရောဂါ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=usher%20syndrome"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "usherette",
 "en": "usherette",
 "zh": "女帶位員",
@@ -75083,6 +80338,39 @@
 "sense": 0
 },
 {
+"id": "usnic-acid",
+"en": "usnic acid",
+"zh": "",
+"zh_cn": "",
+"term": "အပင်များတွင် တွေ့ရသော အက်ဆစ်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အပင်များတွင် တွေ့ရသော အက်ဆစ်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=usnic%20acid"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "uso",
 "en": "uso",
 "zh": "勞軍聯合組織",
@@ -75175,6 +80463,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uspallata-pass",
+"en": "uspallata pass",
+"zh": "",
+"zh_cn": "",
+"term": "အာဂျင်တီးနားနှင့်ချီလီနိုင်ငံတို့ကြားရှိ အင်န်ဒီးတောင်တန်းများပေါ်တွင်တည်ရှိသော တောင်ကြားလမ်းတစ်ခုဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အာဂျင်တီးနားနှင့်ချီလီနိုင်ငံတို့ကြားရှိ အင်န်ဒီးတောင်တန်းများပေါ်တွင်တည်ရှိသော တောင်ကြားလမ်းတစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uspallata%20pass"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -75361,6 +80682,70 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ustinov-sir-peter",
+"en": "ustinov, sir peter",
+"zh": "",
+"zh_cn": "",
+"term": "ဆာ ပီတာ ဥစတီနော့ဖ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆာ ပီတာ ဥစတီနော့ဖ် (အင်္ဂလိပ်လူမျိုး ရုပ်ရှင်မင်းသား၊ ဒါရိုက်တာ၊ ထုတ်လုပ်သူ နှင့် စာရေးဆရာ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ustinov%2C%20sir%20peter"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "usu",
+"en": "usu.",
+"zh": "",
+"zh_cn": "",
+"term": "များသောအားဖြင့်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "များသောအားဖြင့် (usually ၏ အတိုကောက်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=usu."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -75769,6 +81154,39 @@
 "sense": 0
 },
 {
+"id": "utah-beach",
+"en": "utah beach",
+"zh": "",
+"zh_cn": "",
+"term": "ဒုတိယကမ္ဘာစစ်အတွင်း နော်မန်ဒီကမ်းတက်တွင် မဟာမိတ်တပ်များက ဂျာမန်တို့အား ဝင်ရောက်တိုက်ခိုက်ခဲ့သည့် ကမ်းခြေတစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဒုတိယကမ္ဘာစစ်အတွင်း နော်မန်ဒီကမ်းတက်တွင် မဟာမိတ်တပ်များက ဂျာမန်တို့အား ဝင်ရောက်တိုက်ခိုက်ခဲ့သည့် ကမ်းခြေတစ်ခု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utah%20beach"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "utahn",
 "en": "utahn",
 "zh": "猶他人",
@@ -75827,6 +81245,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "utamaro-kitagawa",
+"en": "utamaro, kitagawa",
+"zh": "",
+"zh_cn": "",
+"term": "ဥတ္တမာရို",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥတ္တမာရို၊ ကိတာဂါဝါ (၁၇၅၃-၁၈၀၆) သည် ဂျပန် Ukiyo-e ပုံနှိပ်ဆရာနှင့် ပန်းချီဆရာဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utamaro%2C%20kitagawa"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -76002,6 +81453,39 @@
 "sense": 0
 },
 {
+"id": "uther-pendragon",
+"en": "uther pendragon",
+"zh": "",
+"zh_cn": "",
+"term": "ဒဏ္ဍာရီလာ ဗြိတိသျှဘုရင်တစ်ပါးဖြစ်ပြီး အာသာဘုရင်၏ ဖခင်ဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဒဏ္ဍာရီလာ ဗြိတိသျှဘုရင်တစ်ပါးဖြစ်ပြီး အာသာဘုရင်၏ ဖခင်ဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uther%20pendragon"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "utica",
 "en": "utica",
 "zh": "尤蒂卡",
@@ -76170,6 +81654,204 @@
 "sense": 0
 },
 {
+"id": "utility-function",
+"en": "utility function",
+"zh": "",
+"zh_cn": "",
+"term": "အသုံးဝင်မှုလုပ်ဆောင်ချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အသုံးဝင်မှုလုပ်ဆောင်ချက်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utility%20function"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "utility-knife",
+"en": "utility knife",
+"zh": "",
+"zh_cn": "",
+"term": "အသုံးမျိုးစုံသုံးနိုင်သောဓား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အသုံးမျိုးစုံသုံးနိုင်သောဓား",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utility%20knife"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "utility-pole",
+"en": "utility pole",
+"zh": "",
+"zh_cn": "",
+"term": "လျှပ်စစ်ဓာတ်အားလိုင်းများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လျှပ်စစ်ဓာတ်အားလိုင်းများ၊ တယ်လီဖုန်းလိုင်းများ စသည်တို့ကို ထောက်ပံ့ထားသော တိုင်ရှည်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utility%20pole"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "utility-program",
+"en": "utility program",
+"zh": "",
+"zh_cn": "",
+"term": "ကွန်ပျူတာစနစ်ကို ထိန်းသိမ်းခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွန်ပျူတာစနစ်ကို ထိန်းသိမ်းခြင်း၊ စီမံခန့်ခွဲခြင်း သို့မဟုတ် ထိန်းချုပ်ခြင်းတို့ဆောင်ရွက်ရန် ဒီဇိုင်းထုတ်ထားသည့် ဆော့ဖ်ဝဲပရိုဂရမ်တစ်ခု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utility%20program"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "utility-room",
+"en": "utility room",
+"zh": "",
+"zh_cn": "",
+"term": "အသုံးအဆောင်ပစ္စည်းများထားရန်အခန်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အသုံးအဆောင်ပစ္စည်းများထားရန်အခန်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utility%20room"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "utility-vehicle",
+"en": "utility vehicle",
+"zh": "",
+"zh_cn": "",
+"term": "ကုန်တင်ယာဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကုန်တင်ယာဉ်၊ အသုံးအဆောင်ပစ္စည်းများ သယ်ယူပို့ဆောင်ရန်အတွက် အသုံးပြုသောယာဉ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utility%20vehicle"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "utilization",
 "en": "utilization",
 "zh": "利用",
@@ -76230,6 +81912,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "utilize-ise",
+"en": "utilize, -ise",
+"zh": "",
+"zh_cn": "",
+"term": "အသုံးချသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အသုံးချသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utilize%2C%20-ise"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -76366,6 +82081,39 @@
 "sense": 0
 },
 {
+"id": "utopian-socialism",
+"en": "utopian socialism",
+"zh": "",
+"zh_cn": "",
+"term": "လက်တွေ့မကျသော ဆိုရှယ်လစ်ဝါဒ အစွန်းရောက်သော ဆိုရှယ်လစ်ဝါဒ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လက်တွေ့မကျသော ဆိုရှယ်လစ်ဝါဒ (သို့) အစွန်းရောက်သော ဆိုရှယ်လစ်ဝါဒ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utopian%20socialism"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "utopianism",
 "en": "utopianism",
 "zh": "烏托邦主義",
@@ -76463,6 +82211,39 @@
 "sense": 0
 },
 {
+"id": "utrecht-velvet",
+"en": "utrecht velvet",
+"zh": "",
+"zh_cn": "",
+"term": "ဥရက်ထ် ကတ္တီပါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဥရက်ထ် ကတ္တီပါ (ခုံအစွပ်အဖြစ် အသုံးပြုသော မျက်နှာပြင်ကြမ်းသည့် ကတ္တီပါအမျိုးအစား)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utrecht%20velvet"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "utricle",
 "en": "utricle",
 "zh": "橢圓囊",
@@ -76490,6 +82271,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "utrillo-maurice",
+"en": "utrillo, maurice",
+"zh": "",
+"zh_cn": "",
+"term": "မောရစ် ယူထရီလို",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မောရစ် ယူထရီလို (ပြင်သစ်လူမျိုး ပန်းချီဆရာ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=utrillo%2C%20maurice"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "uttar-pradesh",
+"en": "uttar pradesh",
+"zh": "",
+"zh_cn": "",
+"term": "အိန္ဒိယနိုင်ငံ၏ အကြီးဆုံးပြည်နယ်များထဲမှ တစ်ခုဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အိန္ဒိယနိုင်ငံ၏ အကြီးဆုံးပြည်နယ်များထဲမှ တစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=uttar%20pradesh"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },

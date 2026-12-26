@@ -1,5 +1,104 @@
 [
 {
+"id": "x-chromosome-2",
+"en": "x chromosome",
+"zh": "",
+"zh_cn": "",
+"term": "လိင်ဆုံးဖြတ်သော ခရိုမိုဆုမ်းနှစ်ခုအနက်မှ တစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လိင်ဆုံးဖြတ်သော ခရိုမိုဆုမ်းနှစ်ခုအနက်မှ တစ်ခု (အမျိုးသမီးများတွင် XX နှင့် အမျိုးသားများတွင် XY ဟူ၍ ရှိသည်။)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x%20chromosome"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-factor",
+"en": "x factor",
+"zh": "",
+"zh_cn": "",
+"term": "အများအပြားထဲမှ ထူးခြားသော အရည်အချင်းတစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အများအပြားထဲမှ ထူးခြားသော အရည်အချင်းတစ်ခု",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x%20factor"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-acto-knife",
+"en": "x-acto knife",
+"zh": "",
+"zh_cn": "",
+"term": "အလွန်ထက်သောဓားပါး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလွန်ထက်သောဓားပါး (အဓိကအားဖြင့် စက္ကူ၊ ကတ်ထူပြားများအတွက်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-acto%20knife"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "x-axis",
 "en": "x-axis",
 "zh": "X 軸",
@@ -227,6 +326,270 @@
 "sense": 0
 },
 {
+"id": "x-ray-astronomy",
+"en": "x-ray astronomy",
+"zh": "",
+"zh_cn": "",
+"term": "အက်စ်ရေးရောင်ခြည် အာကာသလေ့လာရေးပညာရပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အက်စ်ရေးရောင်ခြည် အာကာသလေ့လာရေးပညာရပ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-ray%20astronomy"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-ray-crystallography",
+"en": "x-ray crystallography",
+"zh": "",
+"zh_cn": "",
+"term": "အက်စ်ရေးရောင်ခြည်ကို အသုံးပြု၍ အစိုင်အခဲပစ္စည်းများ၏ မော်လီကျူးဖွဲ့စည်းပုံကို လေ့လာသော သိပ္ပံနည်းပညာရပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အက်စ်ရေးရောင်ခြည်ကို အသုံးပြု၍ အစိုင်အခဲပစ္စည်းများ၏ မော်လီကျူးဖွဲ့စည်းပုံကို လေ့လာသော သိပ္ပံနည်းပညာရပ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-ray%20crystallography"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-ray-diffraction",
+"en": "x-ray diffraction",
+"zh": "",
+"zh_cn": "",
+"term": "အက်စ်ရေး ဖြာထွက်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အက်စ်ရေးရောင်ခြည် diffracttion; အက်စ်ရေး ဖြာထွက်ခြင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-ray%20diffraction"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-ray-fish",
+"en": "x-ray fish",
+"zh": "",
+"zh_cn": "",
+"term": "X-Ray ငါး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "X-Ray ငါး (အရိုးများမြင်နိုင်သော ဖန်ငါးတစ်မျိုး)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-ray%20fish"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-ray-microscope",
+"en": "x-ray microscope",
+"zh": "",
+"zh_cn": "",
+"term": "အက်စ်ရေး မိုက်ခရိုစကုပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အက်စ်ရေး မိုက်ခရိုစကုပ် (အရာဝတ္ထုတစ်ခု၏ အက်စ်ရေးပုံရိပ်ကို ချဲ့ထွင်ရန် အက်စ်ရေးဓါတ်ရောင်ခြည်ကို အသုံးပြုသည့် မိုက်ခရိုစကုပ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-ray%20microscope"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-ray-telescope",
+"en": "x-ray telescope",
+"zh": "",
+"zh_cn": "",
+"term": "အိတ်ဇ်ရေး တယ်လီစကုပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အိတ်ဇ်ရေး တယ်လီစကုပ် (အာကာသအတွင်းရှိ အိတ်ဇ်ရေးဓါတ်ရောင်ခြည်များကို စုယူလေ့လာရန် အသုံးပြုသော တယ်လီစကုပ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-ray%20telescope"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-ray-therapy",
+"en": "x-ray therapy",
+"zh": "",
+"zh_cn": "",
+"term": "ဓာတ်ရောင်ခြည်ဖြင့်ကုသခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဓာတ်ရောင်ခြည်ဖြင့်ကုသခြင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-ray%20therapy"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "x-ray-tube",
+"en": "x-ray tube",
+"zh": "",
+"zh_cn": "",
+"term": "အိတ်ဇ်ရေးပြွန်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အိတ်ဇ်ရေးပြွန်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=x-ray%20tube"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "xanadu",
 "en": "xanadu",
 "zh": "世外桃源",
@@ -285,6 +648,70 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xankandi",
+"en": "xankändi",
+"zh": "",
+"zh_cn": "",
+"term": "ဟန်ကန်ဒီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဟန်ကန်ဒီ (အဇာဘိုင်ဂျန်နိုင်ငံရှိ မြို့)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xank%C3%A4ndi"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xanthan-gum",
+"en": "xanthan gum",
+"zh": "",
+"zh_cn": "",
+"term": "အစားအစာများတွင် အသုံးပြုသော ကော် အမျိုးအစားတစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အစားအစာများတွင် အသုံးပြုသော ကော် အမျိုးအစားတစ်ခု",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xanthan%20gum"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -378,6 +805,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xanthic-acid",
+"en": "xanthic acid",
+"zh": "",
+"zh_cn": "",
+"term": "အရောင်ပါသော အက်ဆစ်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရောင်ပါသော အက်ဆစ်တစ်မျိုး။ ၎င်းကို cellulose xanthate ထုတ်လုပ်ရာတွင် အသုံးပြုသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xanthic%20acid"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -501,6 +961,39 @@
 "sense": 0
 },
 {
+"id": "xavier-st-francis",
+"en": "xavier, st. francis",
+"zh": "",
+"zh_cn": "",
+"term": "စိန့်ဖရန်စစ် ဇေဗီယား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စိန့်ဖရန်စစ် ဇေဗီယား (ခရစ်ယာန် သူတော်စင်တစ်ပါး)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xavier%2C%20st.%20francis"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "xe",
 "en": "xe",
 "zh": "氙",
@@ -559,6 +1052,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xenakis-iannis",
+"en": "xenakis, iannis",
+"zh": "",
+"zh_cn": "",
+"term": "ဂရိ-ပြင်သစ် တေးရေးဆရာ",
+"others": [
+"ဂီတသီအိုရီပညာရှင်နှင့် ဗိသုကာပညာရှင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဂရိ-ပြင်သစ် တေးရေးဆရာ၊ ဂီတသီအိုရီပညာရှင်နှင့် ဗိသုကာပညာရှင် (၁၉၂၂-၂၀၀၁)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xenakis%2C%20iannis"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1482,6 +2010,39 @@
 "sense": 0
 },
 {
+"id": "xeroderma-pigmentosum",
+"en": "xeroderma pigmentosum",
+"zh": "",
+"zh_cn": "",
+"term": "အရောင်ခြယ်အသားရေခန်းခြောက်ရောဂါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရောင်ခြယ်အသားရေခန်းခြောက်ရောဂါ (ခရမ်းလွန်ရောင်ခြည်ဒဏ်ကို မခံနိုင်သော မျိုးရိုးဗီဇဆိုင်ရာ ရောဂါ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xeroderma%20pigmentosum"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "xerography",
 "en": "xerography",
 "zh": "靜電複印",
@@ -1638,6 +2199,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xerxes-i",
+"en": "xerxes i",
+"zh": "",
+"zh_cn": "",
+"term": "ဇာစစ်ဘုရင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဇာစစ်ဘုရင် (ပထမ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xerxes%20i"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1832,6 +2426,37 @@
 "sense": 0
 },
 {
+"id": "xingu",
+"en": "xingú",
+"zh": "",
+"zh_cn": "",
+"term": "ဘရာဇီးနိုင်ငံရှိ မြစ်တစ်စင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "ဘရာဇီးနိုင်ငံရှိ မြစ်တစ်စင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xing%C3%BA"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "xining",
 "en": "xining",
 "zh": "西寧",
@@ -1954,6 +2579,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xiphoid-process",
+"en": "xiphoid process",
+"zh": "",
+"zh_cn": "",
+"term": "ရင်ညွန့်ရိုးအောက်ပိုင်းရှိ အရိုးနုလေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရင်ညွန့်ရိုးအောက်ပိုင်းရှိ အရိုးနုလေး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xiphoid%20process"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xisha-islands",
+"en": "xisha islands",
+"zh": "",
+"zh_cn": "",
+"term": "တရုတ်နိုင်ငံ၏ အငြင်းပွားနေသော ပိုင်နက်ဖြစ်သော ပါရာဆယ်ကျွန်းများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တရုတ်နိုင်ငံ၏ အငြင်းပွားနေသော ပိုင်နက်ဖြစ်သော ပါရာဆယ်ကျွန်းများ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xisha%20islands"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -2480,6 +3171,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "xyz-affair",
+"en": "xyz affair",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စုနှင့် ပြင်သစ်နိုင်ငံတို့အကြား ၁၇၉၇-၁၇၉၈ ခုနှစ်တွင် ဖြစ်ပွားခဲ့သော သံတမန်ရေးဆိုင်ရာ အဖြစ်အပျက်တစ်ခုဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စုနှင့် ပြင်သစ်နိုင်ငံတို့အကြား ၁၇၉၇-၁၇၉၈ ခုနှစ်တွင် ဖြစ်ပွားခဲ့သော သံတမန်ရေးဆိုင်ရာ အဖြစ်အပျက်တစ်ခုဖြစ်သည်။ အမေရိကန် သံတမန်များသည် ပြင်သစ်နိုင်ငံခြားရေးဝန်ကြီး ချားလ်စ် မောရစ် ဒီ တာလီရန်ထံမှ လာဘ်ပေးရန်နှင့် ချေးငွေရယူရန် တောင်းဆိုခြင်းခံခဲ့ရသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=xyz%20affair"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 }

@@ -332,7 +332,15 @@ def build(W):
     index_tags(W)
     index_static(W)
     urls = [BASE] + abouts + fields + [f"{BASE}w/{w['id']}/" for w in W]
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
-         "".join(f"<url><loc>{html.escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
-    open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)
+    # A sitemap holds at most 50,000 URLs, so sitemap.xml is an index of parts of 40,000.
+    for old in os.listdir(ROOT):
+        if old.startswith("sitemap-") and old.endswith(".xml"): os.remove(os.path.join(ROOT, old))
+    parts = [urls[i:i + 40000] for i in range(0, len(urls), 40000)]
+    for n, part in enumerate(parts, 1):
+        sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
+             "".join(f"<url><loc>{html.escape(u)}</loc></url>\n" for u in part) + "</urlset>\n"
+        open(os.path.join(ROOT, f"sitemap-{n}.xml"), "w", encoding="utf-8").write(sm)
+    ix = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
+         "".join(f"<sitemap><loc>{BASE}sitemap-{n}.xml</loc></sitemap>\n" for n in range(1, len(parts) + 1)) + "</sitemapindex>\n"
+    open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(ix)
     print(f"pages: {len(W)} words, {len(fields)} fields, {len(abouts)} about; sitemap {len(urls)} urls; llms.txt")

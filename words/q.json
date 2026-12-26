@@ -33,6 +33,74 @@
 "sense": 0
 },
 {
+"id": "q-a",
+"en": "q & a",
+"zh": "",
+"zh_cn": "",
+"term": "မေးခွန်းနှင့်အဖြေ",
+"others": [
+"အမေးအဖြေပိုင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မေးခွန်းနှင့်အဖြေ။ အမေးအဖြေပိုင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=q%20%26%20a"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "q-fever",
+"en": "q fever",
+"zh": "",
+"zh_cn": "",
+"term": "ဘက်တီးရီးယားကြောင့်ဖြစ်သော ရောဂါတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘက်တီးရီးယားကြောင့်ဖြစ်သော ရောဂါတစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=q%20fever"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "q-celtic",
 "en": "q-celtic",
 "zh": "Q 凱爾特語",
@@ -91,6 +159,165 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "q-i-d",
+"en": "q.i.d.",
+"zh": "",
+"zh_cn": "",
+"term": "တစ်နေ့လေးကြိမ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "တစ်နေ့လေးကြိမ် (ဆေးညွှန်းတွင် သုံးသော အတိုကောက်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=q.i.d."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "q-p",
+"en": "q.p.",
+"zh": "",
+"zh_cn": "",
+"term": "အချို့သောဆေးဝါးများတွင် အသုံးပြုသည့် သတ်မှတ်ပမာဏ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အချို့သောဆေးဝါးများတွင် အသုံးပြုသည့် သတ်မှတ်ပမာဏ (quantum placet)။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=q.p."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "q-s",
+"en": "q.s.",
+"zh": "",
+"zh_cn": "",
+"term": "အက္ခရာစဉ်တွင် အများအားဖြင့် ဆေးပညာတွင် သုံးသော အတိုကောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အက္ခရာစဉ်တွင် အများအားဖြင့် ဆေးပညာတွင် သုံးသော အတိုကောက်။ 'quantum sufficit' ဆိုသည့် လက်တင်စကားလုံးမှ ဆင်းသက်လာပြီး 'သင့်တော်သော ပမာဏ' ဟု အဓိပ္ပာယ်ရသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=q.s."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "q-t",
+"en": "q.t.",
+"zh": "",
+"zh_cn": "",
+"term": "အချိန်အနည်းငယ်",
+"others": [
+"ခဏ",
+"တိတ်တိတ်လေး",
+"တိတ်ဆိတ်သော"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အချိန်အနည်းငယ်၊ ခဏ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=q.t."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "q-v",
+"en": "q.v.",
+"zh": "",
+"zh_cn": "",
+"term": "လက်ရှိစာမျက်နှာတွင် ဖော်ပြထားသည့်အတိုင်း ကြည့်ပါ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "(ကျမ်းကိုးစကား) (ကျမ်းကိုးစကား) လက်ရှိစာမျက်နှာတွင် ဖော်ပြထားသည့်အတိုင်း ကြည့်ပါ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=q.v."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -321,6 +548,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "qattara-depression",
+"en": "qattara depression",
+"zh": "",
+"zh_cn": "",
+"term": "အာဖရိကတိုက်ရှိ မြေနိမ့်ဝှမ်းဒေသ တစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အာဖရိကတိုက်ရှိ မြေနိမ့်ဝှမ်းဒေသ တစ်ခု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qattara%20depression"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -794,6 +1054,101 @@
 "sense": 0
 },
 {
+"id": "ql",
+"en": "ql.",
+"zh": "",
+"zh_cn": "",
+"term": "ဒေတာဘေ့စ်များတွင် အသုံးပြုသော မေးမြန်းချက်များကို ပြုလုပ်ရန် အသုံးပြုသည့် ဘာသာစကား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အတိုကောက်အနေဖြင့် 'query language' ကိုရည်ညွှန်းသည်။ ဒေတာဘေ့စ်များတွင် အသုံးပြုသော မေးမြန်းချက်များကို ပြုလုပ်ရန် အသုံးပြုသည့် ဘာသာစကား။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ql."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "qlty",
+"en": "qlty.",
+"zh": "",
+"zh_cn": "",
+"term": "အရည်အသွေး",
+"others": [
+"အရည်အတွက်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရည်အသွေး၊ အရည်အတွက်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qlty."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "qn",
+"en": "qn.",
+"zh": "",
+"zh_cn": "",
+"term": "မေးခွန်းအတိုကောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မေးခွန်းအတိုကောက်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qn."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "qom",
 "en": "qom",
 "zh": "庫姆",
@@ -918,6 +1273,132 @@
 "sense": 0
 },
 {
+"id": "qq",
+"en": "qq.",
+"zh": "",
+"zh_cn": "",
+"term": "စာတိုပေးပို့ရာတွင် အသုံးပြုသော အတိုကောက် သို့မဟုတ် စကားလုံး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စာတိုပေးပို့ရာတွင် အသုံးပြုသော အတိုကောက် သို့မဟုတ် စကားလုံး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qq."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "qq-v",
+"en": "qq.v.",
+"zh": "",
+"zh_cn": "",
+"term": "QQ သည် တရုတ်နိုင်ငံမှ တင်ပို့သည့် လူမှုကွန်ရက်ဝန်ဆောင်မှုတစ်ခုဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "QQ သည် တရုတ်နိုင်ငံမှ တင်ပို့သည့် လူမှုကွန်ရက်ဝန်ဆောင်မှုတစ်ခုဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qq.v."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "qr-code",
+"en": "qr code",
+"zh": "",
+"zh_cn": "",
+"term": "ဒစ်ဂျစ်တယ်စနစ်ဖြင့်ဖတ်ရှုနိုင်သော ကုဒ်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဒစ်ဂျစ်တယ်စနစ်ဖြင့်ဖတ်ရှုနိုင်သော ကုဒ်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qr%20code"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "qr",
+"en": "qr.",
+"zh": "",
+"zh_cn": "",
+"term": "ဒစ်ဂျစ်တယ်အချက်အလက်များကို စကင်ဖတ်ရန် အသုံးပြုသော စတုရန်းပုံစံဖန်တီးထားသော ဘာကုဒ်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "QR ကုဒ် (သို့) QR Code ၏ အတိုကောက်။ ဒစ်ဂျစ်တယ်အချက်အလက်များကို စကင်ဖတ်ရန် အသုံးပြုသော စတုရန်းပုံစံဖန်တီးထားသော ဘာကုဒ်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qr."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "qso",
 "en": "qso",
 "zh": "類星體",
@@ -945,6 +1426,101 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "qt",
+"en": "qt.",
+"zh": "",
+"zh_cn": "",
+"term": "quart ၏ အတိုကောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "quart ၏ အတိုကောက်",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qt."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "qto",
+"en": "qto.",
+"zh": "",
+"zh_cn": "",
+"term": "အရေအတွက် ကို ရည်ညွှန်းသော အတိုကောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေအတွက် (quantity) ကို ရည်ညွှန်းသော အတိုကောက်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qto."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "qty",
+"en": "qty.",
+"zh": "",
+"zh_cn": "",
+"term": "အရေအတွက်",
+"others": [
+"ပမာဏ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အရေအတွက်၊ ပမာဏ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qty."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1051,6 +1627,41 @@
 "sense": 0
 },
 {
+"id": "quack-grass",
+"en": "quack grass",
+"zh": "",
+"zh_cn": "",
+"term": "ပေါင်းပင်တစ်မျိုး",
+"others": [
+"မြက်ပင်တစ်မျိုး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပေါင်းပင်တစ်မျိုး၊ မြက်ပင်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quack%20grass"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quackery",
 "en": "quackery",
 "zh": "庸醫行為",
@@ -1118,6 +1729,105 @@
 "sense": 0
 },
 {
+"id": "quad-bike",
+"en": "quad bike",
+"zh": "",
+"zh_cn": "",
+"term": "စက်ဘီးလေးဘီး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စက်ဘီးလေးဘီး၊ မြေပြင်တွင်မောင်းနှင်ရန်ဒီဇိုင်းထုတ်ထားသောမော်တော်ယာဉ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quad%20bike"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quad-chair",
+"en": "quad chair",
+"zh": "",
+"zh_cn": "",
+"term": "လေးဘီးတပ်ထားသော လူသယ်ယာဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လေးဘီးတပ်ထားသော လူသယ်ယာဉ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quad%20chair"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quad-cities",
+"en": "quad cities",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ပြည်ထောင်စုရှိ မစ္စစ္စပီမြစ်ကမ်းပေါ်ရှိ မြို့ကြီးလေးမြို့ပါဝင်သော ဒေသ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ပြည်ထောင်စုရှိ မစ္စစ္စပီမြစ်ကမ်းပေါ်ရှိ မြို့ကြီးလေးမြို့ပါဝင်သော ဒေသ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quad%20cities"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quadcopter",
 "en": "quadcopter",
 "zh": "四軸飛行器",
@@ -1178,6 +1888,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quadr-i",
+"en": "quadr(i)-",
+"zh": "",
+"zh_cn": "",
+"term": "လေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လေး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quadr%28i%29-"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -1578,6 +2319,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quadrature-amplitude-modulation",
+"en": "quadrature amplitude modulation",
+"zh": "",
+"zh_cn": "",
+"term": "ဆက်သွယ်ရေးတွင် အသုံးပြုသော ဒစ်ဂျစ်တယ်ဆက်သွယ်ရေးနည်းပညာတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဆက်သွယ်ရေးတွင် အသုံးပြုသော ဒစ်ဂျစ်တယ်ဆက်သွယ်ရေးနည်းပညာတစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quadrature%20amplitude%20modulation"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -2657,6 +3431,39 @@
 "sense": 0
 },
 {
+"id": "quagga-mussel",
+"en": "quagga mussel",
+"zh": "",
+"zh_cn": "",
+"term": "အာဖရိကတိုက်မှ မြစ်ချောင်းများတွင် ပေါက်ဖွားသော ခရုတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အာဖရိကတိုက်မှ မြစ်ချောင်းများတွင် ပေါက်ဖွားသော ခရုတစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quagga%20mussel"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quagmire",
 "en": "quagmire",
 "zh": "沼澤",
@@ -2722,6 +3529,39 @@
 "sense": 0
 },
 {
+"id": "quai-d-orsay",
+"en": "quai d'orsay",
+"zh": "",
+"zh_cn": "",
+"term": "ပြင်သစ်နိုင်ငံခြားရေးဝန်ကြီးဌာန၏ သင်္ကေတအမည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပြင်သစ်နိုင်ငံခြားရေးဝန်ကြီးဌာန၏ သင်္ကေတအမည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quai%20d%27orsay"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quaich",
 "en": "quaich",
 "zh": "雙耳淺杯",
@@ -2749,6 +3589,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quaid-orsay",
+"en": "quaid' orsay",
+"zh": "",
+"zh_cn": "",
+"term": "ပြင်သစ်နိုင်ငံခြားရေး ဝန်ကြီးဌာန",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပြင်သစ်နိုင်ငံခြားရေး ဝန်ကြီးဌာန (တည်ရှိရာ လမ်းအမည်ကို အစွဲပြု၍ ခေါ်ဝေါ်ခြင်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quaid%27%20orsay"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -2968,6 +3841,39 @@
 "sense": 0
 },
 {
+"id": "quaker-state",
+"en": "quaker state",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ရေနံဆီထုတ်လုပ်သည့်ကုမ္ပဏီတစ်ခု၏အမည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ရေနံဆီထုတ်လုပ်သည့်ကုမ္ပဏီတစ်ခု၏အမည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quaker%20state"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quakie",
 "en": "quakie",
 "zh": "顫楊",
@@ -2995,6 +3901,105 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quaking-bog",
+"en": "quaking bog",
+"zh": "",
+"zh_cn": "",
+"term": "မြေပြင်ပေါ်တွင် လှုပ်ရှားနိုင်သော ရေစုပ်နွံမြေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြေပြင်ပေါ်တွင် လှုပ်ရှားနိုင်သော ရေစုပ်နွံမြေ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quaking%20bog"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quaking-grass",
+"en": "quaking grass",
+"zh": "",
+"zh_cn": "",
+"term": "အရွက်များလှုပ်ရမ်းနိုင်သော မြက်ပင်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရွက်များလှုပ်ရမ်းနိုင်သော မြက်ပင်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quaking%20grass"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "qual",
+"en": "qual.",
+"zh": "",
+"zh_cn": "",
+"term": "အရည်အချင်းစစ်ဆေးမှု",
+"others": [
+"အရည်အသွေးဆိုင်ရာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "qualification ၏ အတိုကောက်။ အရည်အချင်းစစ်ဆေးမှု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qual."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3292,6 +4297,39 @@
 "sense": 0
 },
 {
+"id": "qualitative-analysis",
+"en": "qualitative analysis",
+"zh": "",
+"zh_cn": "",
+"term": "အရည်အသွေးဆိုင်ရာခွဲခြမ်းစိတ်ဖြာခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရည်အသွေးဆိုင်ရာခွဲခြမ်းစိတ်ဖြာခြင်း။ ပစ္စည်း၏ဂုဏ်သတ္တိများကို ခွဲခြမ်းစိတ်ဖြာခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qualitative%20analysis"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "qualitatively",
 "en": "qualitatively",
 "zh": "質量上",
@@ -3368,6 +4406,243 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quality-assurance",
+"en": "quality assurance",
+"zh": "",
+"zh_cn": "",
+"term": "ထုတ်ကုန်များ သို့မဟုတ် ဝန်ဆောင်မှုများ၏ အရည်အသွေးကို သတ်မှတ်စံနှုန်းများနှင့် ကိုက်ညီစေရန် စနစ်တကျ စစ်ဆေးခြင်း လုပ်ငန်းစဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ထုတ်ကုန်များ သို့မဟုတ် ဝန်ဆောင်မှုများ၏ အရည်အသွေးကို သတ်မှတ်စံနှုန်းများနှင့် ကိုက်ညီစေရန် စနစ်တကျ စစ်ဆေးခြင်း လုပ်ငန်းစဉ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quality%20assurance"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quality-circle",
+"en": "quality circle",
+"zh": "",
+"zh_cn": "",
+"term": "အရည်အသွေးစက်ဝိုင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရည်အသွေးစက်ဝိုင်း။ အလုပ်သမားများက စုပေါင်းဆွေးနွေးပြီး လုပ်ငန်းခွင်အရည်အသွေးမြှင့်တင်ရန် ဖွဲ့စည်းထားသောအဖွဲ့။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quality%20circle"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quality-control",
+"en": "quality control",
+"zh": "",
+"zh_cn": "",
+"term": "ထုတ်ကုန်များ၏ အရည်အသွေးကို စစ်ဆေးခြင်း",
+"others": [
+"ထိန်းချုပ်ခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ထုတ်ကုန်များ၏ အရည်အသွေးကို စစ်ဆေးခြင်း၊ ထိန်းချုပ်ခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quality%20control"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quality-factor",
+"en": "quality factor",
+"zh": "",
+"zh_cn": "",
+"term": "အရည်အသွေးဆိုင်ရာ အချက်အလက်များ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရည်အသွေးဆိုင်ရာ အချက်အလက်များ၊ ထုတ်ကုန်၏ အရည်အသွေးကို တိုင်းတာသည့် အချက်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quality%20factor"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quality-newspaper",
+"en": "quality newspaper",
+"zh": "",
+"zh_cn": "",
+"term": "အရည်အသွေးကောင်းမွန်သော သတင်းစာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရည်အသွေးကောင်းမွန်သော သတင်းစာ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quality%20newspaper"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quality-of-life",
+"en": "quality of life",
+"zh": "",
+"zh_cn": "",
+"term": "လူနေမှုအဆင့်အတန်း",
+"others": [
+"ဘဝ၏အရည်အသွေး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လူနေမှုအဆင့်အတန်း၊ ဘဝ၏အရည်အသွေး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quality%20of%20life"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quality-time",
+"en": "quality time",
+"zh": "",
+"zh_cn": "",
+"term": "အရည်အသွေးပြည့်ဝသောအချိန်",
+"others": [
+"မိသားစု"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အရည်အသွေးပြည့်ဝသောအချိန်၊ မိသားစု၊ သူငယ်ချင်း သို့မဟုတ် ချစ်သူနှင့် ကောင်းမွန်စွာ ကုန်ဆုံးသောအချိန်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quality%20time"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3536,6 +4811,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quant-mary",
+"en": "quant, mary",
+"zh": "",
+"zh_cn": "",
+"term": "အမျိုးသမီးအမည်တစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွန်ပျူတာသိပ္ပံနှင့် ကိန်းဂဏန်းဆိုင်ရာပညာရှင်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quant%2C%20mary"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -3835,6 +5143,138 @@
 "sense": 0
 },
 {
+"id": "quantitative-analysis",
+"en": "quantitative analysis",
+"zh": "",
+"zh_cn": "",
+"term": "ပမာဏဆိုင်ရာ ခွဲခြမ်းစိတ်ဖြာခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပမာဏဆိုင်ရာ ခွဲခြမ်းစိတ်ဖြာခြင်း။ ကိန်းဂဏန်းများအပေါ် အခြေခံ၍ ခွဲခြမ်းစိတ်ဖြာခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantitative%20analysis"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantitative-analyst",
+"en": "quantitative analyst",
+"zh": "",
+"zh_cn": "",
+"term": "ဒေတာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဒေတာ၊ ငွေကြေးဆိုင်ရာ ကိန်းဂဏန်းများကို ခွဲခြမ်းစိတ်ဖြာပြီး အနာဂတ်မျှော်မှန်းချက်များ ပြုလုပ်သူ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantitative%20analyst"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantitative-easing",
+"en": "quantitative easing",
+"zh": "",
+"zh_cn": "",
+"term": "ငွေကြေးဖောင်းပွမှုကို ထိန်းသိမ်းရန် ဗဟိုဘဏ်မှ ငွေကြေးစီးဆင်းမှုကို မြှင့်တင်ရန် ငွေကြေးအရင်းအနှီးဈေးကွက်သို့ ငွေကြေးထုတ်ပေးခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ငွေကြေးဖောင်းပွမှုကို ထိန်းသိမ်းရန် ဗဟိုဘဏ်မှ ငွေကြေးစီးဆင်းမှုကို မြှင့်တင်ရန် ငွေကြေးအရင်းအနှီးဈေးကွက်သို့ ငွေကြေးထုတ်ပေးခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantitative%20easing"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantitative-linguistics",
+"en": "quantitative linguistics",
+"zh": "",
+"zh_cn": "",
+"term": "တိကျသောဒေတာနှင့် စာရင်းအင်းနည်းပညာများကို အသုံးပြု၍ ဘာသာစကားလေ့လာမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တိကျသောဒေတာနှင့် စာရင်းအင်းနည်းပညာများကို အသုံးပြု၍ ဘာသာစကားလေ့လာမှု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantitative%20linguistics"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quantitatively",
 "en": "quantitatively",
 "zh": "定量地",
@@ -3930,6 +5370,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantity-surveyor",
+"en": "quantity surveyor",
+"zh": "",
+"zh_cn": "",
+"term": "ပမာဏစစ်ဆေးသူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပမာဏစစ်ဆေးသူ (ဆောက်လုပ်ရေးပစ္စည်းများအတွက်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantity%20surveyor"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantity-theory",
+"en": "quantity theory",
+"zh": "",
+"zh_cn": "",
+"term": "ငွေကြေးဆိုင်ရာသီအိုရီတစ်ခုဖြစ်ပြီး ငွေကြေးပမာဏနှင့် ကုန်စျေးနှုန်းများ အကြားဆက်နွယ်မှုကို ဖော်ပြသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ငွေကြေးဆိုင်ရာသီအိုရီတစ်ခုဖြစ်ပြီး ငွေကြေးပမာဏနှင့် ကုန်စျေးနှုန်းများ အကြားဆက်နွယ်မှုကို ဖော်ပြသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantity%20theory"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -4032,6 +5538,602 @@
 "sense": 0
 },
 {
+"id": "quantum-leap",
+"en": "quantum  leap",
+"zh": "",
+"zh_cn": "",
+"term": "သိသာထင်ရှားသော တိုးတက်မှု သို့မဟုတ် အောင်မြင်မှု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သိသာထင်ရှားသော တိုးတက်မှု သို့မဟုတ် အောင်မြင်မှု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20%20leap"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-bit",
+"en": "quantum bit",
+"zh": "",
+"zh_cn": "",
+"term": "ကွမ်တမ်ဘစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွမ်တမ်ဘစ် (ကွမ်တမ်ကွန်ပျူတာတွင် အသုံးပြုသည့် အခြေခံယူနစ်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20bit"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-chromodynamics",
+"en": "quantum chromodynamics",
+"zh": "",
+"zh_cn": "",
+"term": "ကွမ်တမ်ခရိုမိုဒိုင်းနမစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွမ်တမ်ခရိုမိုဒိုင်းနမစ်၊ ကွမ်တမ်မက်ကန်းနစ်နှင့်သက်ဆိုင်သော သီအိုရီတစ်ခု၊ အက်တမ်အတွင်းရှိ ကွမ်တမ်များနှင့် သူတို့၏ ပြန်လည်တုံ့ပြန်မှုများကို လေ့လာသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20chromodynamics"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-computer",
+"en": "quantum computer",
+"zh": "",
+"zh_cn": "",
+"term": "ကွမ်တမ်ကွန်ပျူတာ - ကွမ်တမ်မက်ကင်းနစ်စည်းမျဉ်းများကိုအခြေခံ၍ အလုပ်လုပ်သော ကွန်ပျူတာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွမ်တမ်ကွန်ပျူတာ - ကွမ်တမ်မက်ကင်းနစ်စည်းမျဉ်းများကိုအခြေခံ၍ အလုပ်လုပ်သော ကွန်ပျူတာ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20computer"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-dot",
+"en": "quantum dot",
+"zh": "",
+"zh_cn": "",
+"term": "အနုမြူအမှုန်ထက် သေးငယ်သော လျှပ်စစ်သံလိုက်ဂုဏ်သတ္တိများပါရှိသည့် အမှုန်ငယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အနုမြူအမှုန်ထက် သေးငယ်သော လျှပ်စစ်သံလိုက်ဂုဏ်သတ္တိများပါရှိသည့် အမှုန်ငယ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20dot"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-electrodynamics",
+"en": "quantum electrodynamics",
+"zh": "",
+"zh_cn": "",
+"term": "Quantum electrodynamics သည် လျှပ်စစ်သံလိုက်အားပြုမှုနှင့် အလင်းနှင့် အမှုန်များကြား ဆက်စပ်မှုကို လေ့လာသည့် ကွမ်တမ်ရူပဗေဒ၏ တစ်စိတ်တစ်ပိုင်း ဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "Quantum electrodynamics (QED) သည် လျှပ်စစ်သံလိုက်အားပြုမှုနှင့် အလင်းနှင့် အမှုန်များကြား ဆက်စပ်မှုကို လေ့လာသည့် ကွမ်တမ်ရူပဗေဒ၏ တစ်စိတ်တစ်ပိုင်း ဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20electrodynamics"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-entanglement",
+"en": "quantum entanglement",
+"zh": "",
+"zh_cn": "",
+"term": "ကွမ်တမ်ရူပဗေဒတွင် အမှုန်နှစ်ခု ထို့ထက်ပိုသော အမှုန်များသည် တစ်ခုနှင့်တစ်ခု ဆက်စပ်မှုရှိပြီး တစ်ခု၏ အခြေအနေကို တိုင်းတာသောအခါ အခြားတစ်ခု၏ အခြေအနေကို တစ်ပြိုင်နက် သိရှိနိုင်သည့် ဖြစ်စဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွမ်တမ်ရူပဗေဒတွင် အမှုန်နှစ်ခု (သို့) ထို့ထက်ပိုသော အမှုန်များသည် တစ်ခုနှင့်တစ်ခု ဆက်စပ်မှုရှိပြီး တစ်ခု၏ အခြေအနေကို တိုင်းတာသောအခါ အခြားတစ်ခု၏ အခြေအနေကို တစ်ပြိုင်နက် သိရှိနိုင်သည့် ဖြစ်စဉ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20entanglement"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-field-theory",
+"en": "quantum field theory",
+"zh": "",
+"zh_cn": "",
+"term": "ကွမ်တမ်လယ်သီအိုရီသည် သိပ္ပံပညာရပ်တစ်ခုဖြစ်ပြီး မက်ဆာနှင့်စွမ်းအင်တို့ကို လယ်သီကွင်းများဖြင့် ဖော်ပြသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွမ်တမ်လယ်သီအိုရီသည် သိပ္ပံပညာရပ်တစ်ခုဖြစ်ပြီး မက်ဆာနှင့်စွမ်းအင်တို့ကို လယ်သီကွင်းများဖြင့် ဖော်ပြသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20field%20theory"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-gravity",
+"en": "quantum gravity",
+"zh": "",
+"zh_cn": "",
+"term": "ကွမ်တမ်ဆွဲအားသီအိုရီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွမ်တမ်ဆွဲအားသီအိုရီ၊ ကွမ်တမ်မက္ကင်းနစ်နှင့် အိုင်းစတိုင်း၏ အထွေထွေနှိုင်းရသီအိုရီတို့ကို ပေါင်းစပ်ထားသော သီအိုရီ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20gravity"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-jump",
+"en": "quantum jump",
+"zh": "",
+"zh_cn": "",
+"term": "ရုတ်တရက်ပြောင်းလဲခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ရုတ်တရက်ပြောင်းလဲခြင်း၊ ကဏ္ဍတစ်ခုမှ နောက်တစ်ခုသို့ ရုတ်တရက် ခုန်ကျော်သွားခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20jump"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-leap-2",
+"en": "quantum leap",
+"zh": "",
+"zh_cn": "",
+"term": "ကြီးမားသောတိုးတက်မှု သို့မဟုတ် ပြောင်းလဲမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကြီးမားသောတိုးတက်မှု သို့မဟုတ် ပြောင်းလဲမှု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20leap"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-mechanics",
+"en": "quantum mechanics",
+"zh": "",
+"zh_cn": "",
+"term": "အမှုန်များနှင့် စွမ်းအင်များ၏ လှုပ်ရှားမှုကို လေ့လာသော ရူပဗေဒဘာသာရပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမှုန်များနှင့် စွမ်းအင်များ၏ လှုပ်ရှားမှုကို လေ့လာသော ရူပဗေဒဘာသာရပ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20mechanics"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-medicine",
+"en": "quantum medicine",
+"zh": "",
+"zh_cn": "",
+"term": "ကွမ်တမ်ဆေးပညာ - ကွမ်တမ်ရူပဗေဒနှင့် ဇီဝကမ္မဗေဒကို ပေါင်းစပ်အသုံးပြုသော ဆေးပညာနည်းစနစ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွမ်တမ်ဆေးပညာ - ကွမ်တမ်ရူပဗေဒနှင့် ဇီဝကမ္မဗေဒကို ပေါင်းစပ်အသုံးပြုသော ဆေးပညာနည်းစနစ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20medicine"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-meruit",
+"en": "quantum meruit",
+"zh": "",
+"zh_cn": "",
+"term": "တရားစီရင်ရာတွင် အလုပ်လုပ်ချိန်",
+"others": [
+"အတတ်ပညာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တရားစီရင်ရာတွင် အလုပ်လုပ်ချိန်၊ အတတ်ပညာ၊ စွမ်းဆောင်ရည်နှင့် လုပ်ဆောင်မှုတို့အပေါ်မူတည်၍ ပေးရမည့် တရားဝင်ငွေပမာဏ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20meruit"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-number",
+"en": "quantum number",
+"zh": "",
+"zh_cn": "",
+"term": "ကွမ်တမ်နံပါတ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွမ်တမ်နံပါတ်။ အက်တမ်အတွင်းရှိ အီလက်ထရွန်များ၏ စွမ်းအင်အဆင့်နှင့် လမ်းကြောင်းကို ဖော်ပြသော နံပါတ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20number"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-physics",
+"en": "quantum physics",
+"zh": "",
+"zh_cn": "",
+"term": "အမှုန်များ၏ သေးငယ်သောအရွယ်အစားနှင့် စွမ်းအင်အဆင့်များကို လေ့လာသည့် ရူပဗေဒပညာရပ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမှုန်များ၏ သေးငယ်သောအရွယ်အစားနှင့် စွမ်းအင်အဆင့်များကို လေ့လာသည့် ရူပဗေဒပညာရပ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20physics"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-state",
+"en": "quantum state",
+"zh": "",
+"zh_cn": "",
+"term": "ကွမ်တမ်အခြေအနေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွမ်တမ်အခြေအနေ၊ ကွမ်တမ်ရူပဗေဒတွင် အမှုန်၏ စနစ်တစ်ခုလုံး၏ အခြေအနေကို ဖော်ပြသော စနစ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20state"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quantum-theory",
+"en": "quantum theory",
+"zh": "",
+"zh_cn": "",
+"term": "ကွမ်တမ်သီအိုရီ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကွမ်တမ်သီအိုရီ၊ အက်တမ်နှင့် မော်လီကျူးများ၏ လှုပ်ရှားမှုကို ဖော်ပြသည့်ရူပဗေဒသီအိုရီ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quantum%20theory"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quaoar",
 "en": "quaoar",
 "zh": "創神星",
@@ -4130,6 +6232,39 @@
 "sense": 0
 },
 {
+"id": "quarantine-flag",
+"en": "quarantine flag",
+"zh": "",
+"zh_cn": "",
+"term": "ကူးစက်ရောဂါဖြစ်ပွားနေသော သို့မဟုတ် သံသယရှိသော သင်္ဘောများတွင် လူနာရှိကြောင်း သတိပေးရန် အဝါရောင်အလံကို လွှင့်ထူထားခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကူးစက်ရောဂါဖြစ်ပွားနေသော သို့မဟုတ် သံသယရှိသော သင်္ဘောများတွင် လူနာရှိကြောင်း သတိပေးရန် အဝါရောင်အလံကို လွှင့်ထူထားခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quarantine%20flag"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quark",
 "en": "quark",
 "zh": "夸克",
@@ -4157,6 +6292,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quark-gluon-plasma",
+"en": "quark-gluon plasma",
+"zh": "",
+"zh_cn": "",
+"term": "အက်တမ်အတွင်းရှိ ပရိုတွန်နှင့် နျူထရွန်များ ကွဲထွက်ပြီး ကွမ်တမ်ဖြစ်စဉ်များ ဖြစ်ပေါ်သော အခြေအနေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အက်တမ်အတွင်းရှိ ပရိုတွန်နှင့် နျူထရွန်များ ကွဲထွက်ပြီး ကွမ်တမ်ဖြစ်စဉ်များ ဖြစ်ပေါ်သော အခြေအနေ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quark-gluon%20plasma"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -4274,6 +6442,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quarry-tile",
+"en": "quarry tile",
+"zh": "",
+"zh_cn": "",
+"term": "ကျောက်တုံးမှထုတ်လုပ်သော မြေကြီးစေးပြားများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကျောက်တုံးမှထုတ်လုပ်သော မြေကြီးစေးပြားများ၊ ခိုင်ခံ့ပြီး ချောမွေ့သော ကြမ်းခင်းအတွက် အသုံးပြုသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quarry%20tile"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -4420,6 +6621,239 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quarter-binding",
+"en": "quarter binding",
+"zh": "",
+"zh_cn": "",
+"term": "စာအုပ်ချည်နည်းတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စာအုပ်ချည်နည်းတစ်မျိုး၊ စာအုပ်နောက်ကျောနှင့်ထောင့်များတွင် မာကျောသောပစ္စည်းဖြင့် ချည်နှောင်၍ အဖုံးအလယ်ပိုင်းကိုနူးညံ့သောပစ္စည်းဖြင့် ချည်နှောင်ခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quarter%20binding"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quarter-day",
+"en": "quarter day",
+"zh": "",
+"zh_cn": "",
+"term": "လေးလတစ်ကြိမ် အခကြေးငွေပေးရသောနေ့",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လေးလတစ်ကြိမ် အခကြေးငွေပေးရသောနေ့။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quarter%20day"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quarter-horse",
+"en": "quarter horse",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်မျိုးရင်းမြင်းတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်မျိုးရင်းမြင်းတစ်မျိုး၊ အလျင်မြန်ပြီး အကွေးအကောက်လုပ်ရာတွင် ကျွမ်းကျင်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quarter%20horse"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quarter-note",
+"en": "quarter note",
+"zh": "",
+"zh_cn": "",
+"term": "တေးဂီတတွင် အချိန်တစ်စိတ်တစ်ပိုင်းကို ကိုယ်စားပြုသော သင်္ကေတတစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တေးဂီတတွင် အချိန်တစ်စိတ်တစ်ပိုင်းကို ကိုယ်စားပြုသော သင်္ကေတတစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quarter%20note"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quarter-pipe",
+"en": "quarter pipe",
+"zh": "",
+"zh_cn": "",
+"term": "စကိတ်စီး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စကိတ်စီး၊ စကိတ်ဘုတ်စီးသူများအတွက် ထောင်လိုက်အနည်းငယ်ကွေးပြီး မျက်နှာပြင်ပြောင်ချောသော လေးပုံတစ်ပုံပုံစံပြုလုပ်ထားသော ရှပ်ဘုတ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quarter%20pipe"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quarter-section",
+"en": "quarter section",
+"zh": "",
+"zh_cn": "",
+"term": "မြေဧရိယာ၏လေးပုံတစ်ပုံအတိုင်းအတာ",
+"others": [
+"မြောက်အမေရိကရှိမြေတိုင်းတာမှုတစ်ခု"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မြေဧရိယာ၏လေးပုံတစ်ပုံအတိုင်းအတာ၊ မြောက်အမေရိကရှိမြေတိုင်းတာမှုတစ်ခု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quarter%20section"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quarter-sessions",
+"en": "quarter sessions",
+"zh": "",
+"zh_cn": "",
+"term": "ဗြိတိန်နိုင်ငံတွင် ယခင်က ရာဇဝတ်မှုများကို စစ်ဆေးဆုံးဖြတ်သည့် တရားရုံး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗြိတိန်နိုင်ငံတွင် ယခင်က ရာဇဝတ်မှုများကို စစ်ဆေးဆုံးဖြတ်သည့် တရားရုံး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quarter%20sessions"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -4781,6 +7215,72 @@
 "sense": 0
 },
 {
+"id": "quartermaster-general",
+"en": "quartermaster general",
+"zh": "",
+"zh_cn": "",
+"term": "စစ်တပ်တွင်ရိက္ခာနှင့်ပစ္စည်းထောက်ပံ့ရေးတာဝန်ခံအကြီးအကဲ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စစ်တပ်တွင်ရိက္ခာနှင့်ပစ္စည်းထောက်ပံ့ရေးတာဝန်ခံအကြီးအကဲ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quartermaster%20general"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quartermater-general",
+"en": "quartermater general",
+"zh": "",
+"zh_cn": "",
+"term": "စစ်ဦးစီးဌာနမှ ရိက္ခာနှင့်ပစ္စည်းကိရိယာများကို တာဝန်ယူရသော ဗိုလ်မှူးချုပ်အဆင့်ရှိသူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စစ်ဦးစီးဌာနမှ ရိက္ခာနှင့်ပစ္စည်းကိရိယာများကို တာဝန်ယူရသော ဗိုလ်မှူးချုပ်အဆင့်ရှိသူ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quartermater%20general"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quartern",
 "en": "quartern",
 "zh": "四分之一",
@@ -5046,6 +7546,39 @@
 "sense": 0
 },
 {
+"id": "quartz-lamp",
+"en": "quartz lamp",
+"zh": "",
+"zh_cn": "",
+"term": "ကြည်လင်သောအလင်းရောင်ထုတ်လုပ်ရန်ကြွေပြားပါသည့်မီးလုံး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကြည်လင်သောအလင်းရောင်ထုတ်လုပ်ရန်ကြွေပြားပါသည့်မီးလုံး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quartz%20lamp"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quartz-halogen",
 "en": "quartz-halogen",
 "zh": "石英鹵素的",
@@ -5211,6 +7744,39 @@
 "sense": 0
 },
 {
+"id": "quasi-contract",
+"en": "quasi contract",
+"zh": "",
+"zh_cn": "",
+"term": "တရားဝင်စာချုပ်မဟုတ်သော်လည်း တရားဥပဒေအရ စာချုပ်တစ်ခုကဲ့သို့ မှတ်ယူသည့် ဆက်ဆံရေး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တရားဝင်စာချုပ်မဟုတ်သော်လည်း တရားဥပဒေအရ စာချုပ်တစ်ခုကဲ့သို့ မှတ်ယူသည့် ဆက်ဆံရေး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quasi%20contract"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quasi-orn",
 "en": "quasi-",
 "zh": "（字首）准",
@@ -5334,6 +7900,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quasimodo-salvatore",
+"en": "quasimodo, salvatore",
+"zh": "",
+"zh_cn": "",
+"term": "အီတလီနာမည်",
+"others": [
+"'ကယ်တင်ရှင်' ဟု အဓိပ္ပာယ်ရသည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ချားဒစ်ကားလ်၏ 'ခရစ္စမတ်မှာ ဘယ်သူသေသလဲ' ဝတ္ထုမှ ဇာတ်ကောင်တစ်ဦး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quasimodo%2C%20salvatore"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -5727,6 +8328,39 @@
 "sense": 0
 },
 {
+"id": "quayle-dan",
+"en": "quayle, dan",
+"zh": "",
+"zh_cn": "",
+"term": "ဒန်း ကွေး သည် အမေရိကန်နိုင်ငံရေးသမားတစ်ဦးဖြစ်ပြီး ၁၉၈၉ မှ ၁၉၉၃ ခုနှစ်အထိ အမေရိကန်ပြည်ထောင်စု၏ ဒုတိယသမ္မတအဖြစ် တာဝန်ထမ်းဆောင်ခဲ့သူဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဒန်း ကွေး (Dan Quayle) သည် အမေရိကန်နိုင်ငံရေးသမားတစ်ဦးဖြစ်ပြီး ၁၉၈၉ မှ ၁၉၉၃ ခုနှစ်အထိ အမေရိကန်ပြည်ထောင်စု၏ ဒုတိယသမ္မတအဖြစ် တာဝန်ထမ်းဆောင်ခဲ့သူဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quayle%2C%20dan"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quayside",
 "en": "quayside",
 "zh": "碼頭區",
@@ -5787,6 +8421,37 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "que",
+"en": "que.",
+"zh": "",
+"zh_cn": "",
+"term": "Quebec ၏ အတိုကောက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "Quebec ၏ အတိုကောက်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=que."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -6127,6 +8792,648 @@
 "sense": 0
 },
 {
+"id": "queen-anne",
+"en": "queen anne",
+"zh": "",
+"zh_cn": "",
+"term": "အင်္ဂလန်နိုင်ငံ၏ ဘုရင်မကြီး",
+"others": [
+"ထိုခေတ်ဗိသုကာနှင့်အလှဆင်မှုပုံစံ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အင်္ဂလန်နိုင်ငံ၏ ဘုရင်မကြီး (၁၇၀၂-၁၇၁၄) ၊ ထိုခေတ်ဗိသုကာနှင့်အလှဆင်မှုပုံစံ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20anne"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-anne-s-lace",
+"en": "queen anne's lace",
+"zh": "",
+"zh_cn": "",
+"term": "နှင်းဆီပန်းနှင့်ဆင်တူသော ပန်းတစ်မျိုး",
+"others": [
+"တောနှင်းဆီ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "နှင်းဆီပန်းနှင့်ဆင်တူသော ပန်းတစ်မျိုး၊ တောနှင်းဆီ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20anne%27s%20lace"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-bee",
+"en": "queen bee",
+"zh": "",
+"zh_cn": "",
+"term": "ပျားဘုရင်မ",
+"others": [
+"ပျားအုံတစ်ခုတွင် ဥအုသည့် ပျားမတစ်ကောင်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပျားဘုရင်မ။ ပျားအုံတစ်ခုတွင် ဥအုသည့် ပျားမတစ်ကောင်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20bee"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-cake",
+"en": "queen cake",
+"zh": "",
+"zh_cn": "",
+"term": "မုန့်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မုန့်တစ်မျိုး။ နှင်းဆီပန်း သို့မဟုတ် သစ်သီးအနည်းငယ်ဖြင့် အလှဆင်ထားသော မုန့်လုံးငယ်များ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20cake"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-charlotte-islands",
+"en": "queen charlotte islands",
+"zh": "",
+"zh_cn": "",
+"term": "ကနေဒါနိုင်ငံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကနေဒါနိုင်ငံ၊ ဗြိတိန်ကိုလံဘီယာပြည်နယ်တွင် တည်ရှိသော ကျွန်းစုတစ်ခု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20charlotte%20islands"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-city",
+"en": "queen city",
+"zh": "",
+"zh_cn": "",
+"term": "တစ်နိုင်ငံ သို့မဟုတ် ဒေသတစ်ခု၏ အဓိကမြို့တော် သို့မဟုတ် ဂုဏ်ထူးဆောင်မြို့တော်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်နိုင်ငံ သို့မဟုတ် ဒေသတစ်ခု၏ အဓိကမြို့တော် သို့မဟုတ် ဂုဏ်ထူးဆောင်မြို့တော်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20city"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-consort",
+"en": "queen consort",
+"zh": "",
+"zh_cn": "",
+"term": "ဘုရင်မင်းမြတ်၏ ဇနီး",
+"others": [
+"မိဖုရားခေါင်ကြီး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘုရင်မင်းမြတ်၏ ဇနီး၊ မိဖုရားခေါင်ကြီး",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20consort"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-it",
+"en": "queen it",
+"zh": "",
+"zh_cn": "",
+"term": "မိဖုရားရွှေ့ကွက်ဖြင့် အနိုင်ယူသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "(chess) မိဖုရားရွှေ့ကွက်ဖြင့် အနိုင်ယူသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20it"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-maud-land",
+"en": "queen maud land",
+"zh": "",
+"zh_cn": "",
+"term": "အန္တာတိကတိုက်၏ အရှေ့ဘက်ပိုင်းရှိ နော်ဝေနိုင်ငံပိုင် နယ်မြေ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အန္တာတိကတိုက်၏ အရှေ့ဘက်ပိုင်းရှိ နော်ဝေနိုင်ငံပိုင် နယ်မြေ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20maud%20land"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-mother",
+"en": "queen mother",
+"zh": "",
+"zh_cn": "",
+"term": "ဘုရင်မအဖြစ် စိုးစံဖူးသော မိခင် သို့မဟုတ် ဘုရင်မ၏ မိခင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘုရင်မအဖြစ် စိုးစံဖူးသော မိခင် သို့မဟုတ် ဘုရင်မ၏ မိခင်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20mother"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-of-puddings",
+"en": "queen of puddings",
+"zh": "",
+"zh_cn": "",
+"term": "ဘဲဥ",
+"others": [
+"နို့"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဘဲဥ၊ နို့၊ သကြားနှင့် ပေါင်မုန့်အခြောက်တို့ဖြင့် ပြုလုပ်ထားသော ဗြိတိသျှ ချိုချဉ်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20of%20puddings"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-of-the-night",
+"en": "queen of the night",
+"zh": "",
+"zh_cn": "",
+"term": "ညမင်းသမီး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ညမင်းသမီး (တစ်ညတာသာ ပွင့်သောပန်း)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20of%20the%20night"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-scallop",
+"en": "queen scallop",
+"zh": "",
+"zh_cn": "",
+"term": "ပင်လယ်ကမာငါးငယ်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပင်လယ်ကမာငါးငယ်တစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%20scallop"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-s-bench",
+"en": "queen's bench",
+"zh": "",
+"zh_cn": "",
+"term": "ဗြိတိသျှတရားရုံးချုပ်တစ်ခု",
+"others": [
+"မင်းသမီးတရားရုံး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗြိတိသျှတရားရုံးချုပ်တစ်ခု၊ မင်းသမီးတရားရုံး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%27s%20bench"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-s-counsel",
+"en": "queen's counsel",
+"zh": "",
+"zh_cn": "",
+"term": "ဗြိတိန်နိုင်ငံတွင် ဘုရင်မကြီး၏ အထူးခန့်အပ်ခြင်းခံရသော ရှေ့နေတစ်ဦး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗြိတိန်နိုင်ငံတွင် ဘုရင်မကြီး၏ အထူးခန့်အပ်ခြင်းခံရသော ရှေ့နေတစ်ဦး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%27s%20counsel"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-s-county",
+"en": "queen's county",
+"zh": "",
+"zh_cn": "",
+"term": "အိုင်ယာလန်နိုင်ငံရှိ ကောင်တီတစ်ခု၏ အမည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အိုင်ယာလန်နိုင်ငံရှိ ကောင်တီတစ်ခု၏ အမည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%27s%20county"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-s-english",
+"en": "queen's english",
+"zh": "",
+"zh_cn": "",
+"term": "ဗြိတိသျှအင်္ဂလိပ်စကား၏ စံပြုအဆင့်မြင့်ပုံစံ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဗြိတိသျှအင်္ဂလိပ်စကား၏ စံပြုအဆင့်မြင့်ပုံစံ၊ အထူးသဖြင့် အင်္ဂလန်တောင်ပိုင်းတွင် အသုံးပြုသော စံပြုအင်္ဂလိပ်စကား။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%27s%20english"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-s-pawn",
+"en": "queen's pawn",
+"zh": "",
+"zh_cn": "",
+"term": "စစ်တုရင်ကစားနည်းတွင် ကွင်းအဖြူဘက်မှ ဘုရင်မရထားရှေ့တွင်ရှိသော ဖဲချပ်ငယ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စစ်တုရင်ကစားနည်းတွင် ကွင်းအဖြူဘက်မှ ဘုရင်မရထားရှေ့တွင်ရှိသော ဖဲချပ်ငယ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%27s%20pawn"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queen-ellery",
+"en": "queen, ellery",
+"zh": "",
+"zh_cn": "",
+"term": "မိဖုရား",
+"others": [
+"ဘုရင်မကြီး",
+"အမည်တစ်ခု"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မိဖုရား၊ ဘုရင်မကြီး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queen%2C%20ellery"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "queenfish",
 "en": "queenfish",
 "zh": "皇后魚",
@@ -6188,6 +9495,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queensberry-rules",
+"en": "queensberry rules",
+"zh": "",
+"zh_cn": "",
+"term": "မာရ်ကွန်တိုက်ပွဲတွင် လိုက်နာရမည့် စည်းကမ်းများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မာရ်ကွန်တိုက်ပွဲတွင် လိုက်နာရမည့် စည်းကမ်းများ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queensberry%20rules"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -6756,6 +10096,39 @@
 "sense": 0
 },
 {
+"id": "quercia-jacopo-della",
+"en": "quercia, jacopo della",
+"zh": "",
+"zh_cn": "",
+"term": "Jacopo della Quercia သည် အီတလီ ရှေးဟောင်း ပန်းပုဆရာ တစ်ဦး ဖြစ်သည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "Jacopo della Quercia (၁၃၇၄-၁၄၃၈) သည် အီတလီ ရှေးဟောင်း ပန်းပုဆရာ တစ်ဦး ဖြစ်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quercia%2C%20jacopo%20della"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "querida",
 "en": "querida",
 "zh": "親愛的",
@@ -6964,6 +10337,107 @@
 "sense": 0
 },
 {
+"id": "query-language",
+"en": "query language",
+"zh": "",
+"zh_cn": "",
+"term": "မေးမြန်းခြင်း",
+"others": [
+"မေးခွန်း",
+"မေးမြန်းသည်",
+"စုံစမ်းမေးမြန်းသည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မေးမြန်းခြင်း၊ မေးခွန်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=query%20language"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queretaro",
+"en": "querétaro",
+"zh": "",
+"zh_cn": "",
+"term": "မက္ကဆီကိုနိုင်ငံရှိ မြို့တစ်မြို့၏ အမည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မက္ကဆီကိုနိုင်ငံရှိ မြို့တစ်မြို့၏ အမည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quer%C3%A9taro"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "ques",
+"en": "ques.",
+"zh": "",
+"zh_cn": "",
+"term": "မေးခွန်း",
+"others": [
+"မေးမြန်းခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မေးခွန်း၊ မေးမြန်းခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=ques."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quesadilla",
 "en": "quesadilla",
 "zh": "墨西哥起司餅",
@@ -7022,6 +10496,109 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queso-blanco",
+"en": "queso blanco",
+"zh": "",
+"zh_cn": "",
+"term": "ချိစ်အမျိုးအစားတစ်မျိုး",
+"others": [
+"အထူးသဖြင့် စပိန်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ချိစ်အမျိုးအစားတစ်မျိုး။ အထူးသဖြင့် စပိန်၊ ပေါ်တူဂီနှင့် လက်တင်အမေရိကနိုင်ငံများတွင် သုံးစွဲသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queso%20blanco"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queso-fresco",
+"en": "queso fresco",
+"zh": "",
+"zh_cn": "",
+"term": "တစ်မျိုးသော နူးညံ့ပျော့ပျောင်းသော ချိစ်အမျိုးအစား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်မျိုးသော နူးညံ့ပျော့ပျောင်းသော ချိစ်အမျိုးအစား။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queso%20fresco"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "queso-fundido",
+"en": "queso fundido",
+"zh": "",
+"zh_cn": "",
+"term": "ချိစ်အရည်ပျော်ဟင်းလျာ",
+"others": [
+"မက္ကဆီကိုအစားအစာတစ်မျိုး"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ချိစ်အရည်ပျော်ဟင်းလျာ။ မက္ကဆီကိုအစားအစာတစ်မျိုး။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=queso%20fundido"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -7114,6 +10691,72 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "question-mark",
+"en": "question mark",
+"zh": "",
+"zh_cn": "",
+"term": "မေးခွန်းသင်္ကေတ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မေးခွန်းသင်္ကေတ၊ မေးခွန်းတစ်ခုကို ညွှန်ပြရန် အသုံးပြုသော သင်္ကေတ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=question%20mark"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "question-time",
+"en": "question time",
+"zh": "",
+"zh_cn": "",
+"term": "အစိုးရအဖွဲ့ဝင်များအား လွှတ်တော်အမတ်များက မေးခွန်းများမေးမြန်းသည့် အချိန်ကာလ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အစိုးရအဖွဲ့ဝင်များအား လွှတ်တော်အမတ်များက မေးခွန်းများမေးမြန်းသည့် အချိန်ကာလ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=question%20time"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -7491,6 +11134,37 @@
 "sense": 0
 },
 {
+"id": "quetzalcoatl",
+"en": "quetzalcóatl",
+"zh": "",
+"zh_cn": "",
+"term": "အလယ်ခေတ် အမေရိကန် ဒဏ္ဍာရီလာ နဂါးမွှေးရှည်နှင့် ငှက်တောင်ပံတို့ပါသော နတ်ဘုရား",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "အလယ်ခေတ် အမေရိကန် ဒဏ္ဍာရီလာ နဂါးမွှေးရှည်နှင့် ငှက်တောင်ပံတို့ပါသော နတ်ဘုရား။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quetzalc%C3%B3atl"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "queue",
 "en": "queue",
 "zh": "排隊",
@@ -7555,6 +11229,74 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quezon-city",
+"en": "quezon city",
+"zh": "",
+"zh_cn": "",
+"term": "ဖိလစ်ပိုင်နိုင်ငံ၏ မြို့တော်တစ်ခုဖြစ်ပြီး မနီလာမြို့၏ အနီးတွင် တည်ရှိသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ဖိလစ်ပိုင်နိုင်ငံ၏ မြို့တော်တစ်ခုဖြစ်ပြီး မနီလာမြို့၏ အနီးတွင် တည်ရှိသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quezon%20city"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "qui-vive",
+"en": "qui vive",
+"zh": "",
+"zh_cn": "",
+"term": "စောင့်ကြည့်နေခြင်း",
+"others": [
+"သတိထားခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စောင့်ကြည့်နေခြင်း၊ သတိထားခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=qui%20vive"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -7631,6 +11373,37 @@
 "sense": 0
 },
 {
+"id": "quiche-2",
+"en": "quiché",
+"zh": "",
+"zh_cn": "",
+"term": "မက္ကဆီကို",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "မက္ကဆီကို၊ ဂွာတီမာလာနှင့် အခြားဗဟိုအမေရိကနိုင်ငံများတွင် နေထိုင်သော အင်ဒီးယန်းလူမျိုးစုတစ်စု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quich%C3%A9"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quick",
 "en": "quick",
 "zh": "快的",
@@ -7685,6 +11458,107 @@
 "sense": 0
 },
 {
+"id": "quick-and-dirty",
+"en": "quick and dirty",
+"zh": "",
+"zh_cn": "",
+"term": "အမြန်ပြီးအောင် လုပ်ထားသော သို့မဟုတ် အနုစိတ်မစဉ်းစားဘဲ လုပ်ထားသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမြန်ပြီးအောင် လုပ်ထားသော သို့မဟုတ် အနုစိတ်မစဉ်းစားဘဲ လုပ်ထားသော။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quick%20and%20dirty"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quick-as-a-flash",
+"en": "quick as a flash",
+"zh": "",
+"zh_cn": "",
+"term": "လျှပ်တစ်ပြက်အတွင်းမြန်ဆန်ခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "လျှပ်တစ်ပြက်အတွင်းမြန်ဆန်ခြင်း",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quick%20as%20a%20flash"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quick-as-lightning",
+"en": "quick as lightning",
+"zh": "",
+"zh_cn": "",
+"term": "အလွန်မြန်ဆန်စွာ",
+"others": [
+"လျှပ်စီးလက်သကဲ့သို့ မြန်ဆန်စွာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလွန်မြန်ဆန်စွာ၊ လျှပ်စီးလက်သကဲ့သို့ မြန်ဆန်စွာ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quick%20as%20lightning"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quick-count-results",
 "en": "quick count results",
 "zh": "快速計票結果",
@@ -7714,6 +11588,173 @@
 ],
 "reviewed": false,
 "added": "2026-12-06",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quick-fix",
+"en": "quick fix",
+"zh": "",
+"zh_cn": "",
+"term": "အမြန်ဖြေရှင်းချက်",
+"others": [
+"ယာယီဖြေရှင်းချက်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမြန်ဖြေရှင်းချက်၊ ယာယီဖြေရှင်းချက်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quick%20fix"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quick-march",
+"en": "quick march",
+"zh": "",
+"zh_cn": "",
+"term": "အရှိန်မြှင့်လှုပ်ရှားသွားလာသည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စစ်တပ်အတွင်း အရှိန်မြှင့်လှုပ်ရှားသွားလာမှု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quick%20march"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quick-one",
+"en": "quick one",
+"zh": "",
+"zh_cn": "",
+"term": "အမြန်ပြီးမြောက်စေရန်လုပ်ဆောင်သောအရာတစ်ခု အချိန်အနည်းငယ်အတွင်းပြုလုပ်သောအရာတစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမြန်ပြီးမြောက်စေရန်လုပ်ဆောင်သောအရာတစ်ခု (သို့) အချိန်အနည်းငယ်အတွင်းပြုလုပ်သောအရာတစ်ခု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quick%20one"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quick-time",
+"en": "quick time",
+"zh": "",
+"zh_cn": "",
+"term": "အချိန်ကို မြန်မြန်ဆန်ဆန် ကုန်လွန်စေခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အချိန်ကို မြန်မြန်ဆန်ဆန် ကုန်လွန်စေခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quick%20time"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quick-trick",
+"en": "quick trick",
+"zh": "",
+"zh_cn": "",
+"term": "အလွယ်တကူပြုလုပ်နိုင်သော လှည့်ကွက် သို့မဟုတ် နည်းလမ်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အလွယ်တကူပြုလုပ်နိုင်သော လှည့်ကွက် သို့မဟုတ် နည်းလမ်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quick%20trick"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -8322,6 +12363,39 @@
 "sense": 0
 },
 {
+"id": "quid-pro-quo",
+"en": "quid pro quo",
+"zh": "",
+"zh_cn": "",
+"term": "တစ်ဦးနှင့်တစ်ဦးအပြန်အလှန်အကျိုးပြုသောသဘောတူညီချက်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တစ်ဦးနှင့်တစ်ဦးအပြန်အလှန်အကျိုးပြုသောသဘောတူညီချက်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quid%20pro%20quo"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quidditch",
 "en": "quidditch",
 "zh": "魁地奇",
@@ -8413,6 +12487,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quids-in",
+"en": "quids in",
+"zh": "",
+"zh_cn": "",
+"term": "အကျိုးအမြတ်ရရှိခြင်း",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အကျိုးအမြတ်ရရှိခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quids%20in"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -8537,6 +12644,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quiet-period",
+"en": "quiet period",
+"zh": "",
+"zh_cn": "",
+"term": "ငြိမ်သက်သောကာလ",
+"others": [
+"စည်းကမ်းသတ်မှတ်ထားသော အချိန်ကာလ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ငြိမ်သက်သောကာလ၊ စည်းကမ်းသတ်မှတ်ထားသော အချိန်ကာလ၊ (စျေးကွက်မှာ စတော့ရှယ်ယာရောင်းတဲ့အခါ အချက်အလက်များကို ထုတ်ပြန်ခွင့်မပြုတဲ့ အချိန်ကာလ)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quiet%20period"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -9151,6 +13293,37 @@
 "sense": 0
 },
 {
+"id": "quinceanera",
+"en": "quinceañera",
+"zh": "",
+"zh_cn": "",
+"term": "လက်တင်အမေရိကန်နိုင်ငံများတွင် အသက် ၁၅ နှစ်ပြည့်သောမိန်းကလေးအား ကျင်းပပေးသောပွဲတော်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "လက်တင်အမေရိကန်နိုင်ငံများတွင် အသက် ၁၅ နှစ်ပြည့်သောမိန်းကလေးအား ကျင်းပပေးသောပွဲတော်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quincea%C3%B1era"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quincentenary",
 "en": "quincentenary",
 "zh": "五百週年",
@@ -9215,6 +13388,39 @@
 "sense": 0
 },
 {
+"id": "quincey-thomas-de",
+"en": "quincey, thomas de",
+"zh": "",
+"zh_cn": "",
+"term": "အင်္ဂလိပ်စာရေးဆရာနှင့် စိတ်ကူးယဉ်ဝတ္ထုရေးသူ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အင်္ဂလိပ်စာရေးဆရာနှင့် စိတ်ကူးယဉ်ဝတ္ထုရေးသူ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quincey%2C%20thomas%20de"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quincunx",
 "en": "quincunx",
 "zh": "梅花形",
@@ -9273,6 +13479,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quine-willard-van-orman",
+"en": "quine, willard van orman",
+"zh": "",
+"zh_cn": "",
+"term": "အမေရိကန်ဒဿနိကဗေဒပညာရှင်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမေရိကန်ဒဿနိကဗေဒပညာရှင်၊ ယုတ္တိဗေဒနှင့်ဘာသာစကားဒဿနတွင် အထူးကျွမ်းကျင်သူ။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quine%2C%20willard%20van%20orman"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -9366,6 +13605,41 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quinn-anthony",
+"en": "quinn, anthony",
+"zh": "",
+"zh_cn": "",
+"term": "အမျိုးသားနှင့် အမျိုးသမီး အမည်",
+"others": [
+"အမျိုးသား အမည်"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အမျိုးသားနှင့် အမျိုးသမီး အမည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quinn%2C%20anthony"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -9815,6 +14089,39 @@
 "sense": 0
 },
 {
+"id": "quintana-roo",
+"en": "quintana roo",
+"zh": "",
+"zh_cn": "",
+"term": "မက္ကဆီကိုနိုင်ငံ၏ အရှေ့တောင်ဘက်ရှိ ပြည်နယ်တစ်ခု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "မက္ကဆီကိုနိုင်ငံ၏ အရှေ့တောင်ဘက်ရှိ ပြည်နယ်တစ်ခု။ ကက်စ်မီးလ်နှင့် ပလာယာဒဲလ်ကာမန်တို့ကဲ့သို့ ခရီးသွားလာရေးနေရာများအတွက် လူသိများသည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quintana%20roo"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quinte",
 "en": "quinte",
 "zh": "第五式",
@@ -9844,6 +14151,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quintero-jose",
+"en": "quintero, jose",
+"zh": "",
+"zh_cn": "",
+"term": "ပုဂ္ဂိုလ်ရေးအမည် နာမည်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပုဂ္ဂိုလ်ရေးအမည် (သို့) နာမည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quintero%2C%20jose"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -10675,6 +15015,74 @@
 "sense": 0
 },
 {
+"id": "quite-some",
+"en": "quite some",
+"zh": "",
+"zh_cn": "",
+"term": "အတော်အတန်များသော",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အတော်အတန်များသော",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quite%20some"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quite-something",
+"en": "quite something",
+"zh": "",
+"zh_cn": "",
+"term": "အထူးအဆန်း",
+"others": [
+"ထူးခြားဆန်းကြယ်သော အရာ"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အထူးအဆန်း၊ ထူးခြားဆန်းကြယ်သော အရာ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quite%20something"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quito",
 "en": "quito",
 "zh": "基多",
@@ -10815,6 +15223,39 @@
 "sense": 0
 },
 {
+"id": "quiver-tree",
+"en": "quiver tree",
+"zh": "",
+"zh_cn": "",
+"term": "အာဖရိကတောင်ပိုင်းတွင် ပေါက်ရောက်သော အပင်တစ်မျိုး",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "အာဖရိကတောင်ပိုင်းတွင် ပေါက်ရောက်သော အပင်တစ်မျိုး။ ဤအပင်သည် အလွန်ခြောက်သွေ့သော ဒေသများတွင် ရှင်သန်နိုင်သည်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quiver%20tree"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quivery",
 "en": "quivery",
 "zh": "顫抖的",
@@ -10919,6 +15360,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quiz-show",
+"en": "quiz show",
+"zh": "",
+"zh_cn": "",
+"term": "ပရိသတ်များအား ပဟေဠိမေးခွန်းများဖြေဆိုရသော ရုပ်သံအစီအစဉ်",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ပရိသတ်များအား ပဟေဠိမေးခွန်းများဖြေဆိုရသော ရုပ်သံအစီအစဉ်။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quiz%20show"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -11091,6 +15565,39 @@
 "sense": 0
 },
 {
+"id": "quo-warranto",
+"en": "quo warranto",
+"zh": "",
+"zh_cn": "",
+"term": "တရားရုံးတစ်ခုမှ အစိုးရအရာရှိတစ်ဦး၏ ရာထူးနေရာကို မည်သည့်အာဏာအပေါ်အခြေခံ၍ ရယူထားကြောင်း မေးမြန်းသော တရားစွဲဆိုမှု",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "တရားရုံးတစ်ခုမှ အစိုးရအရာရှိတစ်ဦး၏ ရာထူးနေရာကို မည်သည့်အာဏာအပေါ်အခြေခံ၍ ရယူထားကြောင်း မေးမြန်းသော တရားစွဲဆိုမှု။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quo%20warranto"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quod",
 "en": "quod",
 "zh": "監獄",
@@ -11120,6 +15627,39 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quod-erat-demonstrandum",
+"en": "quod erat demonstrandum",
+"zh": "",
+"zh_cn": "",
+"term": "သက်သေပြပြီးသောအရာ သက်သေပြထားသောအရာ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "သက်သေပြပြီးသောအရာ (သို့) သက်သေပြထားသောအရာ။ (သင်္ချာနှင့်ယုတ္တိဗေဒတွင် အသုံးပြုသည်)",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quod%20erat%20demonstrandum"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
@@ -11391,6 +15931,40 @@
 "sense": 0
 },
 {
+"id": "quot",
+"en": "quot.",
+"zh": "",
+"zh_cn": "",
+"term": "စကားအပိုဒ်တစ်ခု",
+"others": [
+"စာတစ်ပိုဒ်ကို ကိုးကားခြင်း",
+"စာတစ်ပိုဒ်ကို ကိုးကားပြောဆိုခြင်း"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [],
+"sci": "",
+"form": "",
+"def_my": "စကားအပိုဒ်တစ်ခု၊ စာတစ်ပိုဒ်ကို ကိုးကားခြင်း။",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quot."
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
 "id": "quota",
 "en": "quota",
 "zh": "配額",
@@ -11511,6 +16085,74 @@
 ],
 "reviewed": false,
 "added": "2026-12-19",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quotation-mark",
+"en": "quotation mark",
+"zh": "",
+"zh_cn": "",
+"term": "စာပိုဒ်",
+"others": [
+"စကားစု"
+],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "စာပိုဒ်၊ စကားစု၊ စကားလုံးများကို ညွှန်းဆိုရာတွင် အသုံးပြုသော သင်္ကေတ (\" \")",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quotation%20mark"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
+"examples": [],
+"sense": 0
+},
+{
+"id": "quotation-marks",
+"en": "quotation marks",
+"zh": "",
+"zh_cn": "",
+"term": "ကိုးကားအမှတ်အသားများ",
+"others": [],
+"status": "rec",
+"domains": [
+"general"
+],
+"wf": [
+"phrase"
+],
+"sci": "",
+"form": "",
+"def_my": "ကိုးကားအမှတ်အသားများ",
+"def_en": "",
+"def_zh": "",
+"note_my": "Ornagai အဘိဓာန်မှ ယူထားပါသည်။",
+"note_en": "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+"note_zh": "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。",
+"refs": [
+{
+"text": "Ornagai English–Myanmar dictionary",
+"url": "https://www.ornagai.com/search?q=quotation%20marks"
+}
+],
+"reviewed": false,
+"added": "2026-12-27",
 "examples": [],
 "sense": 0
 },
