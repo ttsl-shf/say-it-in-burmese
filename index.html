@@ -522,7 +522,15 @@ addEventListener("hashchange",route);
 if(innerWidth<900)document.querySelector(".fgroup[open]")?.removeAttribute("open");
 {const hd=document.querySelector("header"),sh=()=>document.documentElement.style.setProperty("--hh",hd.offsetHeight+"px");sh();try{new ResizeObserver(sh).observe(hd)}catch(x){addEventListener("resize",sh)}}
 try{const q=new URLSearchParams(location.search).get("w");if(q&&!location.hash)history.replaceState(null,"","#w-"+q)}catch(x){}
-fetch("words/index.json").then(r=>r.json()).then(ix=>Promise.all(ix.parts.map(p=>fetch("words/"+p).then(r=>r.json())))).then(a=>{W=[].concat(...a);const c=Object.create(null);W.forEach(w=>{const k=w.en.toLowerCase();c[k]=(c[k]||0)+1});DUP=new Set(Object.keys(c).filter(k=>c[k]>1));route();loadCounts();fetch("zhs.json").then(r=>r.json()).then(z=>{ZHS=z}).catch(()=>{});fetch("zg.json").then(r=>r.json()).then(z=>{ZG=z}).catch(()=>{})}).catch(()=>{$("list").innerHTML=`<div class="empty">words ?</div>`});
+// site/ is a smaller copy of words/ (tools/build.py site_data): put back what it leaves out.
+const ORN=["Ornagai အဘိဓာန်မှ ယူထားပါသည်။","Taken from the Ornagai dictionary (Mysteryzillion community data).","取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。"];
+const unpack=x=>{const w={id:"",en:"",zh:"",zh_cn:"",term:"",others:[],status:"",domains:[],wf:[],sci:"",form:"",def_my:"",def_en:"",def_zh:"",note_my:"",note_en:"",note_zh:"",refs:[],reviewed:false,added:"",examples:[],sense:0,...x};
+ if(x.o){w.note_my=ORN[0];w.note_en=ORN[1];w.note_zh=ORN[2]}
+ if(x.or){w.refs=w.refs.slice();w.refs.splice(x.or-1,0,{text:"Ornagai English–Myanmar dictionary",url:"https://www.ornagai.com/search?q="+encodeURIComponent(w.en)})}
+ if(x.dt)w.def_my=w.term;delete w.o;delete w.or;delete w.dt;return w};
+try{renderChrome()}catch(x){}
+$("list").innerHTML=`<div class="empty">⏳ ခဏစောင့်ပါ · Loading · 載入中…</div>`;
+fetch("site/index.json").then(r=>r.json()).then(ix=>Promise.all(ix.parts.map(p=>fetch("site/"+p).then(r=>r.json())))).then(a=>{W=[].concat(...a).map(unpack);const c=Object.create(null);W.forEach(w=>{const k=w.en.toLowerCase();c[k]=(c[k]||0)+1});DUP=new Set(Object.keys(c).filter(k=>c[k]>1));route();loadCounts();fetch("zhs.json").then(r=>r.json()).then(z=>{ZHS=z}).catch(()=>{});fetch("zg.json").then(r=>r.json()).then(z=>{ZG=z}).catch(()=>{})}).catch(()=>{$("list").innerHTML=`<div class="empty">words ?</div>`});
 }
 </script>
 

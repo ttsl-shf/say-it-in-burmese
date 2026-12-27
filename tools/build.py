@@ -8,6 +8,8 @@ Run from the repository root:  python3 tools/build.py
                       llms.txt, head tags and footer links in index.html, sitemap.xml
   4. zhs.json         simplified-character Chinese, so simplified typing finds entries
                       (needs: pip install --break-system-packages opencc-python-reimplemented)
+  5. site/            a smaller copy of words/ that the web page loads (the Ornagai note and link,
+                      and a meaning that only repeats the term, are left out and put back in the page)
   3. zg.json          Zawgyi spellings of the Burmese, so Zawgyi typing finds entries
                       (needs: pip install --break-system-packages python-myanmar)
 PDF word lists are separate: python3 tools/build_pdf.py
@@ -31,11 +33,12 @@ def main():
     sys.path.insert(0, os.path.join(ROOT, "tools"))
     import static_pages
     static_pages.build(W)
+    site_data(W)
     try:
         from myanmar import converter
         zg = {}
         for w in W:
-            parts = [w.get("term", "")] + w.get("others", []) + [w.get("note_my", "")]
+            parts = [w.get("term", "")] + w.get("others", []) + ([] if w.get("note_my") == ORN[0] else [w.get("note_my", "")])
             s = " | ".join(converter.convert(p, "unicode", "zawgyi") for p in parts if p and any("က" <= c <= "႟" for c in p))
             if s: zg[w["id"]] = s
         json.dump(zg, open(os.path.join(ROOT, "zg.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
@@ -43,6 +46,40 @@ def main():
     except ImportError:
         print("python-myanmar not installed: zg.json left as it was")
     zhs(W)
+
+ORN = ("Ornagai အဘိဓာန်မှ ယူထားပါသည်။", "Taken from the Ornagai dictionary (Mysteryzillion community data).",
+       "取自 Ornagai 詞典（Mysteryzillion 論壇社群資料）。")
+ORN_REF = "Ornagai English–Myanmar dictionary"
+
+def site_data(W):
+    """site/<part>.json: the word list as the web page loads it, about half the size of words/.
+    Left out, and put back by the page (see unpack() in index.html): empty fields; the standard
+    Ornagai note ("o":1); the Ornagai link ("or": its place in refs, from 1); a Burmese meaning
+    that is the same as the term ("dt":1)."""
+    from urllib.parse import quote
+    out = os.path.join(ROOT, "site"); os.makedirs(out, exist_ok=True)
+    parts = {}
+    for w in W:
+        x = dict(w)
+        if (x.get("note_my"), x.get("note_en"), x.get("note_zh")) == ORN:
+            x["o"] = 1; x["note_my"] = x["note_en"] = x["note_zh"] = ""
+        url = "https://www.ornagai.com/search?q=" + quote(w["en"], safe="!~*'()")
+        refs = x.get("refs") or []
+        for i, r in enumerate(refs):
+            if r.get("text") == ORN_REF and r.get("url") == url and set(r) == {"text", "url"}:
+                x["or"] = i + 1; x["refs"] = refs[:i] + refs[i + 1:]; break
+        if x.get("def_my") and x.get("def_my") == x.get("term"):
+            x["dt"] = 1; x["def_my"] = ""
+        x = {k: v for k, v in x.items() if k in ("id", "en") or v not in ("", [], None, 0, False)}
+        c = (w["en"][:1] or "0").lower()
+        parts.setdefault(c + ".json" if "a" <= c <= "z" else "0.json", []).append(x)
+    names = sorted(parts)
+    for n in names:
+        json.dump(parts[n], open(os.path.join(out, n), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    for n in os.listdir(out):
+        if n.endswith(".json") and n != "index.json" and n not in names: os.remove(os.path.join(out, n))
+    json.dump({"count": len(W), "parts": names}, open(os.path.join(out, "index.json"), "w"), separators=(",", ":"))
+    print(f"site/: {len(W)} entries in {len(names)} files")
 
 def zhs(W):
     """Simplified-character spellings of the Chinese, so typing in simplified Chinese finds entries."""
