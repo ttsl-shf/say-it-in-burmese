@@ -445,7 +445,7 @@ function renderChrome(){
   $("t2").textContent=t("sub");$("q").placeholder=t("q");$("lic").textContent=t("lic");$("foot2").textContent=t("foot2");
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===S.lang));
   document.querySelectorAll(".nav a").forEach(a=>{a.innerHTML=tb(a.dataset.v);a.toggleAttribute("aria-current",a.dataset.v===S.view);if(a.dataset.v===S.view)a.setAttribute("aria-current","page")});
-  $("pdfl").innerHTML=`<a href="pdf/${S.dom||"all"}.pdf" target="_blank" rel="noopener">${t("pdf")}: ${S.dom?esc(domName(S.dom)):esc(t("all"))}</a>`;
+  $("pdfl").innerHTML=(S.dom&&S.dom!=="general")?`<a href="pdf/${S.dom}.pdf" target="_blank" rel="noopener">${t("pdf")}: ${esc(domName(S.dom))}</a>`:`${t("pdf")}: ${esc(t("all"))} · ${"abcdefghijklmnopqrstuvwxyz".split("").map(c=>`<a href="pdf/all-${c}.pdf" target="_blank" rel="noopener">${c.toUpperCase()}</a>`).join(" ")} <a href="pdf/all-0.pdf" target="_blank" rel="noopener">#</a>`;
   const cur=v=>v?` <span class="cur">· ${v}</span>`:"";
   $("gDom").innerHTML=tb("gDom");
   $("gSt").innerHTML=tb("gSt")+cur(S.st&&esc(stName(S.st)));
