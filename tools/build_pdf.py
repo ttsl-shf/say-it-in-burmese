@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build printable word lists: pdf/<field>.pdf and pdf/all.pdf.
+"""Build printable word lists: pdf/<field>.pdf, and the full list by first letter in pdf/all-a.pdf … all-z.pdf, all-0.pdf.
 
 Run from the repository root after tools/build.py:  python3 tools/build_pdf.py
 Needs Playwright with Chromium (pre-installed in Claude's cloud workspace).

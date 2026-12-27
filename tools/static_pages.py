@@ -166,7 +166,7 @@ def field_page(d, ws):
             "inLanguage": "my", "isPartOf": {"@type": "WebSite", "name": SITE, "url": BASE},
             "hasDefinedTerm": [{"@type": "DefinedTerm", "name": w.get("term") or w["en"], "alternateName": w["en"], "url": f"{BASE}w/{w['id']}/"} for w in ws]}
     return head(title, desc, url, up, extra=ld(data)) + f"""<h1>{v[0]} {e(v[1])}</h1>
-<p class="st" lang="en">{e(v[2])} · <span lang="zh-Hant">{e(v[3])}</span> · {len(ws)} ဝေါဟာရ · <a href="{up}pdf/{d}.pdf">PDF</a></p>
+<p class="st" lang="en">{e(v[2])} · <span lang="zh-Hant">{e(v[3])}</span> · {len(ws)} ဝေါဟာရ · {('PDF: ' + ' '.join(f'<a href="{up}pdf/all-{c}.pdf">{c.upper() if c != "0" else "#"}</a>' for c in "abcdefghijklmnopqrstuvwxyz0")) if d == "general" else f'<a href="{up}pdf/{d}.pdf">PDF</a>'}</p>
 <p>{e(MISSION['my'])} <span lang="en">{e(MISSION['en'])}</span></p>
 <table><thead><tr><th>English</th><th>မြန်မာ</th><th>အခြား အသုံးများ</th><th>中文</th></tr></thead><tbody>{rows}</tbody></table>
 """ + foot(up)
